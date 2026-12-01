@@ -6,7 +6,10 @@
 		"regex": "releases/download/(?<tag>[\\d.]+)/HEC-HMS_(?<file>\\d+)_Setup\\.exe\"><span class=\"fas fa-download\"></span> Download</a> HEC-HMS (?<version>\\d+(?:\\.\\d+)+) for Windows"
 	},
 	"urls": [
-		"https://github.com/HydrologicEngineeringCenter/hec-downloads/releases/download/{captures.tag}/HEC-HMS_{captures.file}_Setup.exe"
+		{
+			"url": "https://github.com/HydrologicEngineeringCenter/hec-downloads/releases/download/{captures.tag}/HEC-HMS_{captures.file}_Setup.exe",
+			"architecture": "x64"
+		}
 	],
 	"releaseNotes": {
 		"source": "github",
