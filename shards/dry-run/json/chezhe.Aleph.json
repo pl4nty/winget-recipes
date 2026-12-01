@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "chezhe",
+		"repo": "aleph"
+	},
+	"urls": [
+		"https://github.com/chezhe/aleph/releases/download/v{version}/aleph_{version}_x64_en-US.msi"
+	]
+}
