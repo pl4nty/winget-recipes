@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "str4d",
+		"repo": "rage"
+	},
+	"urls": [
+		"https://github.com/str4d/rage/releases/download/{version}/rage-{version}-x86_64-windows.zip"
+	]
+}

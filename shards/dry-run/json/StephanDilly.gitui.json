@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "extrawurst",
+		"repo": "gitui"
+	},
+	"urls": [
+		"https://github.com/extrawurst/gitui/releases/download/v{version}/gitui-win.msi"
+	]
+}

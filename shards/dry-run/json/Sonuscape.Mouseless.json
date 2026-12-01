@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "croian",
+		"repo": "mouseless"
+	},
+	"urls": [
+		"https://github.com/croian/mouseless/releases/download/v{version}/mouseless-installer_v{version}.exe",
+		"https://github.com/croian/mouseless/releases/download/v{version}/mouseless-portable_v{version}.zip"
+	]
+}
