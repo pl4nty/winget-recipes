@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "klembot",
+		"repo": "twinejs"
+	},
+	"urls": [
+		"https://github.com/klembot/twinejs/releases/download/{version}/Twine-{version}-Windows.exe"
+	]
+}
