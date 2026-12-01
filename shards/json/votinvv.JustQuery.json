@@ -5,7 +5,5 @@
 		"owner": "votinvv",
 		"repo": "justquery"
 	},
-	"urls": [
-		"https://github.com/votinvv/justquery/releases/download/v{version}/JustQuery-{version}-setup.exe"
-	]
+	"urls": ["https://github.com/votinvv/justquery/releases/download/{github.rawTag}/justquery.exe"]
 }
