@@ -3,12 +3,14 @@ name: Exe Args
 on:
   workflow_dispatch:
     inputs:
-      url:
-        description: Installer or zip URL
+      manifest:
+        description: microsoft/winget-pkgs PR number or URL, GitHub manifest folder/file URL, or raw singleton manifest URL
         required: true
       exe:
-        description: Executable file name to run
+        description: Executable file name or path to run after install
         required: true
+      args:
+        description: Arguments (empty runs no arg, --help, --version, -h, -V and /? separately)
       runner:
         description: Runner (windows-latest or windows-11-arm)
         default: windows-latest
@@ -17,32 +19,55 @@ permissions: {}
 
 jobs:
   exe-args:
-    name: ${{ inputs.exe }}
+    name: ${{ inputs.exe }} ${{ inputs.args }}
     runs-on: ${{ inputs.runner }}
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
+      - name: Install
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MANIFEST: ${{ inputs.manifest }}
+        run: |
+          $dir = Join-Path $env:RUNNER_TEMP manifest
+          New-Item $dir -ItemType Directory | Out-Null
+          $files = if ($env:MANIFEST -match '^(?:https://github\.com/microsoft/winget-pkgs/pull/)?(\d+)') {
+            gh api "repos/microsoft/winget-pkgs/pulls/$($Matches[1])/files?per_page=100" | ConvertFrom-Json |
+              Where-Object { $_.status -ne 'removed' -and $_.filename -like '*.yaml' } | ForEach-Object raw_url
+          } elseif ($env:MANIFEST -match '^https://github\.com/([^/]+/[^/]+)/(?:tree|blob)/([^/]+)/(.+?)(/[^/]+\.yaml)?$') {
+            gh api "repos/$($Matches[1])/contents/$($Matches[3])?ref=$($Matches[2])" | ConvertFrom-Json |
+              Where-Object name -like '*.yaml' | ForEach-Object download_url
+          } else { $env:MANIFEST }
+          foreach ($file in $files) {
+            Invoke-WebRequest $file -OutFile (Join-Path $dir ([uri]::UnescapeDataString(([uri]$file).Segments[-1])))
+          }
+          Get-ChildItem $dir -Name
+          winget settings --enable LocalManifestFiles
+          winget settings --enable LocalArchiveMalwareScanOverride
+          winget install --manifest $dir --silent --disable-interactivity --ignore-local-archive-malware-scan --accept-package-agreements --accept-source-agreements
+          if ($LASTEXITCODE) { throw "winget install exited $LASTEXITCODE" }
+
       - name: Run
         shell: pwsh
         env:
-          URL: ${{ inputs.url }}
           EXE: ${{ inputs.exe }}
+          ARGS: ${{ inputs.args }}
         run: |
           $ErrorActionPreference = 'Continue'
-          $file = Join-Path $env:RUNNER_TEMP ([IO.Path]::GetFileName(([uri]$env:URL).AbsolutePath))
-          Invoke-WebRequest $env:URL -OutFile $file
-          $exe = $file
-          if ($file -like '*.zip') {
-            Expand-Archive $file (Join-Path $env:RUNNER_TEMP x)
-            $exe = Get-ChildItem (Join-Path $env:RUNNER_TEMP x) -Recurse -Filter $env:EXE | Select-Object -First 1 -ExpandProperty FullName
+          $env:PATH = [Environment]::GetEnvironmentVariable('PATH', 'Machine') + ';' + [Environment]::GetEnvironmentVariable('PATH', 'User')
+          $run = (Get-Command $env:EXE -ErrorAction SilentlyContinue).Source
+          if (-not $run) {
+            $run = Get-ChildItem $env:ProgramFiles, ${env:ProgramFiles(x86)}, "$env:LOCALAPPDATA\Programs", "$env:LOCALAPPDATA\Microsoft\WinGet\Packages" -Recurse -Filter (Split-Path $env:EXE -Leaf) -ErrorAction SilentlyContinue |
+              Select-Object -First 1 -ExpandProperty FullName
           }
-          $run = Join-Path $env:RUNNER_TEMP $env:EXE
-          if ($exe -ne $run) { Copy-Item $exe $run }
-          $results = foreach ($arg in @($null, '--help', '--version', '-h', '-V', '/?')) {
-            $out = if ($arg) { $null | & $run $arg 2>&1 } else { $null | & $run 2>&1 }
+          if (-not $run) { throw "$env:EXE not found" }
+          "Running $run"
+          $argSets = if ($env:ARGS) { , ($env:ARGS -split ' ') } else { $null, '--help', '--version', '-h', '-V', '/?' }
+          $results = foreach ($arg in $argSets) {
+            $out = $null | & $run @($arg | Where-Object { $_ }) 2>&1
             "### $env:EXE $arg -> exit $LASTEXITCODE"
             $text = $out | Out-String
             $text.Substring(0, [Math]::Min(300, $text.Length))
           }
           $results
           $results | Out-File -Append $env:GITHUB_STEP_SUMMARY
-          exit 0
