@@ -3,9 +3,11 @@ import { match } from 'anthelion/helpers';
 
 const base = 'https://adbappcontrol.com';
 
-// The download buttons call /download/sign/?f=<file>, which returns a short-lived signed URL.
+// The download buttons call /download/sign/?f=<file>, which returns a short-lived signed URL and rejects requests without a Referer.
 async function signedUrl(file: string) {
-	const response = await fetch(`${base}/download/sign/?f=${encodeURIComponent(file)}`);
+	const response = await fetch(`${base}/download/sign/?f=${encodeURIComponent(file)}`, {
+		headers: { Referer: `${base}/en/pc/` },
+	});
 	if (!response.ok) throw new Error(`${file}: ${response.status} ${await response.text()}`);
 	const { url } = (await response.json()) as { url: string };
 	return new URL(url, base).href;

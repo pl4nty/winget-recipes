@@ -1,0 +1,9 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "CyberCatDev",
+		"repo": "ADBAppControl-PC-releases"
+	},
+	"urls": ["https://github.com/CyberCatDev/ADBAppControl-PC-releases/releases/download/{github.rawTag}/ADBAppControl-{version}.zip"]
+}
