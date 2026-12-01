@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "XxHuberrr",
+		"repo": "Mineradio"
+	},
+	"urls": [
+		"https://github.com/XxHuberrr/Mineradio/releases/download/v{version}/Mineradio-{version}-Setup.exe"
+	]
+}
