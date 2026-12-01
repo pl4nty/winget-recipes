@@ -11,5 +11,11 @@
 			"url": "https://github.com/frostwire/frostwire/releases/download/frostwire-desktop-{version}-build-{captures.build}/frostwire-{version}.windows.exe",
 			"architecture": "x64"
 		}
-	]
+	],
+	"releaseNotes": {
+		"source": "github",
+		"owner": "frostwire",
+		"repo": "frostwire",
+		"tag": "frostwire-desktop-{version}-build-{captures.build}"
+	}
 }
