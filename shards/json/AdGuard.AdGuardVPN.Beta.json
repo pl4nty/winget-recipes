@@ -14,10 +14,6 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"source": "html",
-		"sourceUrl": "https://adguard-vpn.com/en/versions/windows/beta.html",
-		"regex": "id=\"version-{version|.|(?:})?))(?:beta\\d*)?\"[\\s\\S]*?(<div class=\"version__desc\"[\\s\\S]*?)(?=<div class=\"version\">|</section>)",
-		"releaseNotesUrl": "https://adguard-vpn.com/en/versions/windows/beta.html",
-		"cleanup": false
+		"releaseNotesUrl": "https://adguard-vpn.com/en/versions/windows/beta.html"
 	}
 }
