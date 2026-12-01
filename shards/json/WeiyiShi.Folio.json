@@ -8,5 +8,5 @@
 		"kind": "all",
 		"tagRegex": "(?:-preview)?$"
 	},
-	"urls": ["https://github.com/lulu-loopp/folio-terminal/releases/download/{github.rawTag}/folio-{version}-windows-x64.zip"]
+	"urls": ["https://github.com/lulu-loopp/folio-terminal/releases/download/{github.rawTag}/folio-windows-x64.zip"]
 }
