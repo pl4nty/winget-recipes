@@ -4,7 +4,12 @@
 	"github": {
 		"owner": "1930-dev",
 		"repo": "azure-vpn-cli",
-		"method": "api-sort",
-		"assetRegex": "^AzureVPN-CLI-[\\d.]+-setup\\.exe$"
-	}
+		"method": "api-sort"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/1930-dev/azure-vpn-cli/releases/download/{github.rawTag}/AzureVPN-CLI-{version}-setup.exe",
+			"architecture": "x64"
+		}
+	]
 }
