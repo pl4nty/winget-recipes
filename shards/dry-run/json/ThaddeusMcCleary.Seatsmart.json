@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "thaddeusm",
+		"repo": "seatsmart-FHSU"
+	},
+	"urls": [
+		"https://github.com/thaddeusm/seatsmart-FHSU/releases/download/v{version}/Seatsmart-Setup-{version}.exe"
+	]
+}

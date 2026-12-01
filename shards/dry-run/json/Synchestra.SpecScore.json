@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "synchestra-io",
+		"repo": "specscore-cli"
+	},
+	"urls": [
+		"https://github.com/synchestra-io/specscore-cli/releases/download/v{version}/specscore_{version}_windows_amd64.zip"
+	]
+}
