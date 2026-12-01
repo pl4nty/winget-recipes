@@ -4,7 +4,7 @@ on:
   pull_request:
     paths:
       - .github/workflows/needs-author-feedback.yml
-      - needs-author-feedback.ts
+      - scripts/needs-author-feedback.ts
   workflow_dispatch:
 
 concurrency:
@@ -37,5 +37,5 @@ jobs:
       - name: Triage
         env:
           GH_TOKEN: ${{ github.token }}
-        run: bun needs-author-feedback.ts | tee -a "$GITHUB_STEP_SUMMARY"
+        run: bun scripts/needs-author-feedback.ts | tee -a "$GITHUB_STEP_SUMMARY"
 

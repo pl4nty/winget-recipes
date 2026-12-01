@@ -4,7 +4,7 @@ import { join } from 'node:path';
 
 import { $ } from 'bun';
 
-// `bun needs-author-feedback.ts [author]` triages the author's open winget-pkgs PRs labelled Needs-Author-Feedback or
+// `bun scripts/needs-author-feedback.ts [author]` triages the author's open winget-pkgs PRs labelled Needs-Author-Feedback or
 // Manifest-Metadata-Consistency.
 // Labels are unreliable (most Defender errors are the validation VM failing to run its own scan), so it reads the
 // validation results zip and the bot comments. Prints `<pr url>\t<package>\t<labels>\t<verdict>\t<details>`. A push or an author
