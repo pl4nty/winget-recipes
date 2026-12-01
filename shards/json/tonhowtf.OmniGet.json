@@ -2,11 +2,10 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "github-release",
 	"github": {
-		"owner": "OpenSelena",
+		"owner": "tonhowtf",
 		"repo": "omniget"
 	},
 	"urls": [
-		"https://github.com/OpenSelena/omniget/releases/download/v{version}/omniget_{version}_x64-setup.exe",
-		"https://github.com/OpenSelena/omniget/releases/download/v{version}/omniget_{version}_x64_en-US.msi"
+		"https://github.com/tonhowtf/omniget/releases/download/v{version}/omniget_{version}_x64-setup.exe"
 	]
 }
