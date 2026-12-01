@@ -10,5 +10,8 @@
 		"url": "https://greatissoftware.com/regrunplat.zip",
 		"header": "last-modified"
 	},
+	"releaseNotes": {
+		"releaseNotesUrl": "https://greatis.com/security/news.htm"
+	},
 	"replace": true
 }

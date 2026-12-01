@@ -5,5 +5,8 @@
 		"url": "https://neverball.org/download",
 		"regex": "href=\"neverball-(?<version>\\d+(?:\\.\\d+)+)\\.zip\""
 	},
-	"urls": [{ "url": "https://neverball.org/neverball-{version}.zip", "architecture": "x86" }]
+	"urls": [{ "url": "https://neverball.org/neverball-{version}.zip", "architecture": "x86" }],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://neverball.org/"
+	}
 }

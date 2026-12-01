@@ -10,5 +10,8 @@
 		"url": "https://greatissoftware.com/regrung.zip",
 		"header": "last-modified"
 	},
+	"releaseNotes": {
+		"releaseNotesUrl": "https://greatis.com/security/news.htm"
+	},
 	"replace": true
 }

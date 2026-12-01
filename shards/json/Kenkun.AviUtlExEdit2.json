@@ -5,5 +5,8 @@
 		"url": "https://spring-fragrance.mints.ne.jp/aviutl/",
 		"regex": "HREF=\"AviUtl2_v(?<version>\\d+(?:\\.\\d+)+)_setup\\.exe\""
 	},
-	"urls": [{ "url": "https://spring-fragrance.mints.ne.jp/aviutl/AviUtl2_v{version}_setup.exe", "architecture": "x64" }]
+	"urls": [{ "url": "https://spring-fragrance.mints.ne.jp/aviutl/AviUtl2_v{version}_setup.exe", "architecture": "x64" }],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://spring-fragrance.mints.ne.jp/aviutl/"
+	}
 }
