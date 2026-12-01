@@ -370,9 +370,13 @@ const dryRunValues: Rule = async (shards, report) => {
 			report(shard, `${name}: dry run version ${version} is ${latest} written differently`);
 		else if (/[\s()]/.test(version) && !/[\s()]/.test(latest))
 			report(shard, `${name}: dry run version ${version} has spaces or brackets, unlike ${latest}`);
-		// Some vendors keep two formats (Liberica PSU 11.0.33.0.3+7, CSPU 11.0.33.1+5), so any upstream format passes.
-		else if (versions.every((upstream) => formatDifference(version, upstream)))
+		// Some vendors keep two formats (Liberica PSU 11.0.33.0.3+7, CSPU 11.0.33.1+5), so any recent upstream format passes.
+		// Older versions don't count: a format upstream has since moved away from (Liberica 11.0.33.10005) is still wrong.
+		else if (versions.slice(-3).every((upstream) => formatDifference(version, upstream)))
 			report(shard, `${name}: dry run version ${version} is not written like ${latest}: ${formatDifference(version, latest)}`);
+		const line = versionLine(shard);
+		if (line && versionLine(shard, latest) && !versionLine(shard, version))
+			report(shard, `${name}: dry run version ${version} is not in the ${line} line of the package Id, unlike ${latest}`);
 		const hashes = new Set(before.map((installer) => installer.InstallerSha256));
 		if (version !== latest && after.every((installer) => hashes.has(installer.InstallerSha256)))
 			report(shard, `${name}: dry run version ${version} has the same installers as ${latest}`);
@@ -427,6 +431,100 @@ const dryRunValues: Rule = async (shards, report) => {
 	}
 };
 
+// An Id ending in a version (Microsoft.MSXML.4, Microsoft.WindowsSDK.10.0.26100, Aptivi.Nitrocid.0.1.0.x) is one version line.
+// Without a version, returns the line; with one, whether the version is in it.
+function versionLine(shard: string, version?: string) {
+	const line = /(?:\.(?:\d+|x))+$/i.exec(id(shard))?.[0].slice(1).replace(/(?:\.x)+$/i, '');
+	if (!line || /x/i.test(line)) return undefined;
+	if (version === undefined) return line;
+	return version === line || version.startsWith(`${line}.`) || version.startsWith(`${line}+`) || version.startsWith(`${line}-`);
+}
+
+// Static checks on the generated manifests, for values winget-pkgs validation rejects.
+const NON_WINDOWS = /(?:^|[^a-z])(?:linux|darwin|macos|osx|mac|musl|android|freebsd)(?:[^a-z]|$)|\.(?:dmg|pkg|appimage|deb|rpm|apk|tar\.gz|tgz|tar\.xz)$/i;
+// Switches of exe installer frameworks (NSIS, Inno, InstallBuilder) that msiexec rejects (winget InvalidMsiSwitches).
+const EXE_SWITCHES = /(?:^|\s)(?:\/S|\/VERYSILENT|\/SILENT|\/SP-|\/SUPPRESSMSGBOXES|--mode|-silent|-Quiet)(?=\s|$)/;
+// winget-pkgs Policy-Test-1.8 (banking) flags these words in descriptions.
+const POLICY_WORDS = /bank/i;
+// Policy-Test-2.7 (adult) flags these only sometimes: the same text has passed and failed.
+const MAYBE_POLICY_WORDS = /explicit/i;
+const MSI_TYPES = new Set(['msi', 'wix']);
+
+const manifestValues: Rule = async (shards, report) => {
+	for (const { shard, yamls } of await dryRuns(shards)) {
+		for (const [name, yaml] of yamls) {
+			if (!yaml) continue;
+			if (name.endsWith('.installer.yaml')) {
+				const root = (Bun.YAML.parse(yaml) as { InstallerSwitches?: Record<string, unknown> }).InstallerSwitches;
+				const seen = new Set<string>();
+				for (const installer of installers(yaml)) {
+					const type = String(installer.InstallerType === 'zip' ? installer.NestedInstallerType : installer.InstallerType);
+					const where = `${name}: ${installer.Architecture} ${installer.InstallerType}`;
+					// winget merges root and installer switches key by key.
+					const switches = Object.values({ ...root, ...(installer.InstallerSwitches as object | undefined) }).map(String);
+					if (MSI_TYPES.has(type) && switches.some((value) => EXE_SWITCHES.test(value)))
+						report(shard, `${where} installer has exe installer switches (${switches.join(' | ')}), which msiexec rejects`);
+					if (installer.InstallerType === 'zip' && !installer.NestedInstallerType)
+						report(shard, `${where} installer has no NestedInstallerType`);
+					if (installer.NestedInstallerType === 'portable' && !(installer.NestedInstallerFiles as unknown[] | undefined)?.length)
+						report(shard, `${where} installer has no NestedInstallerFiles`);
+					const file = new URL(String(installer.InstallerUrl)).pathname.split('/').at(-1)!;
+					if (NON_WINDOWS.test(decodeURIComponent(file))) report(shard, `${where} installer is not for Windows: ${file}`);
+					const key = [installer.Architecture, type, installer.Scope, installer.InstallerLocale].map(String).join('|');
+					if (seen.has(key)) report(shard, `${where} installer duplicates another entry (architecture, type, scope and locale)`);
+					seen.add(key);
+				}
+			} else
+				for (const field of ['ShortDescription', 'Description']) {
+					const text = (Bun.YAML.parse(yaml) as Record<string, unknown>)[field];
+					const word = typeof text === 'string' && POLICY_WORDS.exec(text)?.[0];
+					if (word) report(shard, `${name}: ${field} contains "${word}", which winget-pkgs policy tests flag`);
+				}
+		}
+	}
+};
+
+const policyWords: Rule = async (shards, report) => {
+	for (const { shard, yamls } of await dryRuns(shards))
+		for (const [name, yaml] of yamls) {
+			if (!yaml || name.endsWith('.installer.yaml')) continue;
+			for (const field of ['ShortDescription', 'Description']) {
+				const text = (Bun.YAML.parse(yaml) as Record<string, unknown>)[field];
+				const word = typeof text === 'string' && MAYBE_POLICY_WORDS.exec(text)?.[0];
+				if (word) report(shard, `${name}: ${field} contains "${word}", which winget-pkgs policy tests may flag`);
+			}
+		}
+};
+
+// winget-pkgs URL validation fails a manifest whose URLs answer with an error.
+const URL_FIELD = /Url$/;
+const metadataUrls: Rule = async (shards, report) => {
+	for (const { shard, yamls } of await dryRuns(shards)) {
+		const urls = new Map<string, string>();
+		for (const [name, yaml] of yamls) {
+			if (!yaml || name.endsWith('.installer.yaml')) continue;
+			const walk = (value: unknown, key = '') => {
+				if (typeof value === 'string' && URL_FIELD.test(key) && /^https?:\/\//.test(value)) urls.set(value, name);
+				else if (value && typeof value === 'object')
+					for (const [child, nested] of Object.entries(value)) walk(nested, Array.isArray(value) ? key : child);
+			};
+			walk(Bun.YAML.parse(yaml));
+		}
+		await Promise.all(
+			[...urls].map(async ([url, name]) => {
+				let status = 0;
+				for (let attempt = 0; attempt < 2 && !(status >= 200 && status < 400); attempt++) {
+					const response = await fetch(url, { signal: AbortSignal.timeout(30_000) }).catch(() => undefined);
+					await response?.body?.cancel();
+					status = response?.status ?? 0;
+				}
+				// Sites often block CI runners with 403 while letting the validator through.
+				if (status === 0 || (status >= 400 && status !== 403)) report(shard, `${name}: ${url} answers ${status || 'no response'}`);
+			}),
+		);
+	}
+};
+
 // A prerelease channel should not get a version of its stable package.
 const prereleaseChannel: Rule = async (shards, report) => {
 	for (const { shard, version, stable } of await dryRuns(shards))
@@ -434,7 +532,14 @@ const prereleaseChannel: Rule = async (shards, report) => {
 };
 
 const rules: Record<string, Rule> = process.argv.includes('--dry-run')
-	? { 'dropped-fields': droppedFields, 'dry-run-values': dryRunValues, 'prerelease-channel': prereleaseChannel }
+	? {
+			'dropped-fields': droppedFields,
+			'dry-run-values': dryRunValues,
+			'prerelease-channel': prereleaseChannel,
+			'manifest-values': manifestValues,
+			'metadata-urls': metadataUrls,
+			'policy-words': policyWords,
+		}
 	: {
 			maintained,
 			'shard-urls': shardUrls,
@@ -444,7 +549,7 @@ const rules: Record<string, Rule> = process.argv.includes('--dry-run')
 			'github-release-notes': githubReleaseNotes,
 		};
 
-const WARNINGS = new Set(['release-notes-url']);
+const WARNINGS = new Set(['release-notes-url', 'policy-words']);
 // GitHub shows only 10 warnings per step, so pull requests get warnings for their own shards only.
 const changed = process.env.BASE && (await $`git diff --name-only ${process.env.BASE} HEAD`.text()).split('\n');
 const shards = (await Array.fromAsync(glob('shards/{json,script,dry-run/json,dry-run/script}/*.{json,ts}'))).sort();
