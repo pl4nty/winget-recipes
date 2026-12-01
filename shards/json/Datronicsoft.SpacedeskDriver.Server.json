@@ -1,27 +1,23 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "display"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.spacedesk.net/download/",
+		"regex": ">msi Version: (\\d+\\.\\d+\\.\\d+)<"
 	},
+	"version": "{version}.0",
 	"urls": [
 		{
-			"url": "https://downloads.spacedesk.net/downloads/spacedesk_driver_Win_10_32_v2234.msi",
+			"url": "https://downloads.spacedesk.net/downloads/spacedesk_driver_Win_10_32_v{version|.|}.msi",
 			"architecture": "x86"
 		},
 		{
-			"url": "https://downloads.spacedesk.net/downloads/spacedesk_driver_Win_11_64_v2234.msi",
+			"url": "https://downloads.spacedesk.net/downloads/spacedesk_driver_Win_11_64_v{version|.|}.msi",
 			"architecture": "x64"
 		},
 		{
-			"url": "https://downloads.spacedesk.net/downloads/spacedesk_driver_Win_11_ARM64_v2234.msi",
+			"url": "https://downloads.spacedesk.net/downloads/spacedesk_driver_Win_11_ARM64_v{version|.|}.msi",
 			"architecture": "arm64"
 		}
-	],
-	"state": {
-		"source": "response-header",
-		"url": "https://downloads.spacedesk.net/downloads/spacedesk_driver_Win_10_32_v2234.msi",
-		"header": "etag"
-	},
-	"replace": true
+	]
 }
