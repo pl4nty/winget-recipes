@@ -8,5 +8,5 @@ export default defineShard(async () => {
 		/^(?<url>https:\/\/download\.microsoft\.com\/download\/[\w/-]+\/FSLogix_[\d.]+\.zip)$/,
 		'No FSLogix download redirect found',
 	);
-	return { version: { source: 'product' }, urls: () => [captures.url!], state: captures.url! };
+	return { version: { source: 'product' }, urls: () => [{ url: captures.url!, architecture: 'x64' }], state: captures.url! };
 });
