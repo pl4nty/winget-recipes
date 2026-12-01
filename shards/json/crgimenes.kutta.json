@@ -3,7 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "crgimenes",
-		"repo": "kutta"
+		"repo": "kutta",
+		"method": "api-sort",
+		"kind": "all"
 	},
 	"urls": [
 		"https://github.com/crgimenes/kutta/releases/download/{github.rawTag}/kutta-windows-amd64.exe",
