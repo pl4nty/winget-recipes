@@ -5,5 +5,5 @@
 		"owner": "oleg-shilo",
 		"repo": "cs-script"
 	},
-	"urls": ["https://github.com/oleg-shilo/cs-script/releases/download/v{version}/cs-script.win.v{version}.zip"]
+	"urls": [{ "url": "https://github.com/oleg-shilo/cs-script/releases/download/v{version}/cs-script.win.v{version}.zip", "architecture": "neutral" }]
 }
