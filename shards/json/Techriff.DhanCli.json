@@ -6,6 +6,7 @@
 		"repo": "dhan-cli-dist"
 	},
 	"urls": [
+		"https://github.com/ssswagatss/dhan-cli-dist/releases/download/{github.rawTag}/dhan-cli-{github.rawTag}-win-x64.zip",
 		"https://github.com/ssswagatss/dhan-cli-dist/releases/download/{github.rawTag}/dhan-cli-{github.rawTag}-win-arm64.zip"
 	]
 }
