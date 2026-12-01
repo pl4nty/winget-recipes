@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "cortexkit",
+		"repo": "magic-context",
+		"tagRegex": "^dashboard-v"
+	},
+	"urls": [
+		"https://github.com/cortexkit/magic-context/releases/download/{github.rawTag}/magic-context-dashboard-windows-x64.exe",
+		"https://github.com/cortexkit/magic-context/releases/download/{github.rawTag}/magic-context-dashboard-windows-x64.msi"
+	]
+}

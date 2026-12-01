@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "infinitered",
+		"repo": "reactotron",
+		"tagRegex": "^reactotron-app@"
+	},
+	"urls": [
+		"https://github.com/infinitered/reactotron/releases/download/{github.rawTag}/Reactotron.{version}.msi",
+		"https://github.com/infinitered/reactotron/releases/download/{github.rawTag}/Reactotron.Setup.{version}.exe"
+	]
+}
