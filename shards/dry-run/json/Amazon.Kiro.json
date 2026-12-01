@@ -1,9 +1,9 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "page-match",
-	"pageMatch": {
-		"url": "https://kiro.dev/downloads/",
-		"regex": "kiro-ide-(\\d+(?:\\.\\d+)+)-stable-win32-x64\\.exe"
+	"strategy": "json",
+	"json": {
+		"url": "https://prod.download.desktop.kiro.dev/stable/metadata-win32-x64-user-stable.json",
+		"path": "currentRelease"
 	},
 	"urls": [
 		"https://prod.download.desktop.kiro.dev/releases/stable/win32-x64/signed/{version}/kiro-ide-{version}-stable-win32-x64.exe",
