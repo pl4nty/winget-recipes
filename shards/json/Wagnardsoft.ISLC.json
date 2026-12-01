@@ -1,9 +1,9 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "page-match",
-	"pageMatch": {
-		"url": "https://www.wagnardsoft.com/forums/viewtopic.php?t=1256",
-		"regex": "href=\"(?:https?://www\\.wagnardsoft\\.com)?/(?<dir>[^\"]*?)/ISLC(?:%20| )v(?<version>\\d+(?:\\.\\d+)+)\\.exe\""
+	"strategy": "sort-versions",
+	"sortVersions": {
+		"url": "https://www.wagnardsoft.com/intelligent-standby-list-cleaner-islc",
+		"regex": "alt=\"Download Intelligent standby list cleaner \\(ISLC\\) (\\d+(?:\\.\\d+)+)\""
 	},
-	"urls": ["https://www.wagnardsoft.com/{captures.dir}/ISLC%20v{version}.exe"]
+	"urls": ["https://download.wagnardsoft.com/ISLC/ISLC%20v{version}_setup.exe"]
 }
