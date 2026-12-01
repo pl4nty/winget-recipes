@@ -239,21 +239,20 @@ type DryRun = {
 	raws: Map<string, string>;
 	yamls: Map<string, string | undefined>;
 };
-// Upstream versions keep one format, so a newer version must use the same prefix, separators, zero padding and part count.
-// Extra non-zero parts are a new version component, not a format change.
+// Upstream versions keep one format, so a newer version must use the same prefix, separators, part count and zero padding.
 function formatDifference(version: string, latest: string) {
-	const [ours, theirs] = [version, latest].map((value) => /^(\D*)(\d+(?:[.+_]\d+)*)/.exec(value));
+	const [ours, theirs] = [version, latest].map((value) => /^(\D*)(\d+(?:[.+_-]\d+)*)/.exec(value));
 	if (!ours || !theirs) return;
 	if (ours[1]!.toLowerCase() !== theirs[1]!.toLowerCase()) return `prefix "${ours[1]}" instead of "${theirs[1]}"`;
-	const [a, b] = [ours[2]!, theirs[2]!].map((core) => core.split(/[.+_]/));
+	const [a, b] = [ours[2]!, theirs[2]!].map((core) => core.split(/[.+_-]/));
+	if (a.length !== b.length) return `${a.length} parts instead of ${b.length}`;
 	const [as, bs] = [ours[2]!, theirs[2]!].map((core) => core.replace(/\d/g, ''));
-	const shared = Math.min(as.length, bs.length);
-	if (as.slice(0, shared) !== bs.slice(0, shared)) return 'different separators';
-	const extra = a.length > b.length ? a.slice(b.length) : b.slice(a.length);
-	if (extra.length && extra.every((part) => /^0+$/.test(part))) return `${a.length} parts instead of ${b.length}`;
+	if (as !== bs) return `separators "${as}" instead of "${bs}"`;
 	const padded = (part: string, other: string) => part.length > 1 && part.startsWith('0') && other.length < part.length;
-	if (a.some((part, i) => b[i] !== undefined && (padded(part, b[i]) || padded(b[i], part)))) return 'different zero padding';
+	if (a.some((part, i) => padded(part, b[i]!) || padded(b[i]!, part))) return 'different zero padding';
 }
+
+const separators = (version: string) => [...new Set(version.replace(/[\w]/g, ''))].sort().join('');
 
 // A package Id ending in one of these is a prerelease channel of the package without it.
 const CHANNEL = /\/(?:alpha|beta|canary|dev|experimental|insiders?|nightly|pre|prerelease|preview|rc)$/i;
@@ -370,9 +369,14 @@ const dryRunValues: Rule = async (shards, report) => {
 			report(shard, `${name}: dry run version ${version} is ${latest} written differently`);
 		else if (/[\s()]/.test(version) && !/[\s()]/.test(latest))
 			report(shard, `${name}: dry run version ${version} has spaces or brackets, unlike ${latest}`);
-		// Some vendors keep two formats (Liberica PSU 11.0.33.0.3+7, CSPU 11.0.33.1+5), so any recent upstream format passes.
-		// Older versions don't count: a format upstream has since moved away from (Liberica 11.0.33.10005) is still wrong.
-		else if (versions.slice(-3).every((upstream) => formatDifference(version, upstream)))
+		// Some vendors keep two formats (Liberica PSU 17.0.21.0.3+5, CSPU 17.0.21.1+5), so a recent upstream format with the
+		// latest's separators also passes. A recent format without them (Liberica 17.0.20.10, merged by mistake) doesn't.
+		else if (
+			formatDifference(version, latest) &&
+			!versions
+				.slice(-3)
+				.some((upstream) => !formatDifference(version, upstream) && separators(upstream) === separators(latest))
+		)
 			report(shard, `${name}: dry run version ${version} is not written like ${latest}: ${formatDifference(version, latest)}`);
 		const line = versionLine(shard);
 		if (line && versionLine(shard, latest) && !versionLine(shard, version))
@@ -442,13 +446,10 @@ function versionLine(shard: string, version?: string) {
 
 // Static checks on the generated manifests, for values winget-pkgs validation rejects.
 const NON_WINDOWS = /(?:^|[^a-z])(?:linux|darwin|macos|osx|mac|musl|android|freebsd)(?:[^a-z]|$)|\.(?:dmg|pkg|appimage|deb|rpm|apk|tar\.gz|tgz|tar\.xz)$/i;
-// Switches of exe installer frameworks (NSIS, Inno, InstallBuilder) that msiexec rejects (winget InvalidMsiSwitches).
-const EXE_SWITCHES = /(?:^|\s)(?:\/S|\/VERYSILENT|\/SILENT|\/SP-|\/SUPPRESSMSGBOXES|--mode|-silent|-Quiet)(?=\s|$)/;
 // winget-pkgs Policy-Test-1.8 (banking) flags these words in descriptions.
 const POLICY_WORDS = /bank/i;
 // Policy-Test-2.7 (adult) flags these only sometimes: the same text has passed and failed.
 const MAYBE_POLICY_WORDS = /explicit/i;
-const MSI_TYPES = new Set(['msi', 'wix']);
 
 const manifestValues: Rule = async (shards, report) => {
 	for (const { shard, yamls } of await dryRuns(shards)) {
@@ -460,10 +461,11 @@ const manifestValues: Rule = async (shards, report) => {
 				for (const installer of installers(yaml)) {
 					const type = String(installer.InstallerType === 'zip' ? installer.NestedInstallerType : installer.InstallerType);
 					const where = `${name}: ${installer.Architecture} ${installer.InstallerType}`;
-					// winget merges root and installer switches key by key.
-					const switches = Object.values({ ...root, ...(installer.InstallerSwitches as object | undefined) }).map(String);
-					if (MSI_TYPES.has(type) && switches.some((value) => EXE_SWITCHES.test(value)))
-						report(shard, `${where} installer has exe installer switches (${switches.join(' | ')}), which msiexec rejects`);
+					// winget knows the silent switches of every installer type but exe, and merges root and installer switches key by key.
+					const switches = { ...root, ...(installer.InstallerSwitches as Record<string, unknown> | undefined) };
+					for (const key of ['Silent', 'SilentWithProgress'])
+						if (type !== 'exe' && switches[key] !== undefined)
+							report(shard, `${where} installer sets ${key} switches (${switches[key]}), which only exe installers need`);
 					if (installer.InstallerType === 'zip' && !installer.NestedInstallerType)
 						report(shard, `${where} installer has no NestedInstallerType`);
 					if (installer.NestedInstallerType === 'portable' && !(installer.NestedInstallerFiles as unknown[] | undefined)?.length)
