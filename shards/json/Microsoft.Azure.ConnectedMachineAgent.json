@@ -8,5 +8,8 @@
 		"url": "https://gbl.his.arc.azure.com/azcmagent/latest/AzureConnectedMachineAgent.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://learn.microsoft.com/azure/azure-arc/servers/agent-release-notes"
+	}
 }

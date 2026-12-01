@@ -3,5 +3,8 @@
 	"strategy": "tauri",
 	"tauri": {
 		"url": "https://downloads.riverscript.com/latest.json"
+	},
+	"releaseNotes": {
+		"releaseNotesUrl": "https://riverscript.com/changelog"
 	}
 }

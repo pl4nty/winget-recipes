@@ -11,5 +11,8 @@
 				"GetLocalAdminsGUISetup.exe"
 			]
 		}
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://cjwdev.com/Software/GetLocalAdminsGUI/VersionHistory.txt"
+	}
 }

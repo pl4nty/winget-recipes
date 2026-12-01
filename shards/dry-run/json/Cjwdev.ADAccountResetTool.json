@@ -11,5 +11,8 @@
 				"AccountResetInstaller.exe"
 			]
 		}
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://cjwdev.com/Software/AccountReset/VersionHistory.txt"
+	}
 }
