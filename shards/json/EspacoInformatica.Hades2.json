@@ -5,6 +5,6 @@
 		"source": "display"
 	},
 	"urls": [
-		"https://invent4.com/free/hades2.zip"
+		{ "url": "https://invent4.com/free/hades2.zip", "architecture": "x86" }
 	]
 }
