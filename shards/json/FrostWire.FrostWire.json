@@ -1,12 +1,15 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "github-release",
-	"github": {
-		"owner": "frostwire",
-		"repo": "frostwire",
-		"method": "api-list",
-		"tagRegex": "^frostwire-desktop-",
-		"assetRegex": "\\.windows\\.exe$"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.frostwire.com/download/?os=windows&skip=1",
+		"regex": "releases/download/frostwire-desktop-(\\d+(?:\\.\\d+)+)-build-(?<build>\\d+)/frostwire-[\\d.]+\\.windows\\.exe"
 	},
-	"version": "{version|-build-|.}"
+	"version": "{version}.{captures.build}",
+	"urls": [
+		{
+			"url": "https://github.com/frostwire/frostwire/releases/download/frostwire-desktop-{version}-build-{captures.build}/frostwire-{version}.windows.exe",
+			"architecture": "x64"
+		}
+	]
 }
