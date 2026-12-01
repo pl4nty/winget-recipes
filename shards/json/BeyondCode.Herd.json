@@ -1,0 +1,9 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "redirect-match",
+	"redirectMatch": {
+		"url": ["https://herd.laravel.com/download/windows"],
+		"regex": "/app_versions/Herd-(\\d+(?:\\.\\d+)+)-setup\\.exe$",
+		"maxRedirects": 2
+	}
+}
