@@ -8,5 +8,8 @@
 		"url": "https://www.rescuetime.com/installers/RescueTimeInstaller_X.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.rescuetime.com/release-notes"
+	}
 }

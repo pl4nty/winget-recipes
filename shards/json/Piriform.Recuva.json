@@ -12,6 +12,10 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.ccleaner.com/recuva/version-history"
+		"source": "html",
+		"sourceUrl": "https://www.ccleaner.com/recuva/version-history",
+		"regex": "<span[^>]*>v{version|.0.|.}</span>[\\s\\S]*?</h6>([\\s\\S]*?)(?=<h6|<br/>|</div>)",
+		"releaseNotesUrl": "https://www.ccleaner.com/recuva/version-history",
+		"cleanup": false
 	}
 }

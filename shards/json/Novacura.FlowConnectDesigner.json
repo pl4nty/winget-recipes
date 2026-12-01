@@ -10,5 +10,8 @@
 		"url": "https://public.novacura.com/public-storage/designer-cloud-installers/Flow%20Cloud%20Studio%20Designer%20Setup.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://docs.novacura.com/flow-connect/this-is-flow-connect/whats-new/change-log"
+	}
 }

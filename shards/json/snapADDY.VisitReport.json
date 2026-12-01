@@ -15,6 +15,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://snapaddy.com/en/resources/release-notes/"
+		"source": "html",
+		"sourceUrl": "https://snapaddy.com/en/resources/release-notes/",
+		"regex": "<h3 class=\"mb-1\">VisitReport {version}</h3>[\\s\\S]*?</span></div>([\\s\\S]*?)</article>",
+		"releaseNotesUrl": "https://snapaddy.com/en/resources/release-notes/",
+		"cleanup": false
 	}
 }

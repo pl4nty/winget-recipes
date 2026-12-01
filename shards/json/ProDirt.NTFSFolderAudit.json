@@ -14,7 +14,10 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://github.com/prodirt-llc/ntfs-folder-audit/releases/tag/initial"
+		"source": "github",
+		"owner": "prodirt-llc",
+		"repo": "ntfs-folder-audit",
+		"tag": "initial"
 	},
 	"replace": true
 }

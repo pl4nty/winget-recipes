@@ -21,6 +21,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://io.outlook-integration.com/docs/release-notes/"
+		"source": "html",
+		"sourceUrl": "https://io.outlook-integration.com/docs/release-notes/",
+		"regex": "<h1[^>]*><span id=\"[^\"]*version_{version|.|}\">[^<]*Version {version}</span></h1>([\\s\\S]*?)(?=<h1)",
+		"releaseNotesUrl": "https://io.outlook-integration.com/docs/release-notes/",
+		"cleanup": false
 	}
 }

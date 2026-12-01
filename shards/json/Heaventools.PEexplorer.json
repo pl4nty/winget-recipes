@@ -21,6 +21,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.heaventools.com/news.htm"
+		"source": "html",
+		"sourceUrl": "https://www.heaventools.com/news.htm",
+		"regex": "<h2[^>]*>[^<]*PE Explorer v{version|.|\\D+}\\s*</h2>([\\s\\S]*?)(?=<h2)",
+		"releaseNotesUrl": "https://www.heaventools.com/news.htm",
+		"cleanup": false
 	}
 }

@@ -10,5 +10,8 @@
 		"url": "https://fwupdater.dl.playstation.net/fwupdater/PlayStationAccessoriesInstaller.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://controller.dl.playstation.net/controller/lang/en/2100004.html"
+	}
 }

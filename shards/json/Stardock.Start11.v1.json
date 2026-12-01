@@ -9,7 +9,11 @@
 		"header": "last-modified"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.stardock.com/products/start11/history"
+		"source": "html",
+		"sourceUrl": "https://www.stardock.com/products/start11/history",
+		"regex": "(<h1>Start11 [^<]*Changelog(?:(?!<h1>)[\\s\\S])*?Start11Config\\.exe:\\s*{version}<[\\s\\S]*?)(?=<h1>|</main>)",
+		"releaseNotesUrl": "https://www.stardock.com/products/start11/history",
+		"cleanup": false
 	},
 	"replace": true
 }

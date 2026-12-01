@@ -8,6 +8,12 @@
 		"url": "https://www.zoomsearchengine.com/ftp/zoomsearch.exe",
 		"header": "etag"
 	},
-	"releaseNotes": { "releaseNotesUrl": "https://www.zoomsearchengine.com/zoom/whatsnew.html" },
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://www.zoomsearchengine.com/zoom/whatsnew.html",
+		"regex": "<h2>Version {version|.0|(?:\\.0)?} [^<]*<span[\\s\\S]*?</h2>([\\s\\S]*?)(?=<h2)",
+		"releaseNotesUrl": "https://www.zoomsearchengine.com/zoom/whatsnew.html",
+		"cleanup": false
+	},
 	"replace": true
 }

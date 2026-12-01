@@ -3,5 +3,11 @@
 	"strategy": "electron-builder",
 	"electronBuilder": {
 		"url": "https://purpleplusinstaller.blob.core.windows.net/releases/latest.yml"
+	},
+	"releaseNotes": {
+		"source": "github",
+		"owner": "LetsGoPurple",
+		"repo": "PurplePlusProd",
+		"tag": "v{version}"
 	}
 }

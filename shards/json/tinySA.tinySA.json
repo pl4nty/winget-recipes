@@ -8,5 +8,8 @@
 		"url": "http://dfu.tinydevices.org/tinySA/Windows/tinySA-App.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "http://dfu.tinydevices.org/tinySA/Windows/changelog.txt"
+	}
 }

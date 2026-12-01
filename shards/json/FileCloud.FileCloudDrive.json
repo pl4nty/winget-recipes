@@ -15,5 +15,8 @@
 		"url": "https://downloads.filecloud.com/tonido/live/installer/x86-win32/FileCloudDrive2eSetup.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://docs.filecloud.com/fcdoc/latest/server/release-notes/client-release-notes/filecloud-drive-release-notes"
+	}
 }

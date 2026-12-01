@@ -5,5 +5,8 @@
 		"url": "https://archive.mozilla.org/pub/app-services/releases/",
 		"regex": "/pub/app-services/releases/(\\d+(?:\\.\\d+)+)/\""
 	},
-	"urls": ["https://archive.mozilla.org/pub/app-services/releases/{version}/nimbus-fml.zip"]
+	"urls": ["https://archive.mozilla.org/pub/app-services/releases/{version}/nimbus-fml.zip"],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://raw.githubusercontent.com/mozilla/application-services/main/CHANGELOG.md"
+	}
 }

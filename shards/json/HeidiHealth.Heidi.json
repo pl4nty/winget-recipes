@@ -19,5 +19,8 @@
 		"url": "https://cdn.crabnebula.app/asset/01M1N4DYP1B2H1WGXX0QS6XQKG?from=%7B%22orgSlug%22%3A%22heidi-scribe%22%2C%22appSlug%22%3A%22scribe%22%2C%22publicPlatform%22%3A%22nsis-x86_64%22%7D",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.heidihealth.com/en-us/progress-notes"
+	}
 }
