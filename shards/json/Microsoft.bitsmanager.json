@@ -6,7 +6,7 @@
 		"repo": "BITS-Manager"
 	},
 	"urls": [
-		"https://github.com/microsoft/BITS-Manager/releases/download/{github.rawTag}/BITSManager.msi"
+		{ "url": "https://github.com/microsoft/BITS-Manager/releases/download/{github.rawTag}/BITSManager.msi", "architecture": "x64" }
 	],
 	"version": {
 		"source": "display"
