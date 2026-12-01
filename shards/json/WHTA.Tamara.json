@@ -5,8 +5,5 @@
 		"owner": "tekniskakustik",
 		"repo": "tamara"
 	},
-	"urls": ["https://download.tamara.app/{version}/installer.exe"],
-	"releaseNotes": {
-		"releaseNotesUrl": "https://download.tamara.app/{version}/releasenotes.pdf"
-	}
+	"urls": ["https://github.com/tekniskakustik/tamara/releases/download/{version}/installer.exe"]
 }
