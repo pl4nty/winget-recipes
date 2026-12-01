@@ -4,7 +4,7 @@
 	"github": {
 		"owner": "chrdavis",
 		"repo": "SmartRename",
-		"tagRegex": "^v\\."
+		"tagRegex": "^\\."
 	},
 	"urls": [
 		"https://github.com/chrdavis/SmartRename/releases/download/{github.rawTag}/SmartRenameInstaller32.msi",
