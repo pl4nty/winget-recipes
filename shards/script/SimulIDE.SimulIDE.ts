@@ -10,7 +10,7 @@ async function getText(url: string) {
 
 // The downloads page links one page per 1.x series (download110 = 1.1.0); that page's CFG map
 // names the current service release (SimulIDE_1.1.0-SR2_Win64.zip) served from basePath.
-// SR0 keeps the plain series version used upstream (1.1.0); later service releases become 1.1.0.N
+// Upstream versions service releases by their series (SR2 of 1.1.0 is 1.1.0).
 export default defineShard(async () => {
 	const series = [...(await getText(`${site}downloads/`)).matchAll(/href="https:\/\/simulide\.com\/p\/download(1\d\d)\/"/g)]
 		.map(([, code]) => code)
@@ -25,7 +25,7 @@ export default defineShard(async () => {
 	const file = `SimulIDE_${base}-SR${sr}`;
 
 	return {
-		version: sr === '0' ? base : `${base}.${sr}`,
+		version: base,
 		urls: () => [`${basePath}${file}_Win64.zip`, `${basePath}${file}_Win32.zip`],
 	};
 });
