@@ -6,5 +6,10 @@
 	},
 	"urls": [
 		"https://www.airmypc.com/download/AirMyPC.exe"
-	]
+	],
+	"state": {
+		"source": "response-header",
+		"url": "https://www.airmypc.com/download/AirMyPC.exe",
+		"header": "etag"
+	}
 }
