@@ -1,10 +1,9 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "product"
+	"strategy": "sort-versions",
+	"sortVersions": {
+		"url": "https://github.com/DosWorld/abmaze/tags.atom",
+		"regex": "releases/tag/(\\d{8})\""
 	},
-	"urls": [
-		"https://raw.githubusercontent.com/DosWorld/abmaze/refs/heads/master/ABMAZE4.EXE"
-	]
+	"urls": ["https://raw.githubusercontent.com/DosWorld/abmaze/{version}/ABMAZE4.EXE"]
 }
