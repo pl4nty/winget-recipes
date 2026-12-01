@@ -6,5 +6,10 @@
 	},
 	"urls": [
 		"https://www.aomeiget.com/download/adb/AOMEIBackupperStd.exe"
-	]
+	],
+	"state": {
+		"source": "response-header",
+		"url": "https://www.aomeiget.com/download/adb/AOMEIBackupperStd.exe",
+		"header": "content-length"
+	}
 }
