@@ -76,20 +76,18 @@ async function b0t() {
 	return ids;
 }
 
+// Each update/auto/auto_*.py script updates the packages in its fork under one manifests folder.
 async function karbits() {
-	const dir = await checkout('KarbitsCode/winget-pkgs2', ['/manifests/o/OpenJS/Electron/*/*/*.installer.yaml']);
-	const electron = await files(dir, 'manifests/o/OpenJS/Electron/*');
-	return [
-		...electron.map((path) => `OpenJS.Electron.${basename(path)}`),
-		'NirSoft.*',
-		'VovSoft.*',
-		'IObit.*',
-		'iTop.*',
-		'Wakatime.CLIWakatime',
-		'64Gram.64Gram',
-		'Ubisoft.Connect',
-		'RootsMagic.RootsMagic.*',
-	];
+	const dir = await checkout('KarbitsCode/winget-pkgs2', ['/update/auto/auto_*.py']);
+	const folders: string[] = [];
+	for (const path of await files(dir, 'update/auto/auto_*.py'))
+		for (const [, folder] of (await readFile(join(dir, path), 'utf8')).matchAll(/Path\("(manifests[^"]+)"\)/g))
+			folders.push(`/${folder!.replaceAll('\\\\', '/')}/`);
+	await $`git -C ${dir} sparse-checkout add ${folders}`.quiet();
+	const ids = new Set<string>();
+	for (const path of await files(dir, 'manifests/**/*.installer.yaml'))
+		ids.add(path.split('/').slice(2, -2).join('.'));
+	return [...ids];
 }
 
 // A winget-pkgs .package file reserves its folder for its owners, so `<folder Id>.*` covers the folder Id too.
