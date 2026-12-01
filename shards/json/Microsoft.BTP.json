@@ -1,10 +1,9 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "display"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/bluetooth/testing-btp-setup-package",
+		"regex": "download\\.microsoft\\.com/download/(?<path>[0-9a-f/-]+)/BluetoothTestPlatformPack-(?<version>\\d+(?:\\.\\d+)+)\\.msi"
 	},
-	"urls": [
-		"https://download.microsoft.com/download/e/e/e/eeed3cd5-bdbd-47db-9b8e-ca9d2df2cd29/BluetoothTestPlatformPack-1.14.0.msi"
-	]
+	"urls": ["https://download.microsoft.com/download/{captures.path}/BluetoothTestPlatformPack-{version}.msi"]
 }
