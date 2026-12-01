@@ -4,6 +4,7 @@
 	"github": {
 		"owner": "evgeniymamonov1988z-creator",
 		"repo": "Zapis-ekrana",
+		"method": "api-sort",
 		"tagRegex": "^v(?=\\d)"
 	},
 	"urls": [
