@@ -5,7 +5,7 @@
 		"source": "product"
 	},
 	"urls": [
-		"https://rinnovofirma.infocert.it/infocertsign/download/win32/latest"
+		{ "url": "https://rinnovofirma.infocert.it/infocertsign/download/win32/latest", "architecture": "x64" }
 	],
 	"state": {
 		"source": "response-header",
