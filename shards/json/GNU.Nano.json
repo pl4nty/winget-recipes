@@ -5,5 +5,5 @@
 		"url": "https://www.nano-editor.org/dist/windows/",
 		"regex": "nano-v(\\d+(?:\\.\\d+)+)-x64\\.exe"
 	},
-	"urls": ["https://www.nano-editor.org/dist/windows/nano-v{version}-x64.exe"]
+	"urls": [{ "url": "https://www.nano-editor.org/dist/windows/nano-v{version}-x64.exe", "architecture": "x64" }]
 }
