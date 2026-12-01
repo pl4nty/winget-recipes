@@ -5,5 +5,5 @@
 		"url": "https://promark.partex.pl/download/latest",
 		"regex": "(?<version>\\d+(?:\\.\\d+){3})\\thttps://promark\\.partex\\.pl/download/latest/(?<path>\\d+(?:\\.\\d+)+)/en-US/Promark_Creator_Setup\\.msi"
 	},
-	"urls": ["https://promark.partex.pl/download/latest/{captures.path}/en-US/Promark_Creator_Setup.msi"]
+	"urls": [{ "url": "https://promark.partex.pl/download/latest/{captures.path}/en-US/Promark_Creator_Setup.msi", "architecture": "neutral" }]
 }
