@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "PolarGoose",
+		"repo": "CoffeeBean"
+	},
+	"urls": [
+		"https://github.com/PolarGoose/CoffeeBean/releases/download/v{version}/CoffeeBean.zip"
+	]
+}
