@@ -7,12 +7,5 @@
 	},
 	"urls": [
 		"https://www.gskill.com/gskill-device/memory/G.SKILL-Trident-Z-Lighting-Control-v{version}.zip"
-	],
-	"releaseNotes": {
-		"source": "html",
-		"sourceUrl": "https://www.gskill.com/dl_tbl/tz_lighting_control_changelog.htm",
-		"regex": "(v{version} \\([^)]*\\)<br>[\\s\\S]*?)(?=<br>\\s*<br>|v\\d+\\.\\d+\\.\\d+ \\()",
-		"releaseNotesUrl": "https://www.gskill.com/dl_tbl/tz_lighting_control_changelog.htm",
-		"cleanup": false
-	}
+	]
 }
