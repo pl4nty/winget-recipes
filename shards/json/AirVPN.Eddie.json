@@ -10,6 +10,9 @@
 		"https://eddie.website/repository/eddie/{version}/eddie-ui_{version}_windows_x86_installer.exe"
 	],
 	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://eddie.website/changelog/",
+		"regex": "<h2>Version {version} [^<]*</h2>\\s*(<ul>[\\s\\S]*?</ul>)",
 		"releaseNotesUrl": "https://airvpn.org/windows/"
 	}
 }
