@@ -6,7 +6,7 @@
 		"regex": "official IJG JPEG (\\d+) release"
 	},
 	"urls": [
-		"https://jpegclub.org/jpegtran.exe"
+		{ "url": "https://jpegclub.org/jpegtran.exe", "architecture": "x86" }
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://jpegclub.org/reference/reference-sources/"
