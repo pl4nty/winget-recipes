@@ -6,6 +6,6 @@
 		"regex": "/downloads/YUMI/YUMI-(\\d+(?:\\.\\d+)+)\\.exe"
 	},
 	"urls": [
-		"https://yumiusb.com/downloads/YUMI/YUMI-{version}.exe"
+		"https://yumiusb.com/?pdl_download=YUMI/YUMI-{version}.exe"
 	]
 }
