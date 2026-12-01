@@ -239,6 +239,8 @@ type DryRun = {
 	stable: string[];
 	raws: Map<string, string>;
 	yamls: Map<string, string | undefined>;
+	// The installer manifest of the version before latest, if any.
+	previous?: string;
 };
 // Upstream versions keep one format, so a newer version must use the same prefix, separators, part count and zero padding.
 function formatDifference(version: string, latest: string) {
@@ -289,7 +291,10 @@ const dryRuns = (shards: string[]) =>
 				for (const path of paths.filter((path) => basename(dirname(path)) === latest))
 					raws.set(basename(path), await readFile(join(dir, path), 'utf8'));
 				const yamls = new Map([...raws.keys()].map((name) => [name, generated.get(`${pkg}/${version}/${name}`)]));
-				return { shard, latest, versions, version, stable, raws, yamls };
+				const before = versions.at(-2);
+				const previousPath = before && paths.find((path) => basename(dirname(path)) === before && path.endsWith('.installer.yaml'));
+				const previous = previousPath ? await readFile(join(dir, previousPath), 'utf8') : undefined;
+				return { shard, latest, versions, version, stable, raws, yamls, previous };
 			}),
 		);
 	})());
@@ -359,7 +364,7 @@ const REFINED = new Set(['msi>wix', 'wix>msi', 'exe>burn', 'exe>inno', 'exe>msi'
 
 // dropped-fields counts fields, so it misses values that change: architectures, scopes, types, sources and versions.
 const dryRunValues: Rule = async (shards, report) => {
-	for (const { shard, latest, versions, raws, yamls } of await dryRuns(shards)) {
+	for (const { shard, latest, versions, raws, yamls, previous } of await dryRuns(shards)) {
 		const name = [...raws.keys()].find((name) => name.endsWith('.installer.yaml'));
 		const yaml = name && yamls.get(name);
 		if (!name || !yaml) continue;
@@ -394,8 +399,10 @@ const dryRunValues: Rule = async (shards, report) => {
 					) ?? [version],
 			);
 		const used = new Set(displayVersions(before, latest));
+		// An installer that always reports the same DisplayVersion: upstream already reuses it across versions.
+		const reused = new Set(previous ? displayVersions(installers(previous), versions.at(-2)!) : []);
 		for (const displayVersion of new Set(displayVersions(after, version)))
-			if (version !== latest && used.has(displayVersion))
+			if (version !== latest && used.has(displayVersion) && !reused.has(displayVersion))
 				report(shard, `${name}: dry run DisplayVersion ${displayVersion} is already used by ${latest}`);
 
 		const remaining = after.map((installer) => installer.Architecture);
