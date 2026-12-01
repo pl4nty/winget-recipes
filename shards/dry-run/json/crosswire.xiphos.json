@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "crosswire",
+		"repo": "xiphos"
+	},
+	"urls": [
+		"https://github.com/crosswire/xiphos/releases/download/{version}/xiphos-{version}-win32.exe",
+		"https://github.com/crosswire/xiphos/releases/download/{version}/xiphos-{version}-win64.exe"
+	]
+}
