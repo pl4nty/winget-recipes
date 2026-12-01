@@ -6,7 +6,7 @@ import { $ } from 'bun';
 
 import { compareVersions } from './versions.ts';
 
-// `bun lint.ts` checks every shard. With --dry-run it also compares the manifests that
+// `bun scripts/lint.ts` checks every shard. With --dry-run it also compares the manifests that
 // `bun test:shard --dry-run` lists in the step summary with the latest winget-pkgs manifests,
 // so it must run in the same step.
 type Report = (file: string, message: string) => void;
