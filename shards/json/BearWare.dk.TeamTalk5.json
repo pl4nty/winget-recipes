@@ -5,5 +5,5 @@
 		"url": "https://bearware.dk/teamtalk/",
 		"regex": "href=\"v(5\\.\\d+(?:\\.\\d+)?)/\""
 	},
-	"urls": ["https://bearware.dk/teamtalk/v{version}/TeamTalk_v{version}_Setup.exe"]
+	"urls": [{ "url": "https://bearware.dk/teamtalk/v{version}/TeamTalk_v{version}_Setup.exe", "architecture": "x64" }]
 }
