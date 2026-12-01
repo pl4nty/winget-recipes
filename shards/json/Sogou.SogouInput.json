@@ -3,7 +3,7 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://shurufa.sogou.com/",
-		"regex": "\\\\?\"normal\\\\?\":\\\\?\"(?<url>https?://ime\\.gtimg\\.com/pc/sogou_pinyin_[\\d.]+\\.exe)\\\\?\",\\\\?\"name\\\\?\":\\\\?\"windows\\\\?\""
+		"regex": "\\\\?\"normal\\\\?\":\\\\?\"(?<url>https?://ime\\.gtimg\\.com/pc/sogou_pinyin_[a-z]*[\\d.]+\\.exe)\\\\?\",\\\\?\"name\\\\?\":\\\\?\"windows\\\\?\""
 	},
 	"version": {
 		"source": "product"
