@@ -10,7 +10,11 @@ export default defineShard(async () => {
 
 	return {
 		version: release.rawTag,
-		urls: () => release.urls().filter((url) => /\/AroCrypt-Setup-[^/]+\.exe$/.test(url)),
+		urls: () =>
+			release
+				.urls()
+				.filter((url) => /\/AroCrypt-Setup-[^/]+\.exe$/.test(url))
+				.map((url) => ({ url, architecture: 'neutral' as const })),
 		releaseNotes: {
 			source: 'github',
 			owner: 'OfficialAroCodes',
