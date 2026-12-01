@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "lakernote",
+		"repo": "EasyPostman"
+	},
+	"urls": [
+		"https://github.com/lakernote/EasyPostman/releases/download/v{version}/EasyPostman-{version}-windows-x64.exe"
+	]
+}
