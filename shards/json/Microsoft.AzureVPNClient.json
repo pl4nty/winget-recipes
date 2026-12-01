@@ -1,9 +1,13 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "ms-download-center",
-	"msDownloadCenter": {
-		"id": 108598
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.microsoft.com/en-us/download/details.aspx?id=108598",
+		"regex": "\"url\":\"https://download\\.microsoft\\.com/download/(?<guid>[\\w-]+)/AzVpnAppx_(?<file>(?<version>\\d+\\.\\d+\\.\\d+)\\.0)_sideload\\.zip\""
 	},
+	"urls": [
+		{ "url": "https://download.microsoft.com/download/{captures.guid}/AzVpnAppx_{captures.file}_sideload.zip", "architecture": "neutral" }
+	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://learn.microsoft.com/en-us/azure/vpn-gateway/azure-vpn-client-versions#release-notes-and-version-information"
 	}
