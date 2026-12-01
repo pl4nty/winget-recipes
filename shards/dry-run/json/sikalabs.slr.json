@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "sikalabs",
+		"repo": "slr"
+	},
+	"urls": [
+		"https://github.com/sikalabs/slr/releases/download/v{version}/slr.exe"
+	]
+}
