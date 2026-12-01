@@ -10,10 +10,6 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"source": "html",
-		"sourceUrl": "https://www.supremocontrol.com/changelog/",
-		"regex": "(<h4[^>]*>(?:(?!<h4)[\\s\\S]){0,100}Supremo {version}<[\\s\\S]*?)(?=<h4|<div class=\"card)",
-		"releaseNotesUrl": "https://www.supremocontrol.com/changelog/",
-		"cleanup": false
+		"releaseNotesUrl": "https://www.supremocontrol.com/changelog/"
 	}
 }

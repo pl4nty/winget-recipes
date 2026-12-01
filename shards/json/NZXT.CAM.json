@@ -5,10 +5,6 @@
 		"url": "https://nzxt-app.nzxt.com/latest.yml"
 	},
 	"releaseNotes": {
-		"source": "html",
-		"sourceUrl": "https://nzxt.com/pages/cam-release-notes",
-		"regex": "<article[^>]*id=\"v{version|.|-}\"[^>]*>([\\s\\S]*?)</article>",
-		"releaseNotesUrl": "https://nzxt.com/pages/cam-release-notes#v{version|.|-}",
-		"cleanup": false
+		"releaseNotesUrl": "https://nzxt.com/pages/cam-release-notes"
 	}
 }

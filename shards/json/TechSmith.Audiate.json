@@ -3,12 +3,5 @@
 	"strategy": "electron-builder",
 	"electronBuilder": {
 		"url": "https://cdn-audiate.cloud.techsmith.com/audiate/latest.yml"
-	},
-	"releaseNotes": {
-		"source": "html",
-		"sourceUrl": "https://support.techsmith.com/hc/en-us/articles/360042615411-Audiate-Version-History",
-		"regex": "(<h2[^>]*>What.s New in {version} [\\s\\S]*?)(?=<h2)",
-		"releaseNotesUrl": "https://support.techsmith.com/hc/en-us/articles/360042615411-Audiate-Version-History",
-		"cleanup": false
 	}
 }

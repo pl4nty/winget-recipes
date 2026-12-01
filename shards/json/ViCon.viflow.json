@@ -11,12 +11,5 @@
 		"url": "https://www.viflow.de/files/media/downloads/programme/viflow/viflow%20Suite%20x64.exe",
 		"header": "etag"
 	},
-	"replace": true,
-	"releaseNotes": {
-		"source": "html",
-		"sourceUrl": "https://viflow.helpjuice.com/en_US/information-installation-update-licence/3715023",
-		"regex": "(<h2[^>]*>[^<]*Version \"{version|.0|}\"[\\s\\S]*?)(?=<h2|<h1)",
-		"releaseNotesUrl": "https://viflow.helpjuice.com/en_US/information-installation-update-licence/3715023",
-		"cleanup": false
-	}
+	"replace": true
 }

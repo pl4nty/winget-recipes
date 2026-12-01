@@ -4,11 +4,5 @@
 	"electronBuilder": {
 		"url": "https://cdn.filen.io/@filen/desktop/release/latest/latest.yml"
 	},
-	"urls": ["https://cdn.filen.io/@filen/desktop/release/v{version}/Filen_win_x64.exe"],
-	"releaseNotes": {
-		"source": "github",
-		"owner": "FilenCloudDienste",
-		"repo": "filen-desktop",
-		"tag": "v{version}"
-	}
+	"urls": ["https://cdn.filen.io/@filen/desktop/release/v{version}/Filen_win_x64.exe"]
 }
