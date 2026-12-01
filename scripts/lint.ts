@@ -204,7 +204,13 @@ function fields(yaml: string, arp: Record<string, unknown> = {}) {
 	if (Array.isArray(manifest.Installers)) {
 		const shared = Object.entries(manifest).filter(([key]) => !ROOT.has(key) && key !== 'Installers');
 		for (const [key] of shared) delete manifest[key];
-		manifest.Installers = manifest.Installers.map((installer) => ({ ...Object.fromEntries(shared), ...installer }));
+		// Like winget, installer switches override the root switches one by one.
+		const root = Object.fromEntries(shared) as Record<string, object>;
+		manifest.Installers = manifest.Installers.map((installer) => ({
+			...root,
+			...installer,
+			InstallerSwitches: { ...root.InstallerSwitches, ...installer.InstallerSwitches },
+		}));
 		// komac leaves out ARP values that match the package (DisplayName after normalization) or the installer type.
 		for (const installer of manifest.Installers as Record<string, unknown>[]) {
 			const InstallerType = installer.InstallerType === 'zip' ? installer.NestedInstallerType : installer.InstallerType;
