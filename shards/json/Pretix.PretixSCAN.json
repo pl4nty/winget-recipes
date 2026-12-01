@@ -5,5 +5,5 @@
 		"url": "https://marketplace.pretix.eu/products/pretixscan-windows/versions",
 		"regex": "<strong>(?<version>\\d+(?:\\.\\d+)+)</strong>[\\s\\S]*?/download/pretixscan-windows/(?<id>\\d+)"
 	},
-	"urls": ["https://marketplace.pretix.eu/download/pretixscan-windows/{captures.id}"]
+	"urls": [{ "url": "https://marketplace.pretix.eu/download/pretixscan-windows/{captures.id}", "architecture": "x64" }]
 }
