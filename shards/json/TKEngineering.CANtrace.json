@@ -2,14 +2,9 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "page-match",
 	"pageMatch": {
-		"url": "https://tkengineering.fi/product/cantrace-can-bus-analyzer-software",
-		"regex": "tketechnology\\.com/(?<path>wp-content/uploads/sites/\\d+/\\d{4}/\\d{2})/CANtrace-(?<version>\\d+(?:\\.\\d+)+)\\.zip"
+		"url": "https://tketechnology.com/solutions/cantrace/cantrace-download/",
+		"regex": "cantracedownload-button[^>]*><a href=\"https://tketechnology\\.com/download/cantrace-(?<version>(?<major>\\d+)-(?<minor>\\d+))/\""
 	},
-	"version": "{version}.0",
-	"urls": [
-		{
-			"url": "https://tketechnology.com/{captures.path}/CANtrace-{version}.zip",
-			"nestedInstallerMatches": ["CANtrace-setup-"]
-		}
-	]
+	"version": "{captures.major}.{captures.minor}.0",
+	"urls": ["https://tketechnology.com/download/cantrace-{captures.major}-{captures.minor}/"]
 }
