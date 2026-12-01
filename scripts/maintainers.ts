@@ -111,10 +111,6 @@ const bots = {
 	[process.env.GITHUB_REPOSITORY_OWNER ?? 'pl4nty']: () => shards('.'),
 };
 
-const evidence: Record<string, string> = {
-	KarbitsCode: 'https://github.com/KarbitsCode/winget-pkgs2/tree/main/update/auto',
-};
-
 const rows = new Map<string, { id: string; maintainers: Set<string>; evidence?: string }>();
 const row = (id: string) => {
 	const key = id.toLowerCase();
@@ -124,10 +120,7 @@ const row = (id: string) => {
 
 await Promise.all(
 	Object.entries(bots).map(async ([bot, list]) => {
-		for (const id of await list()) {
-			row(id).maintainers.add(bot);
-			if (bot in evidence) row(id).evidence = evidence[bot];
-		}
+		for (const id of await list()) row(id).maintainers.add(bot);
 	}),
 );
 
