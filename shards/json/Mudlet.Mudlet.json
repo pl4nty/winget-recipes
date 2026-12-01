@@ -7,6 +7,9 @@
 		"tagRegex": "^Mudlet-(?=\\d+(?:\\.\\d+)+$)"
 	},
 	"urls": [
-		"https://github.com/Mudlet/Mudlet/releases/download/{github.rawTag}/{github.rawTag}-windows-64-installer.exe"
+		{
+			"url": "https://github.com/Mudlet/Mudlet/releases/download/{github.rawTag}/{github.rawTag}-windows-64-installer.exe",
+			"architecture": "x64"
+		}
 	]
 }
