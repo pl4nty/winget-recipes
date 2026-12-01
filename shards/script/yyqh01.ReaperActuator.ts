@@ -1,17 +1,21 @@
 import { defineShard } from 'anthelion';
 import { getLatestRelease } from 'anthelion/github';
-import { match } from 'anthelion/helpers';
+import { compareVersions } from 'anthelion/helpers';
 
+// The rolling snapshot release keeps older installers, so take the greatest version.
 export default defineShard(async () => {
 	const release = await getLatestRelease({ owner: 'yyqh01', repo: 'reaper_actuator', kind: 'all' });
-	const asset = release.assets.find((asset) => /^REAPERActionCommandActuator_.*\.exe$/i.test(asset.name));
-	const {
-		captures: { version },
-	} = match(asset?.name, /^REAPERActionCommandActuator_\d{4}\.\d{2}\.\d{2}\.(?<version>\d+(?:\.\d+)*)\.exe$/i);
+	const [latest] = release.assets
+		.flatMap((asset) => {
+			const version = /^REAPERActionCommandActuator_\d{4}\.\d{2}\.\d{2}\.(\d+(?:\.\d+)*)\.exe$/i.exec(asset.name)?.[1];
+			return version ? [{ version, url: asset.browser_download_url }] : [];
+		})
+		.sort((a, b) => compareVersions(b.version, a.version));
+	if (!latest) throw new Error('No REAPERActionCommandActuator installer in the snapshot release');
 
 	return {
-		version,
-		urls: () => [{ url: asset!.browser_download_url, architecture: 'x64' }],
+		version: latest.version,
+		urls: () => [{ url: latest.url, architecture: 'x64' }],
 		releaseNotes: { releaseNotesUrl: 'https://github.com/yyqh01/reaper_actuator/releases/tag/snapshot' },
 	};
 });
