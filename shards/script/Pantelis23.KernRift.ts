@@ -12,11 +12,6 @@ export default defineShard(async () => {
 	return {
 		version: rawTag,
 		urls: () => [`${base}/krc-windows-x86_64.zip`, `${base}/krc-windows-arm64.zip`],
-		releaseNotes: {
-			source: 'github',
-			owner: 'Heniokhos-Systems',
-			repo: 'KernRift',
-			tag: rawTag,
-		},
+		releaseNotes: { releaseNotesUrl: `https://github.com/Heniokhos-Systems/KernRift/releases/tag/${rawTag}` },
 	};
 });
