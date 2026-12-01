@@ -12,6 +12,6 @@ export default defineShard(async () => {
 	return {
 		version: rawTag,
 		urls: () => [`${base}/mlrc-windows-x86_64.zip`, `${base}/mlrc-windows-arm64.zip`],
-		releaseNotes: { source: 'github', owner, repo, tag: rawTag },
+		releaseNotes: { releaseNotesUrl: `https://github.com/${owner}/${repo}/releases/tag/${rawTag}` },
 	};
 });
