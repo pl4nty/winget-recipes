@@ -215,6 +215,11 @@ function fields(yaml: string, arp: Record<string, unknown> = {}) {
 		// DisplayVersion as a version) or the installer type.
 		for (const installer of manifest.Installers as Record<string, unknown>[]) {
 			const InstallerType = installer.InstallerType === 'zip' ? installer.NestedInstallerType : installer.InstallerType;
+			// komac clears ARP entries and installation metadata on portable installers; winget writes its own.
+			if (InstallerType === 'portable') {
+				delete installer.AppsAndFeaturesEntries;
+				delete installer.InstallationMetadata;
+			}
 			for (const entry of (installer.AppsAndFeaturesEntries ?? []) as Record<string, unknown>[])
 				for (const [key, value] of Object.entries({ ...arp, DisplayVersion: manifest.PackageVersion, InstallerType }))
 					if (
@@ -233,7 +238,8 @@ function fields(yaml: string, arp: Record<string, unknown> = {}) {
 			for (const [key, child] of Object.entries(value)) {
 				walk(child, Array.isArray(value) ? `${path}[]` : path ? `${path}.${key}` : key);
 			}
-		} else {
+		} else if (value !== false) {
+			// false is the default of every boolean field, and komac leaves defaults out.
 			counts.set(path, (counts.get(path) ?? 0) + 1);
 		}
 	};
