@@ -6,6 +6,9 @@
 		"repo": "miPDFconvert"
 	},
 	"urls": [
-		"https://github.com/Mibuw/miPDFconvert/releases/download/{github.rawTag}/miPDFconvertSetup_{version}.exe"
+		{
+			"url": "https://github.com/Mibuw/miPDFconvert/releases/download/{github.rawTag}/miPDFconvertSetup_{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }
