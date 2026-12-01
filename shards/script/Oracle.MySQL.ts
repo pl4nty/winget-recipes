@@ -5,7 +5,7 @@ import { compareVersions } from 'anthelion/helpers';
 export default defineShard(async () => {
 	const { data: refs } = await githubClient.rest.git.listMatchingRefs({ owner: 'mysql', repo: 'mysql-server', ref: 'tags/mysql-8.4.' });
 	const version = refs
-		.map(({ ref }) => /^refs\/tags\/mysql-(8\.4\.\d+(?:\.\d+)?)$/.exec(ref)?.[1])
+		.map(({ ref }) => /^refs\/tags\/mysql-(8\.4\.\d+)$/.exec(ref)?.[1])
 		.filter((tag): tag is string => tag !== undefined)
 		.sort(compareVersions)
 		.at(-1);
