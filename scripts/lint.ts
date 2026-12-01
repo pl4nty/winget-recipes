@@ -58,7 +58,8 @@ const hardcodedVersion: Rule = async (shards, report) => {
 		}
 		const { strategy, version, state } = JSON.parse(contents);
 		if (typeof version === 'string' && !version.includes('{')) report(shard, `shard hardcodes version ${version}`);
-		if (strategy === 'static' && !state)
+		// Dry runs read the version from the file each time, so dry-run shards need no state.
+		if (strategy === 'static' && !state && !dryRunOnly(shard))
 			report(shard, 'static shard without state can only resubmit the version at its URL');
 	}
 };
@@ -190,8 +191,9 @@ function normalizeName(name: string) {
 
 const DEFAULT_LOCALE = /^ManifestType:\s*defaultLocale\s*$/m;
 const ROOT = new Set(['PackageIdentifier', 'PackageVersion', 'ManifestType', 'ManifestVersion']);
-// komac drops InstallerLocale on update, and shards cannot set it. ReleaseNotes text is optional; ReleaseNotesUrl is not.
-const IGNORED = /(^|\.)(InstallerLocale|ReleaseNotes)$/;
+// komac drops InstallerLocale, Platform, Scope and UpgradeBehavior on update, and shards cannot set them.
+// ReleaseNotes text is optional; ReleaseNotesUrl is not.
+const IGNORED = /(^|\.)(InstallerLocale|Platform|ReleaseNotes|Scope|UpgradeBehavior)(\[\])?$/;
 // komac writes ReleaseNotesUrl only to the default locale.
 const DEFAULT_LOCALE_ONLY = /(^|\.)ReleaseNotesUrl$/;
 
@@ -238,22 +240,23 @@ type DryRun = {
 	stable: string[];
 	raws: Map<string, string>;
 	yamls: Map<string, string | undefined>;
+	// The installer manifest of the version before latest, if any.
+	previous?: string;
 };
-// Upstream versions keep one format, so a newer version must use the same prefix, separators, zero padding and part count.
-// Extra non-zero parts are a new version component, not a format change.
+// Upstream versions keep one format, so a newer version must use the same prefix, separators, part count and zero padding.
 function formatDifference(version: string, latest: string) {
-	const [ours, theirs] = [version, latest].map((value) => /^(\D*)(\d+(?:[.+_]\d+)*)/.exec(value));
+	const [ours, theirs] = [version, latest].map((value) => /^(\D*)(\d+(?:[.+_-]\d+)*)/.exec(value));
 	if (!ours || !theirs) return;
 	if (ours[1]!.toLowerCase() !== theirs[1]!.toLowerCase()) return `prefix "${ours[1]}" instead of "${theirs[1]}"`;
-	const [a, b] = [ours[2]!, theirs[2]!].map((core) => core.split(/[.+_]/));
+	const [a, b] = [ours[2]!, theirs[2]!].map((core) => core.split(/[.+_-]/));
+	if (a.length !== b.length) return `${a.length} parts instead of ${b.length}`;
 	const [as, bs] = [ours[2]!, theirs[2]!].map((core) => core.replace(/\d/g, ''));
-	const shared = Math.min(as.length, bs.length);
-	if (as.slice(0, shared) !== bs.slice(0, shared)) return 'different separators';
-	const extra = a.length > b.length ? a.slice(b.length) : b.slice(a.length);
-	if (extra.length && extra.every((part) => /^0+$/.test(part))) return `${a.length} parts instead of ${b.length}`;
+	if (as !== bs) return `separators "${as}" instead of "${bs}"`;
 	const padded = (part: string, other: string) => part.length > 1 && part.startsWith('0') && other.length < part.length;
-	if (a.some((part, i) => b[i] !== undefined && (padded(part, b[i]) || padded(b[i], part)))) return 'different zero padding';
+	if (a.some((part, i) => padded(part, b[i]!) || padded(b[i]!, part))) return 'different zero padding';
 }
+
+const separators = (version: string) => [...new Set(version.replace(/[\w]/g, ''))].sort().join('');
 
 // A package Id ending in one of these is a prerelease channel of the package without it.
 const CHANNEL = /\/(?:alpha|beta|canary|dev|experimental|insiders?|nightly|pre|prerelease|preview|rc)$/i;
@@ -289,7 +292,10 @@ const dryRuns = (shards: string[]) =>
 				for (const path of paths.filter((path) => basename(dirname(path)) === latest))
 					raws.set(basename(path), await readFile(join(dir, path), 'utf8'));
 				const yamls = new Map([...raws.keys()].map((name) => [name, generated.get(`${pkg}/${version}/${name}`)]));
-				return { shard, latest, versions, version, stable, raws, yamls };
+				const before = versions.at(-2);
+				const previousPath = before && paths.find((path) => basename(dirname(path)) === before && path.endsWith('.installer.yaml'));
+				const previous = previousPath ? await readFile(join(dir, previousPath), 'utf8') : undefined;
+				return { shard, latest, versions, version, stable, raws, yamls, previous };
 			}),
 		);
 	})());
@@ -359,7 +365,7 @@ const REFINED = new Set(['msi>wix', 'wix>msi', 'exe>burn', 'exe>inno', 'exe>msi'
 
 // dropped-fields counts fields, so it misses values that change: architectures, scopes, types, sources and versions.
 const dryRunValues: Rule = async (shards, report) => {
-	for (const { shard, latest, versions, raws, yamls } of await dryRuns(shards)) {
+	for (const { shard, latest, versions, raws, yamls, previous } of await dryRuns(shards)) {
 		const name = [...raws.keys()].find((name) => name.endsWith('.installer.yaml'));
 		const yaml = name && yamls.get(name);
 		if (!name || !yaml) continue;
@@ -370,9 +376,18 @@ const dryRunValues: Rule = async (shards, report) => {
 			report(shard, `${name}: dry run version ${version} is ${latest} written differently`);
 		else if (/[\s()]/.test(version) && !/[\s()]/.test(latest))
 			report(shard, `${name}: dry run version ${version} has spaces or brackets, unlike ${latest}`);
-		// Some vendors keep two formats (Liberica PSU 11.0.33.0.3+7, CSPU 11.0.33.1+5), so any upstream format passes.
-		else if (versions.every((upstream) => formatDifference(version, upstream)))
+		// Some vendors keep two formats (Liberica PSU 17.0.21.0.3+5, CSPU 17.0.21.1+5), so a recent upstream format with the
+		// latest's separators also passes. A recent format without them (Liberica 17.0.20.10, merged by mistake) doesn't.
+		else if (
+			formatDifference(version, latest) &&
+			!versions
+				.slice(-3)
+				.some((upstream) => !formatDifference(version, upstream) && separators(upstream) === separators(latest))
+		)
 			report(shard, `${name}: dry run version ${version} is not written like ${latest}: ${formatDifference(version, latest)}`);
+		const line = versionLine(shard);
+		if (line && versionLine(shard, latest) && !versionLine(shard, version))
+			report(shard, `${name}: dry run version ${version} is not in the ${line} line of the package Id, unlike ${latest}`);
 		const hashes = new Set(before.map((installer) => installer.InstallerSha256));
 		if (version !== latest && after.every((installer) => hashes.has(installer.InstallerSha256)))
 			report(shard, `${name}: dry run version ${version} has the same installers as ${latest}`);
@@ -385,8 +400,10 @@ const dryRunValues: Rule = async (shards, report) => {
 					) ?? [version],
 			);
 		const used = new Set(displayVersions(before, latest));
+		// An installer that always reports the same DisplayVersion: upstream already reuses it across versions.
+		const reused = new Set(previous ? displayVersions(installers(previous), versions.at(-2)!) : []);
 		for (const displayVersion of new Set(displayVersions(after, version)))
-			if (version !== latest && used.has(displayVersion))
+			if (version !== latest && used.has(displayVersion) && !reused.has(displayVersion))
 				report(shard, `${name}: dry run DisplayVersion ${displayVersion} is already used by ${latest}`);
 
 		const remaining = after.map((installer) => installer.Architecture);
@@ -395,13 +412,15 @@ const dryRunValues: Rule = async (shards, report) => {
 			if (at >= 0) remaining.splice(at, 1);
 			return at < 0;
 		});
+		// komac may narrow a neutral installer to the architectures it contains; other changes need human review.
+		const narrowed = missing.length > 0 && missing.every((installer) => installer.Architecture === 'neutral') && after.length > 0;
 		// A url with an explicit architecture overrides komac on purpose, so it may drop an architecture upstream declared wrongly.
 		const pinned =
 			shard.endsWith('.json') &&
 			((JSON.parse(await readFile(shard, 'utf8')).urls ?? []) as unknown[]).some(
 				(url) => typeof url === 'object' && url !== null && 'architecture' in url,
 			);
-		if (missing.length && !pinned) {
+		if (missing.length && !pinned && !narrowed) {
 			const [had, has] = [before, after].map((list) => counts(list.map((installer) => installer.Architecture)));
 			report(shard, `${name}: dry run architectures ${has} do not cover ${had} in ${latest}`);
 		}
@@ -427,6 +446,123 @@ const dryRunValues: Rule = async (shards, report) => {
 	}
 };
 
+// An Id ending in a version (Microsoft.MSXML.4, Microsoft.WindowsSDK.10.0.26100, Aptivi.Nitrocid.0.1.0.x) is one version line.
+// Without a version, returns the line; with one, whether the version is in it.
+function versionLine(shard: string, version?: string) {
+	const line = /(?:\.(?:\d+|x))+$/i.exec(id(shard))?.[0].slice(1).replace(/(?:\.x)+$/i, '');
+	if (!line || /x/i.test(line)) return undefined;
+	if (version === undefined) return line;
+	return version === line || version.startsWith(`${line}.`) || version.startsWith(`${line}+`) || version.startsWith(`${line}-`);
+}
+
+// Static checks on the generated manifests, for values winget-pkgs validation rejects.
+const NON_WINDOWS = /(?:^|[^a-z])(?:linux|darwin|macos|osx|mac|musl|android|freebsd)(?:[^a-z]|$)|\.(?:dmg|pkg|appimage|deb|rpm|apk|tar\.gz|tgz|tar\.xz)$/i;
+// winget-pkgs Policy-Test-1.8 (banking) flags these words in descriptions.
+const POLICY_WORDS = /bank/i;
+// Policy-Test-2.7 (adult) flags these only sometimes: the same text has passed and failed.
+const MAYBE_POLICY_WORDS = /explicit/i;
+
+// Komac copies switches and other values from the latest upstream manifest, which a shard can't change, so only problems
+// the dry run adds are reported.
+const manifestValues: Rule = async (shards, report) => {
+	for (const { shard, raws, yamls } of await dryRuns(shards)) {
+		for (const [name, yaml] of yamls) {
+			if (!yaml) continue;
+			const upstream = new Set(raws.has(name) ? manifestProblems(name, raws.get(name)!) : []);
+			for (const problem of manifestProblems(name, yaml)) if (!upstream.has(problem)) report(shard, problem);
+		}
+	}
+};
+
+function manifestProblems(name: string, yaml: string) {
+	const problems: string[] = [];
+	if (name.endsWith('.installer.yaml')) {
+		const root = (Bun.YAML.parse(yaml) as { InstallerSwitches?: Record<string, unknown> }).InstallerSwitches;
+		const seen = new Set<string>();
+		for (const installer of installers(yaml)) {
+			const type = String(installer.InstallerType === 'zip' ? installer.NestedInstallerType : installer.InstallerType);
+			const where = `${name}: ${installer.Architecture} ${installer.InstallerType}`;
+			// winget knows the silent switches of every installer type but exe, and merges root and installer switches key by key.
+			const switches = { ...root, ...(installer.InstallerSwitches as Record<string, unknown> | undefined) };
+			for (const key of ['Silent', 'SilentWithProgress'])
+				if (type !== 'exe' && switches[key] !== undefined)
+					problems.push(`${where} installer sets ${key} switches (${switches[key]}), which only exe installers need`);
+			if (installer.InstallerType === 'zip' && !installer.NestedInstallerType)
+				problems.push(`${where} installer has no NestedInstallerType`);
+			if (installer.NestedInstallerType === 'portable' && !(installer.NestedInstallerFiles as unknown[] | undefined)?.length)
+				problems.push(`${where} installer has no NestedInstallerFiles`);
+			const file = new URL(String(installer.InstallerUrl)).pathname.split('/').at(-1)!;
+			if (NON_WINDOWS.test(decodeURIComponent(file))) problems.push(`${where} installer is not for Windows: ${file}`);
+			const key = [installer.Architecture, type, installer.Scope, installer.InstallerLocale].map(String).join('|');
+			if (seen.has(key)) problems.push(`${where} installer duplicates another entry (architecture, type, scope and locale)`);
+			seen.add(key);
+		}
+	} else
+		for (const field of ['ShortDescription', 'Description']) {
+			const text = (Bun.YAML.parse(yaml) as Record<string, unknown>)[field];
+			const word = typeof text === 'string' && POLICY_WORDS.exec(text)?.[0];
+			if (word) problems.push(`${name}: ${field} contains "${word}", which winget-pkgs policy tests flag`);
+		}
+	return problems;
+}
+
+const policyWords: Rule = async (shards, report) => {
+	for (const { shard, yamls } of await dryRuns(shards))
+		for (const [name, yaml] of yamls) {
+			if (!yaml || name.endsWith('.installer.yaml')) continue;
+			for (const field of ['ShortDescription', 'Description']) {
+				const text = (Bun.YAML.parse(yaml) as Record<string, unknown>)[field];
+				const word = typeof text === 'string' && MAYBE_POLICY_WORDS.exec(text)?.[0];
+				if (word) report(shard, `${name}: ${field} contains "${word}", which winget-pkgs policy tests may flag`);
+			}
+		}
+};
+
+// GitHub answers anonymous page requests from CI runners with 503, so github.com URLs are checked through the API.
+function githubApi(url: string) {
+	const { hostname, pathname } = new URL(url);
+	if (hostname !== 'github.com') return;
+	const [owner, repo, kind, ref, ...path] = pathname.split('/').filter(Boolean).map(decodeURIComponent);
+	if (!owner) return;
+	const api = 'https://api.github.com';
+	if (!repo) return `${api}/users/${owner}`;
+	if (kind === 'blob' && ref && path.length) return `${api}/repos/${owner}/${repo}/contents/${path.join('/')}?ref=${ref}`;
+	if (kind === 'releases' && ref === 'tag' && path.length) return `${api}/repos/${owner}/${repo}/releases/tags/${path.join('/')}`;
+	return `${api}/repos/${owner}/${repo}`;
+}
+
+// winget-pkgs URL validation fails a manifest whose URLs answer with an error.
+const URL_FIELD = /Url$/;
+const metadataUrls: Rule = async (shards, report) => {
+	for (const { shard, yamls } of await dryRuns(shards)) {
+		const urls = new Map<string, string>();
+		for (const [name, yaml] of yamls) {
+			if (!yaml || name.endsWith('.installer.yaml')) continue;
+			const walk = (value: unknown, key = '') => {
+				if (typeof value === 'string' && URL_FIELD.test(key) && /^https?:\/\//.test(value)) urls.set(value, name);
+				else if (value && typeof value === 'object')
+					for (const [child, nested] of Object.entries(value)) walk(nested, Array.isArray(value) ? key : child);
+			};
+			walk(Bun.YAML.parse(yaml));
+		}
+		await Promise.all(
+			[...urls].map(async ([url, name]) => {
+				let status = 0;
+				for (let attempt = 0; attempt < 2 && !(status >= 200 && status < 400); attempt++) {
+					const response = await fetch(githubApi(url) ?? url, {
+						headers: githubApi(url) && process.env.GITHUB_TOKEN ? { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {},
+						signal: AbortSignal.timeout(30_000),
+					}).catch(() => undefined);
+					await response?.body?.cancel();
+					status = response?.status ?? 0;
+				}
+				// Sites often block CI runners (403, timeouts) while letting the validator through.
+				if (status >= 400 && status !== 403) report(shard, `${name}: ${url} answers ${status}`);
+			}),
+		);
+	}
+};
+
 // A prerelease channel should not get a version of its stable package.
 const prereleaseChannel: Rule = async (shards, report) => {
 	for (const { shard, version, stable } of await dryRuns(shards))
@@ -434,7 +570,14 @@ const prereleaseChannel: Rule = async (shards, report) => {
 };
 
 const rules: Record<string, Rule> = process.argv.includes('--dry-run')
-	? { 'dropped-fields': droppedFields, 'dry-run-values': dryRunValues, 'prerelease-channel': prereleaseChannel }
+	? {
+			'dropped-fields': droppedFields,
+			'dry-run-values': dryRunValues,
+			'prerelease-channel': prereleaseChannel,
+			'manifest-values': manifestValues,
+			'metadata-urls': metadataUrls,
+			'policy-words': policyWords,
+		}
 	: {
 			maintained,
 			'shard-urls': shardUrls,
@@ -444,7 +587,7 @@ const rules: Record<string, Rule> = process.argv.includes('--dry-run')
 			'github-release-notes': githubReleaseNotes,
 		};
 
-const WARNINGS = new Set(['release-notes-url']);
+const WARNINGS = new Set(['release-notes-url', 'policy-words']);
 // GitHub shows only 10 warnings per step, so pull requests get warnings for their own shards only.
 const changed = process.env.BASE && (await $`git diff --name-only ${process.env.BASE} HEAD`.text()).split('\n');
 const shards = (await Array.fromAsync(glob('shards/{json,script,dry-run/json,dry-run/script}/*.{json,ts}'))).sort();
