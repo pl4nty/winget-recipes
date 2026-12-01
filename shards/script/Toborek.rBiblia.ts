@@ -18,7 +18,7 @@ export default defineShard(async () => {
 
 	return {
 		version,
-		urls: () => [url],
+		urls: () => [{ url, architecture: 'neutral' }],
 		replace: true,
 	};
 });
