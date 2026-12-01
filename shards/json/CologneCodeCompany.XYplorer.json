@@ -10,5 +10,8 @@
 			"url": "https://www.xyplorer.com/download/xyplorer64_{version}.zip",
 			"nestedInstallerMatches": ["_Install.exe"]
 		}
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.xyplorer.com/whatsnew.php"
+	}
 }

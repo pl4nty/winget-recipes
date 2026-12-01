@@ -14,5 +14,8 @@
 			"url": "https://www.httpmaster.net/downloads/httpmaster_arm64_{version}.msi",
 			"architecture": "arm64"
 		}
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.httpmaster.net/history"
+	}
 }
