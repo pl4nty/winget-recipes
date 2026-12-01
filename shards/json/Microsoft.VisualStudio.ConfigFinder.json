@@ -9,6 +9,6 @@
 		"assetRegex": "^(?:VSConfigFinder\\.exe)$"
 	},
 	"version": {
-		"source": "product"
+		"source": "file"
 	}
 }
