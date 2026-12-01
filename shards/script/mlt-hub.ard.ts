@@ -12,5 +12,5 @@ export default defineShard(async () => {
 	const urls = release.urls().filter((url) => /\/ard-setup_[^/]+\.exe$/i.test(url));
 	if (urls.length !== 1) throw new Error('Expected exactly one ard-setup exe asset');
 
-	return { version: release.rawTag, urls: () => urls };
+	return { version: release.rawTag, urls: () => urls.map((url) => ({ url, architecture: 'x64' as const })) };
 });
