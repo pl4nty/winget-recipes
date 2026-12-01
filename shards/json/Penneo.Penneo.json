@@ -5,8 +5,15 @@
 		"url": "https://www.support.penneo.com/api/v2/help_center/en-gb/articles/20502853066269.json",
 		"regex": "assets\\.penneo\\.com/release/desktop/windows/(?<version>\\d+(?:\\.\\d+)+)/dist/Penneo-\\d+(?:\\.\\d+)+\\.msi"
 	},
+	"version": { "source": "display" },
 	"urls": [
-		"https://assets.penneo.com/release/desktop/windows/{version}/dist/Penneo-{version}.msi",
-		"https://assets.penneo.com/release/desktop/windows/{version}/dist/Penneo-32bit-{version}.msi"
+		{
+			"url": "https://assets.penneo.com/release/desktop/windows/{version}/dist/Penneo-{version}.msi",
+			"architecture": "x64"
+		},
+		{
+			"url": "https://assets.penneo.com/release/desktop/windows/{version}/dist/Penneo-32bit-{version}.msi",
+			"architecture": "x86"
+		}
 	]
 }
