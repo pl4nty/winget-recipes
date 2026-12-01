@@ -7,6 +7,6 @@
 		"tagRegex": "^v?ersion"
 	},
 	"urls": [
-		"https://github.com/jindrapetrik/jpexs-decompiler/releases/download/{github.rawTag}/ffdec_{version}.msi"
+		{ "url": "https://github.com/jindrapetrik/jpexs-decompiler/releases/download/{github.rawTag}/ffdec_{version}.msi", "architecture": "neutral" }
 	]
 }
