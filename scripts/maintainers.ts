@@ -76,6 +76,22 @@ async function b0t() {
 	return ids;
 }
 
+async function karbits() {
+	const dir = await checkout('KarbitsCode/winget-pkgs2', ['/manifests/o/OpenJS/Electron/*/*/*.installer.yaml']);
+	const electron = await files(dir, 'manifests/o/OpenJS/Electron/*');
+	return [
+		...electron.map((path) => `OpenJS.Electron.${basename(path)}`),
+		'NirSoft.*',
+		'VovSoft.*',
+		'IObit.*',
+		'iTop.*',
+		'Wakatime.CLIWakatime',
+		'64Gram.64Gram',
+		'Ubisoft.Connect',
+		'RootsMagic.RootsMagic.*',
+	];
+}
+
 // A winget-pkgs .package file reserves its folder for its owners, so `<folder Id>.*` covers the folder Id too.
 async function owners() {
 	const dir = await checkout('microsoft/winget-pkgs', ['/manifests/**/.package']);
@@ -93,7 +109,12 @@ const bots = {
 	spectopo: dumplings,
 	UnownBot: anthelion,
 	'damn-good-b0t': b0t,
+	KarbitsCode: karbits,
 	[process.env.GITHUB_REPOSITORY_OWNER ?? 'pl4nty']: () => shards('.'),
+};
+
+const evidence: Record<string, string> = {
+	KarbitsCode: 'https://github.com/KarbitsCode/winget-pkgs2/tree/main/update/auto',
 };
 
 const rows = new Map<string, { id: string; maintainers: Set<string>; evidence?: string }>();
@@ -105,7 +126,10 @@ const row = (id: string) => {
 
 await Promise.all(
 	Object.entries(bots).map(async ([bot, list]) => {
-		for (const id of await list()) row(id).maintainers.add(bot);
+		for (const id of await list()) {
+			row(id).maintainers.add(bot);
+			if (bot in evidence) row(id).evidence = evidence[bot];
+		}
 	}),
 );
 
