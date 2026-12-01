@@ -5,7 +5,7 @@
 		"url": "https://mh-nexus.de/en/hxd/changelog.php",
 		"regex": "id=\"v_(?<version>\\d+(?:\\.\\d+)*?)(?:\\.0)*\""
 	},
-	"urls": ["https://mh-nexus.de/downloads/HxDSetup.zip"],
+	"urls": [{ "url": "https://mh-nexus.de/downloads/HxDSetup.zip", "architecture": "neutral" }],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://mh-nexus.de/en/hxd/changelog.php"
 	},
