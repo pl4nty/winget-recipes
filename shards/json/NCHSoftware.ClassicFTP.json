@@ -5,6 +5,6 @@
 		"url": "https://www.nchsoftware.com/classic/versions.html",
 		"regex": "<h2>Version (\\d+(?:\\.\\d+)+)</h2>\\s*Windows Release"
 	},
-	"urls": ["https://www.nchsoftware.com/classic/cftpsetup.exe"],
+	"urls": [{ "url": "https://www.nchsoftware.com/classic/cftpsetup.exe", "architecture": "x86" }],
 	"replace": true
 }
