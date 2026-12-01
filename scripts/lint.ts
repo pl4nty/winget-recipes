@@ -4,7 +4,9 @@ import { basename, dirname, join } from 'node:path';
 
 import { $ } from 'bun';
 
-// `bun lint.ts` checks every shard. With --dry-run it also compares the manifests that
+import { compareVersions } from './versions.ts';
+
+// `bun scripts/lint.ts` checks every shard. With --dry-run it also compares the manifests that
 // `bun test:shard --dry-run` lists in the step summary with the latest winget-pkgs manifests,
 // so it must run in the same step.
 type Report = (file: string, message: string) => void;
@@ -228,30 +230,10 @@ function fields(yaml: string, arp: Record<string, unknown> = {}) {
 	return counts;
 }
 
-// Ports winget's Version ordering (src/AppInstallerSharedLib/Versions.cpp).
-function compareVersions(a: string, b: string) {
-	const parts = (version: string) => {
-		const digit = version.search(/\d/);
-		const split = version.indexOf('.');
-		if (digit >= 0 && (split < 0 || digit < split)) version = version.slice(digit);
-		return version.split('.').map((part) => {
-			const [, number = '', other = ''] = /^(\d*)(.*)$/.exec(part.trim())!;
-			return [Number(number), other.toLowerCase()] as const;
-		});
-	};
-	const [left, right] = [parts(a.trim()), parts(b.trim())];
-	for (let i = 0; i < Math.max(left.length, right.length); i++) {
-		const [x, xo] = left[i] ?? [0, ''];
-		const [y, yo] = right[i] ?? [0, ''];
-		if (x !== y) return x - y;
-		if (xo !== yo) return !xo ? 1 : !yo ? -1 : xo < yo ? -1 : 1;
-	}
-	return 0;
-}
-
 type DryRun = {
 	shard: string;
 	latest: string;
+	versions: string[];
 	version: string;
 	stable: string[];
 	raws: Map<string, string>;
@@ -297,7 +279,8 @@ const dryRuns = (shards: string[]) =>
 				const identifier = pkg.split('/').slice(2).join('.').toLowerCase();
 				const shard = shards.find((shard) => id(shard).toLowerCase() === identifier) ?? pkg;
 				const paths = await Array.fromAsync(glob(`${pkg}/*/*.yaml`, { cwd: dir }));
-				const latest = [...new Set(paths.map((path) => basename(dirname(path))))].sort(compareVersions).at(-1)!;
+				const versions = [...new Set(paths.map((path) => basename(dirname(path))))].sort(compareVersions);
+				const latest = versions.at(-1)!;
 				const version = [...generated.keys()].find((path) => dirname(dirname(path)) === pkg)!.split('/').at(-2)!;
 				const stable = CHANNEL.test(pkg)
 					? [...new Set((await Array.fromAsync(glob(`${dirname(pkg)}/*/*.yaml`, { cwd: dir }))).map((path) => basename(dirname(path))))]
@@ -306,7 +289,7 @@ const dryRuns = (shards: string[]) =>
 				for (const path of paths.filter((path) => basename(dirname(path)) === latest))
 					raws.set(basename(path), await readFile(join(dir, path), 'utf8'));
 				const yamls = new Map([...raws.keys()].map((name) => [name, generated.get(`${pkg}/${version}/${name}`)]));
-				return { shard, latest, version, stable, raws, yamls };
+				return { shard, latest, versions, version, stable, raws, yamls };
 			}),
 		);
 	})());
@@ -323,9 +306,12 @@ const droppedFields: Rule = async (shards, report) => {
 			return { DisplayName: PackageName, Publisher };
 		});
 		for (const [name, raw] of raws) {
+			const yaml = yamls.get(name);
+			// A new installer type (e.g. burn to portable zip) legitimately drops the old type's fields.
+			const types = (yaml: string) => new Set(installers(yaml).map(({ InstallerType }) => InstallerType));
+			if (yaml && name.endsWith('.installer.yaml') && types(yaml).isDisjointFrom(types(raw))) continue;
 			const before = fields(raw, beforeArp);
 			const defaultLocale = DEFAULT_LOCALE.test(raw);
-			const yaml = yamls.get(name);
 			const after = yaml === undefined ? new Map<string, number>() : fields(yaml, afterArp);
 			for (const [field, count] of before) {
 				const kept = after.get(field) ?? 0;
@@ -373,7 +359,7 @@ const REFINED = new Set(['msi>wix', 'wix>msi', 'exe>burn', 'exe>inno', 'exe>msi'
 
 // dropped-fields counts fields, so it misses values that change: architectures, scopes, types, sources and versions.
 const dryRunValues: Rule = async (shards, report) => {
-	for (const { shard, latest, raws, yamls } of await dryRuns(shards)) {
+	for (const { shard, latest, versions, raws, yamls } of await dryRuns(shards)) {
 		const name = [...raws.keys()].find((name) => name.endsWith('.installer.yaml'));
 		const yaml = name && yamls.get(name);
 		if (!name || !yaml) continue;
@@ -384,7 +370,8 @@ const dryRunValues: Rule = async (shards, report) => {
 			report(shard, `${name}: dry run version ${version} is ${latest} written differently`);
 		else if (/[\s()]/.test(version) && !/[\s()]/.test(latest))
 			report(shard, `${name}: dry run version ${version} has spaces or brackets, unlike ${latest}`);
-		else if (formatDifference(version, latest))
+		// Some vendors keep two formats (Liberica PSU 11.0.33.0.3+7, CSPU 11.0.33.1+5), so any upstream format passes.
+		else if (versions.every((upstream) => formatDifference(version, upstream)))
 			report(shard, `${name}: dry run version ${version} is not written like ${latest}: ${formatDifference(version, latest)}`);
 		const hashes = new Set(before.map((installer) => installer.InstallerSha256));
 		if (version !== latest && after.every((installer) => hashes.has(installer.InstallerSha256)))
@@ -408,7 +395,13 @@ const dryRunValues: Rule = async (shards, report) => {
 			if (at >= 0) remaining.splice(at, 1);
 			return at < 0;
 		});
-		if (missing.length) {
+		// A url with an explicit architecture overrides komac on purpose, so it may drop an architecture upstream declared wrongly.
+		const pinned =
+			shard.endsWith('.json') &&
+			((JSON.parse(await readFile(shard, 'utf8')).urls ?? []) as unknown[]).some(
+				(url) => typeof url === 'object' && url !== null && 'architecture' in url,
+			);
+		if (missing.length && !pinned) {
 			const [had, has] = [before, after].map((list) => counts(list.map((installer) => installer.Architecture)));
 			report(shard, `${name}: dry run architectures ${has} do not cover ${had} in ${latest}`);
 		}

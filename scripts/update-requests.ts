@@ -5,7 +5,7 @@ import { basename, join } from 'node:path';
 import { $ } from 'bun';
 import { Database } from 'bun:sqlite';
 
-// `bun update-requests.ts [YYYY-MM-DD | '*']` lists packages with winget-pkgs Update Requests (created on or after
+// `bun scripts/update-requests.ts [YYYY-MM-DD | '*']` lists packages with winget-pkgs Update Requests (created on or after
 // the date, default 30 days ago, `*` for all) that nothing here covers yet: no shard on main, no shard PR or branch,
 // no maintainers.csv row. Prints `<PackageIdentifier>\t<latest request date>\t<request numbers>`, newest first, and
 // lists requests that name no Id in the winget index on stderr.
