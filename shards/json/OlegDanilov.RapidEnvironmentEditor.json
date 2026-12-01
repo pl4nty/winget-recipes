@@ -5,7 +5,7 @@
 		"url": "https://gitlab.com/api/v4/projects/olegd%2Frapidee/releases?per_page=1",
 		"path": "0.tag_name"
 	},
-	"urls": ["https://gitlab.com/olegd/rapidee/-/releases/v{version}/downloads/RapidEE_setup.exe"],
+	"urls": [{ "url": "https://gitlab.com/olegd/rapidee/-/releases/v{version}/downloads/RapidEE_setup.exe", "architecture": "neutral" }],
 	"releaseNotes": {
 		"source": "json",
 		"sourceUrl": "https://gitlab.com/api/v4/projects/olegd%2Frapidee/releases?per_page=1",
