@@ -14,10 +14,6 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"source": "html",
-		"sourceUrl": "https://css-ig.net/submit/notes/pinga/{version|.|}",
-		"regex": "<div id=\"content\">\\s*<h1>[^<]*</h1>([\\s\\S]*?)(?=<!--|<hr>|</body>)",
-		"releaseNotesUrl": "https://css-ig.net/submit/notes/pinga/{version|.|}",
-		"cleanup": false
+		"releaseNotesUrl": "https://css-ig.net/submit/notes/pinga/{version|.|}"
 	}
 }
