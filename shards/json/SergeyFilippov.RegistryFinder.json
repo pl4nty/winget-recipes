@@ -6,9 +6,18 @@
 		"regex": "bin/(?<build>\\d+(?:\\.\\d+)+)/RegistryFinderSetup(?<version>\\d+(?:\\.\\d+)+)\\.exe"
 	},
 	"urls": [
-		"https://registry-finder.com/bin/{captures.build}/RegistryFinder.zip",
-		"https://registry-finder.com/bin/{captures.build}/RegistryFinder64.zip",
-		"https://registry-finder.com/bin/{captures.build}/RegistryFinderSetup{version}.exe"
+		{
+			"url": "https://registry-finder.com/bin/{captures.build}/RegistryFinder.zip",
+			"architecture": "x86"
+		},
+		{
+			"url": "https://registry-finder.com/bin/{captures.build}/RegistryFinder64.zip",
+			"architecture": "x64"
+		},
+		{
+			"url": "https://registry-finder.com/bin/{captures.build}/RegistryFinderSetup{version}.exe",
+			"architecture": "x64"
+		}
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://registry-finder.com/version_history.html"
