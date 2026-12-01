@@ -207,15 +207,14 @@ function normalizeName(name: string) {
 const DEFAULT_LOCALE = /^ManifestType:\s*defaultLocale\s*$/m;
 const ROOT = new Set(['PackageIdentifier', 'PackageVersion', 'ManifestType', 'ManifestVersion']);
 // komac drops InstallerLocale, Platform, Scope and UpgradeBehavior on update, and shards cannot set them.
-// ReleaseNotes text is optional; ReleaseNotesUrl is not.
-const IGNORED = /(^|\.)(InstallerLocale|Platform|ReleaseNotes|Scope|UpgradeBehavior)(\[\])?$/;
+// komac sets ReleaseDate only from a Last-Modified header. ReleaseNotes text is optional; ReleaseNotesUrl is not.
+const IGNORED = /(^|\.)(InstallerLocale|Platform|ReleaseDate|ReleaseNotes|Scope|UpgradeBehavior)(\[\])?$/;
 // komac writes ReleaseNotesUrl only to the default locale.
 const DEFAULT_LOCALE_ONLY = /(^|\.)ReleaseNotesUrl$/;
 // Fields the schema does not allow in a manifest type; komac drops them.
 const MISPLACED: Record<string, RegExp> = {
 	version: /^(?!(PackageIdentifier|PackageVersion|DefaultLocale|ManifestType|ManifestVersion)$)/,
-	defaultLocale: /^ReleaseDate$/,
-	locale: /^(Moniker|ReleaseDate)$/,
+	locale: /^Moniker$/,
 };
 
 // Counts each field path without array indexes. Root installer fields count once per installer,
@@ -608,8 +607,8 @@ const metadataUrls: Rule = async (shards, report) => {
 					await response?.body?.cancel();
 					status = response?.status ?? 0;
 				}
-				// Sites often block CI runners (403, timeouts) while letting the validator through.
-				if (status >= 400 && status !== 403) report(shard, `${name}: ${url} answers ${status}`);
+				// Sites often block or rate-limit CI runners (403, 429, timeouts) while letting the validator through.
+				if (status >= 400 && status !== 403 && status !== 429) report(shard, `${name}: ${url} answers ${status}`);
 			}),
 		);
 	}
