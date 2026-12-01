@@ -11,7 +11,7 @@
 	"releaseNotes": {
 		"source": "html",
 		"sourceUrl": "https://www.axure.com/release-history/rp10",
-		"regex": "<h3>Axure RP {version}</h3>([\\s\\S]*?)<h3>",
+		"regex": "<h3>Axure RP 10\\.0\\.0\\.{captures.build}</h3>([\\s\\S]*?)<h3>",
 		"releaseNotesUrl": "https://www.axure.com/release-history",
 		"cleanup": false
 	}
