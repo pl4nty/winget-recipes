@@ -6,7 +6,10 @@
 		"regex": "<span class=\"notranslate\">Audio to Lyrics Converter (?<version>\\d+\\.\\d+)</span>"
 	},
 	"version": "{version}.0.0",
-	"urls": ["https://files.vovsoft.com/audio-to-lyrics-converter.exe", "https://files.vovsoft.com/audio-to-lyrics-converter-portable.zip"],
+	"urls": [
+		{ "url": "https://files.vovsoft.com/audio-to-lyrics-converter.exe", "architecture": "x64" },
+		{ "url": "https://files.vovsoft.com/audio-to-lyrics-converter-portable.zip" }
+	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://vovsoft.com/version-history/audio-to-lyrics-converter/"
 	}
