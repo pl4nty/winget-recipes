@@ -593,8 +593,8 @@ const metadataUrls: Rule = async (shards, report) => {
 					await response?.body?.cancel();
 					status = response?.status ?? 0;
 				}
-				// Sites often block CI runners (403, timeouts) while letting the validator through.
-				if (status >= 400 && status !== 403) report(shard, `${name}: ${url} answers ${status}`);
+				// Sites often block or rate-limit CI runners (403, 429, timeouts) while letting the validator through.
+				if (status >= 400 && status !== 403 && status !== 429) report(shard, `${name}: ${url} answers ${status}`);
 			}),
 		);
 	}
