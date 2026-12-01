@@ -39,7 +39,7 @@ jobs:
               Where-Object name -like '*.yaml' | ForEach-Object download_url
           } else { $env:MANIFEST }
           foreach ($file in $files) {
-            Invoke-WebRequest $file -OutFile (Join-Path $dir ([uri]::UnescapeDataString(([uri]$file).Segments[-1])))
+            Invoke-WebRequest $file -OutFile (Join-Path $dir (Split-Path ([uri]::UnescapeDataString($file)) -Leaf))
           }
           Get-ChildItem $dir -Name
           winget settings --enable LocalManifestFiles
