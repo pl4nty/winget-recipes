@@ -7,6 +7,6 @@
 		"tagRegex": "^Release_"
 	},
 	"urls": [
-		"https://github.com/WhiteMagic/JoystickGremlin/releases/download/{github.rawTag}/Joystick.Gremlin.R{version}.zip"
+		{ "url": "https://github.com/WhiteMagic/JoystickGremlin/releases/download/{github.rawTag}/Joystick.Gremlin.R{version}.zip", "architecture": "x64" }
 	]
 }
