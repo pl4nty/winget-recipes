@@ -5,6 +5,6 @@
 		"owner": "duckdb",
 		"repo": "duckdb",
 		"method": "api-sort",
-		"assetRegex": "^duckdb_cli-windows-(?:amd64|arm64)\\.zip$"
+		"assetRegex": "^duckdb[_-]cli-windows-(?:amd64|arm64)\\.zip$"
 	}
 }
