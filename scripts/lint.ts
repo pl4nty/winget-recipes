@@ -196,6 +196,12 @@ const ROOT = new Set(['PackageIdentifier', 'PackageVersion', 'ManifestType', 'Ma
 const IGNORED = /(^|\.)(InstallerLocale|Platform|ReleaseNotes|Scope|UpgradeBehavior)(\[\])?$/;
 // komac writes ReleaseNotesUrl only to the default locale.
 const DEFAULT_LOCALE_ONLY = /(^|\.)ReleaseNotesUrl$/;
+// Fields the schema does not allow in a manifest type; komac drops them.
+const MISPLACED: Record<string, RegExp> = {
+	version: /^(?!(PackageIdentifier|PackageVersion|DefaultLocale|ManifestType|ManifestVersion)$)/,
+	defaultLocale: /^ReleaseDate$/,
+	locale: /^(Moniker|ReleaseDate)$/,
+};
 
 // Counts each field path without array indexes. Root installer fields count once per installer,
 // so komac moving a field between the root and the installers is not a drop.
@@ -204,11 +210,22 @@ function fields(yaml: string, arp: Record<string, unknown> = {}) {
 	if (Array.isArray(manifest.Installers)) {
 		const shared = Object.entries(manifest).filter(([key]) => !ROOT.has(key) && key !== 'Installers');
 		for (const [key] of shared) delete manifest[key];
-		manifest.Installers = manifest.Installers.map((installer) => ({ ...Object.fromEntries(shared), ...installer }));
+		// Like winget, installer switches override the root switches one by one.
+		const root = Object.fromEntries(shared) as Record<string, object>;
+		manifest.Installers = manifest.Installers.map((installer) => ({
+			...root,
+			...installer,
+			InstallerSwitches: { ...root.InstallerSwitches, ...installer.InstallerSwitches },
+		}));
 		// komac leaves out ARP values that match the package (DisplayName and Publisher after normalization,
 		// DisplayVersion as a version) or the installer type.
 		for (const installer of manifest.Installers as Record<string, unknown>[]) {
 			const InstallerType = installer.InstallerType === 'zip' ? installer.NestedInstallerType : installer.InstallerType;
+			// komac clears ARP entries and installation metadata on portable installers; winget writes its own.
+			if (InstallerType === 'portable') {
+				delete installer.AppsAndFeaturesEntries;
+				delete installer.InstallationMetadata;
+			}
 			for (const entry of (installer.AppsAndFeaturesEntries ?? []) as Record<string, unknown>[])
 				for (const [key, value] of Object.entries({ ...arp, DisplayVersion: manifest.PackageVersion, InstallerType }))
 					if (
@@ -227,7 +244,8 @@ function fields(yaml: string, arp: Record<string, unknown> = {}) {
 			for (const [key, child] of Object.entries(value)) {
 				walk(child, Array.isArray(value) ? `${path}[]` : path ? `${path}.${key}` : key);
 			}
-		} else {
+		} else if (value !== false) {
+			// false is the default of every boolean field, and komac leaves defaults out.
 			counts.set(path, (counts.get(path) ?? 0) + 1);
 		}
 	};
@@ -315,7 +333,9 @@ const droppedFields: Rule = async (shards, report) => {
 			return { DisplayName: PackageName, Publisher };
 		});
 		for (const [name, raw] of raws) {
-			const yaml = yamls.get(name);
+			// komac writes locales in canonical case (en-us becomes en-US).
+			const yaml = yamls.get(name) ?? [...yamls].find(([other]) => other.toLowerCase() === name.toLowerCase())?.[1];
+			const { ManifestType } = Bun.YAML.parse(raw) as { ManifestType?: string };
 			// A new installer type (e.g. burn to portable zip) legitimately drops the old type's fields.
 			const types = (yaml: string) => new Set(installers(yaml).map(({ InstallerType }) => InstallerType));
 			if (yaml && name.endsWith('.installer.yaml') && types(yaml).isDisjointFrom(types(raw))) continue;
@@ -327,6 +347,7 @@ const droppedFields: Rule = async (shards, report) => {
 				if (
 					kept < count &&
 					!IGNORED.test(field) &&
+					!MISPLACED[ManifestType ?? '']?.test(field) &&
 					(defaultLocale || !DEFAULT_LOCALE_ONLY.test(field)) &&
 					!(githubNotes && field === 'ReleaseNotesUrl')
 				)
@@ -432,7 +453,15 @@ const dryRunValues: Rule = async (shards, report) => {
 			if (before.some((installer) => installer.Scope) && scopes !== scoped)
 				report(shard, `${name}: dry run scopes ${scoped} differ from ${scopes} in ${latest}`);
 			const [types, typed] = [before, after].map((list) => list.map((i) => String(i.InstallerType)).sort());
-			if (types.some((type, i) => type !== typed[i] && !REFINED.has(`${type}>${typed[i]}`)))
+			// Pair equal types first, then refinements, so sort order cannot misalign them (msi, nullsoft vs nullsoft, wix).
+			const left = [...typed];
+			const take = (match: (type: string) => boolean) => {
+				const at = left.findIndex(match);
+				if (at >= 0) left.splice(at, 1);
+				return at >= 0;
+			};
+			const unmatched = types.filter((type) => !take((other) => other === type));
+			if (unmatched.some((type) => !take((other) => REFINED.has(`${type}>${other}`))))
 				report(shard, `${name}: dry run installer types ${typed.join(', ')} differ from ${types.join(', ')} in ${latest}`);
 		}
 
