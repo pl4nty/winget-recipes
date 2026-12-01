@@ -4,7 +4,7 @@
 	"github": {
 		"owner": "hexandcube",
 		"repo": "DesktopIconToggle",
-		"tagRegex": "^v\\."
+		"tagRegex": "^\\."
 	},
 	"urls": [
 		"https://github.com/hexandcube/DesktopIconToggle/releases/download/{github.rawTag}/DesktopIconToggle-Setup.exe"
