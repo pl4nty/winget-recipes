@@ -2,6 +2,7 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "json",
 	"json": { "url": "https://screenslinger.com/version.json", "path": "version" },
+	"version": "{version}.0",
 	"urls": [
 		"https://screenslinger.com/ScreenSlinger-{version}.exe",
 		"https://screenslinger.com/ScreenSlinger-Setup-{version}.exe"
