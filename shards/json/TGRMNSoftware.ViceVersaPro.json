@@ -7,8 +7,14 @@
 	},
 	"version": "{version}.{captures.a}.{captures.b}.{captures.c}",
 	"urls": [
-		"https://www.tgrmn.com/web/downloads/vvpro{captures.version}.exe",
-		"https://www.tgrmn.com/web/downloads/vvpro{captures.version}-64.exe"
+		{
+			"url": "https://www.tgrmn.com/web/downloads/vvpro{captures.version}.exe",
+			"architecture": "x86"
+		},
+		{
+			"url": "https://www.tgrmn.com/web/downloads/vvpro{captures.version}-64.exe",
+			"architecture": "x64"
+		}
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.tgrmn.com/web/download.htm"
