@@ -8,10 +8,5 @@
 		"kind": "all"
 	},
 	"version": "{version|-beta| Beta }",
-	"urls": [
-		{
-			"url": "https://github.com/pcman-bbs/pcman-windows/releases/download/{github.rawTag}/PCMan.exe",
-			"architecture": "x64"
-		}
-	]
+	"urls": ["https://github.com/pcman-bbs/pcman-windows/releases/download/{github.rawTag}/PCMan.exe"]
 }
