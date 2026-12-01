@@ -1,6 +1,6 @@
 import { $ } from 'bun';
 
-// `bun silent-install-prs.ts [--post]` lists open winget-pkgs PRs for packages that can't install silently. Prints
+// `bun scripts/silent-install-prs.ts [--post]` lists open winget-pkgs PRs for packages that can't install silently. Prints
 // `<PR>\t<id> <version>\t<commented|missing|posted>`; --post leaves the review comment where it's missing.
 const post = process.argv.includes('--post');
 const repo = 'microsoft/winget-pkgs';
