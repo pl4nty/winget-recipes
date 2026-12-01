@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "sigstore",
+		"repo": "cosign"
+	},
+	"urls": [
+		"https://github.com/sigstore/cosign/releases/download/v{version}/cosign-windows-amd64.exe"
+	]
+}
