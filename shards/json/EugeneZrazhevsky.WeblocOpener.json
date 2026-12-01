@@ -1,14 +1,15 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "github-release",
-	"version": {
-		"source": "product"
-	},
 	"github": {
 		"owner": "benchdoos",
-		"repo": "WeblocOpener"
+		"repo": "WeblocOpener",
+		"tagRegex": "\\.0$"
 	},
 	"urls": [
-		{ "url": "https://github.com/benchdoos/WeblocOpener/releases/download/{github.rawTag}/WeblocOpenerSetup.exe", "architecture": "x64" }
+		{
+			"url": "https://github.com/benchdoos/WeblocOpener/releases/download/{github.rawTag}/WeblocOpenerSetup.exe",
+			"architecture": "x64"
+		}
 	]
 }
