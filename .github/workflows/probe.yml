@@ -6,16 +6,14 @@ jobs:
     runs-on: ubuntu-26.04-arm
     timeout-minutes: 15
     steps:
-      - env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          for r in QZYH123/OrbCue browseros-ai/BrowserOS openzfsonwindows/openzfs EutropicAI/Final2x maxrave-dev/SimpMusic; do
-            echo "=== $r"; gh api "repos/$r" -q '"\(.full_name) archived=\(.archived)"' || true
-            gh api "repos/$r/releases?per_page=8" -q '.[] | "\(.tag_name) draft=\(.draft) pre=\(.prerelease) \(.published_at)\n  " + ([.assets[] | "\(.name) \(.size)"] | join("\n  "))' || true
-          done
+      - run: |
           UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36'
-          for u in https://www.geekbench.com/legacy/ https://3dconnexion.com/us/drivers/ https://www.cyberpowersystems.com/product/software/power-panel-personal/powerpanel-personal-windows/ https://kiro.dev/downloads/ "https://www.axure.com/update-check/CheckForUpdate?info=%7B%22ClientVersion%22%3A%2211.0.0.0000%22%2C%22ClientOS%22%3A%22Windows%7C64bit%22%7D"; do
-            echo "=== $u"; curl -s -o p.html -m 30 -w 'noUA %{http_code}\n' "$u" || echo timeout; curl -s -o q.html -m 30 -A "$UA" -w 'UA %{http_code}\n' "$u" || echo timeout
-            grep -oE 'kiro-ide-[^"]*|version=[^&"]*|PPP_Windows[^"]*|3DxWare64[^"]*|Geekbench-[0-9.]+-WindowsSetup.exe' p.html q.html | sort -u | head -8
+          curl -sL -o s.zip https://github.com/maxrave-dev/SimpMusic/releases/download/v2.7.0/SimpMusic-Windows-installer.zip && unzip -l s.zip
+          curl -s -A "$UA" https://3dconnexion.com/us/drivers/ | grep -oE 'href="https://[^"]*3DxWare64_v[^"]*\.exe"' | sort -u
+          u=$(curl -s -A "$UA" https://3dconnexion.com/us/drivers/ | grep -oE 'https://[^"]*3DxWare64_v[^"]*\.exe' | head -1)
+          curl -sI -o /dev/null -w "3dx noUA %{http_code}\n" "$u"; curl -sI -o /dev/null -A "$UA" -w "3dx UA %{http_code}\n" "$u"
+          curl -sI -o /dev/null -w "ppp noUA %{http_code}\n" https://dl4jz3rbrsfum.cloudfront.net/software/PPP_Windows_v2.7.2.exe
+          for m in downloads phoenixnap netactuate cytranet altushost-swe deac-riga; do
+            h=$m.dl.sourceforge.net; [ $m = downloads ] && h=downloads.sourceforge.net
+            curl -sL -o /dev/null -m 60 -w "$m %{http_code} %{size_download} %{speed_download}\n" "https://$h/project/deng/Doomsday%20Engine/2.3.1/doomsday_2.3.1_x64.msi" || echo "$m timeout"
           done
-          time curl -sL -o d.msi -m 400 -w '%{http_code} %{size_download} %{speed_download}\n' "https://sourceforge.net/projects/deng/files/Doomsday%20Engine/2.3.1/doomsday_2.3.1_x64.msi/download" || echo dl-fail
