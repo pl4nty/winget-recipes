@@ -1,9 +1,9 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "page-match",
-	"pageMatch": {
-		"url": "https://www.xnview.com/en/xnshell/",
-		"regex": "<span class=\"text-muted\">Version (?<version>\\d+(?:\\.\\d+)+)</span>"
+	"strategy": "sort-versions",
+	"sortVersions": {
+		"url": "https://download.xnview.com/old_versions/XnShellEx/",
+		"regex": "href=\"XnShellEx64-(\\d+(?:\\.\\d+)+)\\.exe\""
 	},
 	"urls": [
 		"https://download.xnview.com/old_versions/XnShellEx/XnShellEx64-{version}.exe",
