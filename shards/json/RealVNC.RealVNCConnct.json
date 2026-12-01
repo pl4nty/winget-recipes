@@ -5,7 +5,7 @@
 		"url": "https://help.realvnc.com/api/v2/help_center/en-us/sections/26441433034013/articles.json",
 		"regex": "\"title\":\"RealVNC Connect (\\d+(?:\\.\\d+)+)\""
 	},
-	"version": { "source": "product" },
+	"version": { "source": "display" },
 	"state": { "source": "value", "value": "{version}" },
 	"urls": [
 		{
