@@ -10,7 +10,7 @@
 	"state": {
 		"source": "response-header",
 		"url": "https://datawell.nl/downloads/datawell_waves5_installer.msi",
-		"header": "etag"
+		"header": "last-modified"
 	},
 	"replace": true
 }
