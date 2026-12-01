@@ -1,0 +1,9 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "redirect-match",
+	"redirectMatch": {
+		"url": ["https://desktop.replit.com/download/windows"],
+		"regex": "filename(?:=|%3D)Replit-(\\d+(?:\\.\\d+)+)\\.Setup\\.exe"
+	},
+	"urls": [{ "url": "https://desktop.replit.com/download/windows", "architecture": "x64" }]
+}
