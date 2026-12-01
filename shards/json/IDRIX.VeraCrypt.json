@@ -1,9 +1,10 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "page-match",
-	"pageMatch": {
-		"url": "https://veracrypt.io/en/Downloads.html",
-		"regex": "VeraCrypt_Setup_x64_(\\d+(?:\\.\\d+)+)\\.msi"
+	"strategy": "github-release",
+	"github": {
+		"owner": "veracrypt",
+		"repo": "VeraCrypt",
+		"tagRegex": "^VeraCrypt_"
 	},
-	"urls": ["https://launchpad.net/veracrypt/trunk/{version}/+download/VeraCrypt_Setup_x64_{version}.msi"]
+	"urls": ["https://github.com/veracrypt/VeraCrypt/releases/download/{github.rawTag}/VeraCrypt_Setup_x64_{version}.msi"]
 }
