@@ -3,9 +3,9 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://z.weixin.qq.com/",
-		"regex": "\"latest\":\"https://download\\.z\\.weixin\\.qq\\.com/app/win/WeTypeSetup_(?<version>\\d+(?:\\.\\d+)+)\\.exe\""
+		"regex": "\"latest\":\"https://download\\.z\\.weixin\\.qq\\.com/app/win/WeTypeSetup_(?<version>\\d+(?:\\.\\d+)+)_(?<channel>\\d+)\\.exe\""
 	},
 	"urls": [
-		"https://download.z.weixin.qq.com/app/win/WeTypeSetup_{version}.exe"
+		"https://download.z.weixin.qq.com/app/win/WeTypeSetup_{version}_{captures.channel}.exe"
 	]
 }
