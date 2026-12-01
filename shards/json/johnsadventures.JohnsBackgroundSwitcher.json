@@ -5,7 +5,7 @@
 		"url": "https://johnsad.ventures/software/backgroundswitcher/windows/",
 		"regex": "\\(Version (\\d+(?:\\.\\d+)+) &#8211; [\\d.]+MB\\)"
 	},
-	"urls": ["https://dl.johnsadventures.com/SwitcherSetup{version|.|}.exe"],
+	"urls": [{ "url": "https://dl.johnsadventures.com/SwitcherSetup{version|.|}.exe", "architecture": "x64" }],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://johnsad.ventures/software/backgroundswitcher/johns-background-switcher-{version|.|-}-release-notes/"
 	}
