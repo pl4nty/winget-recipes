@@ -7,7 +7,9 @@
 		"tagRegex": "\\+\\d+$"
 	},
 	"urls": [
-		"https://github.com/pyrevitlabs/pyRevit/releases/download/{github.rawTag}/pyRevit_{version}_admin_signed.exe",
-		"https://github.com/pyrevitlabs/pyRevit/releases/download/{github.rawTag}/pyRevit_{version}_signed.exe"
+		{
+			"url": "https://github.com/pyrevitlabs/pyRevit/releases/download/{github.rawTag}/pyRevit_{version}_admin_signed.exe",
+			"architecture": "x64"
+		}
 	]
 }
