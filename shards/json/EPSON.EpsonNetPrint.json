@@ -6,12 +6,18 @@
 	},
 	"urls": [
 		{
-			"url": "https://download.epson-europe.com/pub/download/6741/epson674187eu.exe",
+			"url": "https://download.epson-europe.com/pub/download/6741/epson674100eu.exe",
 			"architecture": "x64"
 		},
 		{
-			"url": "https://download.epson-europe.com/pub/download/6741/epson674184eu.exe",
+			"url": "https://download.epson-europe.com/pub/download/6741/epson674103eu.exe",
 			"architecture": "x86"
 		}
-	]
+	],
+	"state": {
+		"source": "response-header",
+		"url": "https://download.epson-europe.com/pub/download/6741/epson674100eu.exe",
+		"header": "etag"
+	},
+	"replace": true
 }
