@@ -2,7 +2,7 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "page-match",
 	"pageMatch": {
-		"url": "https://downloads.claude.ai/claude-code-releases/stable",
+		"url": "https://downloads.claude.ai/claude-code-releases/latest",
 		"regex": "^\\s*(\\d+\\.\\d+\\.\\d+)"
 	},
 	"urls": [
