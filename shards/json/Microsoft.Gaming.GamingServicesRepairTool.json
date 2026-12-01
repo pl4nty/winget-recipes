@@ -2,17 +2,10 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "static",
 	"version": {
-		"source": "product"
+		"source": "file"
 	},
 	"urls": [
-		{
-			"url": "https://dlassets-ssl.xboxlive.com/public/content/XboxInstaller/GamingRepairTool.exe",
-			"architecture": "x86"
-		},
-		{
-			"url": "https://dlassets-ssl.xboxlive.com/public/content/XboxInstaller/GamingRepairTool.exe",
-			"architecture": "neutral"
-		}
+		"https://dlassets-ssl.xboxlive.com/public/content/XboxInstaller/GamingRepairTool.exe"
 	],
 	"state": {
 		"source": "response-header",
