@@ -1,26 +1,23 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "product"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://dmde.com/download.html",
+		"regex": "href=[\"']/download/dmde-(?<file>(?<major>\\d+)-(?<minor>\\d+)-(?<patch>\\d+)-(?<build>\\d+))-win64-gui\\.zip[\"']"
 	},
+	"version": "{captures.major}.{captures.minor}.{captures.patch}",
 	"urls": [
 		{
-			"url": "https://dmde.com/download/dmde-4-4-4-842-win32-gui.zip",
+			"url": "https://dmde.com/download/dmde-{captures.file}-win32-gui.zip",
 			"architecture": "x86"
 		},
 		{
-			"url": "https://dmde.com/download/dmde-4-4-4-842-win64-gui.zip",
+			"url": "https://dmde.com/download/dmde-{captures.file}-win64-gui.zip",
 			"architecture": "x64"
 		}
 	],
-	"state": {
-		"source": "response-header",
-		"url": "https://dmde.com/download/dmde-4-4-4-842-win32-gui.zip",
-		"header": "etag"
-	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://dmde.com/changelog.html#:~:text={version}.842"
+		"releaseNotesUrl": "https://dmde.com/changelog.html#:~:text={packageVersion}.{captures.build}"
 	},
 	"replace": true
 }
