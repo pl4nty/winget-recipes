@@ -10,6 +10,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.auslogics.com/en/software/registry-defrag/ajax/history/"
+		"source": "html",
+		"sourceUrl": "https://www.auslogics.com/en/software/registry-defrag/ajax/history/",
+		"regex": "d-history-version\">{version}</span>\\s*(<ul class=\"d-history-changes\">[\\s\\S]*?</ul>)",
+		"releaseNotesUrl": "https://www.auslogics.com/en/software/registry-defrag/ajax/history/",
+		"cleanup": false
 	}
 }

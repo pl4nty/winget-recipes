@@ -21,6 +21,10 @@
 		}
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://multidrive.io/changelog"
+		"source": "html",
+		"sourceUrl": "https://multidrive.io/changelog",
+		"regex": "Version <!-- -->{version|.0|}<[\\s\\S]*?(<div class=\"space-y-6\">[\\s\\S]*?)(?=<div class=\"bg-white|</main>)",
+		"releaseNotesUrl": "https://multidrive.io/changelog",
+		"cleanup": false
 	}
 }

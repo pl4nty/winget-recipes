@@ -12,5 +12,12 @@
 		"url": "https://www.appcontrol.com/files/AppControlSetup.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://www.appcontrol.com/changelog/",
+		"regex": "<h2 id=\"[^\"]*\">{version} [^<]*</h2>([\\s\\S]*?)(?=<h2|</article)",
+		"releaseNotesUrl": "https://www.appcontrol.com/changelog/",
+		"cleanup": false
+	}
 }

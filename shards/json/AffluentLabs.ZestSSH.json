@@ -9,6 +9,10 @@
 		"https://zestssh.com/downloads/ZestSSH-{version}-Setup.exe"
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://zestssh.com/changelog"
+		"source": "html",
+		"sourceUrl": "https://zestssh.com/changelog",
+		"regex": "data-v=\"{version}\"[\\s\\S]*?(<div class=\"r-body[\\s\\S]*?)</details>",
+		"releaseNotesUrl": "https://zestssh.com/changelog",
+		"cleanup": false
 	}
 }

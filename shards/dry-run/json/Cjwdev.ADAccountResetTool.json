@@ -13,6 +13,9 @@
 		}
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://cjwdev.com/Software/AccountReset/VersionHistory.txt"
+		"source": "plain-text",
+		"sourceUrl": "https://cjwdev.com/Software/AccountReset/VersionHistory.txt",
+		"releaseNotesUrl": "https://cjwdev.com/Software/AccountReset/VersionHistory.txt",
+		"cleanup": false
 	}
 }

@@ -13,7 +13,11 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.aignes.com/wsw_history.htm"
+		"source": "html",
+		"sourceUrl": "https://www.aignes.com/wsw_history.htm",
+		"regex": "history-ver\">Version \\d+ \\({version|.|(?:\\.})?)?)\\)[\\s\\S]*?(<ul class=\"history-ul\">[\\s\\S]*?</ul>)",
+		"releaseNotesUrl": "https://www.aignes.com/wsw_history.htm",
+		"cleanup": false
 	},
 	"replace": true
 }

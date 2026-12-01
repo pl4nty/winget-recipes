@@ -10,6 +10,10 @@
 		"https://aimp.ru/files/desktop/builds/aimp_{version}_w32.exe"
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.aimp.ru/?do=changelog&os=desktop"
+		"source": "html",
+		"sourceUrl": "https://www.aimp.ru/?do=changelog&os=desktop",
+		"regex": "<h1>AIMP v{version} [^<]*</h1>([\\s\\S]*?)(?=<div class=\"card|<h1)",
+		"releaseNotesUrl": "https://www.aimp.ru/?do=changelog&os=desktop",
+		"cleanup": false
 	}
 }

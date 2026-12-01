@@ -3,5 +3,12 @@
 	"strategy": "tauri",
 	"tauri": {
 		"url": "https://dl.pctweaker.app/tweaky-driver/latest.json"
+	},
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://pctweaker.app/tweaky-driver/",
+		"regex": "<section id=\"release-{version|.|-}\"[^>]*>([\\s\\S]*?)</section>",
+		"releaseNotesUrl": "https://pctweaker.app/tweaky-driver/#release-{version|.|-}",
+		"cleanup": false
 	}
 }

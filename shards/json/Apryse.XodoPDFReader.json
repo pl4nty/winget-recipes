@@ -12,5 +12,8 @@
 		"url": "https://getpdfstudio.xodo.com/xodopdfreader/XodoPDFReader_win64.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://support.apryse.com/support/solutions/folders/35000245303"
+	}
 }

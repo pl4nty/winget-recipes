@@ -16,6 +16,10 @@
 		}
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.httpmaster.net/history"
+		"source": "html",
+		"sourceUrl": "https://www.httpmaster.net/history",
+		"regex": "<h2[^>]*>\\s*Version {version}\\s*</h2>([\\s\\S]*?)(?=<div class=\"sectionDivider\"|<h2)",
+		"releaseNotesUrl": "https://www.httpmaster.net/history",
+		"cleanup": false
 	}
 }

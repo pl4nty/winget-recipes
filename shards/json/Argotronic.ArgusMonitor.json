@@ -16,7 +16,11 @@
 		"header": "last-modified"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.argusmonitor.com/history.php"
+		"source": "html",
+		"sourceUrl": "https://www.argusmonitor.com/history.php",
+		"regex": ">{version|.|(?:\\.0?})?))</(?:a></)?td>\\s*<td>[^<]*</td>\\s*<td>([\\s\\S]*?)</td>",
+		"releaseNotesUrl": "https://www.argusmonitor.com/history.php",
+		"cleanup": false
 	},
 	"replace": true
 }

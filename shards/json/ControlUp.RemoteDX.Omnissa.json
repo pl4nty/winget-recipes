@@ -12,5 +12,8 @@
 		"url": "https://downloads.controlup.com/RemoteDX/vmware/windows/curdx-windows-vmware.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://support.controlup.com/docs/remote-clients-plugins-latest"
+	}
 }

@@ -20,7 +20,10 @@
 		"header": "last-modified"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://github.com/USEPA/Stormwater-Management-Model/releases"
+		"source": "github",
+		"owner": "USEPA",
+		"repo": "Stormwater-Management-Model",
+		"tag": "v{version}"
 	},
 	"replace": true
 }

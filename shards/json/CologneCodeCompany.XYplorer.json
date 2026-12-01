@@ -12,6 +12,10 @@
 		}
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.xyplorer.com/whatsnew.php"
+		"source": "html",
+		"sourceUrl": "https://www.xyplorer.com/whatsnew.php",
+		"regex": "<h3>[^<]*{version}[^<]*</h3>[\\s\\S]*?<ul[^>]*>([\\s\\S]*?)(?=<li class=\"link\"|</ul>)",
+		"releaseNotesUrl": "https://www.xyplorer.com/whatsnew.php",
+		"cleanup": false
 	}
 }

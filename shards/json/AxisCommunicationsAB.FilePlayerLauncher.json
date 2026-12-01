@@ -12,5 +12,12 @@
 		"url": "https://ftp.axis.com/pub/axis/software/cam_srv/file_player/latest/AxisFilePlayer.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://www.axis.com/ftp/pub_soft/cam_srv/file_player/latest/relnote.txt",
+		"regex": "Software version:\\s*{version}\\s[\\s\\S]*?(New features in[\\s\\S]*?)(?=\\nNew features in)",
+		"releaseNotesUrl": "https://www.axis.com/ftp/pub_soft/cam_srv/file_player/latest/relnote.txt",
+		"cleanup": false
+	}
 }

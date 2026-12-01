@@ -12,5 +12,8 @@
 		"url": "https://freevirtualkeyboard.com/FreeVKSetup.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://freevirtualkeyboard.blogspot.com/"
+	}
 }

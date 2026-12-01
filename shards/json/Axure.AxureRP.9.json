@@ -13,7 +13,11 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.axure.com/changelog"
+		"source": "html",
+		"sourceUrl": "https://www.axure.com/release-history/rp9",
+		"regex": "<h3>Axure RP {version}</h3>([\\s\\S]*?)(?=<h3>|</div>)",
+		"releaseNotesUrl": "https://www.axure.com/release-history/rp9",
+		"cleanup": false
 	},
 	"replace": true
 }

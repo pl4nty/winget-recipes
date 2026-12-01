@@ -12,5 +12,12 @@
 		"url": "https://console.automox.com/installers/Automox_Installer-latest.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://docs.automox.com/product/Product_Documentation/Release_Notes/Agent_Release_Notes/Agent_{version}_Release_Notes.htm",
+		"regex": "<div role=\"main\" id=\"mc-main-content\">([\\s\\S]*?)(?=<div class=\"mc-footer|</main|<footer|$)",
+		"releaseNotesUrl": "https://docs.automox.com/product/Product_Documentation/Release_Notes/Agent_Release_Notes/Agent_{version}_Release_Notes.htm",
+		"cleanup": false
+	}
 }

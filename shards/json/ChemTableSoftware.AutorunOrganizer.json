@@ -7,6 +7,10 @@
 	},
 	"urls": ["https://files.chemtable.com/older/AO/AO{version|.|}.exe"],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.chemtable.com/version-history.htm?prod_id=AutorunOrganizer"
+		"source": "html",
+		"sourceUrl": "https://www.chemtable.com/version-history.htm?prod_id=AutorunOrganizer",
+		"regex": "(<h2 id=\"{version}\">[\\s\\S]*?)(?=<h2|</main|<footer)",
+		"releaseNotesUrl": "https://www.chemtable.com/version-history.htm?prod_id=AutorunOrganizer#{version}",
+		"cleanup": false
 	}
 }

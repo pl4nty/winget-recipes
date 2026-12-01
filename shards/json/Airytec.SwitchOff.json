@@ -9,7 +9,11 @@
 		"https://www.airytec.com{captures.path}"
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.airytec.com/switch-off/history.aspx"
+		"source": "html",
+		"sourceUrl": "https://www.airytec.com/en/switch-off/history.aspx",
+		"regex": "(<b>Switch Off {version}</b>[\\s\\S]*?)</td>",
+		"releaseNotesUrl": "https://www.airytec.com/switch-off/history.aspx",
+		"cleanup": false
 	},
 	"replace": true
 }

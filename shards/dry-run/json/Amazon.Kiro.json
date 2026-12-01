@@ -12,6 +12,10 @@
 		"https://prod.download.desktop.kiro.dev/releases/stable/win32-arm64/signed/{version}/kiro-ide-{version}-stable-win32-arm64-system.exe"
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://kiro.dev/changelog/"
+		"source": "html",
+		"sourceUrl": "https://kiro.dev/changelog/ide/",
+		"regex": ">{version}</span><span[^>]*>IDE</span>[\\s\\S]*?(<article[\\s\\S]*?</article>)",
+		"releaseNotesUrl": "https://kiro.dev/changelog/ide/",
+		"cleanup": false
 	}
 }

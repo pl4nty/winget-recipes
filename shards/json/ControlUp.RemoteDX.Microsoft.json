@@ -12,5 +12,8 @@
 		"url": "https://downloads.controlup.com/RemoteDX/microsoft/windows/curdx-windows-microsoft.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://support.controlup.com/docs/remote-clients-plugins-latest"
+	}
 }

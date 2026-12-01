@@ -12,5 +12,8 @@
 		"url": "https://download.binarymark.com/packages/pid0060300t.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.binarymark.com/products/biorhythms-calculator/changelog"
+	}
 }
