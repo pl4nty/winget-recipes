@@ -5,5 +5,5 @@
 		"url": "https://mirror.openshift.com/pub/openshift-v4/clients/ocp/stable/release.txt",
 		"regex": "Name:\\s+(?<version>\\d+\\.\\d+\\.\\d+)\\s"
 	},
-	"urls": ["https://mirror.openshift.com/pub/openshift-v4/clients/ocp/{version}/openshift-client-windows.zip"]
+	"urls": [{ "url": "https://mirror.openshift.com/pub/openshift-v4/clients/ocp/{version}/openshift-client-windows.zip", "architecture": "x64" }]
 }
