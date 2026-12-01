@@ -3,7 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "AdguardTeam",
-		"repo": "AdGuardHome"
+		"repo": "AdGuardHome",
+		"method": "api-list",
+		"kind": "prerelease"
 	},
 	"urls": [
 		"https://github.com/AdguardTeam/AdGuardHome/releases/download/{github.rawTag}/AdGuardHome_windows_386.zip",
