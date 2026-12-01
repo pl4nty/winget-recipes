@@ -6,6 +6,10 @@
 	},
 	"urls": ["https://download.bomist.app/dist/windows/BOMIST+Setup+{version}.exe"],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://docs.bomist.com/changelog"
+		"source": "html",
+		"sourceUrl": "https://docs.bomist.com/changelog",
+		"regex": ">Release Notes v{version}</a></h2>[\\s\\S]*?<div class=\"markdown\"[^>]*>([\\s\\S]*?)</div></article>",
+		"releaseNotesUrl": "https://docs.bomist.com/changelog",
+		"cleanup": false
 	}
 }
