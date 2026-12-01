@@ -1,10 +1,11 @@
 import { defineShard } from 'anthelion';
-import { getLatestReleaseFromRedirect } from 'anthelion/github';
+import { getLatestRelease } from 'anthelion/github';
 import { match } from 'anthelion/helpers';
 
-// Tags wrap the version in a prefix and a commit suffix (cli-v2026.10.08.1-428859a is 2026.10.08.1).
+// GitHub's latest release is a rolling cli-latest tag; versioned tags wrap the version in a prefix and a commit
+// suffix (cli-v2026.10.08.1-428859a is 2026.10.08.1).
 export default defineShard(async () => {
-	const { rawTag } = await getLatestReleaseFromRedirect({ owner: 'GordonBeeming', repo: 'copilot_here' });
+	const { rawTag } = await getLatestRelease({ owner: 'GordonBeeming', repo: 'copilot_here', tagRegex: '^cli-v\\d' });
 	const {
 		groups: [version],
 	} = match(rawTag, /^cli-v(\d+(?:\.\d+)+)-[0-9a-f]+$/i, `Unexpected copilot_here tag ${rawTag}`);
