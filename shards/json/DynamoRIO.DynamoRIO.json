@@ -7,6 +7,6 @@
 		"tagRegex": "^cronbuild\\-"
 	},
 	"urls": [
-		"https://github.com/DynamoRIO/dynamorio/releases/download/{github.rawTag}/DynamoRIO-Windows-{version}.zip"
+		{ "url": "https://github.com/DynamoRIO/dynamorio/releases/download/{github.rawTag}/DynamoRIO-Windows-{version}.zip", "architecture": "x64" }
 	]
 }
