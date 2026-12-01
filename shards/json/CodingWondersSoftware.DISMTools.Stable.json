@@ -9,6 +9,6 @@
 		"repo": "DISMTools"
 	},
 	"urls": [
-		"https://github.com/CodingWonders/DISMTools/releases/download/{github.rawTag}/dt_setup.exe"
+		{ "url": "https://github.com/CodingWonders/DISMTools/releases/download/{github.rawTag}/dt_setup.exe", "architecture": "neutral" }
 	]
 }
