@@ -1,19 +1,13 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "product"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://falcosoft.hu/softwares.html",
+		"regex": "href=\"(?<file>midiplayer_\\d+_bse\\.zip)\">Soundfont Midi Player (?<version>\\d+(?:\\.\\d+)+) Bassmidi"
 	},
-	"urls": [
-		"https://falcosoft.hu/midiplayer_66_bse.zip"
-	],
-	"state": {
-		"source": "response-header",
-		"url": "https://falcosoft.hu/midiplayer_66_bse.zip",
-		"header": "etag"
-	},
+	"version": "{version}.0",
+	"urls": ["https://falcosoft.hu/{captures.file}"],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://falcosoft.hu/softwares.html#midiplayer"
-	},
-	"replace": true
+	}
 }
