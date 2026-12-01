@@ -1,11 +1,14 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "product"
+	"strategy": "redirect-match",
+	"redirectMatch": {
+		"url": [
+			"https://aka.ms/dotnet/9/aspire/ga/daily/aspire-cli-win-x64.zip",
+			"https://aka.ms/dotnet/9/aspire/ga/daily/aspire-cli-win-arm64.zip"
+		],
+		"regex": "/aspire-cli-win-(?:x64|arm64)-(\\d+(?:\\.\\d+)+)\\.zip$"
 	},
-	"urls": [
-		"https://ci.dot.net/public/aspire/13.6.1-preview.1.26506.6/aspire-cli-win-x64-13.6.1.zip",
-		"https://ci.dot.net/public/aspire/13.6.1-preview.1.26506.6/aspire-cli-win-arm64-13.6.1.zip"
-	]
+	"releaseNotes": {
+		"releaseNotesUrl": "https://aspire.dev"
+	}
 }
