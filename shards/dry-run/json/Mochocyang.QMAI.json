@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Mochocyang",
+		"repo": "QMAI"
+	},
+	"urls": [
+		"https://github.com/Mochocyang/QMAI/releases/download/v{version}/QMaiWrite_{version}_windows_X64.exe"
+	]
+}
