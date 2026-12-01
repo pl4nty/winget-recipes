@@ -54,10 +54,11 @@ jobs:
             curl -fsIo /dev/null "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/$path" && continue
             version=$(basename "$(dirname "$path")")
             id=$(basename "$path" .installer.yaml)
-            echo "::notice title=$id::new version $version"
+            echo "::notice title=$id::new version $version has no PR"
             echo "- $id $version" >> "$GITHUB_STEP_SUMMARY"
           done
           exit "$status"
         env:
           ANTHELION_SHARDS_DIR: shards/dry-run
+          ANTHELION_CHECK_EXISTING: 1
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
