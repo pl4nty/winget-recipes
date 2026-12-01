@@ -14,6 +14,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://help.webex.com/en-us/article/ntp1us7/Webex-App-%7C-VDI-release-notes"
+		"source": "html",
+		"sourceUrl": "https://help.webex.com/en-us/article/ntp1us7/Webex-App-%7C-VDI-release-notes",
+		"regex": "(<h3[^>]*>[^<]*Webex App VDI version {version}</h3>[\\s\\S]*?)(?=<h3[^>]*>[^<]*Webex App VDI version|</article>|<h2)",
+		"releaseNotesUrl": "https://help.webex.com/en-us/article/ntp1us7/Webex-App-%7C-VDI-release-notes",
+		"cleanup": false
 	}
 }
