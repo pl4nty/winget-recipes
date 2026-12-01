@@ -8,7 +8,7 @@
 		"kind": "prerelease",
 		"tagRegex": "^nightly-"
 	},
-	"version": { "source": "product" },
+	"version": { "source": "display" },
 	"urls": [
 		{
 			"url": "https://github.com/ruffle-rs/ruffle/releases/download/{github.rawTag}/ruffle-nightly-{version|-|_}-windows-x86_32.zip",
