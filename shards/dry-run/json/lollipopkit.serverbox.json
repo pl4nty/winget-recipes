@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "lollipopkit",
+		"repo": "flutter_server_box"
+	},
+	"urls": [
+		"https://github.com/lollipopkit/flutter_server_box/releases/download/v{version}/ServerBox_v{version}_windows_amd64.exe"
+	]
+}
