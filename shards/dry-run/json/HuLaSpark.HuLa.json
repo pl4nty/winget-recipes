@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "HuLaSpark",
+		"repo": "HuLa"
+	},
+	"urls": [
+		"https://github.com/HuLaSpark/HuLa/releases/download/v{version}/HuLa_{version}_x64-setup.exe",
+		"https://github.com/HuLaSpark/HuLa/releases/download/v{version}/HuLa_{version}_x64_zh-CN.msi"
+	]
+}

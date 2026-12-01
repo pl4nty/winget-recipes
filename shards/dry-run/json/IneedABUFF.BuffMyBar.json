@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "ineedabuff",
+		"repo": "BuffMyBar-W26"
+	},
+	"urls": [
+		"https://github.com/ineedabuff/BuffMyBar-W26/releases/download/v{version}/Buffmybar-W26.exe"
+	]
+}
