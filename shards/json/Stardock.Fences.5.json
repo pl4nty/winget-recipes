@@ -10,10 +10,6 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"source": "html",
-		"sourceUrl": "https://www.stardock.com/products/fences/history",
-		"regex": "(<h1>Fences [^<]*Changelog(?:(?!<h1>)[\\s\\S])*?File Version:\\s*</strong>\\s*{version}[\\s\\S]*?)(?=<h1>|</main>)",
-		"releaseNotesUrl": "https://www.stardock.com/products/fences/history",
-		"cleanup": false
+		"releaseNotesUrl": "https://www.stardock.com/products/fences/history"
 	}
 }

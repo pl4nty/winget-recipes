@@ -9,11 +9,7 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"source": "html",
-		"sourceUrl": "https://www.rocketbroadcaster.com/streaming-audio-server/rocket-broadcaster-{version}-released.html",
-		"regex": "<div class=\"entry-content[^\"]*\">([\\s\\S]*?)(?=<h3>Download the Update|</div><!-- /\\.entry-content)",
-		"releaseNotesUrl": "https://www.rocketbroadcaster.com/streaming-audio-server/rocket-broadcaster-{version}-released.html",
-		"cleanup": false
+		"releaseNotesUrl": "https://www.rocketbroadcaster.com/streaming-audio-server/rocket-broadcaster-{version}-released.html"
 	},
 	"replace": true
 }
