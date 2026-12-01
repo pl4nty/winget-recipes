@@ -190,8 +190,9 @@ function normalizeName(name: string) {
 
 const DEFAULT_LOCALE = /^ManifestType:\s*defaultLocale\s*$/m;
 const ROOT = new Set(['PackageIdentifier', 'PackageVersion', 'ManifestType', 'ManifestVersion']);
-// komac drops InstallerLocale on update, and shards cannot set it. ReleaseNotes text is optional; ReleaseNotesUrl is not.
-const IGNORED = /(^|\.)(InstallerLocale|ReleaseNotes)$/;
+// komac drops InstallerLocale, Platform, Scope and UpgradeBehavior on update, and shards cannot set them.
+// ReleaseNotes text is optional; ReleaseNotesUrl is not.
+const IGNORED = /(^|\.)(InstallerLocale|Platform|ReleaseNotes|Scope|UpgradeBehavior)(\[\])?$/;
 // komac writes ReleaseNotesUrl only to the default locale.
 const DEFAULT_LOCALE_ONLY = /(^|\.)ReleaseNotesUrl$/;
 
