@@ -395,7 +395,13 @@ const dryRunValues: Rule = async (shards, report) => {
 			if (at >= 0) remaining.splice(at, 1);
 			return at < 0;
 		});
-		if (missing.length) {
+		// A url with an explicit architecture overrides komac on purpose, so it may drop an architecture upstream declared wrongly.
+		const pinned =
+			shard.endsWith('.json') &&
+			((JSON.parse(await readFile(shard, 'utf8')).urls ?? []) as unknown[]).some(
+				(url) => typeof url === 'object' && url !== null && 'architecture' in url,
+			);
+		if (missing.length && !pinned) {
 			const [had, has] = [before, after].map((list) => counts(list.map((installer) => installer.Architecture)));
 			report(shard, `${name}: dry run architectures ${has} do not cover ${had} in ${latest}`);
 		}
