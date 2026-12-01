@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "camunda",
+		"repo": "camunda-modeler"
+	},
+	"urls": [
+		"https://github.com/camunda/camunda-modeler/releases/download/v{version}/camunda-modeler-{version}-win-ia32.zip",
+		"https://github.com/camunda/camunda-modeler/releases/download/v{version}/camunda-modeler-{version}-win-x64.zip"
+	]
+}

@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Boof2015",
+		"repo": "astra",
+		"method": "api-list",
+		"kind": "prerelease"
+	},
+	"urls": [
+		"https://github.com/Boof2015/astra/releases/download/v{version}/Astra.Setup.{version}.Windows.exe"
+	]
+}

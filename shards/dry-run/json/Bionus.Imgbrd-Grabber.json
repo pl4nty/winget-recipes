@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Bionus",
+		"repo": "imgbrd-grabber"
+	},
+	"urls": [
+		"https://github.com/Bionus/imgbrd-grabber/releases/download/{version}/Grabber_{version}_x64.exe"
+	]
+}

@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "AlexGladkov",
+		"repo": "harnest"
+	},
+	"urls": [
+		"https://github.com/AlexGladkov/harnest/releases/download/v{version}/harnest-windows-amd64.exe",
+		"https://github.com/AlexGladkov/harnest/releases/download/v{version}/harnest-windows-arm64.exe"
+	]
+}
