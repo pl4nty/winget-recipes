@@ -205,7 +205,8 @@ function fields(yaml: string, arp: Record<string, unknown> = {}) {
 		const shared = Object.entries(manifest).filter(([key]) => !ROOT.has(key) && key !== 'Installers');
 		for (const [key] of shared) delete manifest[key];
 		manifest.Installers = manifest.Installers.map((installer) => ({ ...Object.fromEntries(shared), ...installer }));
-		// komac leaves out ARP values that match the package (DisplayName after normalization) or the installer type.
+		// komac leaves out ARP values that match the package (DisplayName and Publisher after normalization,
+		// DisplayVersion as a version) or the installer type.
 		for (const installer of manifest.Installers as Record<string, unknown>[]) {
 			const InstallerType = installer.InstallerType === 'zip' ? installer.NestedInstallerType : installer.InstallerType;
 			for (const entry of (installer.AppsAndFeaturesEntries ?? []) as Record<string, unknown>[])
@@ -213,7 +214,9 @@ function fields(yaml: string, arp: Record<string, unknown> = {}) {
 					if (
 						value !== undefined &&
 						(String(entry[key]) === String(value) ||
-							(key === 'DisplayName' && normalizeName(String(entry[key])) === normalizeName(String(value))))
+							((key === 'DisplayName' || key === 'Publisher') &&
+								normalizeName(String(entry[key])) === normalizeName(String(value))) ||
+							(key === 'DisplayVersion' && entry[key] !== undefined && compareVersions(String(entry[key]), String(value)) === 0))
 					)
 						delete entry[key];
 		}
