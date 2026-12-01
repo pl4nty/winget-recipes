@@ -27,6 +27,18 @@ jobs:
         id: batches
         run: echo "batches=[$(seq -s, 0 $((($(find shards -type f | wc -l) - 1) / 512)))]" >> "$GITHUB_OUTPUT"
 
+  ignore-notifications:
+    name: Ignore Notifications
+    runs-on: ubuntu-slim
+    steps:
+      - name: Ignore Notifications
+        run: |
+          gh api -X GET search/issues -f q="repo:microsoft/winget-pkgs is:pr is:open author:$GITHUB_REPOSITORY_OWNER" -f per_page=100 --jq '.items[].node_id' | while read -r id; do
+            gh api graphql -f query='mutation($id: ID!) { updateSubscription(input: {subscribableId: $id, state: IGNORED}) { clientMutationId } }' -f id="$id" --silent
+          done
+        env:
+          GITHUB_TOKEN: ${{ secrets.UPDATE_TOKEN }}
+
   update-packages:
     name: Update Packages
     needs: batches
