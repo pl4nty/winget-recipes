@@ -2,7 +2,7 @@ import { $ } from 'bun';
 
 import { compareVersions } from './versions.ts';
 
-// `bun close-superseded.ts [--close]` lists our open winget-pkgs PRs where the same or a newer version was merged
+// `bun scripts/close-superseded.ts [--close]` lists our open winget-pkgs PRs where the same or a newer version was merged
 // after the PR was created; --close closes them.
 const repo = 'microsoft/winget-pkgs';
 type PR = { number: number; title: string; created_at: string; pull_request: { merged_at: string | null } };
