@@ -7,8 +7,8 @@
 	},
 	"version": "{version}.0.0",
 	"urls": [
-		"https://files.vovsoft.com/vocal-and-instrumental-splitter.exe",
-		"https://files.vovsoft.com/vocal-and-instrumental-splitter-portable.zip"
+		{ "url": "https://files.vovsoft.com/vocal-and-instrumental-splitter.exe", "architecture": "x64" },
+		{ "url": "https://files.vovsoft.com/vocal-and-instrumental-splitter-portable.zip" }
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://vovsoft.com/version-history/vocal-and-instrumental-splitter/"
