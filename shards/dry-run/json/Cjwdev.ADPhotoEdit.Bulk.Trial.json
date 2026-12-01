@@ -6,6 +6,10 @@
 		{ "url": "https://cjwdev.com/Software/ADPhotoEdit/Bulk/ADPhotoEditBulkTrialSetup.zip", "architecture": "x86", "nestedInstallerMatches": ["ADPhotoEditSetup.msi"] }
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://cjwdev.com/Software/ADPhotoEdit/VersionHistory.txt"
+		"source": "plain-text",
+		"sourceUrl": "https://cjwdev.com/Software/ADPhotoEdit/VersionHistory.txt",
+		"regex": "\\nVersion {version}[^\\S\\n]*\\r?\\n\\s*([\\s\\S]*?)\\s*(?=\\nVersion |$)",
+		"releaseNotesUrl": "https://cjwdev.com/Software/ADPhotoEdit/VersionHistory.txt",
+		"cleanup": false
 	}
 }
