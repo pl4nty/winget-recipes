@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Skitre",
+		"repo": "PiDeck"
+	},
+	"urls": [
+		"https://github.com/Skitre/PiDeck/releases/download/v{version}/PiDeck_{version}_x64-setup.exe"
+	]
+}
