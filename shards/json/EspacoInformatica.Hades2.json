@@ -6,5 +6,10 @@
 	},
 	"urls": [
 		{ "url": "https://invent4.com/free/hades2.zip", "architecture": "x86" }
-	]
+	],
+	"state": {
+		"source": "response-header",
+		"url": "https://invent4.com/free/hades2.zip",
+		"header": "etag"
+	}
 }
