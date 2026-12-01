@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "xaos-project",
+		"repo": "XaoS",
+		"tagRegex": "^release-"
+	},
+	"urls": [
+		"https://github.com/xaos-project/XaoS/releases/download/{github.rawTag}/xaos-setup-{version}.exe"
+	]
+}

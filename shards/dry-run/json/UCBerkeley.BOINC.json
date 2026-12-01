@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "BOINC",
+		"repo": "boinc",
+		"tagRegex": "^client_release/8\\.2/"
+	},
+	"urls": [
+		"https://github.com/BOINC/boinc/releases/download/{github.rawTag}/boinc_{version}_windows_x86_64.exe",
+		"https://github.com/BOINC/boinc/releases/download/{github.rawTag}/boinc_{version}_windows_arm64.exe"
+	]
+}
