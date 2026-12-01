@@ -3,8 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "Bill-Stewart",
-		"repo": "SyncthingWindowsSetup",
-		"method": "api-sort",
-		"assetRegex": "^(?:syncthing\\-windows\\-setup\\.exe)$"
-	}
+		"repo": "SyncthingWindowsSetup"
+	},
+	"urls": [
+		"https://github.com/Bill-Stewart/SyncthingWindowsSetup/releases/download/{github.rawTag}/syncthing-windows-setup-{github.rawTag}.exe"
+	]
 }
