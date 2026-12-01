@@ -5,7 +5,7 @@
 		"url": "https://www.electronic.us/rss/en-usb-over-ethernet.rss",
 		"regex": "<item>[\\s\\S]*?<b>Build: (?<version>\\d+(?:\\.\\d+)+)</b>"
 	},
-	"urls": ["https://cdn.electronic.us/products/usb-over-ethernet/windows/download/usb_network_gate.exe"],
+	"urls": [{ "url": "https://cdn.electronic.us/products/usb-over-ethernet/windows/download/usb_network_gate.exe", "architecture": "neutral" }],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.electronic.us/rss/en-usb-over-ethernet.rss"
 	},
