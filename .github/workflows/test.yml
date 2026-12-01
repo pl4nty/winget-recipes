@@ -3,7 +3,7 @@ name: Test
 on:
   pull_request:
     paths:
-      - lint.ts
+      - scripts/**
       - maintainers.csv
       - shards/**
       - version-state/**
@@ -53,7 +53,7 @@ jobs:
         run: curl -fsSLo "$NAPI_RS_NATIVE_LIBRARY_PATH" https://github.com/devicie/Komac-anthelion/releases/latest/download/anthelion-komac.linux-arm64-gnu.node
 
       - name: Lint Shards
-        run: bun lint.ts
+        run: bun scripts/lint.ts
 
       - name: Test Packages
         run: |
@@ -67,7 +67,7 @@ jobs:
           fi
           [ -z "$PACKAGES" ] || bun test:shard "$PACKAGES" --dry-run
           [ -z "$DRY_RUN_PACKAGES" ] || ANTHELION_SHARDS_DIR=shards/dry-run bun test:shard "$DRY_RUN_PACKAGES" --dry-run
-          bun lint.ts --dry-run
+          bun scripts/lint.ts --dry-run
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PACKAGES: ${{ inputs.packages }}
