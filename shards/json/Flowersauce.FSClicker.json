@@ -3,8 +3,7 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "flowersauce",
-		"repo": "Flori-Input",
-		"method": "api-sort",
-		"assetRegex": "^(?:Flori\\-Input\\-v\\d+\\.\\d+\\.\\d+\\-windows\\-x64\\-setup\\.exe)$"
-	}
+		"repo": "Flori-Input"
+	},
+	"urls": ["https://github.com/flowersauce/Flori-Input/releases/download/{github.rawTag}/Flori-Input-{version}-windows-x64-setup.msi"]
 }
