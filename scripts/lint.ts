@@ -444,7 +444,15 @@ const dryRunValues: Rule = async (shards, report) => {
 			if (before.some((installer) => installer.Scope) && scopes !== scoped)
 				report(shard, `${name}: dry run scopes ${scoped} differ from ${scopes} in ${latest}`);
 			const [types, typed] = [before, after].map((list) => list.map((i) => String(i.InstallerType)).sort());
-			if (types.some((type, i) => type !== typed[i] && !REFINED.has(`${type}>${typed[i]}`)))
+			// Pair equal types first, then refinements, so sort order cannot misalign them (msi, nullsoft vs nullsoft, wix).
+			const left = [...typed];
+			const take = (match: (type: string) => boolean) => {
+				const at = left.findIndex(match);
+				if (at >= 0) left.splice(at, 1);
+				return at >= 0;
+			};
+			const unmatched = types.filter((type) => !take((other) => other === type));
+			if (unmatched.some((type) => !take((other) => REFINED.has(`${type}>${other}`))))
 				report(shard, `${name}: dry run installer types ${typed.join(', ')} differ from ${types.join(', ')} in ${latest}`);
 		}
 
