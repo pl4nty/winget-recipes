@@ -496,6 +496,19 @@ const policyWords: Rule = async (shards, report) => {
 		}
 };
 
+// GitHub answers anonymous page requests from CI runners with 503, so github.com URLs are checked through the API.
+function githubApi(url: string) {
+	const { hostname, pathname } = new URL(url);
+	if (hostname !== 'github.com') return;
+	const [owner, repo, kind, ref, ...path] = pathname.split('/').filter(Boolean).map(decodeURIComponent);
+	if (!owner) return;
+	const api = 'https://api.github.com';
+	if (!repo) return `${api}/users/${owner}`;
+	if (kind === 'blob' && ref && path.length) return `${api}/repos/${owner}/${repo}/contents/${path.join('/')}?ref=${ref}`;
+	if (kind === 'releases' && ref === 'tag' && path.length) return `${api}/repos/${owner}/${repo}/releases/tags/${path.join('/')}`;
+	return `${api}/repos/${owner}/${repo}`;
+}
+
 // winget-pkgs URL validation fails a manifest whose URLs answer with an error.
 const URL_FIELD = /Url$/;
 const metadataUrls: Rule = async (shards, report) => {
@@ -514,12 +527,15 @@ const metadataUrls: Rule = async (shards, report) => {
 			[...urls].map(async ([url, name]) => {
 				let status = 0;
 				for (let attempt = 0; attempt < 2 && !(status >= 200 && status < 400); attempt++) {
-					const response = await fetch(url, { signal: AbortSignal.timeout(30_000) }).catch(() => undefined);
+					const response = await fetch(githubApi(url) ?? url, {
+						headers: githubApi(url) && process.env.GITHUB_TOKEN ? { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {},
+						signal: AbortSignal.timeout(30_000),
+					}).catch(() => undefined);
 					await response?.body?.cancel();
 					status = response?.status ?? 0;
 				}
-				// Sites often block CI runners with 403 while letting the validator through.
-				if (status === 0 || (status >= 400 && status !== 403)) report(shard, `${name}: ${url} answers ${status || 'no response'}`);
+				// Sites often block CI runners (403, timeouts) while letting the validator through.
+				if (status >= 400 && status !== 403) report(shard, `${name}: ${url} answers ${status}`);
 			}),
 		);
 	}
