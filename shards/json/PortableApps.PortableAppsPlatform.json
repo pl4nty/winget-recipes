@@ -1,9 +1,9 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "sourceforge",
-	"sourceforge": {
-		"project": "portableapps",
-		"file": "PortableApps.com_Platform_Setup_{version}.paf.exe"
+	"strategy": "sort-versions",
+	"sortVersions": {
+		"url": "https://sourceforge.net/projects/portableapps/rss?path=/PortableApps.com%20Platform",
+		"regex": "/PortableApps\\.com%20Platform/PortableApps\\.com_Platform_Setup_(\\d+(?:\\.\\d+)+)\\.paf\\.exe/"
 	},
 	"urls": [
 		"https://sourceforge.net/projects/portableapps/files/PortableApps.com%20Platform/PortableApps.com_Platform_Setup_{version}.paf.exe/download"
