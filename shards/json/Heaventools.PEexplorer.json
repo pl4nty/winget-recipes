@@ -19,5 +19,8 @@
 		"url": "https://www.heaventools.com/download/pexsetup.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.heaventools.com/news.htm"
+	}
 }
