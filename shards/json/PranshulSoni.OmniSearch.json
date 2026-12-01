@@ -3,8 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "PranshulSoni",
-		"repo": "protonsearch",
-		"method": "api-sort",
-		"assetRegex": "^omnisearchsetup\\.exe$"
-	}
+		"repo": "protonsearch"
+	},
+	"urls": [
+		{ "url": "https://github.com/PranshulSoni/protonsearch/releases/download/{github.rawTag}/protonsearchsetup.exe", "architecture": "x64" }
+	]
 }
