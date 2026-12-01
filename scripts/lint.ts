@@ -312,7 +312,9 @@ const dryRuns = (shards: string[]) =>
 				const raws = new Map<string, string>();
 				for (const path of paths.filter((path) => basename(dirname(path)) === latest))
 					raws.set(basename(path), await readFile(join(dir, path), 'utf8'));
-				const yamls = new Map([...raws.keys()].map((name) => [name, generated.get(`${pkg}/${version}/${name}`)]));
+				// komac writes locales in canonical case (en-us becomes en-US).
+				const lower = new Map([...generated].map(([path, yaml]) => [path.toLowerCase(), yaml]));
+				const yamls = new Map([...raws.keys()].map((name) => [name, lower.get(`${pkg}/${version}/${name}`.toLowerCase())]));
 				const before = versions.at(-2);
 				const previousPath = before && paths.find((path) => basename(dirname(path)) === before && path.endsWith('.installer.yaml'));
 				const previous = previousPath ? await readFile(join(dir, previousPath), 'utf8') : undefined;
@@ -333,8 +335,7 @@ const droppedFields: Rule = async (shards, report) => {
 			return { DisplayName: PackageName, Publisher };
 		});
 		for (const [name, raw] of raws) {
-			// komac writes locales in canonical case (en-us becomes en-US).
-			const yaml = yamls.get(name) ?? [...yamls].find(([other]) => other.toLowerCase() === name.toLowerCase())?.[1];
+			const yaml = yamls.get(name);
 			const { ManifestType } = Bun.YAML.parse(raw) as { ManifestType?: string };
 			// A new installer type (e.g. burn to portable zip) legitimately drops the old type's fields.
 			const types = (yaml: string) => new Set(installers(yaml).map(({ InstallerType }) => InstallerType));
@@ -450,7 +451,11 @@ const dryRunValues: Rule = async (shards, report) => {
 		}
 		if (before.length === after.length) {
 			const [scopes, scoped] = [before, after].map((list) => counts(list.map((i) => i.Scope)));
-			if (before.some((installer) => installer.Scope) && scopes !== scoped)
+			// komac may drop Scope (an unset scope covers any) or add one; only a changed scope fails.
+			const unset = after.filter((i) => !i.Scope).length;
+			const kept = after.map((i) => i.Scope).filter(Boolean);
+			const changed = before.filter((i) => i.Scope && !kept.splice(kept.indexOf(i.Scope), kept.includes(i.Scope) ? 1 : 0).length);
+			if (changed.length > unset)
 				report(shard, `${name}: dry run scopes ${scoped} differ from ${scopes} in ${latest}`);
 			const [types, typed] = [before, after].map((list) => list.map((i) => String(i.InstallerType)).sort());
 			// Pair equal types first, then refinements, so sort order cannot misalign them (msi, nullsoft vs nullsoft, wix).
