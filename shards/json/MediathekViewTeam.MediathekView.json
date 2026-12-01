@@ -11,5 +11,8 @@
 			"url": "https://download.mediathekview.de/stabil/MediathekView-{version}-win-arm64.exe",
 			"architecture": "arm64"
 		}
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://mediathekview.de/changelog/{version|.|-}/"
+	}
 }
