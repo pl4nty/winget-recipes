@@ -1,9 +1,17 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "github-release",
-	"github": { "owner": "pcman-bbs", "repo": "pcman-windows" },
+	"github": {
+		"owner": "pcman-bbs",
+		"repo": "pcman-windows",
+		"method": "api-list",
+		"kind": "all"
+	},
+	"version": "{version|-beta| Beta }",
 	"urls": [
-		"https://github.com/pcman-bbs/pcman-windows/releases/download/{github.rawTag}/PCManCB.exe",
-		"https://github.com/pcman-bbs/pcman-windows/releases/download/{github.rawTag}/PCMan.exe"
+		{
+			"url": "https://github.com/pcman-bbs/pcman-windows/releases/download/{github.rawTag}/PCMan.exe",
+			"architecture": "x64"
+		}
 	]
 }
