@@ -5,7 +5,7 @@ import { basename, join } from 'node:path';
 import { $ } from 'bun';
 import { Database } from 'bun:sqlite';
 
-// `bun package-requests.ts [YYYY-MM-DD | '*'] [mapping.tsv]` maps winget-pkgs Package Requests (created on or after
+// `bun scripts/package-requests.ts [YYYY-MM-DD | '*'] [mapping.tsv]` maps winget-pkgs Package Requests (created on or after
 // the date, default 30 days ago, `*` for all) to PackageIdentifiers that now exist in winget-pkgs, and lists the ones
 // nothing here covers yet: no shard on main, no shard PR or branch, no maintainers.csv row. A request maps through, in
 // order: a manual `<issue>\t<PackageIdentifier>` row in mapping.tsv, the merged PR that closed it, an Id in its body
