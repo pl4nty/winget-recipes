@@ -17,6 +17,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://learn.microsoft.com/sql/sql-server/sql-server-2025-release-notes"
+		"source": "html",
+		"sourceUrl": "https://learn.microsoft.com/sql/sql-server/sql-server-2025-release-notes",
+		"regex": "(<h2 id=\"upgrade\"[\\s\\S]*?)(?=<h2 id=\"related-content\")",
+		"releaseNotesUrl": "https://learn.microsoft.com/sql/sql-server/sql-server-2025-release-notes",
+		"cleanup": false
 	}
 }
