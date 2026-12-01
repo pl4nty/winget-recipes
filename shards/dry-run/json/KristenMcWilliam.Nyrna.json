@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Merrit",
+		"repo": "nyrna"
+	},
+	"urls": [
+		"https://github.com/Merrit/nyrna/releases/download/v{version}/Nyrna-Windows-Installer.exe"
+	]
+}

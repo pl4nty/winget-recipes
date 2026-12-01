@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "langflow-ai",
+		"repo": "langflow"
+	},
+	"urls": [
+		"https://github.com/langflow-ai/langflow/releases/download/v{version}/Langflow_{version}_x64_en-US.msi"
+	]
+}

@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "frnsys",
+		"repo": "half_earth"
+	},
+	"urls": [
+		"https://github.com/frnsys/half_earth/releases/download/{version}/half-earth-socialism-{version}-x86_64-windows.zip"
+	]
+}
