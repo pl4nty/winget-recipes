@@ -204,11 +204,22 @@ function fields(yaml: string, arp: Record<string, unknown> = {}) {
 	if (Array.isArray(manifest.Installers)) {
 		const shared = Object.entries(manifest).filter(([key]) => !ROOT.has(key) && key !== 'Installers');
 		for (const [key] of shared) delete manifest[key];
-		manifest.Installers = manifest.Installers.map((installer) => ({ ...Object.fromEntries(shared), ...installer }));
+		// Like winget, installer switches override the root switches one by one.
+		const root = Object.fromEntries(shared) as Record<string, object>;
+		manifest.Installers = manifest.Installers.map((installer) => ({
+			...root,
+			...installer,
+			InstallerSwitches: { ...root.InstallerSwitches, ...installer.InstallerSwitches },
+		}));
 		// komac leaves out ARP values that match the package (DisplayName and Publisher after normalization,
 		// DisplayVersion as a version) or the installer type.
 		for (const installer of manifest.Installers as Record<string, unknown>[]) {
 			const InstallerType = installer.InstallerType === 'zip' ? installer.NestedInstallerType : installer.InstallerType;
+			// komac clears ARP entries and installation metadata on portable installers; winget writes its own.
+			if (InstallerType === 'portable') {
+				delete installer.AppsAndFeaturesEntries;
+				delete installer.InstallationMetadata;
+			}
 			for (const entry of (installer.AppsAndFeaturesEntries ?? []) as Record<string, unknown>[])
 				for (const [key, value] of Object.entries({ ...arp, DisplayVersion: manifest.PackageVersion, InstallerType }))
 					if (
@@ -227,7 +238,8 @@ function fields(yaml: string, arp: Record<string, unknown> = {}) {
 			for (const [key, child] of Object.entries(value)) {
 				walk(child, Array.isArray(value) ? `${path}[]` : path ? `${path}.${key}` : key);
 			}
-		} else {
+		} else if (value !== false) {
+			// false is the default of every boolean field, and komac leaves defaults out.
 			counts.set(path, (counts.get(path) ?? 0) + 1);
 		}
 	};
@@ -432,7 +444,15 @@ const dryRunValues: Rule = async (shards, report) => {
 			if (before.some((installer) => installer.Scope) && scopes !== scoped)
 				report(shard, `${name}: dry run scopes ${scoped} differ from ${scopes} in ${latest}`);
 			const [types, typed] = [before, after].map((list) => list.map((i) => String(i.InstallerType)).sort());
-			if (types.some((type, i) => type !== typed[i] && !REFINED.has(`${type}>${typed[i]}`)))
+			// Pair equal types first, then refinements, so sort order cannot misalign them (msi, nullsoft vs nullsoft, wix).
+			const left = [...typed];
+			const take = (match: (type: string) => boolean) => {
+				const at = left.findIndex(match);
+				if (at >= 0) left.splice(at, 1);
+				return at >= 0;
+			};
+			const unmatched = types.filter((type) => !take((other) => other === type));
+			if (unmatched.some((type) => !take((other) => REFINED.has(`${type}>${other}`))))
 				report(shard, `${name}: dry run installer types ${typed.join(', ')} differ from ${types.join(', ')} in ${latest}`);
 		}
 
