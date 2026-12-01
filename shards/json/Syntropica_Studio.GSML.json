@@ -6,7 +6,7 @@
 		"repo": "gsml"
 	},
 	"urls": [
-		{ "url": "https://github.com/C-S-E-C/gsml/releases/download/{version}/win_setup.msi" },
-		{ "url": "https://github.com/C-S-E-C/gsml/releases/download/{version}/win_setup.exe", "architecture": "x64" }
+		"https://github.com/C-S-E-C/gsml/releases/download/{github.rawTag}/gsml_{version}_x64_en-US.msi",
+		"https://github.com/C-S-E-C/gsml/releases/download/{github.rawTag}/gsml_{version}_x64-setup.exe"
 	]
 }
