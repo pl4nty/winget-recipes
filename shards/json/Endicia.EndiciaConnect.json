@@ -4,7 +4,11 @@
 	"version": {
 		"source": "product"
 	},
-	"urls": [
-		"https://print.stamps.com/Webpostage/resources_connect_download/EndiciaConnect.exe"
-	]
+	"urls": ["https://print.stamps.com/Webpostage/resources_connect_download/EndiciaConnect.exe"],
+	"state": {
+		"source": "response-header",
+		"url": "https://print.stamps.com/Webpostage/resources_connect_download/EndiciaConnect.exe",
+		"header": "content-length"
+	},
+	"replace": true
 }
