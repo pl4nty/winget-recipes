@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "OlapPivotTableExtensions",
+		"repo": "OlapPivotTableExtensions"
+	},
+	"urls": [
+		"https://github.com/OlapPivotTableExtensions/OlapPivotTableExtensions/releases/download/v{version}/OLAP.PivotTable.Extensions.Setup.v{version}.exe"
+	]
+}
