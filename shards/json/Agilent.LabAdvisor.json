@@ -4,5 +4,6 @@
 	"redirectMatch": {
 		"url": ["https://labadvisor.pl29.agilent.com/latest"],
 		"regex": "/files/la/(?<version>\\d+(?:\\.\\d+)+)/AgilentLabAdvisor\\.msi"
-	}
+	},
+	"urls": [{ "url": "https://update.pl29.agilent.com/files/la/{version}/AgilentLabAdvisor.msi", "architecture": "x86" }]
 }
