@@ -14,5 +14,8 @@
 			"url": "https://www.bitwig.com/dl/Bitwig%20Studio/{version}/installer_windowsarm/",
 			"architecture": "arm64"
 		}
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.bitwig.com/dl/Bitwig%20Studio/{version}/release_notes/"
+	}
 }
