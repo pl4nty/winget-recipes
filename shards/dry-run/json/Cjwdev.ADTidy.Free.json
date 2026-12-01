@@ -11,5 +11,8 @@
 				"ADTidyClient.exe"
 			]
 		}
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://cjwdev.com/Software/ADTidy/VersionHistory.txt"
+	}
 }

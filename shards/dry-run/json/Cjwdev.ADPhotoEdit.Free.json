@@ -4,5 +4,8 @@
 	"version": { "source": "display" },
 	"urls": [
 		{ "url": "https://cjwdev.com/Software/ADPhotoEdit/ADPhotoEditSetup.zip", "architecture": "x86", "nestedInstallerMatches": ["ADPhotoEditFreeSetup.exe"] }
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://cjwdev.com/Software/ADPhotoEdit/VersionHistory.txt"
+	}
 }

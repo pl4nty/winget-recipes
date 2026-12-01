@@ -4,5 +4,8 @@
 	"version": { "source": "display" },
 	"urls": [
 		{ "url": "https://cjwdev.com/Software/ADPhotoEdit/Bulk/ADPhotoEditBulkTrialSetup.zip", "architecture": "x86", "nestedInstallerMatches": ["ADPhotoEditSetup.msi"] }
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://cjwdev.com/Software/ADPhotoEdit/VersionHistory.txt"
+	}
 }

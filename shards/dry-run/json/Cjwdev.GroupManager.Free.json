@@ -4,5 +4,8 @@
 	"version": { "source": "display" },
 	"urls": [
 		{ "url": "https://cjwdev.com/Software/GroupMan/GroupManagerFreeInstaller.zip", "architecture": "x64", "nestedInstallerMatches": ["GroupManagerFreeSetup.exe"] }
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://cjwdev.com/Software/GroupMan/VersionHistory.txt"
+	}
 }

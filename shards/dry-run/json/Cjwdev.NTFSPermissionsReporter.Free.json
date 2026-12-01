@@ -11,5 +11,8 @@
 				"NtfsPermissionsReporterInstaller.exe"
 			]
 		}
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://cjwdev.com/Software/NtfsReports/VersionHistory.txt"
+	}
 }
