@@ -9,11 +9,7 @@
 		"header": "last-modified"
 	},
 	"releaseNotes": {
-		"source": "html",
-		"sourceUrl": "https://www.gomlab.com/en/gomplayer-media-player/release-note",
-		"regex": "<div class=\"update-info\">((?:(?!update-info)[\\s\\S])*?)</div>\\s*<div class=\"update-date\">\\s*<span class=\"version\">V {version|.|(?:\\.})?)?)?</span>",
-		"releaseNotesUrl": "https://www.gomlab.com/en/gomplayer-media-player/release-note",
-		"cleanup": false
+		"releaseNotesUrl": "https://www.gomlab.com/en/gomplayer-media-player/release-note"
 	},
 	"replace": true
 }
