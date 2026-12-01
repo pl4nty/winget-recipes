@@ -4,5 +4,6 @@
 	"redirectMatch": {
 		"url": ["https://api.wemod.com/client/channels/beta/releases/latest"],
 		"regex": "/beta/Wand-(\\d+(?:\\.\\d+)+-beta\\d+)\\.exe$"
-	}
+	},
+	"urls": [{ "url": "https://storage-cdn.wemod.com/app/releases/beta/Wand-{version}.exe", "architecture": "x64" }]
 }
