@@ -5,7 +5,8 @@
 		"owner": "microsoft",
 		"repo": "intelligent-terminal"
 	},
+	"version": "{version}.0",
 	"urls": [
-		"https://github.com/microsoft/intelligent-terminal/releases/download/v{version}/Microsoft.IntelligentTerminal_{version}.0_8wekyb3d8bbwe.msixbundle"
+		"https://github.com/microsoft/intelligent-terminal/releases/download/{github.rawTag}/Microsoft.IntelligentTerminal_{version}.0_8wekyb3d8bbwe.msixbundle"
 	]
 }
