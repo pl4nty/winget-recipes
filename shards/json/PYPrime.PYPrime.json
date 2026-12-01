@@ -1,6 +1,9 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "github-release",
+	"version": {
+		"source": "product"
+	},
 	"github": {
 		"owner": "mbntr",
 		"repo": "PYPrime-2.x",
