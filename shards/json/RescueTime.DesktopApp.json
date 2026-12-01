@@ -10,6 +10,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.rescuetime.com/release-notes"
+		"source": "html",
+		"sourceUrl": "https://www.rescuetime.com/release-notes",
+		"regex": "<h2><strong>{version}</strong>[\\s\\S]*?</h2>([\\s\\S]*?)</div>",
+		"releaseNotesUrl": "https://www.rescuetime.com/release-notes",
+		"cleanup": false
 	}
 }

@@ -11,6 +11,10 @@
 		"https://archive.mozilla.org/pub/thunderbird/releases/{captures.beta}/win32/multi/Thunderbird%20Setup%20{captures.beta}.msix"
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.thunderbird.net/en-US/thunderbird/{version}beta/releasenotes/"
+		"source": "html",
+		"sourceUrl": "https://www.thunderbird.net/en-US/thunderbird/{version}beta/releasenotes/",
+		"regex": "(<h3 id=\\\"whatsnew\\\"[\\s\\S]*?)<div class=\\\"see-all-releases\\\"",
+		"releaseNotesUrl": "https://www.thunderbird.net/en-US/thunderbird/{version}beta/releasenotes/",
+		"cleanup": false
 	}
 }

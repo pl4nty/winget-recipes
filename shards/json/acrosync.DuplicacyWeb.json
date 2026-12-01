@@ -7,6 +7,10 @@
 	},
 	"urls": ["https://acrosync.com/duplicacy-web/duplicacy_web_installer_win64_{version}.exe"],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://forum.duplicacy.com/t/duplicacy-web-edition-{version|.|-}-releases"
+		"source": "html",
+		"sourceUrl": "https://forum.duplicacy.com/c/8.rss",
+		"regex": "<p>{version} Changes:</p>\\s*(<ul>[\\s\\S]*?</ul>)",
+		"releaseNotesUrl": "https://forum.duplicacy.com/t/duplicacy-web-edition-{version|.|-}-releases",
+		"cleanup": false
 	}
 }

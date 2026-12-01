@@ -6,6 +6,10 @@
 	},
 	"urls": ["https://updates.simplefixai.com/SimpleFixAI_{version}_x64-setup.exe"],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.simplefixai.com/changelog/{version}"
+		"source": "html",
+		"sourceUrl": "https://www.simplefixai.com/changelog",
+		"regex": "<a href=\"/changelog/{version}\"[^>]*>(?:(?!</a>)[\\s\\S])*?</div>(<h[23][\\s\\S]*?</p>)",
+		"releaseNotesUrl": "https://www.simplefixai.com/changelog",
+		"cleanup": false
 	}
 }

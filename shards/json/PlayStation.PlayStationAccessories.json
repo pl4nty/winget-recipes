@@ -12,6 +12,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://controller.dl.playstation.net/controller/lang/en/2100004.html"
+		"source": "html",
+		"sourceUrl": "https://controller.dl.playstation.net/controller/lang/en/2100004.html",
+		"regex": "<p[^>]*>Version: (?=\\d+\\.\\d+\\.\\d){version|.|(?:\\.}(?=|{version|.|))?(?=|}):</p>([\\s\\S]*?)<div class=\\\"box-hint\\\">",
+		"releaseNotesUrl": "https://controller.dl.playstation.net/controller/lang/en/2100004.html",
+		"cleanup": false
 	}
 }

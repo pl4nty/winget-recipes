@@ -14,6 +14,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.filemail.com/news"
+		"source": "html",
+		"sourceUrl": "https://www.filemail.com/news",
+		"regex": ">v{version|.0|(?:\\.0)?}</span>\\s*</div>\\s*(<h3[^>]*>[^<]*</h3>\\s*<div>\\s*<p[^>]*>[\\s\\S]*?</p>)",
+		"releaseNotesUrl": "https://www.filemail.com/news",
+		"cleanup": false
 	}
 }

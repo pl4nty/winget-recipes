@@ -12,6 +12,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://docs.novacura.com/flow-connect/this-is-flow-connect/whats-new/change-log"
+		"source": "html",
+		"sourceUrl": "https://docs.novacura.com/flow-connect/this-is-flow-connect/whats-new/change-log",
+		"regex": "(<h3[^>]*>\\s*<span[^>]*>[^<]*Designer[^<]*?{version}(?![\\d.])[^<]*</span>[\\s\\S]*?)(?=<h[23][\\s>])",
+		"releaseNotesUrl": "https://docs.novacura.com/flow-connect/this-is-flow-connect/whats-new/change-log",
+		"cleanup": false
 	}
 }

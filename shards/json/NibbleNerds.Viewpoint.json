@@ -10,6 +10,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://viewpoint.nibblenerds.com/patch-notes"
+		"source": "html",
+		"sourceUrl": "https://viewpoint.nibblenerds.com/patch-notes",
+		"regex": "<h2 class=\"accordion-header\" id=\"heading\\d+\">Update {version|.0|}</h2>([\\s\\S]*?)(?=<div class=\"accordion-item\">|</main>)",
+		"releaseNotesUrl": "https://viewpoint.nibblenerds.com/patch-notes",
+		"cleanup": false
 	}
 }
