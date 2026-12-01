@@ -3,7 +3,7 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://nxfilter.org/p4/download/",
-		"regex": "pub\\.nxfilter\\.org/nxfilter-(\\d+(?:\\.\\d+)+)\\.exe"
+		"regex": "dn1\\.nxfilter\\.org/nxfilter-(\\d+(?:\\.\\d+)+)\\.exe"
 	},
-	"urls": ["https://pub.nxfilter.org/nxfilter-{version}.exe"]
+	"urls": ["https://dn1.nxfilter.org/nxfilter-{version}.exe"]
 }
