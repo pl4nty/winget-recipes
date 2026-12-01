@@ -58,7 +58,8 @@ const hardcodedVersion: Rule = async (shards, report) => {
 		}
 		const { strategy, version, state } = JSON.parse(contents);
 		if (typeof version === 'string' && !version.includes('{')) report(shard, `shard hardcodes version ${version}`);
-		if (strategy === 'static' && !state)
+		// Dry runs read the version from the file each time, so dry-run shards need no state.
+		if (strategy === 'static' && !state && !dryRunOnly(shard))
 			report(shard, 'static shard without state can only resubmit the version at its URL');
 	}
 };
@@ -195,6 +196,12 @@ const ROOT = new Set(['PackageIdentifier', 'PackageVersion', 'ManifestType', 'Ma
 const IGNORED = /(^|\.)(InstallerLocale|Platform|ReleaseNotes|Scope|UpgradeBehavior)(\[\])?$/;
 // komac writes ReleaseNotesUrl only to the default locale.
 const DEFAULT_LOCALE_ONLY = /(^|\.)ReleaseNotesUrl$/;
+// Fields the schema does not allow in a manifest type; komac drops them.
+const MISPLACED: Record<string, RegExp> = {
+	version: /^(?!(PackageIdentifier|PackageVersion|DefaultLocale|ManifestType|ManifestVersion)$)/,
+	defaultLocale: /^ReleaseDate$/,
+	locale: /^(Moniker|ReleaseDate)$/,
+};
 
 // Counts each field path without array indexes. Root installer fields count once per installer,
 // so komac moving a field between the root and the installers is not a drop.
@@ -203,16 +210,30 @@ function fields(yaml: string, arp: Record<string, unknown> = {}) {
 	if (Array.isArray(manifest.Installers)) {
 		const shared = Object.entries(manifest).filter(([key]) => !ROOT.has(key) && key !== 'Installers');
 		for (const [key] of shared) delete manifest[key];
-		manifest.Installers = manifest.Installers.map((installer) => ({ ...Object.fromEntries(shared), ...installer }));
-		// komac leaves out ARP values that match the package (DisplayName after normalization) or the installer type.
+		// Like winget, installer switches override the root switches one by one.
+		const root = Object.fromEntries(shared) as Record<string, object>;
+		manifest.Installers = manifest.Installers.map((installer) => ({
+			...root,
+			...installer,
+			InstallerSwitches: { ...root.InstallerSwitches, ...installer.InstallerSwitches },
+		}));
+		// komac leaves out ARP values that match the package (DisplayName and Publisher after normalization,
+		// DisplayVersion as a version) or the installer type.
 		for (const installer of manifest.Installers as Record<string, unknown>[]) {
 			const InstallerType = installer.InstallerType === 'zip' ? installer.NestedInstallerType : installer.InstallerType;
+			// komac clears ARP entries and installation metadata on portable installers; winget writes its own.
+			if (InstallerType === 'portable') {
+				delete installer.AppsAndFeaturesEntries;
+				delete installer.InstallationMetadata;
+			}
 			for (const entry of (installer.AppsAndFeaturesEntries ?? []) as Record<string, unknown>[])
 				for (const [key, value] of Object.entries({ ...arp, DisplayVersion: manifest.PackageVersion, InstallerType }))
 					if (
 						value !== undefined &&
 						(String(entry[key]) === String(value) ||
-							(key === 'DisplayName' && normalizeName(String(entry[key])) === normalizeName(String(value))))
+							((key === 'DisplayName' || key === 'Publisher') &&
+								normalizeName(String(entry[key])) === normalizeName(String(value))) ||
+							(key === 'DisplayVersion' && entry[key] !== undefined && compareVersions(String(entry[key]), String(value)) === 0))
 					)
 						delete entry[key];
 		}
@@ -223,7 +244,8 @@ function fields(yaml: string, arp: Record<string, unknown> = {}) {
 			for (const [key, child] of Object.entries(value)) {
 				walk(child, Array.isArray(value) ? `${path}[]` : path ? `${path}.${key}` : key);
 			}
-		} else {
+		} else if (value !== false) {
+			// false is the default of every boolean field, and komac leaves defaults out.
 			counts.set(path, (counts.get(path) ?? 0) + 1);
 		}
 	};
@@ -239,6 +261,8 @@ type DryRun = {
 	stable: string[];
 	raws: Map<string, string>;
 	yamls: Map<string, string | undefined>;
+	// The installer manifest of the version before latest, if any.
+	previous?: string;
 };
 // Upstream versions keep one format, so a newer version must use the same prefix, separators, part count and zero padding.
 function formatDifference(version: string, latest: string) {
@@ -288,8 +312,13 @@ const dryRuns = (shards: string[]) =>
 				const raws = new Map<string, string>();
 				for (const path of paths.filter((path) => basename(dirname(path)) === latest))
 					raws.set(basename(path), await readFile(join(dir, path), 'utf8'));
-				const yamls = new Map([...raws.keys()].map((name) => [name, generated.get(`${pkg}/${version}/${name}`)]));
-				return { shard, latest, versions, version, stable, raws, yamls };
+				// komac writes locales in canonical case (en-us becomes en-US).
+				const lower = new Map([...generated].map(([path, yaml]) => [path.toLowerCase(), yaml]));
+				const yamls = new Map([...raws.keys()].map((name) => [name, lower.get(`${pkg}/${version}/${name}`.toLowerCase())]));
+				const before = versions.at(-2);
+				const previousPath = before && paths.find((path) => basename(dirname(path)) === before && path.endsWith('.installer.yaml'));
+				const previous = previousPath ? await readFile(join(dir, previousPath), 'utf8') : undefined;
+				return { shard, latest, versions, version, stable, raws, yamls, previous };
 			}),
 		);
 	})());
@@ -307,6 +336,7 @@ const droppedFields: Rule = async (shards, report) => {
 		});
 		for (const [name, raw] of raws) {
 			const yaml = yamls.get(name);
+			const { ManifestType } = Bun.YAML.parse(raw) as { ManifestType?: string };
 			// A new installer type (e.g. burn to portable zip) legitimately drops the old type's fields.
 			const types = (yaml: string) => new Set(installers(yaml).map(({ InstallerType }) => InstallerType));
 			if (yaml && name.endsWith('.installer.yaml') && types(yaml).isDisjointFrom(types(raw))) continue;
@@ -318,6 +348,7 @@ const droppedFields: Rule = async (shards, report) => {
 				if (
 					kept < count &&
 					!IGNORED.test(field) &&
+					!MISPLACED[ManifestType ?? '']?.test(field) &&
 					(defaultLocale || !DEFAULT_LOCALE_ONLY.test(field)) &&
 					!(githubNotes && field === 'ReleaseNotesUrl')
 				)
@@ -359,7 +390,7 @@ const REFINED = new Set(['msi>wix', 'wix>msi', 'exe>burn', 'exe>inno', 'exe>msi'
 
 // dropped-fields counts fields, so it misses values that change: architectures, scopes, types, sources and versions.
 const dryRunValues: Rule = async (shards, report) => {
-	for (const { shard, latest, versions, raws, yamls } of await dryRuns(shards)) {
+	for (const { shard, latest, versions, raws, yamls, previous } of await dryRuns(shards)) {
 		const name = [...raws.keys()].find((name) => name.endsWith('.installer.yaml'));
 		const yaml = name && yamls.get(name);
 		if (!name || !yaml) continue;
@@ -394,8 +425,10 @@ const dryRunValues: Rule = async (shards, report) => {
 					) ?? [version],
 			);
 		const used = new Set(displayVersions(before, latest));
+		// An installer that always reports the same DisplayVersion: upstream already reuses it across versions.
+		const reused = new Set(previous ? displayVersions(installers(previous), versions.at(-2)!) : []);
 		for (const displayVersion of new Set(displayVersions(after, version)))
-			if (version !== latest && used.has(displayVersion))
+			if (version !== latest && used.has(displayVersion) && !reused.has(displayVersion))
 				report(shard, `${name}: dry run DisplayVersion ${displayVersion} is already used by ${latest}`);
 
 		const remaining = after.map((installer) => installer.Architecture);
@@ -404,22 +437,36 @@ const dryRunValues: Rule = async (shards, report) => {
 			if (at >= 0) remaining.splice(at, 1);
 			return at < 0;
 		});
+		// komac may narrow a neutral installer to the architectures it contains; other changes need human review.
+		const narrowed = missing.length > 0 && missing.every((installer) => installer.Architecture === 'neutral') && after.length > 0;
 		// A url with an explicit architecture overrides komac on purpose, so it may drop an architecture upstream declared wrongly.
 		const pinned =
 			shard.endsWith('.json') &&
 			((JSON.parse(await readFile(shard, 'utf8')).urls ?? []) as unknown[]).some(
 				(url) => typeof url === 'object' && url !== null && 'architecture' in url,
 			);
-		if (missing.length && !pinned) {
+		if (missing.length && !pinned && !narrowed) {
 			const [had, has] = [before, after].map((list) => counts(list.map((installer) => installer.Architecture)));
 			report(shard, `${name}: dry run architectures ${has} do not cover ${had} in ${latest}`);
 		}
 		if (before.length === after.length) {
 			const [scopes, scoped] = [before, after].map((list) => counts(list.map((i) => i.Scope)));
-			if (before.some((installer) => installer.Scope) && scopes !== scoped)
+			// komac may drop Scope (an unset scope covers any) or add one; only a changed scope fails.
+			const unset = after.filter((i) => !i.Scope).length;
+			const kept = after.map((i) => i.Scope).filter(Boolean);
+			const changed = before.filter((i) => i.Scope && !kept.splice(kept.indexOf(i.Scope), kept.includes(i.Scope) ? 1 : 0).length);
+			if (changed.length > unset)
 				report(shard, `${name}: dry run scopes ${scoped} differ from ${scopes} in ${latest}`);
 			const [types, typed] = [before, after].map((list) => list.map((i) => String(i.InstallerType)).sort());
-			if (types.some((type, i) => type !== typed[i] && !REFINED.has(`${type}>${typed[i]}`)))
+			// Pair equal types first, then refinements, so sort order cannot misalign them (msi, nullsoft vs nullsoft, wix).
+			const left = [...typed];
+			const take = (match: (type: string) => boolean) => {
+				const at = left.findIndex(match);
+				if (at >= 0) left.splice(at, 1);
+				return at >= 0;
+			};
+			const unmatched = types.filter((type) => !take((other) => other === type));
+			if (unmatched.some((type) => !take((other) => REFINED.has(`${type}>${other}`))))
 				report(shard, `${name}: dry run installer types ${typed.join(', ')} differ from ${types.join(', ')} in ${latest}`);
 		}
 
@@ -452,40 +499,49 @@ const POLICY_WORDS = /bank/i;
 // Policy-Test-2.7 (adult) flags these only sometimes: the same text has passed and failed.
 const MAYBE_POLICY_WORDS = /explicit/i;
 
+// Komac copies switches and other values from the latest upstream manifest, which a shard can't change, so only problems
+// the dry run adds are reported.
 const manifestValues: Rule = async (shards, report) => {
-	for (const { shard, yamls } of await dryRuns(shards)) {
+	for (const { shard, raws, yamls } of await dryRuns(shards)) {
 		for (const [name, yaml] of yamls) {
 			if (!yaml) continue;
-			if (name.endsWith('.installer.yaml')) {
-				const root = (Bun.YAML.parse(yaml) as { InstallerSwitches?: Record<string, unknown> }).InstallerSwitches;
-				const seen = new Set<string>();
-				for (const installer of installers(yaml)) {
-					const type = String(installer.InstallerType === 'zip' ? installer.NestedInstallerType : installer.InstallerType);
-					const where = `${name}: ${installer.Architecture} ${installer.InstallerType}`;
-					// winget knows the silent switches of every installer type but exe, and merges root and installer switches key by key.
-					const switches = { ...root, ...(installer.InstallerSwitches as Record<string, unknown> | undefined) };
-					for (const key of ['Silent', 'SilentWithProgress'])
-						if (type !== 'exe' && switches[key] !== undefined)
-							report(shard, `${where} installer sets ${key} switches (${switches[key]}), which only exe installers need`);
-					if (installer.InstallerType === 'zip' && !installer.NestedInstallerType)
-						report(shard, `${where} installer has no NestedInstallerType`);
-					if (installer.NestedInstallerType === 'portable' && !(installer.NestedInstallerFiles as unknown[] | undefined)?.length)
-						report(shard, `${where} installer has no NestedInstallerFiles`);
-					const file = new URL(String(installer.InstallerUrl)).pathname.split('/').at(-1)!;
-					if (NON_WINDOWS.test(decodeURIComponent(file))) report(shard, `${where} installer is not for Windows: ${file}`);
-					const key = [installer.Architecture, type, installer.Scope, installer.InstallerLocale].map(String).join('|');
-					if (seen.has(key)) report(shard, `${where} installer duplicates another entry (architecture, type, scope and locale)`);
-					seen.add(key);
-				}
-			} else
-				for (const field of ['ShortDescription', 'Description']) {
-					const text = (Bun.YAML.parse(yaml) as Record<string, unknown>)[field];
-					const word = typeof text === 'string' && POLICY_WORDS.exec(text)?.[0];
-					if (word) report(shard, `${name}: ${field} contains "${word}", which winget-pkgs policy tests flag`);
-				}
+			const upstream = new Set(raws.has(name) ? manifestProblems(name, raws.get(name)!) : []);
+			for (const problem of manifestProblems(name, yaml)) if (!upstream.has(problem)) report(shard, problem);
 		}
 	}
 };
+
+function manifestProblems(name: string, yaml: string) {
+	const problems: string[] = [];
+	if (name.endsWith('.installer.yaml')) {
+		const root = (Bun.YAML.parse(yaml) as { InstallerSwitches?: Record<string, unknown> }).InstallerSwitches;
+		const seen = new Set<string>();
+		for (const installer of installers(yaml)) {
+			const type = String(installer.InstallerType === 'zip' ? installer.NestedInstallerType : installer.InstallerType);
+			const where = `${name}: ${installer.Architecture} ${installer.InstallerType}`;
+			// winget knows the silent switches of every installer type but exe, and merges root and installer switches key by key.
+			const switches = { ...root, ...(installer.InstallerSwitches as Record<string, unknown> | undefined) };
+			for (const key of ['Silent', 'SilentWithProgress'])
+				if (type !== 'exe' && switches[key] !== undefined)
+					problems.push(`${where} installer sets ${key} switches (${switches[key]}), which only exe installers need`);
+			if (installer.InstallerType === 'zip' && !installer.NestedInstallerType)
+				problems.push(`${where} installer has no NestedInstallerType`);
+			if (installer.NestedInstallerType === 'portable' && !(installer.NestedInstallerFiles as unknown[] | undefined)?.length)
+				problems.push(`${where} installer has no NestedInstallerFiles`);
+			const file = new URL(String(installer.InstallerUrl)).pathname.split('/').at(-1)!;
+			if (NON_WINDOWS.test(decodeURIComponent(file))) problems.push(`${where} installer is not for Windows: ${file}`);
+			const key = [installer.Architecture, type, installer.Scope, installer.InstallerLocale].map(String).join('|');
+			if (seen.has(key)) problems.push(`${where} installer duplicates another entry (architecture, type, scope and locale)`);
+			seen.add(key);
+		}
+	} else
+		for (const field of ['ShortDescription', 'Description']) {
+			const text = (Bun.YAML.parse(yaml) as Record<string, unknown>)[field];
+			const word = typeof text === 'string' && POLICY_WORDS.exec(text)?.[0];
+			if (word) problems.push(`${name}: ${field} contains "${word}", which winget-pkgs policy tests flag`);
+		}
+	return problems;
+}
 
 const policyWords: Rule = async (shards, report) => {
 	for (const { shard, yamls } of await dryRuns(shards))
