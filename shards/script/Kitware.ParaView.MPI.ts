@@ -2,7 +2,7 @@ import { defineShard } from 'anthelion';
 import { compareVersions } from 'anthelion/helpers';
 
 // The files listing names every released MSI under its vN.N directory. Take the newest stable
-// MPI build and pass its file name to the download.php link the manifests use.
+// MPI build. The direct /files/ path sends Last-Modified (the ReleaseDate); download.php does not.
 export default defineShard(async () => {
 	const listing = await fetch('https://www.paraview.org/files/listing.txt').then((response) =>
 		response.text(),
@@ -21,7 +21,7 @@ export default defineShard(async () => {
 	return {
 		version,
 		urls: () => [
-			`https://www.paraview.org/paraview-downloads/download.php?submit=Download&version=${directory}&type=binary&os=Windows&downloadFile=${file}`,
+			`https://www.paraview.org/files/${directory}/${file}`,
 		],
 		releaseNotes: {
 			releaseNotesUrl: `https://www.kitware.com/paraview-${version.replaceAll('.', '-')}-release-notes/`,
