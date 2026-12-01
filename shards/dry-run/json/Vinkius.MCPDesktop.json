@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "vinkius-labs",
+		"repo": "mcp-desktop"
+	},
+	"urls": [
+		"https://github.com/vinkius-labs/mcp-desktop/releases/download/v{version}/Vinkius.Desktop_{version}_x64_en-US.msi"
+	]
+}
