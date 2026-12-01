@@ -451,7 +451,11 @@ const dryRunValues: Rule = async (shards, report) => {
 		}
 		if (before.length === after.length) {
 			const [scopes, scoped] = [before, after].map((list) => counts(list.map((i) => i.Scope)));
-			if (before.some((installer) => installer.Scope) && scopes !== scoped)
+			// komac may drop Scope (an unset scope covers any) or add one; only a changed scope fails.
+			const unset = after.filter((i) => !i.Scope).length;
+			const kept = after.map((i) => i.Scope).filter(Boolean);
+			const changed = before.filter((i) => i.Scope && !kept.splice(kept.indexOf(i.Scope), kept.includes(i.Scope) ? 1 : 0).length);
+			if (changed.length > unset)
 				report(shard, `${name}: dry run scopes ${scoped} differ from ${scopes} in ${latest}`);
 			const [types, typed] = [before, after].map((list) => list.map((i) => String(i.InstallerType)).sort());
 			// Pair equal types first, then refinements, so sort order cannot misalign them (msi, nullsoft vs nullsoft, wix).
