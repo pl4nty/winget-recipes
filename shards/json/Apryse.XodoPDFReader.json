@@ -14,6 +14,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://support.apryse.com/support/solutions/folders/35000245303"
+		"source": "html",
+		"sourceUrl": "https://support.apryse.com/support/solutions/folders/35000245303.json",
+		"regex": "\"title\":\"Xodo PDF Reader {version}\",\"description\":\"([\\s\\S]*?)\",\"user_id\"",
+		"releaseNotesUrl": "https://support.apryse.com/support/solutions/folders/35000245303",
+		"cleanup": false
 	}
 }

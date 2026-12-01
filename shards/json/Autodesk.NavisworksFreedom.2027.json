@@ -14,6 +14,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/Navisworks-Freedom-Release-Notes/files/Navisworks_2027_release_notes.htm"
+		"source": "html",
+		"sourceUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/Navisworks-Freedom-Release-Notes/files/Navisworks_2027_enhancements.htm",
+		"regex": "<h1>Enhancements in Navisworks 2027</h1></div>([\\s\\S]*?)(?=<div class=\"related-links\")",
+		"releaseNotesUrl": "https://help.autodesk.com/cloudhelp/2027/ENU/Navisworks-Freedom-Release-Notes/files/Navisworks_2027_release_notes.htm",
+		"cleanup": false
 	}
 }
