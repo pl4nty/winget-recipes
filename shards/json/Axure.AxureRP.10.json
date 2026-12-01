@@ -9,6 +9,9 @@
 		{ "url": "https://axure.cachefly.net/versions/10-0/AxureRP-Setup-{captures.build}.exe", "architecture": "x64" }
 	],
 	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://www.axure.com/release-history/rp10",
+		"regex": "<h3>Axure RP {version}</h3>([\\s\\S]*?)<h3>",
 		"releaseNotesUrl": "https://www.axure.com/release-history"
 	}
 }
