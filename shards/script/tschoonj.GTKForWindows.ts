@@ -15,6 +15,6 @@ export default defineShard(async () => {
 	return {
 		version,
 		urls,
-		releaseNotes: { source: 'github', owner, repo, tag: release.rawTag },
+		releaseNotes: { releaseNotesUrl: `https://github.com/${owner}/${repo}/releases/tag/${release.rawTag}` },
 	};
 });
