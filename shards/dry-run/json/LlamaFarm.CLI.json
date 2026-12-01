@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "llama-farm",
+		"repo": "llamafarm"
+	},
+	"urls": [
+		"https://github.com/llama-farm/llamafarm/releases/download/v{version}/lf-windows-amd64.exe",
+		"https://github.com/llama-farm/llamafarm/releases/download/v{version}/lf-windows-arm64.exe"
+	]
+}
