@@ -1,10 +1,11 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "product"
+	"strategy": "github-release",
+	"github": {
+		"owner": "AariyJP",
+		"repo": "prime-video-adfree"
 	},
 	"urls": [
-		"https://github.com/AariyJP/prime-video-tauri/releases/latest/download/prime-video-tauri_x64-setup.exe"
+		"https://github.com/AariyJP/prime-video-adfree/releases/download/{github.rawTag}/prime-video-tauri_x64-setup.exe"
 	]
 }
