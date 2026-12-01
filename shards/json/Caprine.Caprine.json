@@ -6,6 +6,9 @@
 		"repo": "caprine"
 	},
 	"urls": [
-		"https://github.com/sindresorhus/caprine/releases/download/{github.rawTag}/Caprine-Setup-{version}.exe"
+		{
+			"url": "https://github.com/sindresorhus/caprine/releases/download/{github.rawTag}/Caprine-Setup-{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }
