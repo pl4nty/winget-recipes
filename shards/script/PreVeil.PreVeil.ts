@@ -14,7 +14,9 @@ export default defineShard(async () => {
 		/<h2[^>]*>Version (?<version>\d+(?:\.\d+)+) \|[^<]*<\/h2>(?<notes>[\s\S]*?)(?=<h2 |<\/section>)/,
 	);
 
-	const download = await fetch('https://www.preveil.com/install-latest-release/').then((response) => response.text());
+	const download = await fetch('https://www.preveil.com/install-latest-release/', {
+		headers: { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)' },
+	}).then((response) => response.text());
 	const {
 		captures: { url },
 	} = match(
