@@ -11,7 +11,11 @@ export default defineShard(async () => {
 	});
 
 	const version = release.rawTag.replace(/^v/i, '').toLowerCase();
-	const urls = () => release.urls().filter((url) => /\/RPPtoOBJECT_[^/]+_Setup\.exe$/i.test(url));
+	const urls = () =>
+		release
+			.urls()
+			.filter((url) => /\/RPPtoOBJECT_[^/]+_Setup\.exe$/i.test(url))
+			.map((url) => ({ url, architecture: 'x64' as const }));
 
 	return {
 		version,
