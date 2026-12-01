@@ -1,12 +1,10 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "github-release",
-	"version": {
-		"source": "product"
-	},
 	"github": {
 		"owner": "EpicMorg",
-		"repo": "enodia"
+		"repo": "enodia",
+		"tagRegex": "(?:\\+|%2B)\\d+$"
 	},
 	"urls": [
 		"https://github.com/EpicMorg/enodia/releases/download/{github.rawTag}/enodia_windows_386.zip",
