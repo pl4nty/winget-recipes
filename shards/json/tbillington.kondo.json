@@ -5,14 +5,5 @@
 		"owner": "tbillington",
 		"repo": "kondo"
 	},
-	"urls": [
-		{
-			"url": "https://github.com/tbillington/kondo/releases/download/v{version}/kondo-x86_64-pc-windows-msvc.zip",
-			"architecture": "x86"
-		},
-		{
-			"url": "https://github.com/tbillington/kondo/releases/download/v{version}/kondo-x86_64-pc-windows-msvc.zip",
-			"architecture": "x64"
-		}
-	]
+	"urls": ["https://github.com/tbillington/kondo/releases/download/v{version}/kondo-x86_64-pc-windows-msvc.zip"]
 }
