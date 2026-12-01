@@ -5,7 +5,7 @@
 		"source": "product"
 	},
 	"urls": [
-		"https://cdn.iobit.com/dl/unlocker-setup.exe"
+		{ "url": "https://cdn.iobit.com/dl/unlocker-setup.exe", "architecture": "neutral" }
 	],
 	"state": {
 		"source": "response-header",
