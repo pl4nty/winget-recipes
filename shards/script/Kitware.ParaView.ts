@@ -3,8 +3,8 @@ import { compareVersions } from 'anthelion/helpers';
 import ky from 'ky';
 
 // paraview.org/files/ has one directory per minor (v6.2/). The newest one holds the non-MPI Windows
-// MSI, whose Python and MSVC parts (Python3.12-msvc2017) are read from the listing. The manifests
-// carry the download.php link the website serves rather than the direct /files/ path.
+// MSI, whose Python and MSVC parts (Python3.12-msvc2017) are read from the listing. The direct
+// /files/ path sends Last-Modified (the ReleaseDate); the website's download.php link does not.
 const files = 'https://www.paraview.org/files/';
 
 export default defineShard(async () => {
@@ -34,7 +34,7 @@ export default defineShard(async () => {
 	return {
 		version,
 		urls: () => [
-			`https://www.paraview.org/paraview-downloads/download.php?submit=Download&version=v${minor}&type=binary&os=Windows&downloadFile=${file}`,
+			`${files}v${minor}/${file}`,
 		],
 		releaseNotes: {
 			releaseNotesUrl: `https://www.kitware.com/paraview-${version.replaceAll('.', '-')}-release-notes/`,
