@@ -7,6 +7,10 @@
 	},
 	"urls": ["https://archive.mozilla.org/pub/app-services/releases/{version}/nimbus-fml.zip"],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://raw.githubusercontent.com/mozilla/application-services/main/CHANGELOG.md"
+		"source": "markdown",
+		"sourceUrl": "https://raw.githubusercontent.com/mozilla/application-services/main/CHANGELOG.md",
+		"regex": "\\n# v{version} \\([^\\n]*\\n([\\s\\S]*?)\\s*(?=\\n# v|$)",
+		"releaseNotesUrl": "https://github.com/mozilla/application-services/blob/main/CHANGELOG.md",
+		"cleanup": false
 	}
 }

@@ -7,6 +7,10 @@
 	},
 	"urls": ["https://gmsh.info/bin/Windows/gmsh-{version}-Windows64.zip"],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://gmsh.info/CHANGELOG.txt"
+		"source": "plain-text",
+		"sourceUrl": "https://gmsh.info/CHANGELOG.txt",
+		"regex": "(?:^|\\n){version} \\([^)]*\\): ([\\s\\S]*?)\\s*(?=\\n\\n\\d+\\.\\d+\\.\\d+ \\(|$)",
+		"releaseNotesUrl": "https://gmsh.info/CHANGELOG.txt",
+		"cleanup": false
 	}
 }
