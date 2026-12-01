@@ -1,7 +1,6 @@
 import { defineShard } from 'anthelion';
 import { match } from 'anthelion/helpers';
 
-// The download link is unversioned; its filename in content-disposition carries the version.
 export default defineShard(async () => {
 	const url = 'https://dm.syncplify.com/ss-win-cli';
 	const response = await fetch(url, { method: 'HEAD' });
