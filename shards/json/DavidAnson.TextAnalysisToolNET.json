@@ -5,11 +5,14 @@
 		"source": "product"
 	},
 	"urls": [
-		"https://github.com/TextAnalysisTool/Releases/raw/refs/heads/master/TextAnalysisTool.NET.zip"
+		{
+			"url": "https://raw.githubusercontent.com/TextAnalysisTool/Releases/refs/heads/master/TextAnalysisTool.NET.zip",
+			"nestedInstallerMatches": ["Latest Without Plug-in Support/TextAnalysisTool.NET.exe"]
+		}
 	],
 	"state": {
 		"source": "response-header",
-		"url": "https://github.com/TextAnalysisTool/Releases/raw/refs/heads/master/TextAnalysisTool.NET.zip",
+		"url": "https://raw.githubusercontent.com/TextAnalysisTool/Releases/refs/heads/master/TextAnalysisTool.NET.zip",
 		"header": "etag"
 	},
 	"replace": true
