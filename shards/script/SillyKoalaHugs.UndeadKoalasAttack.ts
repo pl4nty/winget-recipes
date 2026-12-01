@@ -6,5 +6,5 @@ export default defineShard(async () => {
 	const { url } = await fetch('https://sillykoala.eu.org/?sdm_process_download=1&download_id=604', { method: 'HEAD' });
 	match(url, /^(https:\/\/sillykoala\.eu\.org\/wp-content\/uploads\/\d{4}\/\d{2}\/undead-koalas-attack-setup\.exe)$/, `Unexpected redirect: ${url}`);
 
-	return { version: { source: 'product' }, urls: () => [{ url, architecture: 'x64' }], state: url };
+	return { version: { source: 'display' }, urls: () => [{ url, architecture: 'x64' }], state: url };
 });
