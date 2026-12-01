@@ -1,14 +1,13 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "github-release",
-	"version": {
-		"source": "product"
-	},
 	"github": {
 		"owner": "Dave-Lowndes",
-		"repo": "ShellExec"
+		"repo": "ShellExec",
+		"tagRegex": "\\.0$"
 	},
 	"urls": [
 		"https://github.com/Dave-Lowndes/ShellExec/releases/download/{github.rawTag}/ShellExec.zip"
-	]
+	],
+	"versionRemove": "V"
 }
