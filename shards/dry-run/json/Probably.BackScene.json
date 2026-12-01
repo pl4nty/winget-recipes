@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "ProbablyXS",
+		"repo": "BackScene"
+	},
+	"urls": [
+		"https://github.com/ProbablyXS/BackScene/releases/download/{version}/BackScene.msi"
+	]
+}
