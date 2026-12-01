@@ -5,6 +5,7 @@
 		"owner": "hrzlgnm",
 		"repo": "mdns-tui-browser"
 	},
+	"version": "v{version}",
 	"urls": [
 		"https://github.com/hrzlgnm/mdns-tui-browser/releases/download/{github.rawTag}/mdns-tui-browser-v{version}-Windows-x86_64.zip"
 	]
