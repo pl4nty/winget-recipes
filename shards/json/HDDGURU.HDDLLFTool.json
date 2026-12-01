@@ -5,5 +5,7 @@
 		"url": "https://hddguru.com/software/HDD-LLF-Low-Level-Format-Tool/",
 		"regex": "href=\"\\./HDDLowLevelFormatTool(?<version>\\d+(?:\\.\\d+)+)Setup\\.exe\""
 	},
-	"urls": ["https://hddguru.com/software/HDD-LLF-Low-Level-Format-Tool/HDDLowLevelFormatTool{version}Setup.exe"]
+	"urls": [
+		{ "url": "https://hddguru.com/software/HDD-LLF-Low-Level-Format-Tool/HDDLowLevelFormatTool{version}Setup.exe", "architecture": "x64" }
+	]
 }
