@@ -7,7 +7,6 @@
 		"tagRegex": "^(?=\\d+(?:\\.\\d+)+$)"
 	},
 	"urls": [
-		"https://github.com/GyanD/codexffmpeg/releases/download/{github.rawTag}/ffmpeg-{version}-essentials_build.zip",
 		"https://github.com/GyanD/codexffmpeg/releases/download/{github.rawTag}/ffmpeg-{version}-essentials_build.zip"
 	]
 }
