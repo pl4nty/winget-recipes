@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "fairdataihub",
+		"repo": "SODA-for-SPARC",
+		"method": "api-list",
+		"kind": "prerelease"
+	},
+	"urls": [
+		"https://github.com/fairdataihub/SODA-for-SPARC/releases/download/v{version}/soda-for-sparc-{version}-setup.exe"
+	]
+}
