@@ -404,13 +404,15 @@ const dryRunValues: Rule = async (shards, report) => {
 			if (at >= 0) remaining.splice(at, 1);
 			return at < 0;
 		});
+		// komac may narrow a neutral installer to the architectures it contains; other changes need human review.
+		const narrowed = missing.length > 0 && missing.every((installer) => installer.Architecture === 'neutral') && after.length > 0;
 		// A url with an explicit architecture overrides komac on purpose, so it may drop an architecture upstream declared wrongly.
 		const pinned =
 			shard.endsWith('.json') &&
 			((JSON.parse(await readFile(shard, 'utf8')).urls ?? []) as unknown[]).some(
 				(url) => typeof url === 'object' && url !== null && 'architecture' in url,
 			);
-		if (missing.length && !pinned) {
+		if (missing.length && !pinned && !narrowed) {
 			const [had, has] = [before, after].map((list) => counts(list.map((installer) => installer.Architecture)));
 			report(shard, `${name}: dry run architectures ${has} do not cover ${had} in ${latest}`);
 		}
@@ -452,40 +454,49 @@ const POLICY_WORDS = /bank/i;
 // Policy-Test-2.7 (adult) flags these only sometimes: the same text has passed and failed.
 const MAYBE_POLICY_WORDS = /explicit/i;
 
+// Komac copies switches and other values from the latest upstream manifest, which a shard can't change, so only problems
+// the dry run adds are reported.
 const manifestValues: Rule = async (shards, report) => {
-	for (const { shard, yamls } of await dryRuns(shards)) {
+	for (const { shard, raws, yamls } of await dryRuns(shards)) {
 		for (const [name, yaml] of yamls) {
 			if (!yaml) continue;
-			if (name.endsWith('.installer.yaml')) {
-				const root = (Bun.YAML.parse(yaml) as { InstallerSwitches?: Record<string, unknown> }).InstallerSwitches;
-				const seen = new Set<string>();
-				for (const installer of installers(yaml)) {
-					const type = String(installer.InstallerType === 'zip' ? installer.NestedInstallerType : installer.InstallerType);
-					const where = `${name}: ${installer.Architecture} ${installer.InstallerType}`;
-					// winget knows the silent switches of every installer type but exe, and merges root and installer switches key by key.
-					const switches = { ...root, ...(installer.InstallerSwitches as Record<string, unknown> | undefined) };
-					for (const key of ['Silent', 'SilentWithProgress'])
-						if (type !== 'exe' && switches[key] !== undefined)
-							report(shard, `${where} installer sets ${key} switches (${switches[key]}), which only exe installers need`);
-					if (installer.InstallerType === 'zip' && !installer.NestedInstallerType)
-						report(shard, `${where} installer has no NestedInstallerType`);
-					if (installer.NestedInstallerType === 'portable' && !(installer.NestedInstallerFiles as unknown[] | undefined)?.length)
-						report(shard, `${where} installer has no NestedInstallerFiles`);
-					const file = new URL(String(installer.InstallerUrl)).pathname.split('/').at(-1)!;
-					if (NON_WINDOWS.test(decodeURIComponent(file))) report(shard, `${where} installer is not for Windows: ${file}`);
-					const key = [installer.Architecture, type, installer.Scope, installer.InstallerLocale].map(String).join('|');
-					if (seen.has(key)) report(shard, `${where} installer duplicates another entry (architecture, type, scope and locale)`);
-					seen.add(key);
-				}
-			} else
-				for (const field of ['ShortDescription', 'Description']) {
-					const text = (Bun.YAML.parse(yaml) as Record<string, unknown>)[field];
-					const word = typeof text === 'string' && POLICY_WORDS.exec(text)?.[0];
-					if (word) report(shard, `${name}: ${field} contains "${word}", which winget-pkgs policy tests flag`);
-				}
+			const upstream = new Set(raws.has(name) ? manifestProblems(name, raws.get(name)!) : []);
+			for (const problem of manifestProblems(name, yaml)) if (!upstream.has(problem)) report(shard, problem);
 		}
 	}
 };
+
+function manifestProblems(name: string, yaml: string) {
+	const problems: string[] = [];
+	if (name.endsWith('.installer.yaml')) {
+		const root = (Bun.YAML.parse(yaml) as { InstallerSwitches?: Record<string, unknown> }).InstallerSwitches;
+		const seen = new Set<string>();
+		for (const installer of installers(yaml)) {
+			const type = String(installer.InstallerType === 'zip' ? installer.NestedInstallerType : installer.InstallerType);
+			const where = `${name}: ${installer.Architecture} ${installer.InstallerType}`;
+			// winget knows the silent switches of every installer type but exe, and merges root and installer switches key by key.
+			const switches = { ...root, ...(installer.InstallerSwitches as Record<string, unknown> | undefined) };
+			for (const key of ['Silent', 'SilentWithProgress'])
+				if (type !== 'exe' && switches[key] !== undefined)
+					problems.push(`${where} installer sets ${key} switches (${switches[key]}), which only exe installers need`);
+			if (installer.InstallerType === 'zip' && !installer.NestedInstallerType)
+				problems.push(`${where} installer has no NestedInstallerType`);
+			if (installer.NestedInstallerType === 'portable' && !(installer.NestedInstallerFiles as unknown[] | undefined)?.length)
+				problems.push(`${where} installer has no NestedInstallerFiles`);
+			const file = new URL(String(installer.InstallerUrl)).pathname.split('/').at(-1)!;
+			if (NON_WINDOWS.test(decodeURIComponent(file))) problems.push(`${where} installer is not for Windows: ${file}`);
+			const key = [installer.Architecture, type, installer.Scope, installer.InstallerLocale].map(String).join('|');
+			if (seen.has(key)) problems.push(`${where} installer duplicates another entry (architecture, type, scope and locale)`);
+			seen.add(key);
+		}
+	} else
+		for (const field of ['ShortDescription', 'Description']) {
+			const text = (Bun.YAML.parse(yaml) as Record<string, unknown>)[field];
+			const word = typeof text === 'string' && POLICY_WORDS.exec(text)?.[0];
+			if (word) problems.push(`${name}: ${field} contains "${word}", which winget-pkgs policy tests flag`);
+		}
+	return problems;
+}
 
 const policyWords: Rule = async (shards, report) => {
 	for (const { shard, yamls } of await dryRuns(shards))
