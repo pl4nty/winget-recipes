@@ -2,10 +2,13 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "static",
 	"version": {
-		"source": "file"
+		"source": "product"
 	},
 	"urls": [
-		"https://download.epson-europe.com/pub/download/6651/epson665103eu.exe"
+		{
+			"url": "https://download.epson-europe.com/pub/download/6651/epson665103eu.exe",
+			"nestedInstallerMatches": ["OCRComponent.msi"]
+		}
 	],
 	"state": {
 		"source": "response-header",
