@@ -8,7 +8,11 @@ export default defineShard(async () => {
 
 	return {
 		version: release.rawTag,
-		urls: () => release.urls().filter((url) => /\/AdviseeDocFiller-Setup-v?\d+(?:\.\d+)*\.exe$/.test(url)),
+		urls: () =>
+			release
+				.urls()
+				.filter((url) => /\/AdviseeDocFiller-Setup-v?\d+(?:\.\d+)*\.exe$/.test(url))
+				.map((url) => ({ url, architecture: 'x64' as const })),
 		releaseNotes: { source: 'github', owner: 'Yaksharo', repo: 'appraisal-filler', tag: release.rawTag },
 	};
 });
