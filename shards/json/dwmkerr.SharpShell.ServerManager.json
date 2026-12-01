@@ -1,12 +1,10 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "github-release",
-	"version": {
-		"source": "product"
-	},
 	"github": {
 		"owner": "dwmkerr",
-		"repo": "sharpshell"
+		"repo": "sharpshell",
+		"tagRegex": "\\.0$"
 	},
 	"urls": [
 		"https://github.com/dwmkerr/sharpshell/releases/download/{github.rawTag}/ServerManager.zip"
