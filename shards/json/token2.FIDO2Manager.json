@@ -5,16 +5,5 @@
 		"owner": "token2",
 		"repo": "fido2-manage.cpp"
 	},
-	"urls": [
-		{
-			"url": "https://github.com/token2/fido2-manage.cpp/releases/download/{version}/FIDO2.1Manager{version}.zip",
-			"architecture": "x64",
-			"nestedInstallerMatches": ["FIDO2.1 Manager.exe"]
-		},
-		{
-			"url": "https://github.com/token2/fido2-manage.cpp/releases/download/{version}/FIDO2.1Manager{version}.zip",
-			"architecture": "x86",
-			"nestedInstallerMatches": ["FIDO2.1 Manager.exe"]
-		}
-	]
+	"urls": ["https://github.com/token2/fido2-manage.cpp/releases/download/{github.rawTag}/FIDO2.1Manager{version}.zip"]
 }
