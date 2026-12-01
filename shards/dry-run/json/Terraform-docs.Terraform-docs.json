@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "terraform-docs",
+		"repo": "terraform-docs"
+	},
+	"urls": [
+		"https://github.com/terraform-docs/terraform-docs/releases/download/{version}/terraform-docs-{version}-windows-amd64.zip",
+		"https://github.com/terraform-docs/terraform-docs/releases/download/{version}/terraform-docs-{version}-windows-arm64.zip"
+	]
+}

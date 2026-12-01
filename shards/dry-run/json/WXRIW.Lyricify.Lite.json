@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "WXRIW",
+		"repo": "Lyricify-App",
+		"tagRegex": "^lite-v"
+	},
+	"urls": [
+		"https://github.com/WXRIW/Lyricify-App/releases/download/{github.rawTag}/Lyricify.Lite.Setup.Ver.{version}.260715-release.x86.exe",
+		"https://github.com/WXRIW/Lyricify-App/releases/download/{github.rawTag}/Lyricify.Lite.Setup.Ver.{version}.260715-release.x64.exe",
+		"https://github.com/WXRIW/Lyricify-App/releases/download/{github.rawTag}/Lyricify.Lite.Setup.Ver.{version}.260715-release.Arm64.exe"
+	]
+}

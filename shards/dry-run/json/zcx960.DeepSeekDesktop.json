@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "zcx960",
+		"repo": "deepseek-desktop"
+	},
+	"urls": [
+		"https://github.com/zcx960/deepseek-desktop/releases/download/v{version}/DeepSeek.Desktop.Setup.{version}.exe"
+	]
+}
