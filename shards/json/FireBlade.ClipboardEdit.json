@@ -1,13 +1,11 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "github-release",
-	"version": {
-		"source": "product"
-	},
 	"github": {
 		"owner": "FireBlade211",
 		"repo": "ClipboardEdit"
 	},
+	"version": "v{version}",
 	"urls": [
 		"https://github.com/FireBlade211/ClipboardEdit/releases/download/{github.rawTag}/ClipboardEdit.zip"
 	]
