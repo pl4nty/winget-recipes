@@ -7,7 +7,7 @@
 	},
 	"urls": [
 		{
-			"url": "https://yumiusb.com/downloads/YUMI/YUMI-UEFI-{version}.exe",
+			"url": "https://yumiusb.com/?pdl_download=YUMI/YUMI-UEFI-{version}.exe",
 			"architecture": "x86"
 		}
 	],
