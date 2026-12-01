@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "usemotion",
+		"repo": "desktopapp"
+	},
+	"urls": [
+		"https://github.com/usemotion/desktopapp/releases/download/{version}/motion.exe"
+	]
+}
