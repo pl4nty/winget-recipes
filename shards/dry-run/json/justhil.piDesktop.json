@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "justhil",
+		"repo": "pi-app"
+	},
+	"urls": [
+		"https://github.com/justhil/pi-app/releases/download/v{version}/pi.Desktop-Setup-{version}-x64.exe"
+	]
+}

@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "johannesjo",
+		"repo": "super-productivity"
+	},
+	"urls": [
+		"https://github.com/johannesjo/super-productivity/releases/download/{version}/Super-Productivity-Setup.exe"
+	]
+}
