@@ -196,6 +196,12 @@ const ROOT = new Set(['PackageIdentifier', 'PackageVersion', 'ManifestType', 'Ma
 const IGNORED = /(^|\.)(InstallerLocale|Platform|ReleaseNotes|Scope|UpgradeBehavior)(\[\])?$/;
 // komac writes ReleaseNotesUrl only to the default locale.
 const DEFAULT_LOCALE_ONLY = /(^|\.)ReleaseNotesUrl$/;
+// Fields the schema does not allow in a manifest type; komac drops them.
+const MISPLACED: Record<string, RegExp> = {
+	version: /^(?!(PackageIdentifier|PackageVersion|DefaultLocale|ManifestType|ManifestVersion)$)/,
+	defaultLocale: /^ReleaseDate$/,
+	locale: /^(Moniker|ReleaseDate)$/,
+};
 
 // Counts each field path without array indexes. Root installer fields count once per installer,
 // so komac moving a field between the root and the installers is not a drop.
@@ -327,7 +333,9 @@ const droppedFields: Rule = async (shards, report) => {
 			return { DisplayName: PackageName, Publisher };
 		});
 		for (const [name, raw] of raws) {
-			const yaml = yamls.get(name);
+			// komac writes locales in canonical case (en-us becomes en-US).
+			const yaml = yamls.get(name) ?? [...yamls].find(([other]) => other.toLowerCase() === name.toLowerCase())?.[1];
+			const { ManifestType } = Bun.YAML.parse(raw) as { ManifestType?: string };
 			// A new installer type (e.g. burn to portable zip) legitimately drops the old type's fields.
 			const types = (yaml: string) => new Set(installers(yaml).map(({ InstallerType }) => InstallerType));
 			if (yaml && name.endsWith('.installer.yaml') && types(yaml).isDisjointFrom(types(raw))) continue;
@@ -339,6 +347,7 @@ const droppedFields: Rule = async (shards, report) => {
 				if (
 					kept < count &&
 					!IGNORED.test(field) &&
+					!MISPLACED[ManifestType ?? '']?.test(field) &&
 					(defaultLocale || !DEFAULT_LOCALE_ONLY.test(field)) &&
 					!(githubNotes && field === 'ReleaseNotesUrl')
 				)
