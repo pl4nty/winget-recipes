@@ -5,7 +5,7 @@ import { match } from 'anthelion/helpers';
 // (26.8.1901) differ, so the version comes from the Tauri updater feed and the
 // tag from the latest-release redirect.
 export default defineShard(async () => {
-	const repo = 'https://github.com/tsudev-tsudev/tsudev-cwico';
+	const repo = 'https://github.com/tsudev-org/tsudev-cwico';
 	const feed = (await fetch(`${repo}/releases/latest/download/latest.json`).then((response) => response.json())) as {
 		version: string;
 	};
@@ -23,7 +23,7 @@ export default defineShard(async () => {
 		],
 		releaseNotes: {
 			source: 'github',
-			owner: 'tsudev-tsudev',
+			owner: 'tsudev-org',
 			repo: 'tsudev-cwico',
 			tag,
 		},
