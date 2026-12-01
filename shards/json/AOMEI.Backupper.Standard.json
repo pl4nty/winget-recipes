@@ -1,15 +1,9 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "product"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.ubackup.com/download.html",
+		"regex": "<h2>What.s New in Version (\\d+(?:\\.\\d+)+)</h2>"
 	},
-	"urls": [
-		"https://www.aomeiget.com/download/adb/AOMEIBackupperStd.exe"
-	],
-	"state": {
-		"source": "response-header",
-		"url": "https://www.aomeiget.com/download/adb/AOMEIBackupperStd.exe",
-		"header": "content-length"
-	}
+	"urls": ["https://www.aomeiget.com/download/adb/AOMEIBackupperStd.exe"]
 }
