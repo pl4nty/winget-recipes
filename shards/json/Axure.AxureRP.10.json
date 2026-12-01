@@ -12,6 +12,7 @@
 		"source": "html",
 		"sourceUrl": "https://www.axure.com/release-history/rp10",
 		"regex": "<h3>Axure RP {version}</h3>([\\s\\S]*?)<h3>",
-		"releaseNotesUrl": "https://www.axure.com/release-history"
+		"releaseNotesUrl": "https://www.axure.com/release-history",
+		"cleanup": false
 	}
 }
