@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "bitwarden",
+		"repo": "clients",
+		"tagRegex": "^cli-v"
+	},
+	"urls": [
+		"https://github.com/bitwarden/clients/releases/download/{github.rawTag}/bw-bit-windows-{version}.zip"
+	]
+}

@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "browseros-ai",
+		"repo": "BrowserOS",
+		"tagRegex": "^browseros-cli-v"
+	},
+	"urls": [
+		"https://github.com/browseros-ai/BrowserOS/releases/download/{github.rawTag}/browseros-cli_{version}_windows_amd64.zip",
+		"https://github.com/browseros-ai/BrowserOS/releases/download/{github.rawTag}/browseros-cli_{version}_windows_arm64.zip"
+	]
+}

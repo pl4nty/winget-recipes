@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "mitul002",
+		"repo": "ClipboardPro-Official"
+	},
+	"urls": [
+		"https://github.com/mitul002/ClipboardPro-Official/releases/download/v{version}/ClipboardPro-Setup.exe"
+	]
+}

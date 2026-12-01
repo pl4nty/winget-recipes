@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "dl1bz",
+		"repo": "deskhpsdr"
+	},
+	"urls": [
+		"https://github.com/dl1bz/deskhpsdr/releases/download/{version}/Setup-deskHPSDR-{version}-win64.exe"
+	]
+}

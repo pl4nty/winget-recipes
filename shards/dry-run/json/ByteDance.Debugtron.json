@@ -1,0 +1,15 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "pd4d10",
+		"repo": "debugtron",
+		"method": "api-list",
+		"kind": "prerelease"
+	},
+	"urls": [
+		"https://github.com/pd4d10/debugtron/releases/download/v{version}/Debugtron-{version}-Setup-x86.exe",
+		"https://github.com/pd4d10/debugtron/releases/download/v{version}/Debugtron-{version}-Setup-x64.exe",
+		"https://github.com/pd4d10/debugtron/releases/download/v{version}/Debugtron-{version}-Setup-arm64.exe"
+	]
+}

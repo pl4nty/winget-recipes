@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "esengine",
+		"repo": "DeepSeek-Reasonix"
+	},
+	"urls": [
+		"https://github.com/esengine/DeepSeek-Reasonix/releases/download/v{version}/reasonix-windows-amd64.zip",
+		"https://github.com/esengine/DeepSeek-Reasonix/releases/download/v{version}/reasonix-windows-arm64.zip"
+	]
+}
