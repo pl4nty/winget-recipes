@@ -3,7 +3,7 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://versioncheck.tortoisegit.org/version.txt",
-		"regex": "version=(?<version>\\d+(?:\\.\\d+){3})\\s+[\\s\\S]*?baseurl=https://updater\\.download\\.tortoisegit\\.org/tgit/(?<dir>\\d+(?:\\.\\d+){3})/"
+		"regex": "baseurl=https://updater\\.download\\.tortoisegit\\.org/tgit/(?<dir>\\d+(?:\\.\\d+){3})/\\s+mainfilename=TortoiseGit-(?<version>\\d+(?:\\.\\d+){3})-"
 	},
 	"urls": [
 		"https://download.tortoisegit.org/tgit/{captures.dir}/TortoiseGit-{version}-32bit.msi",
