@@ -2,8 +2,8 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "github-release",
 	"github": {
-		"owner": "thekid",
-		"repo": "inotify-win"
+		"owner": "PolarGoose",
+		"repo": "inotifywait-for-Windows"
 	},
-	"urls": ["https://github.com/thekid/inotify-win/releases/download/v{version}/inotifywait.exe"]
+	"urls": ["https://github.com/PolarGoose/inotifywait-for-Windows/releases/download/{github.rawTag}/inotifywait.zip"]
 }
