@@ -3,7 +3,7 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://xonotic.org/download/",
-		"regex": "dl\\.xonotic\\.org/xonotic-(\\d+(?:\\.\\d+)+)\\.zip"
+		"regex": "in this version please check the <a href=\"/posts/(?<year>\\d{4})/xonotic-[\\d-]+-release\">release notes</a>[\\s\\S]{0,2000}?dl\\.xonotic\\.org/xonotic-(?<version>\\d+(?:\\.\\d+)+)\\.zip"
 	},
 	"urls": [
 		{
@@ -16,5 +16,8 @@
 			"architecture": "x64",
 			"nestedInstallerMatches": ["Xonotic/xonotic.exe"]
 		}
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://xonotic.org/posts/{captures.year}/xonotic-{version|.|-}-release"
+	}
 }

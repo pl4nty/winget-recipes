@@ -5,5 +5,8 @@
 		"url": "https://www.carifred.com/cleardiskinfo/",
 		"regex": "Current version: (?<version>\\d+(?:\\.\\d+)+)"
 	},
-	"urls": [{ "url": "https://www.carifred.com/cleardiskinfo/ClearDiskInfo.exe", "architecture": "x86" }]
+	"urls": [{ "url": "https://www.carifred.com/cleardiskinfo/ClearDiskInfo.exe", "architecture": "x86" }],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.carifred.com/cleardiskinfo/about.php#changelog"
+	}
 }

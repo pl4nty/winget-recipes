@@ -14,5 +14,8 @@
 			"url": "https://releases.installbuilder.com/installbuilder/installbuilder-{version}-windows-x64-installer.exe",
 			"architecture": "x64"
 		}
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://installbuilder.com/changelog"
+	}
 }

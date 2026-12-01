@@ -5,5 +5,8 @@
 		"url": "https://www.compuphase.com/pawn/pawn.htm",
 		"regex": "pawn/pawn-(?<version>\\d+(?:\\.\\d+)+)\\.exe"
 	},
-	"urls": [{ "url": "https://www.compuphase.com/pawn/pawn-{version}.exe", "architecture": "x86" }]
+	"urls": [{ "url": "https://www.compuphase.com/pawn/pawn-{version}.exe", "architecture": "x86" }],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://github.com/compuphase/pawn/releases/tag/v{version}"
+	}
 }
