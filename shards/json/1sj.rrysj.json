@@ -13,5 +13,10 @@
 			"url": "https://api.1sj.tv/mainpage/downloadProgram?type=5",
 			"architecture": "x64"
 		}
-	]
+	],
+	"state": {
+		"source": "response-header",
+		"url": "https://api.1sj.tv/mainpage/downloadProgram?type=5",
+		"header": "etag"
+	}
 }
