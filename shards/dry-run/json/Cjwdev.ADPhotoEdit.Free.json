@@ -4,5 +4,12 @@
 	"version": { "source": "display" },
 	"urls": [
 		{ "url": "https://cjwdev.com/Software/ADPhotoEdit/ADPhotoEditSetup.zip", "architecture": "x86", "nestedInstallerMatches": ["ADPhotoEditFreeSetup.exe"] }
-	]
+	],
+	"releaseNotes": {
+		"source": "plain-text",
+		"sourceUrl": "https://cjwdev.com/Software/ADPhotoEdit/VersionHistory.txt",
+		"regex": "\\nVersion {version}[^\\S\\n]*\\r?\\n\\s*([\\s\\S]*?)\\s*(?=\\nVersion |$)",
+		"releaseNotesUrl": "https://cjwdev.com/Software/ADPhotoEdit/VersionHistory.txt",
+		"cleanup": false
+	}
 }
