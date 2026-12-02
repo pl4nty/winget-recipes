@@ -6,5 +6,10 @@
 	},
 	"urls": [
 		"https://apreltech.com/Downloads/SibSetupBeta.msi"
-	]
+	],
+	"state": {
+		"source": "response-header",
+		"url": "https://apreltech.com/Downloads/SibSetupBeta.msi",
+		"header": "last-modified"
+	}
 }
