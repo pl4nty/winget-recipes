@@ -4,5 +4,12 @@
 	"version": { "source": "display" },
 	"urls": [
 		{ "url": "https://cjwdev.com/Software/ADReportingTool/ADInfoInstaller.zip", "architecture": "x86", "nestedInstallerMatches": ["AdInfoInstaller.msi"] }
-	]
+	],
+	"releaseNotes": {
+		"source": "plain-text",
+		"sourceUrl": "https://cjwdev.com/Software/ADReportingTool/VersionHistory.txt",
+		"regex": "\\nVersion {version}[^\\S\\n]*\\r?\\n\\s*([\\s\\S]*?)\\s*(?=\\nVersion |$)",
+		"releaseNotesUrl": "https://cjwdev.com/Software/ADReportingTool/VersionHistory.txt",
+		"cleanup": false
+	}
 }

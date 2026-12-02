@@ -74,14 +74,29 @@ const versionState: Rule = async (shards, report) => {
 	}
 };
 
-// Every releaseNotes source sets ReleaseNotesUrl, and github-release installers get GitHub release notes by default.
+// Every releaseNotes source sets ReleaseNotesUrl, and komac gets release notes for GitHub release installers by default.
 const releaseNotesUrl: Rule = async (shards, report) => {
 	for (const shard of shards) {
 		const contents = await readFile(shard, 'utf8');
-		const { strategy, releaseNotes } = shard.endsWith('.json') ? JSON.parse(contents) : {};
+		const { strategy, releaseNotes, urls = [] } = shard.endsWith('.json') ? JSON.parse(contents) : {};
 		const set = shard.endsWith('.json') ? releaseNotes : /\breleaseNotes\s*:/.test(contents);
-		if (strategy !== 'github-release' && !set)
+		const github = urls.some((entry: string | { url: string }) =>
+			/^https:\/\/github\.com\/[^/]+\/[^/]+\/releases\/download\//.test(typeof entry === 'string' ? entry : entry.url),
+		);
+		if (strategy !== 'github-release' && !github && !set)
 			report(shard, 'shard does not set releaseNotes, so manifests have no ReleaseNotesUrl');
+	}
+};
+
+// A releaseNotesUrl alone gives no ReleaseNotes, and CI has no GROQ_API_KEY, so AI cleanup drops both fields.
+const releaseNotesText: Rule = async (shards, report) => {
+	for (const shard of shards.filter((shard) => shard.endsWith('.json'))) {
+		const { releaseNotes } = JSON.parse(await readFile(shard, 'utf8'));
+		if (!releaseNotes) continue;
+		if (!releaseNotes.source)
+			report(shard, 'releaseNotes sets only releaseNotesUrl, so manifests have no ReleaseNotes');
+		else if (releaseNotes.source !== 'github' && releaseNotes.cleanup !== false)
+			report(shard, 'releaseNotes uses AI cleanup, which drops ReleaseNotes and ReleaseNotesUrl without GROQ_API_KEY');
 	}
 };
 
@@ -192,15 +207,14 @@ function normalizeName(name: string) {
 const DEFAULT_LOCALE = /^ManifestType:\s*defaultLocale\s*$/m;
 const ROOT = new Set(['PackageIdentifier', 'PackageVersion', 'ManifestType', 'ManifestVersion']);
 // komac drops InstallerLocale, Platform, Scope and UpgradeBehavior on update, and shards cannot set them.
-// ReleaseNotes text is optional; ReleaseNotesUrl is not.
-const IGNORED = /(^|\.)(InstallerLocale|Platform|ReleaseNotes|Scope|UpgradeBehavior)(\[\])?$/;
+// komac sets ReleaseDate only from a Last-Modified header. ReleaseNotes text is optional; ReleaseNotesUrl is not.
+const IGNORED = /(^|\.)(InstallerLocale|Platform|ReleaseDate|ReleaseNotes|Scope|UpgradeBehavior)(\[\])?$/;
 // komac writes ReleaseNotesUrl only to the default locale.
 const DEFAULT_LOCALE_ONLY = /(^|\.)ReleaseNotesUrl$/;
 // Fields the schema does not allow in a manifest type; komac drops them.
 const MISPLACED: Record<string, RegExp> = {
 	version: /^(?!(PackageIdentifier|PackageVersion|DefaultLocale|ManifestType|ManifestVersion)$)/,
-	defaultLocale: /^ReleaseDate$/,
-	locale: /^(Moniker|ReleaseDate)$/,
+	locale: /^Moniker$/,
 };
 
 // Counts each field path without array indexes. Root installer fields count once per installer,
@@ -593,8 +607,8 @@ const metadataUrls: Rule = async (shards, report) => {
 					await response?.body?.cancel();
 					status = response?.status ?? 0;
 				}
-				// Sites often block CI runners (403, timeouts) while letting the validator through.
-				if (status >= 400 && status !== 403) report(shard, `${name}: ${url} answers ${status}`);
+				// Sites often block or rate-limit CI runners (403, 429, timeouts) while letting the validator through.
+				if (status >= 400 && status !== 403 && status !== 429) report(shard, `${name}: ${url} answers ${status}`);
 			}),
 		);
 	}
@@ -621,10 +635,11 @@ const rules: Record<string, Rule> = process.argv.includes('--dry-run')
 			'hardcoded-version': hardcodedVersion,
 			'version-state': versionState,
 			'release-notes-url': releaseNotesUrl,
+			'release-notes-text': releaseNotesText,
 			'github-release-notes': githubReleaseNotes,
 		};
 
-const WARNINGS = new Set(['release-notes-url', 'policy-words']);
+const WARNINGS = new Set(['release-notes-url', 'release-notes-text', 'policy-words']);
 // GitHub shows only 10 warnings per step, so pull requests get warnings for their own shards only.
 const changed = process.env.BASE && (await $`git diff --name-only ${process.env.BASE} HEAD`.text()).split('\n');
 const shards = (await Array.fromAsync(glob('shards/{json,script,dry-run/json,dry-run/script}/*.{json,ts}'))).sort();

@@ -10,5 +10,8 @@
 		"source": "response-header",
 		"url": "https://download.ccleaner.com/rcsetup.exe",
 		"header": "etag"
+	},
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.ccleaner.com/recuva/version-history"
 	}
 }
