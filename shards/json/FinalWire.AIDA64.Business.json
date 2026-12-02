@@ -12,5 +12,8 @@
 		"url": "https://download.aida64.com/aida64business770.zip",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.aida64.com/news"
+	}
 }
