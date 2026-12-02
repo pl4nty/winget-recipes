@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "TypesettingTools",
+		"repo": "Aegisub"
+	},
+	"urls": [
+		"https://github.com/TypesettingTools/Aegisub/releases/download/v{version}/Aegisub-{version}-x64.exe"
+	]
+}
