@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "kra-mo",
+		"repo": "cartridges"
+	},
+	"urls": [
+		"https://github.com/kra-mo/cartridges/releases/download/v{version}/Cartridges.Windows.exe"
+	]
+}

@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "ZMGID",
+		"repo": "kivio"
+	},
+	"urls": [
+		"https://github.com/ZMGID/kivio/releases/download/v{version}/Kivio.Desktop_{version}_x64-setup.exe"
+	]
+}
