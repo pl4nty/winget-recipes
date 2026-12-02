@@ -7,7 +7,7 @@
 	"urls": [
 		{
 			"url": "https://www.userbenchmark.com/resources/download/UserBenchmark.zip",
-			"nestedInstallerMatches": ["UserBenchmark\\UserBenchmark.exe"]
+			"nestedInstallerMatches": ["UserBenchmark/UserBenchmark.exe"]
 		}
 	],
 	"state": {
