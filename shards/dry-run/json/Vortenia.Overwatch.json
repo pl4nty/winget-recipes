@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "vorteniahq",
+		"repo": "Overwatch"
+	},
+	"urls": [
+		"https://github.com/vorteniahq/Overwatch/releases/download/v{version}/Overwatch.exe"
+	]
+}
