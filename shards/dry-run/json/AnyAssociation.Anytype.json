@@ -1,0 +1,7 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "electron-builder",
+	"electronBuilder": {
+		"url": "https://anytype-release.fra1.cdn.digitaloceanspaces.com/latest.yml"
+	}
+}
