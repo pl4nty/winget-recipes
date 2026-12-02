@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "tsudev-org",
+		"repo": "tsudev-swico"
+	},
+	"urls": [
+		"https://github.com/tsudev-org/tsudev-swico/releases/download/v{version}/swico-setup-{version}.exe"
+	]
+}
