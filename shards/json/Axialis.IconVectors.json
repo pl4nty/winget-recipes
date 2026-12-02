@@ -19,5 +19,8 @@
 		"url": "https://www.axialis.com/downloads/IconVectors-Pro-32-bit.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://iconvectors.io/help/changelog.html"
+	}
 }
