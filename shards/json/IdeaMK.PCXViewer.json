@@ -6,5 +6,10 @@
 		"regex": "FREE PCX Viewer (\\d+(?:\\.\\d+)+)<"
 	},
 	"version": "{version}.0.0",
-	"urls": ["https://pcxviewer.com/pcxviewersetup.exe"]
+	"urls": [
+		{
+			"url": "https://pcxviewer.com/pcxviewersetup.exe",
+			"architecture": "x64"
+		}
+	]
 }
