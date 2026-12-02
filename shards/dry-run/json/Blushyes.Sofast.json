@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Blushyes",
+		"repo": "sofast-release"
+	},
+	"urls": [
+		"https://github.com/Blushyes/sofast-release/releases/download/v{version}/sofast_windows_v{version}_setup.exe"
+	]
+}

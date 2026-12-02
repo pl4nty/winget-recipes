@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "fosrl",
+		"repo": "windows-linux",
+		"tagRegex": "^windows-"
+	},
+	"urls": [
+		"https://github.com/fosrl/windows-linux/releases/download/{github.rawTag}/pangolin-amd64-{version}.msi"
+	]
+}

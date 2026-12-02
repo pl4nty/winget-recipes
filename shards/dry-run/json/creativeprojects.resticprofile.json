@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "creativeprojects",
+		"repo": "resticprofile"
+	},
+	"urls": [
+		"https://github.com/creativeprojects/resticprofile/releases/download/v{version}/resticprofile_{version}_windows_386.zip",
+		"https://github.com/creativeprojects/resticprofile/releases/download/v{version}/resticprofile_{version}_windows_amd64.zip",
+		"https://github.com/creativeprojects/resticprofile/releases/download/v{version}/resticprofile_{version}_windows_arm64.zip"
+	]
+}
