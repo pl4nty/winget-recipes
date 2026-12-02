@@ -1,10 +1,17 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
+	"strategy": "redirect-match",
+	"redirectMatch": {
+		"url": [
+			"https://api.copytrans.studio/en/app-download/?program=CTST"
+		],
+		"regex": "/CopyTransStudiov(\\d+(?:\\.\\d+)+)\\.exe$"
+	},
 	"version": {
 		"source": "product"
 	},
-	"urls": [
-		"https://studio-binaries.s3.us-west-2.amazonaws.com/CopyTransStudiov1.062.exe"
-	]
+	"state": {
+		"source": "value",
+		"value": "{version}"
+	}
 }
