@@ -6,5 +6,10 @@
 	},
 	"urls": [
 		"http://appldnld.apple.com/Safari5/041-5487.20120509.INU8B/SafariSetup.exe"
-	]
+	],
+	"state": {
+		"source": "response-header",
+		"url": "http://appldnld.apple.com/Safari5/041-5487.20120509.INU8B/SafariSetup.exe",
+		"header": "etag"
+	}
 }
