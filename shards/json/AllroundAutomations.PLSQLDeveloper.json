@@ -1,10 +1,18 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
+	"strategy": "sort-versions",
+	"sortVersions": {
+		"url": "https://www.allroundautomations.com/registered-plsqldev/",
+		"regex": "files/registered/plsqldev(\\d+)x64\\.msi"
+	},
 	"version": {
 		"source": "display"
 	},
 	"urls": [
-		"https://www.allroundautomations.com/files/plsqldev1703x64.msi"
-	]
+		"https://www.allroundautomations.com/files/plsqldev{version}x64.msi"
+	],
+	"state": {
+		"source": "value",
+		"value": "{version}"
+	}
 }
