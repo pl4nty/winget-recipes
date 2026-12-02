@@ -1,10 +1,10 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "display"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://psdviewer.org/",
+		"regex": "FREE PSD Viewer (\\d+(?:\\.\\d+)+)<"
 	},
-	"urls": [
-		"https://psdviewer.org/psdviewersetup.exe"
-	]
+	"version": "{version}.0.0",
+	"urls": ["https://psdviewer.org/psdviewersetup.exe"]
 }
