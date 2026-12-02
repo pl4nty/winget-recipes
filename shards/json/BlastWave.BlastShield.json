@@ -12,5 +12,8 @@
 		"url": "https://dl.blastwave.io/client/BlastShield.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.blastwave.com/release-notes"
+	}
 }

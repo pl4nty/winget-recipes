@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://browser.360.cn/ee/",
+		"regex": "href=\"https://sedl\\.360tpcdn\\.com/cse/360cse_(\\d+(?:\\.\\d+)+)\\.exe\"\\s+id=\"loadnew\""
+	},
+	"urls": [
+		"https://sedl.360tpcdn.com/cse/360cse_{version}.exe"
+	]
+}

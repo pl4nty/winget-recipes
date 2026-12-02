@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "genotrance",
+		"repo": "px"
+	},
+	"urls": [
+		"https://github.com/genotrance/px/releases/download/v{version}/px-v{version}-windows-amd64.zip"
+	]
+}
