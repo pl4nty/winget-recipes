@@ -1,8 +1,9 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "product"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.multiextractor.com/index.html",
+		"regex": "og:title\" content=\"MultiExtractor (\\d+(?:\\.\\d+)+)"
 	},
 	"urls": [
 		"https://www.multiextractor.com/xdownload.php?xfile=MultiExtractor.exe"
