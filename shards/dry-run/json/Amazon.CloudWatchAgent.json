@@ -1,0 +1,17 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://amazoncloudwatch-agent.s3.amazonaws.com/info/latest/CWAGENT_VERSION",
+		"regex": "^\\s*(\\d+(?:\\.[0-9a-z]+)+)\\s*$"
+	},
+	"version": {
+		"source": "product"
+	},
+	"urls": [
+		"https://amazoncloudwatch-agent.s3.amazonaws.com/windows/amd64/{version}/amazon-cloudwatch-agent.msi"
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://amazoncloudwatch-agent.s3.amazonaws.com/info/latest/RELEASE_NOTES"
+	}
+}

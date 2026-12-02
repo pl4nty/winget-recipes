@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "getagentseal",
+		"repo": "codeburn",
+		"method": "api-list",
+		"tagRegex": "^windows-v",
+		"perPage": 50
+	},
+	"urls": [
+		"https://github.com/getagentseal/codeburn/releases/download/{github.rawTag}/CodeBurn.Menubar_{version}_x64_en-US.msi"
+	]
+}
