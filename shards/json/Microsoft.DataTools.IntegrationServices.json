@@ -1,10 +1,16 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "display"
+	"strategy": "json",
+	"json": {
+		"url": "https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery?api-version=3.0-preview.1",
+		"method": "post",
+		"body": {
+			"filters": [{ "criteria": [{ "filterType": 7, "value": "SSIS.MicrosoftDataToolsIntegrationServices" }] }],
+			"flags": 914
+		},
+		"path": "results.0.extensions.0.versions.0.version"
 	},
-	"urls": [
-		"https://ssis.gallerycdn.vsassets.io/extensions/ssis/microsoftdatatoolsintegrationservices/2.1.2/1764774570388/Microsoft.DataTools.IntegrationServices.exe"
-	]
+	"version": { "source": "display" },
+	"urls": ["{data.results.0.extensions.0.versions.0.assetUri}/Microsoft.DataTools.IntegrationServices.exe"],
+	"state": { "source": "value", "value": "{version}" }
 }
