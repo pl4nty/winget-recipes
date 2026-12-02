@@ -7,6 +7,6 @@ export default defineShard(async () => {
 
 	return {
 		version: version.replace(/^(\d+\.\d+)\.0$/, '$1'),
-		urls: () => [`${base}/KatKoyn-Wallet-x86_64-win.zip`, `${base}/KatKoyn-Wallet-i686-win.zip`],
+		urls: () => [`${base}/KatKoyn-Wallet-x86_64-win.zip`],
 	};
 });
