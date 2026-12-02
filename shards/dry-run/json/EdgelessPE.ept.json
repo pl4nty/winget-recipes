@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "EdgelessPE",
+		"repo": "ept"
+	},
+	"urls": [
+		"https://github.com/EdgelessPE/ept/releases/download/v{version}/ept-{version}-windows-x64.zip"
+	]
+}
