@@ -1,10 +1,8 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "display"
-	},
-	"urls": [
-		"https://intstreamreleases.z22.web.core.windows.net/MsMMRHostInstaller_1.0.2602.05003_x64.msi"
-	]
+	"strategy": "redirect-match",
+	"redirectMatch": {
+		"url": ["https://aka.ms/avdmmr/msi"],
+		"regex": "MsMMRHostInstaller_(\\d+(?:\\.\\d+)+)_x64\\.msi"
+	}
 }
