@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "GioPalusa",
+		"repo": "SRT-downloader"
+	},
+	"urls": [
+		"https://github.com/GioPalusa/SRT-downloader/releases/download/v{version}/srt-download-windows-x64.exe"
+	]
+}
