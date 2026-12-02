@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "SpriteOvO",
+		"repo": "AirPodsDesktop"
+	},
+	"urls": [
+		"https://github.com/SpriteOvO/AirPodsDesktop/releases/download/v{version}/AirPodsDesktop-{version}-win64.exe"
+	]
+}
