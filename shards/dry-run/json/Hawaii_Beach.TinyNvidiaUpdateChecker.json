@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "HawaiiBeach",
+		"repo": "TinyNvidiaUpdateChecker"
+	},
+	"urls": [
+		"https://github.com/HawaiiBeach/TinyNvidiaUpdateChecker/releases/download/v{version}/TinyNvidiaUpdateChecker.exe"
+	]
+}
