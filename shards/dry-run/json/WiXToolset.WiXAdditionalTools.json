@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "wixtoolset",
+		"repo": "wix"
+	},
+	"urls": [
+		"https://github.com/wixtoolset/wix/releases/download/v{version}/WixAdditionalTools.exe"
+	]
+}
