@@ -2,7 +2,7 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "page-match",
 	"pageMatch": {
-		"url": "https://www.navicat.com/products/navicat-for-oracle-release-note",
+		"url": "https://www.navicat.com.cn/products/navicat-for-oracle-release-note",
 		"regex": "Navicat for Oracle \\(Windows\\) version (?<version>(?<major>\\d+)\\.\\d+\\.\\d+)<"
 	},
 	"urls": [
