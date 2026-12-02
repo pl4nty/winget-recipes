@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "substrate-systems",
+		"repo": "endstate"
+	},
+	"urls": [
+		"https://github.com/substrate-systems/endstate/releases/download/v{version}/endstate.exe"
+	]
+}
