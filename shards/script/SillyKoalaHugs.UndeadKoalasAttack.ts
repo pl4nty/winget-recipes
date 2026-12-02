@@ -1,10 +1,15 @@
 import { defineShard } from 'anthelion';
 import { match } from 'anthelion/helpers';
 
-// The download link redirects to a dated upload path without the version; the version comes from the installer.
+// The download link redirects to a dated upload path without the version. The installer reports 1.0,
+// while the downloads page lists the release as v1.0.0 like upstream, so the version comes from that page.
 export default defineShard(async () => {
+	const page = await fetch('https://sillykoala.eu.org/downloads-for-undead-koalas-attack/').then((response) => response.text());
+	const {
+		captures: { version },
+	} = match(page, /<tr><td>v(?<version>\d+(?:\.\d+)+)<\/td>/, 'No Undead Koalas Attack release on the downloads page');
 	const { url } = await fetch('https://sillykoala.eu.org/?sdm_process_download=1&download_id=604', { method: 'HEAD' });
 	match(url, /^(https:\/\/sillykoala\.eu\.org\/wp-content\/uploads\/\d{4}\/\d{2}\/undead-koalas-attack-setup\.exe)$/, `Unexpected redirect: ${url}`);
 
-	return { version: { source: 'display' }, urls: () => [{ url, architecture: 'x64' }], state: url };
+	return { version, urls: () => [{ url, architecture: 'x64' }] };
 });
