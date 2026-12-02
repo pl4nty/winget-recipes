@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://antibody-software.com/files/WizFileversion.php",
+		"regex": "[\\r\\n]VERSION=(\\d+(?:\\.\\d+)+)"
+	},
+	"urls": [
+		"https://antibody-software.com/files/wizfile_{version|.|_}_setup.exe"
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://antibody-software.com/wizfile/whats-new"
+	}
+}

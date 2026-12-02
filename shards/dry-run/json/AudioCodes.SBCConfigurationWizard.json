@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://tools.audiocodes.com/install/sbcwizard/info.txt",
+		"regex": "(?:^|\\n)VERSION (\\d+(?:\\.\\d+)+)\\s"
+	},
+	"urls": [
+		"https://tools.audiocodes.com/install/sbcwizard/sbcwizard-setup.exe"
+	]
+}
