@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "tritant",
+		"repo": "MiniMediaEdit"
+	},
+	"urls": [
+		"https://github.com/tritant/MiniMediaEdit/releases/download/{version}/MiniMediaEdit-{version}-setup.exe"
+	]
+}
