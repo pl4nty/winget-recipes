@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "wagoodman",
+		"repo": "dive"
+	},
+	"urls": [
+		"https://github.com/wagoodman/dive/releases/download/v{version}/dive_{version}_windows_amd64.zip",
+		"https://github.com/wagoodman/dive/releases/download/v{version}/dive_{version}_windows_arm64.zip"
+	]
+}
