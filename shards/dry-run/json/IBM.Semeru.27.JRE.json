@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "ibmruntimes",
+		"repo": "semeru27-binaries",
+		"tagRegex": "^jdk-"
+	},
+	"urls": [
+		"https://github.com/ibmruntimes/semeru27-binaries/releases/download/{github.rawTag}/ibm-semeru-open-jre_x64_windows_{version}.msi"
+	]
+}
