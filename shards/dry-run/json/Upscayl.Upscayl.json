@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "upscayl",
+		"repo": "upscayl"
+	},
+	"urls": [
+		"https://github.com/upscayl/upscayl/releases/download/v{version}/upscayl-{version}-win.exe"
+	]
+}
