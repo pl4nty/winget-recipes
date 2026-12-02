@@ -1,7 +1,12 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.qualica.net/en/support/",
+		"regex": "qualicapatch\\.msp</a></h3>\\s*<p><b>[^<]*</b><br>Version: (\\d+(?:\\.\\d+)+)"
+	},
 	"version": { "source": "display" },
 	"urls": [{ "url": "https://www.qualica.net/en/support/downloads/?download=setup", "architecture": "x86" }],
+	"state": { "source": "value", "value": "{version}" },
 	"replace": true
 }
