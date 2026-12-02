@@ -4,7 +4,7 @@ on:
   pull_request:
     paths:
       - .github/workflows/update-maintainers.yml
-      - maintainers.ts
+      - scripts/maintainers.ts
   workflow_dispatch:
   schedule:
     - cron: 17 3 * * *
@@ -37,7 +37,7 @@ jobs:
           install_args: bun
 
       - name: Update Maintainers
-        run: bun maintainers.ts
+        run: bun scripts/maintainers.ts
 
       - name: Commit
         if: github.event_name != 'pull_request'

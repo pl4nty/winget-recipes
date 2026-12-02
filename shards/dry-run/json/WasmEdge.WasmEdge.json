@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "WasmEdge",
+		"repo": "WasmEdge"
+	},
+	"urls": [
+		"https://github.com/WasmEdge/WasmEdge/releases/download/{version}/WasmEdge-{version}-windows.msi"
+	]
+}
