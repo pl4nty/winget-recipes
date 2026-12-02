@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Cookieboty",
+		"repo": "nomi-ai"
+	},
+	"urls": [
+		"https://github.com/Cookieboty/nomi-ai/releases/download/v{version}/Nomi-Setup-{version}.exe"
+	]
+}

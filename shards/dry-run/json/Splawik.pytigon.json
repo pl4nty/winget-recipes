@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Splawik",
+		"repo": "pytigon"
+	},
+	"urls": [
+		"https://github.com/Splawik/pytigon/releases/download/v{version}/install_pytigon.exe"
+	]
+}
