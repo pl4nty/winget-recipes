@@ -12,5 +12,8 @@
 		"url": "http://jacquelin.potier.free.fr/exe/AllDllDeps_bin.zip",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "http://jacquelin.potier.free.fr/AllDllDeps/history.php"
+	}
 }
