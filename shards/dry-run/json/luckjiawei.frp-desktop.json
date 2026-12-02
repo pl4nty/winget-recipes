@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "luckjiawei",
+		"repo": "frpc-desktop"
+	},
+	"urls": [
+		"https://github.com/luckjiawei/frpc-desktop/releases/download/v{version}/Frpc-Desktop_{version}_x64-setup.exe"
+	]
+}
