@@ -2,9 +2,9 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "ms-download-center",
 	"version": {
-		"source": "product"
+		"source": "display"
 	},
 	"msDownloadCenter": {
-		"id": 20914
+		"id": 27598
 	}
 }
