@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "siper",
+		"repo": "Youamp"
+	},
+	"urls": [
+		"https://github.com/siper/Youamp/releases/download/v{version}/Youamp-{version}.msi"
+	]
+}
