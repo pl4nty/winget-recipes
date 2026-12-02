@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "lowleveldesign",
+		"repo": "process-governor"
+	},
+	"urls": [
+		"https://github.com/lowleveldesign/process-governor/releases/download/{version}/procgov.zip"
+	]
+}
