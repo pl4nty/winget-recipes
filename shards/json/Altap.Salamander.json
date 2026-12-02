@@ -1,21 +1,18 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": "4.0",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.altap.cz/salamander/downloads/",
+		"regex": "Version (\\d+(?:\\.\\d+)+) requires Windows"
+	},
 	"urls": [
 		{
-			"url": "https://www.altap.cz/ftp/salamand/as40x64.exe",
+			"url": "https://www.altap.cz/ftp/salamand/as{version|.|}x64.exe",
 			"architecture": "x64"
 		},
 		{
-			"url": "https://www.altap.cz/ftp/salamand/as40x86.exe",
+			"url": "https://www.altap.cz/ftp/salamand/as{version|.|}x86.exe",
 			"architecture": "x86"
 		}
-	],
-	"state": {
-		"source": "response-header",
-		"url": "https://www.altap.cz/ftp/salamand/as40x64.exe",
-		"header": "etag"
-	},
-	"replace": true
+	]
 }
