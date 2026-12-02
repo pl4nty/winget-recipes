@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "product"
+	},
+	"urls": [
+		{
+			"url": "https://downloads-global.3cx.com/downloads/3CXPhoneSystem20.exe",
+			"architecture": "x64"
+		}
+	]
+}
