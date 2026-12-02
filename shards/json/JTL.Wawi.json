@@ -9,6 +9,6 @@
 		"https://downloads.jtl-software.de/setup-jtl-wawi_{version}_{captures.build}.exe"
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://guide.jtl-software.de/changelog/"
+		"releaseNotesUrl": "https://www.jtl-software.com/de/warenwirtschaftssystem-software/jtl-wawi-download/changelog/"
 	}
 }
