@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "nightly-labs",
+		"repo": "openbot"
+	},
+	"urls": [
+		"https://github.com/nightly-labs/openbot/releases/download/v{version}/OpenBot-{version}-x64.exe"
+	]
+}
