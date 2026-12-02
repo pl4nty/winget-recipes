@@ -12,8 +12,8 @@ export default defineShard(async () => {
 
 	const {
 		groups: [year, month, day, build],
-	} = match(release.rawTag, /^v?(\d{4})\.(\d{2})\.(\d{2})(?:\.(\d+))?$/);
-	const version = `${year}.${Number(month) * 100 + Number(day)}.${Number(build ?? 0)}`;
+	} = match(release.rawTag, /^v?(\d{4})\.(\d{2})\.(\d{2})((?:\.\d+)?)$/);
+	const version = `${year}.${Number(month) * 100 + Number(day)}.${Number(build.slice(1))}`;
 
 	return {
 		version,
