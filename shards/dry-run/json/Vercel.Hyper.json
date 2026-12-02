@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "vercel",
+		"repo": "hyper"
+	},
+	"urls": [
+		"https://github.com/vercel/hyper/releases/download/v{version}/Hyper-Setup-{version}.exe"
+	]
+}
