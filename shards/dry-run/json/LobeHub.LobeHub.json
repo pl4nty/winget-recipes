@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "lobehub",
+		"repo": "lobehub"
+	},
+	"urls": [
+		"https://github.com/lobehub/lobehub/releases/download/v{version}/LobeHub-{version}-setup.exe"
+	]
+}
