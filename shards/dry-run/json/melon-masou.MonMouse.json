@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "melon-masou",
+		"repo": "MonMouse"
+	},
+	"urls": [
+		"https://github.com/melon-masou/MonMouse/releases/download/v{version}/monmouse-v{version}-windows.zip"
+	]
+}
