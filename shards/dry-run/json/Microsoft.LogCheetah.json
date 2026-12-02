@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "microsoft",
+		"repo": "LogCheetah"
+	},
+	"urls": [
+		"https://github.com/microsoft/LogCheetah/releases/download/v{version}/LogCheetah-Windows.zip"
+	]
+}
