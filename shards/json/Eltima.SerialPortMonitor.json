@@ -12,5 +12,8 @@
 		"url": "https://cdn.electronic.us/products/spm/windows/download/serial_port_monitor.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://help.electronic.us/support/solutions/articles/44002214674-what-s-new-in-this-version-of-serial-port-monitor"
+	}
 }
