@@ -1,8 +1,9 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "product"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://hhdsoftware.com/virtual-usb-tools/history",
+		"regex": "<h2><span>Version</span>\\s*<span>(\\d+(?:\\.\\d+)+)</span>"
 	},
 	"urls": [
 		{
@@ -14,11 +15,6 @@
 			"architecture": "arm64"
 		}
 	],
-	"state": {
-		"source": "response-header",
-		"url": "https://hhdsoftware.com/download/virtual-usb-tools.exe",
-		"header": "last-modified"
-	},
 	"releaseNotes": {
 		"releaseNotesUrl": "https://hhdsoftware.com/virtual-usb-tools/history"
 	}
