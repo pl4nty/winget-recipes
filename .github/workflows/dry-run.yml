@@ -61,4 +61,5 @@ jobs:
         env:
           ANTHELION_SHARDS_DIR: shards/dry-run
           ANTHELION_CHECK_EXISTING: 1
+          ANTHELION_CONCURRENCY: 16
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
