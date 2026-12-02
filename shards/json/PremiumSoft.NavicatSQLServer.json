@@ -2,7 +2,7 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "page-match",
 	"pageMatch": {
-		"url": "https://www.navicat.com/products/navicat-for-sqlserver-release-note",
+		"url": "https://www.navicat.com.cn/products/navicat-for-sqlserver-release-note",
 		"regex": "Navicat for SQL Server \\(Windows\\) version (?<version>(?<major>\\d+)\\.\\d+\\.\\d+)<"
 	},
 	"urls": [
