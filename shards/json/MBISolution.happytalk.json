@@ -1,6 +1,7 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": { "source": "product" },
-	"urls": ["https://happytalk.io/desktop_app/download/windows"]
+	"strategy": "electron-builder",
+	"electronBuilder": {
+		"url": "https://happytalk-desktop.s3.ap-northeast-2.amazonaws.com/windows/production/latest.yml"
+	}
 }
