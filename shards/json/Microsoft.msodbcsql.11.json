@@ -28,6 +28,11 @@
 		"https://download.microsoft.com/download/3/C/F/3CFF4278-D501-4FAF-8C37-B99066E534A5/CHT/x86/msodbcsql.msi",
 		"https://download.microsoft.com/download/3/C/F/3CFF4278-D501-4FAF-8C37-B99066E534A5/CHT/x64/msodbcsql.msi"
 	],
+	"state": {
+		"source": "response-header",
+		"url": "https://download.microsoft.com/download/5/7/2/57249A3A-19D6-4901-ACCE-80924ABEB267/ENU/x64/msodbcsql.msi",
+		"header": "etag"
+	},
 	"releaseNotes": {
 		"releaseNotesUrl": "https://learn.microsoft.com/sql/connect/odbc/windows/release-notes-odbc-sql-server-windows"
 	}
