@@ -6,8 +6,5 @@
 			"https://desktop.backyard.ai/download/win32"
 		],
 		"regex": "Backyard\\.AI-Setup-(\\d+(?:\\.\\d+)+)\\.exe"
-	},
-	"urls": [
-		"https://desktop.backyard.ai/download/win32"
-	]
+	}
 }
