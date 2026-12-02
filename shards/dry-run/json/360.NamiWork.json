@@ -1,0 +1,8 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "redirect-match",
+	"redirectMatch": {
+		"url": ["https://work.n.cn/pkg/win/Namiwork.exe"],
+		"regex": "/pkg/win/Namiwork_(\\d+(?:\\.\\d+)+)\\.exe$"
+	}
+}

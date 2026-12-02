@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "1lck",
+		"repo": "viff"
+	},
+	"version": "v{version}",
+	"urls": [
+		"https://github.com/1lck/viff/releases/download/v{version}/viff-v{version}-windows-amd64-setup.exe"
+	]
+}

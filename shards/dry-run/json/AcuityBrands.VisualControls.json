@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.visual-3d.com/software/downloadvisualcontrols.aspx",
+		"regex": "Release:\\s*(\\d+(?:\\.\\d+)+)"
+	},
+	"urls": [
+		"https://www.visual-3d.com/Tools/Download.aspx?file=vc-releases-production"
+	]
+}
