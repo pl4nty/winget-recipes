@@ -1,0 +1,9 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": { "source": "product" },
+	"urls": ["https://files.astutegraphics.com/AstuteManager.msi"],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://astutegraphics.com/support/astutemanager-updates"
+	}
+}
