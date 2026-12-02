@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "projectkudu",
+		"repo": "ARMClient"
+	},
+	"urls": [
+		"https://github.com/projectkudu/ARMClient/releases/download/v{version}/ARMClient.zip"
+	]
+}
