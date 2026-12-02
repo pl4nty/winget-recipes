@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "hluk",
+		"repo": "CopyQ"
+	},
+	"urls": [
+		"https://github.com/hluk/CopyQ/releases/download/v{version}/copyq-{version}-setup.exe"
+	]
+}
