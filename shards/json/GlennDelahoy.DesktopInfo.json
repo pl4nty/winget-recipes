@@ -1,10 +1,10 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "product"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.glenn.delahoy.com/desktopinfo/",
+		"regex": "DesktopInfo(?<version>(?<major>\\d)(?<minor>\\d{2})(?<patch>\\d))\\.exe"
 	},
-	"urls": [
-		"https://www.glenn.delahoy.com/downloads/desktopinfo/DesktopInfo3230.exe"
-	]
+	"version": "{captures.major}.{captures.minor}.{captures.patch}",
+	"urls": ["https://www.glenn.delahoy.com/downloads/desktopinfo/DesktopInfo{version}.exe"]
 }
