@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.axure.com/release-history/rp11",
+		"regex": "Axure RP (?<version>(?<major>\\d+)\\.(?<minor>\\d+)\\.\\d+\\.(?<build>\\d+)) for Windows"
+	},
+	"urls": [
+		"https://axure.cachefly.net/versions/{captures.major}-{captures.minor}/AxureRP-Setup-{captures.build}.exe"
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.axure.com/release-history/rp11"
+	}
+}

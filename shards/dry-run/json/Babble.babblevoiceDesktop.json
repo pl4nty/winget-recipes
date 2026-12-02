@@ -1,0 +1,9 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "sort-versions",
+	"sortVersions": {
+		"url": "https://www.babblevoice.com/files/",
+		"regex": "href=[\"']bv_desktop_(\\d+(?:\\.\\d+)+)\\.exe[\"']"
+	},
+	"urls": ["https://www.babblevoice.com/files/bv_desktop_{version}.exe"]
+}
