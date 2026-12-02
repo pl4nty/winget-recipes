@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "LSXPrime",
+		"repo": "ProseFlow"
+	},
+	"urls": [
+		"https://github.com/LSXPrime/ProseFlow/releases/download/v{version}/ProseFlow-win-x64-Setup.exe"
+	]
+}
