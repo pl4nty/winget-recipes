@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "mullvad",
+		"repo": "mullvadvpn-app"
+	},
+	"urls": [
+		"https://github.com/mullvad/mullvadvpn-app/releases/download/{version}/MullvadVPN-{version}_x64.exe",
+		"https://github.com/mullvad/mullvadvpn-app/releases/download/{version}/MullvadVPN-{version}_arm64.exe"
+	]
+}
