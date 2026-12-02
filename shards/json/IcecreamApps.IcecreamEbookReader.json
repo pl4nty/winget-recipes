@@ -12,5 +12,8 @@
 		"url": "https://download.icecreamapps.com/ebook_reader_setup.exe",
 		"header": "last-modified"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://icecreamapps.com/Ebook-Reader/changelog.html"
+	}
 }
