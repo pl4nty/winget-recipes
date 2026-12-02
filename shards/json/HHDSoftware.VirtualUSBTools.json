@@ -14,6 +14,11 @@
 			"architecture": "arm64"
 		}
 	],
+	"state": {
+		"source": "response-header",
+		"url": "https://hhdsoftware.com/download/virtual-usb-tools.exe",
+		"header": "last-modified"
+	},
 	"releaseNotes": {
 		"releaseNotesUrl": "https://hhdsoftware.com/virtual-usb-tools/history"
 	}
