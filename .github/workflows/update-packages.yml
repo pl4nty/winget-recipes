@@ -63,10 +63,14 @@ jobs:
           version: 2026.10.22
           install_args: bun
 
+      # Earlier batches take every free PR slot, so rotate which shards each batch gets by run.
       - name: Select Batch
-        run: find shards -type f | sort | awk -v batch="$BATCH" 'int((NR - 1) / 512) != batch' | xargs -r rm
+        run: |
+          count=$(( ($(find shards -type f | wc -l) + 511) / 512 ))
+          find shards -type f | sort | awk -v batch="$BATCH" -v offset="$(( RUN % count ))" -v count="$count" '(int((NR - 1) / 512) + offset) % count != batch' | xargs -r rm
         env:
           BATCH: ${{ matrix.batch }}
+          RUN: ${{ github.run_number }}
 
       - name: Install Dependencies
         run: bun ci --production
