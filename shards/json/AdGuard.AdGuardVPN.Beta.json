@@ -12,5 +12,12 @@
 		"url": "https://static.adguard-vpn.com/windows/beta/installer.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://adguard-vpn.com/en/versions/windows/beta.html",
+		"regex": "id=\"version-(?:{version|.|)?(?:})?(?:beta\\d*)?\"[\\s\\S]*?(<div class=\"version__desc\"[\\s\\S]*?)(?=<div class=\"version\">|</section>)",
+		"releaseNotesUrl": "https://adguard-vpn.com/en/versions/windows/beta.html",
+		"cleanup": false
+	}
 }

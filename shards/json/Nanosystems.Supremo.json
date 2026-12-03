@@ -8,5 +8,8 @@
 		"url": "https://www.nanosystems.com/public/download/Supremo/Windows/standard/stable/Supremo.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.supremocontrol.com/changelog/"
+	}
 }
