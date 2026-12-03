@@ -25,7 +25,9 @@ jobs:
 
       - name: Split Shards
         id: batches
-        run: echo "batches=[$(seq -s, 0 $((($(find shards/json shards/script -type f | wc -l) - 1) / 512)))]" >> "$GITHUB_OUTPUT"
+        run: |
+          count=$((($(find shards/json shards/script -type f | wc -l) + 511) / 512))
+          echo "batches=[$(seq 0 $((count - 1)) | awk -v s="$GITHUB_RUN_NUMBER" -v n="$count" '{print ($1 + s) % n}' | paste -sd,)]" >> "$GITHUB_OUTPUT"
 
   ignore-notifications:
     name: Ignore Notifications
