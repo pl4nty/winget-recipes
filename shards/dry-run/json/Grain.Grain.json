@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "grain-lang",
+		"repo": "grain",
+		"tagRegex": "^grain-v"
+	},
+	"urls": [
+		"https://github.com/grain-lang/grain/releases/download/{github.rawTag}/grain-win-x64.exe"
+	]
+}

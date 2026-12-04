@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "kbkkb",
+		"repo": "APISwitch"
+	},
+	"urls": [
+		"https://github.com/kbkkb/APISwitch/releases/download/v{version}/APISwitch-Setup-v{version}.exe"
+	]
+}

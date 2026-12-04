@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "AzureAD",
+		"repo": "microsoft-authentication-cli"
+	},
+	"urls": [
+		"https://github.com/AzureAD/microsoft-authentication-cli/releases/download/{version}/azureauth-{version}-win-x64.zip",
+		"https://github.com/AzureAD/microsoft-authentication-cli/releases/download/{version}/azureauth-{version}-win-arm64.zip"
+	]
+}

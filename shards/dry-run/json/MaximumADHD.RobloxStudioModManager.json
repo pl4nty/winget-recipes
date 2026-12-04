@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "MaximumADHD",
+		"repo": "Roblox-Studio-Mod-Manager"
+	},
+	"urls": [
+		"https://github.com/MaximumADHD/Roblox-Studio-Mod-Manager/releases/download/v{version}/RobloxStudioModManager.exe"
+	]
+}
