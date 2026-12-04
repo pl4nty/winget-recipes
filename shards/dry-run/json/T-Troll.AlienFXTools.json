@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "T-Troll",
+		"repo": "alien-tools"
+	},
+	"urls": [
+		"https://github.com/T-Troll/alien-tools/releases/download/{version}/alienfx-tools.msi"
+	]
+}
