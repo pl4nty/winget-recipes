@@ -1,0 +1,15 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "display"
+	},
+	"urls": [
+		"https://apreltech.com/Downloads/HvManager.msi"
+	],
+	"state": {
+		"source": "response-header",
+		"url": "https://apreltech.com/Downloads/HvManager.msi",
+		"header": "last-modified"
+	}
+}
