@@ -3,9 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "asciimoo",
-		"repo": "hister"
+		"repo": "nogon"
 	},
 	"urls": [
-		"https://github.com/asciimoo/hister/releases/download/{github.rawTag}/hister_{version}_windows_amd64.exe"
+		"https://github.com/asciimoo/nogon/releases/download/{github.rawTag}/hister_{version}_windows_amd64.exe"
 	]
 }
