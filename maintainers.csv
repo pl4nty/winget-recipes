@@ -9411,7 +9411,7 @@ ViGEm.ViGEmBus,pl4nty,
 Vijua.KotobeeAuthor,spectopo,
 Vijua.KotobeeNarrator,spectopo,
 Vijua.KotobeeReader,spectopo,
-vim.vim,pl4nty,
+vim.vim,chrisbra,https://github.com/vim/vim-win32-installer/blob/master/.github/workflows/winget_stable.yml
 vim.vim.nightly,chrisbra,https://github.com/vim/vim-win32-installer/blob/master/.github/workflows/winget_stable.yml
 vinaypamnani.WMIExplorer,pl4nty,
 vinhnx.VTCode,spectopo,
