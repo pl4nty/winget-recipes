@@ -3,9 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "tsumind-org",
-		"repo": "tsuswico"
-	},
-	"urls": [
-		"https://github.com/tsumind-org/tsuswico/releases/download/v{version}/swico-setup-{version}.exe"
-	]
+		"repo": "tsuswico",
+		"method": "api-latest",
+		"assetRegex": "setup.*\\.exe$"
+	}
 }

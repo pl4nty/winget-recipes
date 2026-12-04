@@ -3,9 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "asciimoo",
-		"repo": "nogon"
-	},
-	"urls": [
-		"https://github.com/asciimoo/nogon/releases/download/{github.rawTag}/hister_{version}_windows_amd64.exe"
-	]
+		"repo": "nogon",
+		"method": "api-latest",
+		"assetRegex": "_windows_amd64\\.exe$"
+	}
 }
