@@ -10,5 +10,12 @@
 		{ "url": "https://www.farmanager.com/files/Far30b{version}.x64.{captures.date}.msi", "architecture": "x64" },
 		{ "url": "https://www.farmanager.com/files/Far30b{version}.x86.{captures.date}.msi", "architecture": "x86" },
 		{ "url": "https://www.farmanager.com/files/Far30b{version}.ARM64.{captures.date}.msi", "architecture": "arm64" }
-	]
+	],
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://raw.githubusercontent.com/FarGroup/FarManager/master/far/changelog",
+		"regex": "- build {version}\\s*([\\s\\S]*?)\\s*-{20,}",
+		"releaseNotesUrl": "https://raw.githubusercontent.com/FarGroup/FarManager/master/far/changelog",
+		"cleanup": false
+	}
 }

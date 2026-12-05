@@ -13,7 +13,11 @@
 		"header": "last-modified"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.raimersoft.com/php/radiomaximus_release.php"
+		"source": "html",
+		"sourceUrl": "https://www.raimersoft.com/php/radiomaximus_release.php",
+		"regex": "<h2>Version {version}</h2>([\\s\\S]*?)</div>",
+		"releaseNotesUrl": "https://www.raimersoft.com/php/radiomaximus_release.php",
+		"cleanup": false
 	},
 	"replace": true
 }

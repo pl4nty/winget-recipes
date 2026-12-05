@@ -8,5 +8,8 @@
 		"url": "https://download.anyviz.io/AnyVizUniversalCloudAdapter.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.anyviz.io/changelog/"
+	}
 }

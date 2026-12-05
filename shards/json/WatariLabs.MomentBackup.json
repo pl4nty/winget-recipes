@@ -6,6 +6,10 @@
 		"platforms": ["windows-x86_64-msi", "windows-aarch64-msi", "windows-x86_64-nsis", "windows-aarch64-nsis"]
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://momentbackup.com/changelog/"
+		"source": "html",
+		"sourceUrl": "https://momentbackup.com/changelog/",
+		"regex": "<article class=\"release-entry[^\"]*\" data-release-version=\"{version}\"[^>]*>([\\s\\S]*?)</article>",
+		"releaseNotesUrl": "https://momentbackup.com/changelog/#release-{version|.|-}",
+		"cleanup": false
 	}
 }
