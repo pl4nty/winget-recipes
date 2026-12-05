@@ -13,6 +13,7 @@
 		"source": "html",
 		"sourceUrl": "https://www.virtualhere.com/node/958",
 		"regex": "<p>{version} \\([^)]*\\)<br>-+</p>\\s*(<ul>[\\s\\S]*?</ul>)",
-		"releaseNotesUrl": "https://www.virtualhere.com/node/958#:~:text={version}"
+		"releaseNotesUrl": "https://www.virtualhere.com/node/958#:~:text={version}",
+		"cleanup": false
 	}
 }
