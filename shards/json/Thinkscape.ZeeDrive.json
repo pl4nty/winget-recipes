@@ -15,6 +15,7 @@
 		"source": "html",
 		"sourceUrl": "https://docs.zeedrive.com/resources/download",
 		"regex": "Version-{version}/ZeeDrive\\.exe\"[\\s\\S]*?<div role=\"cell\"[\\s\\S]*?<div role=\"cell\"[\\s\\S]*?<div role=\"cell\"[^>]*>([\\s\\S]*?)</div></div></div>",
-		"releaseNotesUrl": "https://docs.zeedrive.com/resources/download#version-history"
+		"releaseNotesUrl": "https://docs.zeedrive.com/resources/download#version-history",
+		"cleanup": false
 	}
 }
