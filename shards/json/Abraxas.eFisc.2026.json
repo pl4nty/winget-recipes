@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://steuerverwaltung.tg.ch/hilfsmittel/efisc-steuererklaerungssoftware/download-efisc2026.html/18120",
+		"regex": "href=\"https://efisc\\.kttg\\.ch/update/eFisc/2026/efisc2026-(\\d+(?:\\.\\d+)+-\\d+)-64bit\\.msi\""
+	},
+	"version": "{version|-|.}",
+	"urls": [
+		"https://efisc.kttg.ch/update/eFisc/2026/efisc2026-{version}-32bit.msi",
+		"https://efisc.kttg.ch/update/eFisc/2026/efisc2026-{version}-64bit.msi"
+	]
+}
