@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.teambition.com/site/client-config",
+		"regex": "\"pc\"\\s*:\\s*\"(?<url>https://[^\"]+/Teambition-(?<version>\\d+(?:\\.\\d+)+)-win\\.exe)\""
+	},
+	"urls": [
+		"{captures.url}"
+	]
+}
