@@ -15,7 +15,7 @@ jobs:
   fork-maintenance:
     name: Fork Maintenance
     runs-on: ubuntu-slim
-    timeout-minutes: 1
+    timeout-minutes: 10
     steps:
       - name: Install komac
         uses: UnownPlain/install-komac@7809fbdafd350643fe2a2d76d239ec2e80006fe6 # main
