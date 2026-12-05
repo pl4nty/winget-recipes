@@ -13,7 +13,11 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.4t-niagara.com/tray_history.html"
+		"source": "html",
+		"sourceUrl": "https://www.4t-niagara.com/tray_history.html",
+		"regex": "<h2>What[^<]*new in {version}\\?</h2>([\\s\\S]*?)(?=<br/>|<h2|<p class=\"delimiter)",
+		"releaseNotesUrl": "https://www.4t-niagara.com/tray_history.html",
+		"cleanup": false
 	},
 	"replace": true
 }

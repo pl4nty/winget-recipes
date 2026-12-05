@@ -13,7 +13,7 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://github.com/AdguardTeam/AdguardForWindows/releases"
+		"releaseNotesUrl": "https://adguard.com/en/versions/windows/beta.html"
 	},
 	"replace": true
 }

@@ -6,6 +6,10 @@
 	},
 	"urls": ["https://dl.waveterm.dev/releases-w2/Wave-win32-x64-{version}.msi"],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://docs.waveterm.dev/releasenotes"
+		"source": "html",
+		"sourceUrl": "https://docs.waveterm.dev/releasenotes",
+		"regex": "<h3[^>]*id=\"v{version|.|}--[^\"]*\">[\\s\\S]*?</h3>([\\s\\S]*?)(?=<h3|</article>|<footer)",
+		"releaseNotesUrl": "https://docs.waveterm.dev/releasenotes",
+		"cleanup": false
 	}
 }

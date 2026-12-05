@@ -8,5 +8,8 @@
 		"url": "https://download.eset.com/com/eset/tools/installers/live_eis/latest/eset_internet_security_live_installer.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://help.eset.com/changelogs/?product=eis"
+	}
 }

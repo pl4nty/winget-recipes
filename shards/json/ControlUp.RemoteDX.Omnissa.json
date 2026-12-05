@@ -12,5 +12,12 @@
 		"url": "https://downloads.controlup.com/RemoteDX/vmware/windows/curdx-windows-vmware.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://support.controlup.com/docs/remote-clients-plugins-latest",
+		"regex": "<h2[^>]*>\\s*Windows {version}\\s*</h2>([\\s\\S]*?)(?=<h2|For previous versions)",
+		"releaseNotesUrl": "https://support.controlup.com/docs/remote-clients-plugins-latest",
+		"cleanup": false
+	}
 }

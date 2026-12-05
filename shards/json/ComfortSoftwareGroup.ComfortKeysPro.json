@@ -13,7 +13,11 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.comfortsoftware.com/comfort-keys/version-history/"
+		"source": "html",
+		"sourceUrl": "https://www.comfortsoftware.com/comfort-keys/version-history/",
+		"regex": "<h4>Version {version|.0|}(?:\\.0)?\\s[^<]*</h4>([\\s\\S]*?)(?=<h4|<h5|</section)",
+		"releaseNotesUrl": "https://www.comfortsoftware.com/comfort-keys/version-history/",
+		"cleanup": false
 	},
 	"replace": true
 }
