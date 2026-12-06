@@ -9,6 +9,10 @@
 		{ "url": "https://dl.genymotion.com/releases/genymotion-{version}/genymotion-{version}.exe", "architecture": "x64" }
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://docs.genymotion.com/changelog/desktop/3_x/"
+		"source": "html",
+		"sourceUrl": "https://docs.genymotion.com/changelog/desktop/3_x/",
+		"regex": "<h2 id=\"[^\"]*\">{version}</h2>([\\s\\S]*?)(?=<h2|</article)",
+		"releaseNotesUrl": "https://docs.genymotion.com/changelog/desktop/3_x/#{version|.|}",
+		"cleanup": false
 	}
 }

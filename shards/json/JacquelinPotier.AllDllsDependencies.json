@@ -14,6 +14,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "http://jacquelin.potier.free.fr/AllDllDeps/history.php"
+		"source": "html",
+		"sourceUrl": "http://jacquelin.potier.free.fr/AllDllDeps/history.php",
+		"regex": "Version {version} &nbsp;[^<]*</td>\\s*</tr>\\s*<tr>\\s*<td[^>]*>([\\s\\S]*?)</td>",
+		"releaseNotesUrl": "http://jacquelin.potier.free.fr/AllDllDeps/history.php",
+		"cleanup": false
 	}
 }

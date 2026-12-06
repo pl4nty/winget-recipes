@@ -12,5 +12,12 @@
 		"url": "https://filemailprod.blob.core.windows.net/downloads/Apps/Filemail_Desktop_Setup_win64.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://www.filemail.com/news",
+		"regex": ">v{version|.0|(?:\\.0)?}</span>\\s*</div>\\s*(<h3[^>]*>[^<]*</h3>\\s*<div>\\s*<p[^>]*>[\\s\\S]*?</p>)",
+		"releaseNotesUrl": "https://www.filemail.com/news",
+		"cleanup": false
+	}
 }

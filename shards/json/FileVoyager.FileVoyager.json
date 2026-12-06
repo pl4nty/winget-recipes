@@ -10,6 +10,10 @@
 		"https://www.filevoyager.com/wp-content/uploads/FileVoyager_x86_Setup_{version}_Lite.exe"
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.filevoyager.com/doc/changelog/"
+		"source": "html",
+		"sourceUrl": "https://www.filevoyager.com/doc/changelog/",
+		"regex": "<strong>Release {version|.0|}</strong></u>([\\s\\S]*?)(?=<u><strong>Release |</div>)",
+		"releaseNotesUrl": "https://www.filevoyager.com/doc/changelog/",
+		"cleanup": false
 	}
 }

@@ -13,7 +13,11 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://ftp.hp.com/pub/caps-softpaq/cmit/support/HP_ImageDiags.html#:~:text=VERSION-,5.0.0.26,-Release"
+		"source": "html",
+		"sourceUrl": "https://ftp.hp.com/pub/caps-softpaq/cmit/support/HP_ImageDiags.html",
+		"regex": "<h3>VERSION {version}</h3>\\s*(<ul>[\\s\\S]*?</ul>)",
+		"releaseNotesUrl": "https://ftp.hp.com/pub/caps-softpaq/cmit/support/HP_ImageDiags.html#:~:text=VERSION%20{version}",
+		"cleanup": false
 	},
 	"replace": true
 }

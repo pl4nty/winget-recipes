@@ -9,6 +9,10 @@
 		"installer_url"
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://omnimend.com/changelog"
+		"source": "html",
+		"sourceUrl": "https://omnimend.com/changelog",
+		"regex": "<summary>\\s*<span>{version}</span>[\\s\\S]*?</summary>([\\s\\S]*?)</details>",
+		"releaseNotesUrl": "https://omnimend.com/changelog",
+		"cleanup": false
 	}
 }

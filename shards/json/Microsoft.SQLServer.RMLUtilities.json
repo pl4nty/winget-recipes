@@ -5,6 +5,10 @@
 		"id": 106287
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://learn.microsoft.com/en-us/troubleshoot/sql/tools/replay-markup-language-utility#download-location-and-version-history"
+		"source": "html",
+		"sourceUrl": "https://learn.microsoft.com/en-us/troubleshoot/sql/tools/replay-markup-language-utility",
+		"regex": "<td><a[^>]*>{version}</a></td>\\s*<td>([\\s\\S]*?)</td>",
+		"releaseNotesUrl": "https://learn.microsoft.com/en-us/troubleshoot/sql/tools/replay-markup-language-utility#download-location-and-version-history",
+		"cleanup": false
 	}
 }

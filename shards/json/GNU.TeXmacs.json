@@ -7,6 +7,10 @@
 	},
 	"urls": ["https://www.texmacs.org/Download/ftp/tmftp/windows/TeXmacs-{version}-x86_64.exe"],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.texmacs.org/tmweb/about/changes.en.html"
+		"source": "html",
+		"sourceUrl": "https://www.texmacs.org/tmweb/about/changes.en.html",
+		"regex": "(<li>\\s*<p>[^<]*\\({version}\\)[\\s\\S]*?)(?=<li>\\s*<p>[^<]*\\((?!{version}\\))\\d[\\d.]*\\)\\.?\\s*</p>|</ul>)",
+		"releaseNotesUrl": "https://www.texmacs.org/tmweb/about/changes.en.html",
+		"cleanup": false
 	}
 }

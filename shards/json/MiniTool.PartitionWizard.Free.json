@@ -10,6 +10,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.partitionwizard.com/upgrade-history.html"
+		"source": "html",
+		"sourceUrl": "https://www.partitionwizard.com/upgrade-history.html",
+		"regex": "<h2>V{version|.0|(?:\\.0)?} <span[\\s\\S]*?</h2>([\\s\\S]*?)</div>",
+		"releaseNotesUrl": "https://www.partitionwizard.com/upgrade-history.html",
+		"cleanup": false
 	}
 }
