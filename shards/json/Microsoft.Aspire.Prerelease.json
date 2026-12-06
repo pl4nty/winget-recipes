@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "redirect-match",
+	"redirectMatch": {
+		"url": [
+			"https://aka.ms/dotnet/9/aspire/daily/aspire-cli-win-x64.zip",
+			"https://aka.ms/dotnet/9/aspire/daily/aspire-cli-win-arm64.zip"
+		],
+		"regex": "/aspire/(\\d+(?:\\.\\d+)+-preview\\.\\d+(?:\\.\\d+)+)/aspire-cli-win-"
+	},
+	"releaseNotes": {
+		"releaseNotesUrl": "https://aspire.dev/whats-new/"
+	}
+}
