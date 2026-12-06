@@ -8,7 +8,7 @@
 	"urls": [
 		{
 			"url": "https://thinkscapestorage.blob.core.windows.net/zeedrive/Version-{version}/ZeeDrive.msi",
-			"architecture": "x86"
+			"architecture": "x64"
 		}
 	],
 	"releaseNotes": {
