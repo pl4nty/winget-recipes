@@ -1,0 +1,10 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "product"
+	},
+	"urls": [
+		"https://desktop-app.ajax.systems/app_main/resources/downloads/windows64/AjaxMainSetup64.exe"
+	]
+}

@@ -1,0 +1,10 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "redirect-match",
+	"redirectMatch": {
+		"url": [
+			"https://desktop.backyard.ai/download/win32"
+		],
+		"regex": "Backyard\\.AI-Setup-(\\d+(?:\\.\\d+)+)\\.exe"
+	}
+}

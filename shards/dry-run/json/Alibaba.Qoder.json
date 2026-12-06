@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "electron-builder",
+	"electronBuilder": {
+		"url": "https://download.qoder.com.cn/qoder-app/releases/latest.yml"
+	},
+	"urls": [
+		"https://download.qoder.com.cn/qoder-app/releases/{version}/Qoder-win-x64-user.exe",
+		"https://download.qoder.com.cn/qoder-app/releases/{version}/Qoder-win-x64-system.exe"
+	]
+}

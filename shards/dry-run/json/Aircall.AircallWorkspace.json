@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "sort-versions",
+	"sortVersions": {
+		"url": "https://download-electron.aircall.io/aircall-workspace/RELEASES",
+		"regex": "Aircall-Workspace-(\\d+(?:\\.\\d+)+)-full\\.nupkg"
+	},
+	"urls": [
+		"https://download-electron.aircall.io/aircall-workspace/Aircall-Workspace-{version}-x64.exe",
+		"https://download-electron.aircall.io/aircall-workspace/Aircall-Workspace-{version}-x64.msi"
+	]
+}
