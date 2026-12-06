@@ -1,0 +1,15 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://pcxviewer.com/",
+		"regex": "FREE PCX Viewer (\\d+(?:\\.\\d+)+)<"
+	},
+	"version": "{version}.0.0",
+	"urls": [
+		{
+			"url": "https://pcxviewer.com/pcxviewersetup.exe",
+			"architecture": "x64"
+		}
+	]
+}
