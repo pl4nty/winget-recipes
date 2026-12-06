@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "travisgoodspeed",
+		"repo": "maskromtool",
+		"method": "api-list",
+		"kind": "prerelease"
+	},
+	"urls": [
+		"https://github.com/travisgoodspeed/maskromtool/releases/download/v{version}/maskromtool-win-x64.zip",
+		"https://github.com/travisgoodspeed/maskromtool/releases/download/v{version}/maskromtool-win-arm64.zip"
+	]
+}

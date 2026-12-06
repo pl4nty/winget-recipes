@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "seakee",
+		"repo": "CPA-Manager-Plus"
+	},
+	"urls": [
+		"https://github.com/seakee/CPA-Manager-Plus/releases/download/v{version}/cpa-manager-plus_v{version}_windows_amd64.zip",
+		"https://github.com/seakee/CPA-Manager-Plus/releases/download/v{version}/cpa-manager-plus_v{version}_windows_arm64.zip"
+	]
+}

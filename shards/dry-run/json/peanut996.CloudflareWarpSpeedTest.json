@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "puzige",
+		"repo": "CloudflareWarpSpeedTest"
+	},
+	"urls": [
+		"https://github.com/puzige/CloudflareWarpSpeedTest/releases/download/{version}/CloudflareWarpSpeedTest-{version}-windows-amd64.zip"
+	]
+}

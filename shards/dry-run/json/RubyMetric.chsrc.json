@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "RubyMetric",
+		"repo": "chsrc",
+		"method": "api-list",
+		"kind": "prerelease"
+	},
+	"urls": [
+		"https://github.com/RubyMetric/chsrc/releases/download/v{version}/chsrc-x86-windows.exe",
+		"https://github.com/RubyMetric/chsrc/releases/download/v{version}/chsrc-x64-windows.exe"
+	]
+}
