@@ -1,0 +1,15 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "product"
+	},
+	"urls": [
+		"https://www.aomeiget.com/download/pa/arm64/PAssist_Std_ARM64.exe"
+	],
+	"state": {
+		"source": "response-header",
+		"url": "https://www.aomeiget.com/download/pa/arm64/PAssist_Std_ARM64.exe",
+		"header": "content-length"
+	}
+}
