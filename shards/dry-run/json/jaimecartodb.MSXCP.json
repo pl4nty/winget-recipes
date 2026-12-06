@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "jaimecartodb",
+		"repo": "msxcp-installer"
+	},
+	"urls": [
+		"https://github.com/jaimecartodb/msxcp-installer/releases/download/v{version}/MSXCP-{version}.zip"
+	]
+}

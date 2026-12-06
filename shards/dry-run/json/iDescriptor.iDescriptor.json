@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "iDescriptor",
+		"repo": "iDescriptor"
+	},
+	"urls": [
+		"https://github.com/iDescriptor/iDescriptor/releases/download/{version}/iDescriptor-{version}-Windows_x86_64.msi"
+	]
+}
