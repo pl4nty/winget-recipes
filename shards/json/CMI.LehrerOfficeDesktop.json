@@ -12,5 +12,8 @@
 		"url": "https://cmi.ch/lo/dateien/easy/lo_desktop_windows.exe",
 		"header": "last-modified"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://cmi.ch/lo-download-uebersicht/versionsgeschichte/"
+	}
 }

@@ -12,6 +12,10 @@
 		}
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.doxygen.nl/manual/changelog.html"
+		"source": "html",
+		"sourceUrl": "https://www.doxygen.nl/manual/changelog.html",
+		"regex": "id=\"log_{version|.|_}\"></a>\\s*Release[^<]*</h2>([\\s\\S]*?)(?=<h[12] class=\"doxsection\")",
+		"releaseNotesUrl": "https://www.doxygen.nl/manual/changelog.html#log_{version|.|_}",
+		"cleanup": false
 	}
 }
