@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "mmalmi",
+		"repo": "nostr-vpn"
+	},
+	"urls": [
+		"https://github.com/mmalmi/nostr-vpn/releases/download/v{version}/nostr-vpn-v{version}-windows-x64-setup.exe"
+	]
+}

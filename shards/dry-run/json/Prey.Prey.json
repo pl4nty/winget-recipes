@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "prey",
+		"repo": "prey-node-client"
+	},
+	"urls": [
+		"https://github.com/prey/prey-node-client/releases/download/v{version}/prey-windows-{version}-x86.msi",
+		"https://github.com/prey/prey-node-client/releases/download/v{version}/prey-windows-{version}-x64.msi"
+	]
+}
