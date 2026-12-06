@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Orbmu2k",
+		"repo": "nvidiaProfileInspector",
+		"method": "api-list",
+		"kind": "all"
+	},
+	"urls": [
+		{ "url": "https://github.com/Orbmu2k/nvidiaProfileInspector/releases/download/{github.rawTag}/nvidiaProfileInspector.zip", "architecture": "x64" }
+	]
+}
