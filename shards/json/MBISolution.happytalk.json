@@ -1,0 +1,7 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "electron-builder",
+	"electronBuilder": {
+		"url": "https://happytalk-desktop.s3.ap-northeast-2.amazonaws.com/windows/production/latest.yml"
+	}
+}
