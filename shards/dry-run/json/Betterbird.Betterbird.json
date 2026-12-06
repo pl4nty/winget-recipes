@@ -1,0 +1,18 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.betterbird.eu/downloads/index.php",
+		"regex": "Current version: Betterbird [^(<]*\\((?<version>\\d+(?:\\.\\d+)+)(?<suffix>[a-z]*-bb\\d+),"
+	},
+	"urls": [
+		"https://www.betterbird.eu/downloads/WindowsInstaller/betterbird-{version}{captures.suffix}.en-US.win64.installer.exe",
+		"https://www.betterbird.eu/downloads/WindowsInstaller/betterbird-{version}{captures.suffix}.de.win64.installer.exe",
+		"https://www.betterbird.eu/downloads/WindowsInstaller/betterbird-{version}{captures.suffix}.es-ES.win64.installer.exe",
+		"https://www.betterbird.eu/downloads/WindowsInstaller/betterbird-{version}{captures.suffix}.fr.win64.installer.exe",
+		"https://www.betterbird.eu/downloads/WindowsInstaller/betterbird-{version}{captures.suffix}.it.win64.installer.exe",
+		"https://www.betterbird.eu/downloads/WindowsInstaller/betterbird-{version}{captures.suffix}.ja.win64.installer.exe",
+		"https://www.betterbird.eu/downloads/WindowsInstaller/betterbird-{version}{captures.suffix}.nl.win64.installer.exe",
+		"https://www.betterbird.eu/downloads/WindowsInstaller/betterbird-{version}{captures.suffix}.ru.win64.installer.exe"
+	]
+}

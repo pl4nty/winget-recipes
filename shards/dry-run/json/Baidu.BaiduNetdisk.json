@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://pan.baidu.com/disk/cmsdata?platform=guanjia",
+		"regex": "\"url\":\"(?<url>https://issuepcdn\\.baidupcs\\.com/issue/netdisk/yunguanjia/BaiduNetdisk_(?<version>\\d+\\.\\d+\\.\\d+)\\.\\d+\\.exe)\""
+	},
+	"urls": [
+		"{captures.url}"
+	]
+}
