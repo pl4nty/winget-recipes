@@ -10,6 +10,10 @@
 		"https://www.virtualhere.com/sites/default/files/usbserver/vhusbdwinarmw64.exe"
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.virtualhere.com/node/958#:~:text={version}"
+		"source": "html",
+		"sourceUrl": "https://www.virtualhere.com/node/958",
+		"regex": "<p>{version} \\([^)]*\\)<br>-+</p>\\s*(<ul>[\\s\\S]*?</ul>)",
+		"releaseNotesUrl": "https://www.virtualhere.com/node/958#:~:text={version}",
+		"cleanup": false
 	}
 }

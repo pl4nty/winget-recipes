@@ -4,6 +4,7 @@
 	"github": {
 		"owner": "fosrl",
 		"repo": "windows-linux",
+		"method": "api-list",
 		"tagRegex": "^windows-"
 	},
 	"urls": [
