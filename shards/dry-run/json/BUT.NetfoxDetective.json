@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://netfox.fit.vutbr.cz/Download.en.html",
+		"regex": "href=[\"']/Downloads/Netfox\\.Detective\\.(\\d+(?:\\.\\d+)+)\\.msi[\"']"
+	},
+	"urls": [
+		"https://netfox.fit.vutbr.cz/Downloads/Netfox.Detective.{version}.msi"
+	]
+}
