@@ -1,0 +1,21 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.winnc.com/releases/",
+		"regex": "<h4>WinNc (\\d+(?:\\.\\d+)+) - "
+	},
+	"urls": [
+		{
+			"url": "https://www.winnc.com/setup.exe",
+			"architecture": "x64"
+		},
+		{
+			"url": "https://www.winnc.com/setup32.exe",
+			"architecture": "x86"
+		}
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.winnc.com/releases/"
+	}
+}
