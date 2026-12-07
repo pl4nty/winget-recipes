@@ -4,6 +4,7 @@
 	"github": {
 		"owner": "qingjian-team",
 		"repo": "qingjian",
+		"method": "api-list",
 		"tagRegex": "^windows-v"
 	},
 	"urls": [
