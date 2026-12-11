@@ -5,6 +5,6 @@
 		"owner": "kooyoseb",
 		"repo": "hython",
 		"method": "api-sort",
-		"assetRegex": "^(?:Hython\\-\\d+\\.\\d+\\.\\d+\\-x64\\.msi|Hython\\-\\d+\\.\\d+\\.\\d+\\-setup\\.exe)$"
+		"assetRegex": "^Hython\\-\\d+\\.\\d+\\.\\d+\\-x64\\.msi$"
 	}
 }
