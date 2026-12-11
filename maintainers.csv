@@ -4646,6 +4646,7 @@ srinivas-batthula.devops-monitor,pl4nty,
 srjuddington.slade,pl4nty,
 srwi.EverythingToolbar.Deskband,srwi,https://github.com/srwi/EverythingToolbar/blob/develop/.github/workflows/winget-release.yml
 srwi.EverythingToolbar.Launcher,srwi,https://github.com/srwi/EverythingToolbar/blob/develop/.github/workflows/winget-release.yml
+SSMS.*,esrp-winget-prod[bot],
 stabldev.torrra,stabldev,https://github.com/stabldev/torrra/blob/main/.github/workflows/release.yml
 Stacher.Stacher,pl4nty,
 stacklok.frizbee,damn-good-b0t,
