@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "dthcst",
+		"repo": "fregonator",
+		"method": "api-latest",
+		"assetRegex": "^(?:FREGONATOR\\-\\d+\\.\\d+\\-Setup\\.exe)$"
+	},
+	"version": "{version}.0"
+}
