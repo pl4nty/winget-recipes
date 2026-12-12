@@ -8,5 +8,8 @@
 		"url": "https://akamaicdn.webex.com/client/webexapp.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://help.webex.com/en-us/article/xcwws1"
+	}
 }

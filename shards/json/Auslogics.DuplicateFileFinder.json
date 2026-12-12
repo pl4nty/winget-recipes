@@ -10,6 +10,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.auslogics.com/en/software/duplicate-file-finder/ajax/history/"
+		"source": "html",
+		"sourceUrl": "https://www.auslogics.com/en/software/duplicate-file-finder/ajax/history/",
+		"regex": "d-history-version\">{version}</span>\\s*(<ul class=\"d-history-changes\">[\\s\\S]*?</ul>)",
+		"releaseNotesUrl": "https://www.auslogics.com/en/software/duplicate-file-finder/ajax/history/",
+		"cleanup": false
 	}
 }

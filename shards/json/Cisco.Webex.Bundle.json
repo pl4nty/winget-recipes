@@ -14,6 +14,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://help.webex.com/en-us/article/mqkve8/Webex-App-%7C-Release-notes"
+		"source": "html",
+		"sourceUrl": "https://help.webex.com/en-us/article/mqkve8/Webex-App-%7C-Release-notes",
+		"regex": "<section class=\"section\"[^>]*>((?:(?!</section>)[\\s\\S])*?Windows—{version}<(?:(?!</section>)[\\s\\S])*)</section>",
+		"releaseNotesUrl": "https://help.webex.com/en-us/article/mqkve8/Webex-App-%7C-Release-notes",
+		"cleanup": false
 	}
 }

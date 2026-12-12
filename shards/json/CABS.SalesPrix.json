@@ -12,5 +12,12 @@
 		"url": "https://www.scanprix.de/Setup/Setup_SalesPrix.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://www.scanprix.de/update.html",
+		"regex": "<a id=\"v\\d+\">{version}</a></td><td>[^<]*</td>\\s*<td>([\\s\\S]*?)</td>",
+		"releaseNotesUrl": "https://www.scanprix.de/update.html",
+		"cleanup": false
+	}
 }
