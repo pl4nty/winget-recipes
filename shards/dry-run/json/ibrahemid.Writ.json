@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "ibrahemid",
+		"repo": "jotra"
+	},
+	"urls": [
+		"https://github.com/ibrahemid/jotra/releases/download/v{version}/Jotra_{version}_x64_en-US.msi"
+	]
+}

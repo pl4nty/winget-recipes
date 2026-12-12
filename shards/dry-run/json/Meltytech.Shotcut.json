@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "mltframework",
+		"repo": "shotcut"
+	},
+	"urls": [
+		"https://github.com/mltframework/shotcut/releases/download/v{version}/shotcut-win64-{version}.exe",
+		"https://github.com/mltframework/shotcut/releases/download/v{version}/shotcut-win_ARM-{version}.exe"
+	]
+}

@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "LenovoLegionToolkit-Team",
+		"repo": "LenovoLegionToolkit"
+	},
+	"urls": [
+		"https://github.com/LenovoLegionToolkit-Team/LenovoLegionToolkit/releases/download/v{version}/LenovoLegionToolkitSetup-v{version}.exe"
+	]
+}
