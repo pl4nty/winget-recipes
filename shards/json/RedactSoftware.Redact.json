@@ -3,5 +3,8 @@
 	"strategy": "electron-builder",
 	"electronBuilder": {
 		"url": "https://update-desktop.redact.dev/build/latest.yml"
+	},
+	"releaseNotes": {
+		"releaseNotesUrl": "https://redact.dev/changelog"
 	}
 }

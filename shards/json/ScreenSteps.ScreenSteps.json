@@ -12,5 +12,12 @@
 		"url": "https://www.bluemangolearning.com/download/screensteps/4_0/release/ScreenSteps.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://www.bluemangolearning.com/download/screensteps/4_0/auto_update/release/4.7.2-732/release-notes.html",
+		"regex": "(<h1>Version {version|.|\\D+}</h1>[\\s\\S]*?)(?=<h1>|</body>)",
+		"releaseNotesUrl": "https://www.bluemangolearning.com/download/screensteps/4_0/auto_update/release/4.7.2-732/release-notes.html",
+		"cleanup": false
+	}
 }

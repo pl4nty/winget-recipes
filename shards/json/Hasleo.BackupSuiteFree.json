@@ -13,7 +13,11 @@
 		"header": "last-modified"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.easyuefi.com/backup-software/tech-spec.html"
+		"source": "html",
+		"sourceUrl": "https://www.easyuefi.com/backup-software/tech-spec.html",
+		"regex": "<h3><span[^>]*>Version</span> {version} [\\s\\S]*?</h3>\\s*(<ul>[\\s\\S]*?</ul>)",
+		"releaseNotesUrl": "https://www.easyuefi.com/backup-software/tech-spec.html#changelog",
+		"cleanup": false
 	},
 	"replace": true
 }

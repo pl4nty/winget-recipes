@@ -13,7 +13,11 @@
 		}
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.nirsoft.net/utils/shman.html#:~:text=Versions%20History"
+		"source": "html",
+		"sourceUrl": "https://www.nirsoft.net/utils/shman.html",
+		"regex": "(<li>Version {version}:[\\s\\S]*?)(?=<li>Version |</ul>\\s*</ul>|<p>)",
+		"releaseNotesUrl": "https://www.nirsoft.net/utils/shman.html#:~:text=Versions%20History",
+		"cleanup": false
 	},
 	"replace": true
 }

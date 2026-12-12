@@ -12,5 +12,8 @@
 		"url": "https://turbofix.it/TurboFix-Setup.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://turbofix.it/novita"
+	}
 }

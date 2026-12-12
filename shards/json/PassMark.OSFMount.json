@@ -10,6 +10,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.osforensics.com/tools/mount-disk-images.html"
+		"source": "html",
+		"sourceUrl": "https://www.osforensics.com/tools/mount-disk-images.html",
+		"regex": "<h3 class=\"[^\"]*whats-new_title-block\">v{version|.0|(?:\\.0)?},[^<]*</h3>([\\s\\S]*?)</div>",
+		"releaseNotesUrl": "https://www.osforensics.com/tools/mount-disk-images.html",
+		"cleanup": false
 	}
 }
