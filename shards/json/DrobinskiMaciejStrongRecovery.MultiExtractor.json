@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.multiextractor.com/index.html",
+		"regex": "og:title\" content=\"MultiExtractor (\\d+(?:\\.\\d+)+)"
+	},
+	"urls": [
+		"https://www.multiextractor.com/xdownload.php?xfile=MultiExtractor.exe"
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.multiextractor.com/index.html#History"
+	}
+}
