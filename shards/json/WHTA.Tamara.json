@@ -1,0 +1,9 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "tekniskakustik",
+		"repo": "tamara"
+	},
+	"urls": ["https://github.com/tekniskakustik/tamara/releases/download/{version}/installer.exe"]
+}
