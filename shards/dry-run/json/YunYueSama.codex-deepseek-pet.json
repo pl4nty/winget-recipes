@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "YunYueSama",
+		"repo": "codex-deepseek-pet",
+		"method": "api-list",
+		"kind": "prerelease"
+	},
+	"urls": [
+		"https://github.com/YunYueSama/codex-deepseek-pet/releases/download/v{version}/codex-deepseek-pet-Setup-{version}-x64.exe"
+	]
+}
