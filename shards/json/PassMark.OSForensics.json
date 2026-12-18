@@ -8,6 +8,12 @@
 		"url": "https://www.osforensics.com/downloads/OSForensics.exe",
 		"header": "etag"
 	},
-	"releaseNotes": { "releaseNotesUrl": "https://www.osforensics.com/whats-new.html" },
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://www.osforensics.com/whats-new.html",
+		"regex": "<h3 class=\"[^\"]*whats-new_title-block\">V{version|.|[^<]*?}[^<]*</h3>([\\s\\S]*?)</div>",
+		"releaseNotesUrl": "https://www.osforensics.com/whats-new.html",
+		"cleanup": false
+	},
 	"replace": true
 }

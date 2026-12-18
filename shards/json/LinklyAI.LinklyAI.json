@@ -8,6 +8,10 @@
 		"https://updater.linkly.ai/v3/v{version}/Linkly%20AI_{version}_x64-setup.exe"
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://linkly.ai/docs/en/changelog#2026-08-14"
+		"source": "html",
+		"sourceUrl": "https://linkly.ai/docs/en/changelog",
+		"regex": "data-component-part=\"update-description\"[^>]*>v{version}</div>[\\s\\S]*?data-component-part=\"update-content\"[^>]*>([\\s\\S]*?)(?=<div[^>]*id=\"\\d\\d\\d\\d-\\d\\d-\\d\\d\"|</article|<footer)",
+		"releaseNotesUrl": "https://linkly.ai/docs/en/changelog",
+		"cleanup": false
 	}
 }

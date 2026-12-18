@@ -19,5 +19,8 @@
 		"url": "https://download.keepersecurity.com/forcefield/keeperforcefield.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://docs.keeper.io/en/release-notes/desktop/forcefield"
+	}
 }

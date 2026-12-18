@@ -12,5 +12,12 @@
 		"url": "https://download.visualstudio.microsoft.com/download/pr/10912041/cee5d6bca2ddbcd039da727bf4acb48a/vcredist_x64.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://support.microsoft.com/en-us/help/4032938/update-for-visual-c-2013-redistributable-package",
+		"regex": "(<h2 id=\"symptoms\">[\\s\\S]*?)<h3 id=\"microsoft-download-center\"",
+		"releaseNotesUrl": "https://support.microsoft.com/en-us/help/4032938/update-for-visual-c-2013-redistributable-package",
+		"cleanup": false
+	}
 }

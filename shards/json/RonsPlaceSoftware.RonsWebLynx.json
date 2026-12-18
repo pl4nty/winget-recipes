@@ -7,6 +7,10 @@
 	},
 	"urls": ["https://www.ronsplace.ca/contentproduct/linkr/setup.exe"],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.ronsplace.ca/staticlink/product/linkr/history"
+		"source": "html",
+		"sourceUrl": "https://www.ronsplace.ca/staticlink/product/linkr/history",
+		"regex": "<h3 id=\"version-{version}\">[^<]*</h3>([\\s\\S]*?)(?=<h3|</div>)",
+		"releaseNotesUrl": "https://www.ronsplace.ca/staticlink/product/linkr/history#version-{version}",
+		"cleanup": false
 	}
 }

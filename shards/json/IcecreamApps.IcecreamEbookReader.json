@@ -14,6 +14,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://icecreamapps.com/Ebook-Reader/changelog.html"
+		"source": "html",
+		"sourceUrl": "https://icecreamapps.com/Ebook-Reader/changelog.html",
+		"regex": "<div class=.version-caption.>{version}</div>[\\s\\S]*?<div class=.version-log.>([\\s\\S]*?)</div>",
+		"releaseNotesUrl": "https://icecreamapps.com/Ebook-Reader/changelog.html",
+		"cleanup": false
 	}
 }

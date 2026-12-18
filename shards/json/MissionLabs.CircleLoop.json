@@ -1,5 +1,8 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "electron-builder",
-	"electronBuilder": { "url": "https://desktop-circleloop-prd.s3.eu-west-2.amazonaws.com/latest.yml" }
+	"electronBuilder": { "url": "https://desktop-circleloop-prd.s3.eu-west-2.amazonaws.com/latest.yml" },
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.circleloop.com/release-notes/"
+	}
 }

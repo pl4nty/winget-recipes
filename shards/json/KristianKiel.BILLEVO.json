@@ -5,6 +5,10 @@
 		"url": "https://downloads.billevo.de/latest.yml"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://billevo.de/updates"
+		"source": "html",
+		"sourceUrl": "https://billevo.de/updates",
+		"regex": "<span[^>]*>BILLEVO</span><span[^>]*>{version}</span></div>([\\s\\S]*?)</article>",
+		"releaseNotesUrl": "https://billevo.de/updates",
+		"cleanup": false
 	}
 }

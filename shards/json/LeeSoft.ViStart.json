@@ -13,7 +13,11 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://lee-soft.com/vistart/whats-new/"
+		"source": "html",
+		"sourceUrl": "https://lee-soft.com/vistart/whats-new/",
+		"regex": "<h1>ViStart is now on {version}</h1>[\\s\\S]*?<h2>What changed</h2>\\s*(<ul>[\\s\\S]*?</ul>)",
+		"releaseNotesUrl": "https://lee-soft.com/vistart/whats-new/",
+		"cleanup": false
 	},
 	"replace": true
 }

@@ -10,5 +10,12 @@
 		"url": "https://filestore.novabackup.com/Downloads/NovaBACKUP/Current/Setup-NB-Server-Agent.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://support.novabackup.com/knowledgebase/current-novabackup-version-changelog",
+		"regex": "<h4>(?:{version|.|(?:.}|(?!){version|.|)?|(?!)})</h4>([\\s\\S]*?)(?=<h4>[\\d.]+</h4>|<h4>Known Issues|<h3)",
+		"releaseNotesUrl": "https://support.novabackup.com/knowledgebase/current-novabackup-version-changelog",
+		"cleanup": false
+	}
 }
