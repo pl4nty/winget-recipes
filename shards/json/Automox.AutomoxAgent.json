@@ -12,5 +12,8 @@
 		"url": "https://console.automox.com/installers/Automox_Installer-latest.msi",
 		"header": "etag"
 	},
+	"releaseNotes": {
+		"releaseNotesUrl": "https://docs.automox.com/product/Product_Documentation/Release_Notes/Agent_Release_Notes/Agent_{version}_Release_Notes.htm"
+	},
 	"replace": true
 }
