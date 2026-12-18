@@ -1,0 +1,15 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "oneclick",
+		"repo": "rubyinstaller2",
+		"tagRegex": "^RubyInstaller-",
+		"method": "api-list",
+		"kind": "prerelease"
+	},
+	"urls": [
+		"https://github.com/oneclick/rubyinstaller2/releases/download/{github.rawTag}/rubyinstaller-devkit-{version}-x64.exe",
+		"https://github.com/oneclick/rubyinstaller2/releases/download/{github.rawTag}/rubyinstaller-devkit-{version}-arm.exe"
+	]
+}

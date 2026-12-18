@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Vencord",
+		"repo": "Installer",
+		"method": "api-list",
+		"kind": "prerelease"
+	},
+	"urls": [
+		"https://github.com/Vencord/Installer/releases/download/v{version}/VencordInstallerCli.exe"
+	]
+}

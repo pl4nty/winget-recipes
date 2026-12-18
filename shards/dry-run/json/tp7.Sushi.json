@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "tp7",
+		"repo": "Sushi"
+	},
+	"urls": [
+		"https://github.com/tp7/Sushi/releases/download/{version}/Sushi.{version}.zip"
+	]
+}

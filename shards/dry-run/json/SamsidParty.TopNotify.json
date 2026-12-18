@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "SamsidParty",
+		"repo": "TopNotify"
+	},
+	"version": "{version}.0",
+	"urls": [
+		"https://github.com/SamsidParty/TopNotify/releases/download/{github.rawTag}/TopNotify.Msix",
+		"https://github.com/SamsidParty/TopNotify/releases/download/{github.rawTag}/TopNotify.ARM64.Msix"
+	]
+}

@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "vial-kb",
+		"repo": "vial-gui"
+	},
+	"urls": [
+		"https://github.com/vial-kb/vial-gui/releases/download/v{version}/Vial-v{version}-setup.exe"
+	]
+}

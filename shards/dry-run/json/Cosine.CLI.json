@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "CosineAI",
+		"repo": "cli"
+	},
+	"urls": [
+		"https://github.com/CosineAI/cli/releases/download/{version}/cos-windows-amd64.zip"
+	]
+}

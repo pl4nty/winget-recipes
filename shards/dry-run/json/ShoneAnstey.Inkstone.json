@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "ShoneAnstey",
+		"repo": "Inkstone"
+	},
+	"urls": [
+		"https://github.com/ShoneAnstey/Inkstone/releases/download/v{version}/Inkstone-Setup.exe"
+	]
+}

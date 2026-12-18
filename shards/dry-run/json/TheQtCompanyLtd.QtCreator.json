@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "qt-creator",
+		"repo": "qt-creator",
+		"method": "api-list",
+		"kind": "prerelease"
+	},
+	"urls": [
+		"https://github.com/qt-creator/qt-creator/releases/download/v{version}/qtcreator-windows-x64-msvc-{version}.msi"
+	]
+}
