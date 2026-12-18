@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "qjfoidnh",
+		"repo": "BaiduPCS-Go"
+	},
+	"urls": [
+		"https://github.com/qjfoidnh/BaiduPCS-Go/releases/download/v{version}/BaiduPCS-Go-v{version}-windows-x86.zip",
+		"https://github.com/qjfoidnh/BaiduPCS-Go/releases/download/v{version}/BaiduPCS-Go-v{version}-windows-x64.zip",
+		"https://github.com/qjfoidnh/BaiduPCS-Go/releases/download/v{version}/BaiduPCS-Go-v{version}-windows-arm.zip"
+	]
+}

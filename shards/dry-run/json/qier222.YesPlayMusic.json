@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "qier222",
+		"repo": "YesPlayMusic"
+	},
+	"urls": [
+		"https://github.com/qier222/YesPlayMusic/releases/download/v{version}/YesPlayMusic-{version}-windows-x64-setup.exe"
+	]
+}
