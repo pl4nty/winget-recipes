@@ -1,0 +1,16 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "json",
+	"json": {
+		"url": "https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery?api-version=3.0-preview.1",
+		"method": "post",
+		"body": {
+			"filters": [{ "criteria": [{ "filterType": 7, "value": "SSIS.MicrosoftDataToolsIntegrationServices" }] }],
+			"flags": 914
+		},
+		"path": "results.0.extensions.0.versions.0.version"
+	},
+	"version": { "source": "display" },
+	"urls": ["{data.results.0.extensions.0.versions.0.assetUri}/Microsoft.DataTools.IntegrationServices.exe"],
+	"state": { "source": "value", "value": "{version}" }
+}
