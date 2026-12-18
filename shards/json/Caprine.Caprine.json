@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "sindresorhus",
+		"repo": "caprine"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/sindresorhus/caprine/releases/download/{github.rawTag}/Caprine-Setup-{version}.exe",
+			"architecture": "x64"
+		}
+	]
+}
