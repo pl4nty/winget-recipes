@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Jagogency",
+		"repo": "Jagogency-KasirPOS-Releases"
+	},
+	"urls": [
+		"https://github.com/Jagogency/Jagogency-KasirPOS-Releases/releases/download/v{version}/Kasir-POS-Setup-{version}.exe"
+	]
+}

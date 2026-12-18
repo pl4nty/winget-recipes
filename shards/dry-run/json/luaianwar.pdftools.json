@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "LoayCpp",
+		"repo": "Pdf-Tools-Csharp"
+	},
+	"urls": [
+		"https://github.com/LoayCpp/Pdf-Tools-Csharp/releases/download/v{version}/PDF.Tools.setup.exe"
+	]
+}

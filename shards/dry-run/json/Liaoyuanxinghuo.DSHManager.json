@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Liaoyuanxinghuo",
+		"repo": "DSH-Plugin-Manager"
+	},
+	"urls": [
+		"https://github.com/Liaoyuanxinghuo/DSH-Plugin-Manager/releases/download/V{version}/DSH.Manager_{version}_x64-setup.exe"
+	]
+}

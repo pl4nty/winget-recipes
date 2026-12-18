@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "maojindao55",
+		"repo": "etcder"
+	},
+	"urls": [
+		"https://github.com/maojindao55/etcder/releases/download/v{version}/EtcderV{version}.msi"
+	]
+}

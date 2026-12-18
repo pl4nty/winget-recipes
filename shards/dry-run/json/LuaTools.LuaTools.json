@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "madoiscool",
+		"repo": "LuaTools"
+	},
+	"urls": [
+		"https://github.com/madoiscool/LuaTools/releases/download/v{version}/LuaTools-win-Portable.zip"
+	]
+}
