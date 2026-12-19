@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://agtek.com/services-support/product-downloads/",
+		"regex": "<td class=\"td-filename\">Trackwork4D[\\d.]*x64\\.exe\\s*</td>\\s*<td class=\"td-version\">(?<version>\\d+(?:\\.\\d+)+)</td>(?:(?!</tr>)[\\s\\S])*?href=\"https://agtek\\.s3\\.amazonaws\\.com/Agtek/(?<key>[A-Za-z0-9]+)\""
+	},
+	"urls": [
+		"https://agtek.s3.amazonaws.com/Agtek/{captures.key}"
+	]
+}
