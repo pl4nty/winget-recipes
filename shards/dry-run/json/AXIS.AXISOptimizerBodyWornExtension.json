@@ -1,0 +1,18 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.axis.com/ftp/pub_soft/cam_srv/optimizer_body_worn/latest/relnote.txt",
+		"regex": "Software version:[ \\t]+(\\d+(?:\\.\\d+)+)"
+	},
+	"urls": [
+		{
+			"url": "https://www.axis.com/ftp/pub_soft/cam_srv/optimizer_body_worn/latest/AxisOptimizerBodyWornExtensionSetup.exe",
+			"architecture": "x64"
+		}
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.axis.com/ftp/pub_soft/cam_srv/optimizer_body_worn/latest/relnote.txt"
+	},
+	"replace": true
+}
