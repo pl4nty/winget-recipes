@@ -9,6 +9,7 @@
 	"urls": [
 		{
 			"url": "https://bin.extensis.com/ConnectFonts-W-{version|.|-}.zip",
+			"architecture": "x64",
 			"nestedInstallerMatches": [" Connect v"]
 		}
 	]
