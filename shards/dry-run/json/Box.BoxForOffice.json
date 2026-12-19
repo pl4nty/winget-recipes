@@ -1,0 +1,15 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "product"
+	},
+	"urls": [
+		"https://e3.boxcdn.net/box-installers/boxforoffice/currentrelease/BoxForOffice.msi",
+		{
+			"url": "https://e3.boxcdn.net/box-installers/boxforoffice/currentrelease/BoxForOffice.exe",
+			"architecture": "x64"
+		}
+	],
+	"replace": true
+}

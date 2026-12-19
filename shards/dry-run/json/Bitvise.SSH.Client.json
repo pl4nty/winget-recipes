@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://bitvise.com/versions/BvSshClient",
+		"regex": "<version ver=\"(?<version>\\d+(?:\\.\\d+)+)\"[^>]*\\sinstaller=\"(?<installer>https://dl\\.bitvise\\.com/BvSshClient-\\d+\\.exe)\""
+	},
+	"urls": [
+		"{captures.installer}"
+	]
+}

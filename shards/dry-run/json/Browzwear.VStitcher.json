@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://help.browzwear.com/en/articles/13065045-download-links",
+		"regex": "href=\\\"(?<url>https://downloads\\.browzwear\\.com/(?<version>\\d+\\.\\d+)(?:\\.\\d+)*/[^\\\"/]+/VStitcher_[^\\\"/]+\\.exe)\\\""
+	},
+	"urls": [
+		"{captures.url}"
+	]
+}

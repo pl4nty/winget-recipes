@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "browseros-ai",
+		"repo": "BrowserOS",
+		"method": "api-list",
+		"tagRegex": "^claw-server/v",
+		"perPage": 100,
+		"assetRegex": "^browseros-claw-server-rust-resources-windows-x64\\.zip$"
+	}
+}

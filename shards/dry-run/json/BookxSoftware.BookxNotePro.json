@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "http://www.bookxnote.com/",
+		"regex": "href=[\"']http://www\\.bookxnote\\.com/setup/bookxnotepro-windows-x64-(?<version>\\d+(?:\\.\\d+)+)-(?<date>\\d{8})\\.zip[\"']"
+	},
+	"urls": [
+		"http://www.bookxnote.com/setup/bookxnotepro-windows-x86-{version}-{captures.date}.zip",
+		"http://www.bookxnote.com/setup/bookxnotepro-windows-x64-{version}-{captures.date}.zip"
+	]
+}
