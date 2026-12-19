@@ -12,5 +12,8 @@
 		"url": "https://downloads.controlup.com/RemoteDX/citrix/windows/curdx-windows-citrix.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://support.controlup.com/docs/remote-clients-plugins-latest"
+	}
 }

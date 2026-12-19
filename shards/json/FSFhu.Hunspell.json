@@ -12,7 +12,11 @@
 		}
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://github.com/hunspell/hunspell/blob/master/NEWS"
+		"source": "html",
+		"sourceUrl": "https://raw.githubusercontent.com/hunspell/hunspell/master/NEWS",
+		"regex": "Hunspell {version} release:\\s*([\\s\\S]*?)(?=\\n\\d\\d\\d\\d-\\d\\d-\\d\\d: Hunspell|$)",
+		"releaseNotesUrl": "https://raw.githubusercontent.com/hunspell/hunspell/master/NEWS",
+		"cleanup": false
 	},
 	"replace": true,
 	"state": {

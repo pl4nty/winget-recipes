@@ -28,7 +28,11 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.coreftp.com/forums/viewtopic.php?t=4023051"
+		"source": "html",
+		"sourceUrl": "https://www.coreftp.com/forums/viewtopic.php?t=4023051",
+		"regex": "Version {version|.|\\D+}\\),[^<]*<br>([\\s\\S]*?)(?=Version [\\d.]+ \\(build|</div>)",
+		"releaseNotesUrl": "https://www.coreftp.com/forums/viewtopic.php?t=4023051",
+		"cleanup": false
 	},
 	"replace": true
 }

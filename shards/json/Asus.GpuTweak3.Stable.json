@@ -13,7 +13,11 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.asus.com/campaign/GPU-Tweak-III/us/index.php#download"
+		"source": "html",
+		"sourceUrl": "https://www.asus.com/campaign/GPU-Tweak-III/us/index.php",
+		"regex": "<h6 class=\"txt-bold\">\\s*v{version}\\s*</h6>\\s*</div>\\s*([\\s\\S]*?)<div class=\"download_box\">",
+		"releaseNotesUrl": "https://www.asus.com/campaign/GPU-Tweak-III/us/index.php#download",
+		"cleanup": false
 	},
 	"replace": true
 }

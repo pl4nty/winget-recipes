@@ -5,5 +5,8 @@
 		"url": ["https://nicepage.com/get/windows/"],
 		"regex": "/Nicepage-(\\d+(?:\\.\\d+)+)\\.exe$"
 	},
-	"urls": [{ "url": "https://get.nicepage.com/Nicepage-{version}.exe", "architecture": "x64" }]
+	"urls": [{ "url": "https://get.nicepage.com/Nicepage-{version}.exe", "architecture": "x64" }],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://nicepage.com/doc/c/release-notes"
+	}
 }

@@ -16,7 +16,11 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.flopzilla.com/download/"
+		"source": "html",
+		"sourceUrl": "https://www.flopzilla.com/download/",
+		"regex": ">v{version} \\(\\d[^)]*\\)([\\s\\S]*?)(?=v\\d+\\.\\d+\\.\\d+ \\(\\d|</div>)",
+		"releaseNotesUrl": "https://www.flopzilla.com/download/",
+		"cleanup": false
 	},
 	"replace": true
 }

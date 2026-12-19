@@ -21,6 +21,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://iconvectors.io/help/changelog.html"
+		"source": "html",
+		"sourceUrl": "https://iconvectors.io/help/changelog.html",
+		"regex": "<h2>Version {version|.0|}<a[^>]*>[^<]*</a></h2>([\\s\\S]*?)(?=<section id=\"version-|</article>|<footer)",
+		"releaseNotesUrl": "https://iconvectors.io/help/changelog.html",
+		"cleanup": false
 	}
 }

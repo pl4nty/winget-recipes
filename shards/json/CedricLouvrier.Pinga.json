@@ -12,5 +12,8 @@
 		"url": "https://css-ig.net/bin/pinga.zip",
 		"header": "last-modified"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://css-ig.net/submit/notes/pinga/{version|.|}"
+	}
 }

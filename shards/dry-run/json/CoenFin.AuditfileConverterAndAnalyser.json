@@ -4,5 +4,8 @@
 	"version": { "source": "display" },
 	"urls": [
 		{ "url": "https://www.coenfin.nl/bestanden/software/AuditfileConverterSetup64.exe", "architecture": "x64" }
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://coenfin.nl/auditfile-converter-and-analyser/"
+	}
 }
