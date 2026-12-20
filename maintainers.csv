@@ -3498,6 +3498,7 @@ ProjectEnv.ProjectEnvCli,repolevedavaj,https://github.com/Project-Env/project-en
 ProjectJupyter.JupyterLab,jupyterlab-winget-bot,https://github.com/jupyterlab/jupyterlab-desktop/blob/master/.github/workflows/winget.yml
 ProjectTeamForYou.CHATDA,pl4nty,
 ProlificPublishing.MarineAquarium,pl4nty,
+Prometheus.Prometheus,damn-good-b0t,
 Prometheus.WindowsExporter,damn-good-b0t,
 ProScan.ProScan,pl4nty,
 ProtagonistLabs.FileLabs,pl4nty,
