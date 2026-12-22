@@ -217,6 +217,8 @@ const MISPLACED: Record<string, RegExp> = {
 	locale: /^Moniker$/,
 };
 
+const commandName = (path: unknown) => String(path ?? '').split(/[\\/]/).at(-1)!.replace(/\.exe$/i, '').toLowerCase();
+
 // Counts each field path without array indexes. Root installer fields count once per installer,
 // so komac moving a field between the root and the installers is not a drop.
 function fields(yaml: string, arp: Record<string, unknown> = {}) {
@@ -240,6 +242,15 @@ function fields(yaml: string, arp: Record<string, unknown> = {}) {
 				delete installer.AppsAndFeaturesEntries;
 				delete installer.InstallationMetadata;
 			}
+			// winget ignores nested files outside a zip, and an alias on anything but a nested portable. The default alias is the file name.
+			delete installer.PortableCommandAlias;
+			if (installer.InstallerType !== 'zip') {
+				delete installer.NestedInstallerFiles;
+				delete installer.NestedInstallerType;
+			} else
+				for (const file of (installer.NestedInstallerFiles ?? []) as Record<string, unknown>[])
+					if (InstallerType !== 'portable' || commandName(file.PortableCommandAlias) === commandName(file.RelativeFilePath))
+						delete file.PortableCommandAlias;
 			for (const entry of (installer.AppsAndFeaturesEntries ?? []) as Record<string, unknown>[])
 				for (const [key, value] of Object.entries({ ...arp, DisplayVersion: manifest.PackageVersion, InstallerType }))
 					if (
@@ -258,8 +269,8 @@ function fields(yaml: string, arp: Record<string, unknown> = {}) {
 			for (const [key, child] of Object.entries(value)) {
 				walk(child, Array.isArray(value) ? `${path}[]` : path ? `${path}.${key}` : key);
 			}
-		} else if (value !== false) {
-			// false is the default of every boolean field, and komac leaves defaults out.
+		} else if (value !== false && value !== null) {
+			// false is the default of every boolean field, and komac leaves defaults and empty fields out.
 			counts.set(path, (counts.get(path) ?? 0) + 1);
 		}
 	};
@@ -394,7 +405,7 @@ const redirects = async (url: string) => {
 	const sources = [source(url)];
 	for (let hop = 0; hop < 10; hop++) {
 		const response = await fetch(url, { headers: { Range: 'bytes=0-0' }, redirect: 'manual' }).catch(() => undefined);
-		await response?.body?.cancel();
+		await response?.body?.cancel().catch(() => undefined);
 		const location = response?.headers.get('location');
 		if (!location) break;
 		url = new URL(location, url).href;
@@ -524,24 +535,41 @@ const manifestValues: Rule = async (shards, report) => {
 	for (const { shard, raws, yamls } of await dryRuns(shards)) {
 		for (const [name, yaml] of yamls) {
 			if (!yaml) continue;
-			const upstream = new Set(raws.has(name) ? manifestProblems(name, raws.get(name)!) : []);
-			for (const problem of manifestProblems(name, yaml)) if (!upstream.has(problem)) report(shard, problem);
+			const raw = raws.get(name);
+			const upstream = new Set(raw ? manifestProblems(name, raw) : []);
+			for (const problem of manifestProblems(name, yaml, raw)) if (!upstream.has(problem)) report(shard, problem);
 		}
 	}
 };
 
-function manifestProblems(name: string, yaml: string) {
+const MSI_SILENT = /^\/(q[nbr]?|quiet|passive)(?![=\w])/i;
+const OWN_SILENT: Record<string, RegExp> = {
+	burn: /^[/-](q|quiet|s|silent|passive)(?![=\w])/i,
+	inno: /^\/(very)?silent(?![=\w])/i,
+	msi: MSI_SILENT,
+	nullsoft: /^\/S(?![=\w])/,
+	wix: MSI_SILENT,
+};
+
+function installerSwitches(yaml: string) {
+	const root = (Bun.YAML.parse(yaml) as { InstallerSwitches?: Record<string, unknown> }).InstallerSwitches;
+	return installers(yaml).map((installer) => ({ ...root, ...(installer.InstallerSwitches as Record<string, unknown> | undefined) }));
+}
+
+function manifestProblems(name: string, yaml: string, upstream?: string) {
 	const problems: string[] = [];
 	if (name.endsWith('.installer.yaml')) {
-		const root = (Bun.YAML.parse(yaml) as { InstallerSwitches?: Record<string, unknown> }).InstallerSwitches;
+		const switchesOf = installerSwitches(yaml);
+		// Komac keeps the upstream switches when it corrects exe to the real installer type. They do no harm if that type accepts them.
+		const copied = upstream ? installerSwitches(upstream) : [];
 		const seen = new Set<string>();
-		for (const installer of installers(yaml)) {
+		for (const [index, installer] of installers(yaml).entries()) {
 			const type = String(installer.InstallerType === 'zip' ? installer.NestedInstallerType : installer.InstallerType);
 			const where = `${name}: ${installer.Architecture} ${installer.InstallerType}`;
 			// winget knows the silent switches of every installer type but exe, and merges root and installer switches key by key.
-			const switches = { ...root, ...(installer.InstallerSwitches as Record<string, unknown> | undefined) };
+			const switches = switchesOf[index]!;
 			for (const key of ['Silent', 'SilentWithProgress'])
-				if (type !== 'exe' && switches[key] !== undefined)
+				if (type !== 'exe' && switches[key] !== undefined && !(OWN_SILENT[type]?.test(String(switches[key])) && copied.some((old) => old[key] === switches[key])))
 					problems.push(`${where} installer sets ${key} switches (${switches[key]}), which only exe installers need`);
 			if (installer.InstallerType === 'zip' && !installer.NestedInstallerType)
 				problems.push(`${where} installer has no NestedInstallerType`);
@@ -612,6 +640,9 @@ const metadataUrls: Rule = async (shards, report) => {
 					await response?.body?.cancel();
 					status = response?.status ?? 0;
 				}
+				// The API doesn't know renamed branches or pages such as /sponsors; github.com does.
+				if (status === 404 && githubApi(url))
+					if ((await fetch(url, { method: 'HEAD', signal: AbortSignal.timeout(30_000) }).catch(() => undefined))?.ok) status = 200;
 				// Sites often block or rate-limit CI runners (403, 429, timeouts) while letting the validator through.
 				if (status >= 400 && status !== 403 && status !== 429) report(shard, `${name}: ${url} answers ${status}`);
 			}),
