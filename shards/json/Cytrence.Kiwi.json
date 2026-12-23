@@ -7,6 +7,10 @@
 	},
 	"urls": ["https://www.cytrence.com/_files/archives/{captures.file}.zip?dn=CytrenceKiwi-{version}-win_x64.zip"],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.cytrence.com/release-notes"
+		"source": "html",
+		"sourceUrl": "https://www.cytrence.com/release-notes",
+		"regex": "Kiwi App v{version} - [^<]*(?:</span>)+</p>\\s*(<ul[\\s\\S]*?</ul>)",
+		"releaseNotesUrl": "https://www.cytrence.com/release-notes",
+		"cleanup": false
 	}
 }
