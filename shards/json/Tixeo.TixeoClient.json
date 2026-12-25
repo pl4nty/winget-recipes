@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "display"
+	},
+	"urls": ["https://cloud.tixeo.com/meet-static/dl/client/TixeoClientW3D.exe"],
+	"state": {
+		"source": "response-header",
+		"url": "https://cloud.tixeo.com/meet-static/dl/client/TixeoClientW3D.exe",
+		"header": "etag"
+	},
+	"replace": true
+}
