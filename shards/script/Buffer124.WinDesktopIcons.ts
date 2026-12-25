@@ -13,6 +13,6 @@ export default defineShard(async () => {
 	return {
 		version: tag,
 		urls: () => [{ url: `https://github.com/Buffer124/win-desktop-icons/releases/download/${tag}/show-icons.exe`, architecture: 'x64' }],
-		releaseNotes: { source: 'github', owner: 'Buffer124', repo: 'win-desktop-icons', tag, cleanup: false },
+		releaseNotes: { releaseNotesUrl: `https://github.com/Buffer124/win-desktop-icons/releases/tag/${tag}` },
 	};
 });
