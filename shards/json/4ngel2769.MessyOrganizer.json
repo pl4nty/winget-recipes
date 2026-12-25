@@ -3,9 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "4ngel2769",
-		"repo": "messy-file-organizer"
-	},
-	"urls": [
-		"https://github.com/4ngel2769/messy-file-organizer/releases/download/{github.rawTag}/MessyFileOrganizer-setup-x64.exe"
-	]
+		"repo": "messy-file-organizer",
+		"method": "api-sort",
+		"assetRegex": "^MessyFileOrganizer-setup-x64\\.exe$"
+	}
 }
