@@ -3,7 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "token2",
-		"repo": "fido2-manage.cpp"
-	},
-	"urls": ["https://github.com/token2/fido2-manage.cpp/releases/download/{github.rawTag}/FIDO2.1Manager{version}.zip"]
+		"repo": "fido2-manage.cpp",
+		"method": "api-sort",
+		"assetRegex": "^FIDO2\\.1.?Manager.*\\.zip$"
+	}
 }

@@ -3,33 +3,32 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://wubi.sogou.com/",
-		"regex": "(?<url>https://ime-sec\\.gtimg\\.com/[^\"\\'\\s]+/sogou_wubi_(?<name>[\\w.]+)\\.exe)"
+		"regex": "https://ime-sec\\.gtimg\\.com/\\d+/[0-9a-f]+/(?<path>pc/dl/gzindex/\\d+/sogou_wubi_(?<name>[\\w.]+)\\.exe)"
 	},
 	"version": {
 		"source": "file"
 	},
 	"urls": [
 		{
-			"url": "{captures.url}",
+			"url": "https://ime.gtimg.com/{captures.path}",
 			"architecture": "x86"
 		},
 		{
-			"url": "{captures.url}",
+			"url": "https://ime.gtimg.com/{captures.path}",
 			"architecture": "x64"
 		},
 		{
-			"url": "{captures.url}",
+			"url": "https://ime.gtimg.com/{captures.path}",
 			"architecture": "arm"
 		},
 		{
-			"url": "{captures.url}",
+			"url": "https://ime.gtimg.com/{captures.path}",
 			"architecture": "arm64"
 		}
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://wubi.sogou.com/log.php"
 	},
-	"replace": true,
 	"state": {
 		"source": "value",
 		"value": "{captures.name}"
