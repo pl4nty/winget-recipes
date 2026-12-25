@@ -1,5 +1,5 @@
 import { defineShard } from 'anthelion';
-import { githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
 
 // Versioned releases are tagged v0.1-<build> next to the rolling "latest" and "preview" tags,
 // and winget-pkgs uses 0.1.<build> as the version.
