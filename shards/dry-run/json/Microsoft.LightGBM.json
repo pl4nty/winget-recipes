@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "lightgbm-org",
+		"repo": "LightGBM"
+	},
+	"urls": [
+		"https://github.com/lightgbm-org/LightGBM/releases/download/v{version}/lightgbm.exe"
+	]
+}
