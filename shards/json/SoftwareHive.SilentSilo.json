@@ -1,7 +1,11 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "tauri",
-	"tauri": {
-		"url": "https://github.com/silentsilo/desktop/releases/latest/download/latest.json"
-	}
+	"strategy": "github-release",
+	"github": {
+		"owner": "silentsilo",
+		"repo": "desktop"
+	},
+	"urls": [
+		"https://github.com/silentsilo/desktop/releases/download/{github.rawTag}/SilentSilo_{version}_x64-setup.exe"
+	]
 }
