@@ -1,0 +1,17 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "icechat",
+		"repo": "IceChat",
+		"method": "api-list",
+		"kind": "all",
+		"tagRegex": "(?<=^\\d+\\.\\d+)F$"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/icechat/IceChat/releases/download/{github.rawTag}/icechat-setup.exe",
+			"architecture": "neutral"
+		}
+	]
+}
