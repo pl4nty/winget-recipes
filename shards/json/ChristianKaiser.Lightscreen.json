@@ -6,6 +6,9 @@
 		"repo": "Lightscreen"
 	},
 	"urls": [
-		"https://github.com/ckaiser/Lightscreen/releases/download/{github.rawTag}/LightscreenSetup-{version}.exe"
+		{
+			"url": "https://github.com/ckaiser/Lightscreen/releases/download/{github.rawTag}/LightscreenSetup-{version}.exe",
+			"architecture": "x86"
+		}
 	]
 }

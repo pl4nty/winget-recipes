@@ -3,7 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "ImageOptim",
-		"repo": "gifski"
-	},
-	"urls": ["https://github.com/ImageOptim/gifski/releases/download/{github.rawTag}/gifski_{version}_x64_en-US.msi"]
+		"repo": "gifski",
+		"assetRegex": "^gifski_[\\w.+-]+_x64_en-US\\.msi$",
+		"method": "api-sort",
+		"perPage": 100
+	}
 }

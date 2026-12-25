@@ -15,5 +15,8 @@
 		"url": "https://www.digitalvolcano.co.uk/download/DuplicateCleanerFree4_setup.exe",
 		"header": "last-modified"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.digitalvolcano.co.uk/dcchangelog.html"
+	}
 }

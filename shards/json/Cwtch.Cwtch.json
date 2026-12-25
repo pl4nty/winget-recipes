@@ -1,11 +1,16 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "json",
-	"json": {
-		"url": "https://git.openprivacy.ca/api/v1/repos/cwtch.im/cwtch-ui/releases/latest",
-		"path": "tag_name"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://docs.cwtch.im/",
+		"regex": "/cwtch-ui/releases/download/v(\\d+(?:\\.\\d+)+)/cwtch-installer-v\\1\\.exe"
 	},
-	"urls": ["https://git.openprivacy.ca/cwtch.im/cwtch-ui/releases/download/v{version}/cwtch-installer-v{version}.exe"],
+	"urls": [
+		{
+			"url": "https://git.openprivacy.ca/cwtch.im/cwtch-ui/releases/download/v{version}/cwtch-installer-v{version}.exe",
+			"architecture": "x64"
+		}
+	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://git.openprivacy.ca/cwtch.im/cwtch-ui/releases/tag/v{version}"
 	}

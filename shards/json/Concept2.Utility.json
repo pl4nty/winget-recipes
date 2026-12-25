@@ -6,7 +6,12 @@
 		"regex": "software\\.concept2\\.com/utility/Concept2UtilitySetup(?<major>\\d)(?<minor>\\d{2})(?<patch>\\d{2})\\.exe"
 	},
 	"version": "{captures.major}.{captures.minor}.{captures.patch}",
-	"urls": ["https://software.concept2.com/utility/Concept2UtilitySetup{captures.major}{captures.minor}{captures.patch}.exe"],
+	"urls": [
+		{
+			"url": "https://software.concept2.com/utility/Concept2UtilitySetup{captures.major}{captures.minor}{captures.patch}.exe",
+			"architecture": "x64"
+		}
+	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.concept2.com/support/software/utility/timeline"
 	}

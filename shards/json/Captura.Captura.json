@@ -6,6 +6,9 @@
 		"repo": "Captura"
 	},
 	"urls": [
-		"https://github.com/MathewSachin/Captura/releases/download/{github.rawTag}/Captura-Setup.exe"
+		{
+			"url": "https://github.com/MathewSachin/Captura/releases/download/{github.rawTag}/Captura-Setup.exe",
+			"architecture": "x86"
+		}
 	]
 }

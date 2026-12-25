@@ -6,5 +6,10 @@
 		"regex": "release/CrazyBumpSetup(?<major>\\d)(?<minor>\\d+)\\.exe"
 	},
 	"version": "{captures.major}.{captures.minor}",
-	"urls": ["http://crazybump.com/release/CrazyBumpSetup{captures.major}{captures.minor}.exe"]
+	"urls": [
+		{
+			"url": "http://crazybump.com/release/CrazyBumpSetup{captures.major}{captures.minor}.exe",
+			"architecture": "x86"
+		}
+	]
 }

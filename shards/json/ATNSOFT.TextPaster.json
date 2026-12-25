@@ -7,7 +7,10 @@
 	},
 	"version": "{version}.0.{captures.build}",
 	"urls": [
-		"https://atnsoft.com/downloads/textpaster_setup.exe"
+		{
+			"url": "https://atnsoft.com/downloads/textpaster_setup.exe",
+			"architecture": "x86"
+		}
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.atnsoft.com/textpaster/versions/"

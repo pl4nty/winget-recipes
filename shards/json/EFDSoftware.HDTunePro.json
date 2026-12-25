@@ -7,6 +7,9 @@
 	},
 	"version": "{captures.major}.{captures.minor}",
 	"urls": [
-		"https://www.hdtune.com/files/{captures.name}_{captures.major}{captures.minor}_trial.exe"
+		{
+			"url": "https://www.hdtune.com/files/{captures.name}_{captures.major}{captures.minor}_trial.exe",
+			"architecture": "x64"
+		}
 	]
 }

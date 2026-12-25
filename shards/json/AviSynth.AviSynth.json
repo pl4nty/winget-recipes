@@ -9,6 +9,9 @@
 		"source": "file"
 	},
 	"urls": [
-		"https://sourceforge.net/projects/avisynth2/files/AviSynth%20{captures.series}/AviSynth%20{version}/AviSynth_{captures.file}.exe/download"
+		{
+			"url": "https://sourceforge.net/projects/avisynth2/files/AviSynth%20{captures.series}/AviSynth%20{version}/AviSynth_{captures.file}.exe/download",
+			"architecture": "x86"
+		}
 	]
 }

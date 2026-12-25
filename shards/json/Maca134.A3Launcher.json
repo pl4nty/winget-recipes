@@ -5,7 +5,10 @@
 		"source": "product"
 	},
 	"urls": [
-		"https://app.a3launcher.com/updates/setup_a3launcher.exe"
+		{
+			"url": "https://app.a3launcher.com/updates/setup_a3launcher.exe",
+			"architecture": "x86"
+		}
 	],
 	"state": {
 		"source": "response-header",

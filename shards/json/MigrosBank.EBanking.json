@@ -6,5 +6,11 @@
 			"https://www.migrosbank.ch/appwinpc"
 		],
 		"regex": "MigrosBank-EBanking-Win-(\\d+(?:\\.\\d+)+)\\.exe$"
-	}
+	},
+	"urls": [
+		{
+			"url": "https://download.migrosbank.ch/mid/MigrosBank-EBanking-Win-{version}.exe",
+			"architecture": "x86"
+		}
+	]
 }
