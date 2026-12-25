@@ -6,6 +6,9 @@
 		"repo": "talkative"
 	},
 	"urls": [
-		"https://github.com/sumitdas76/talkative/releases/download/v{version}/TalkativeSetup.exe"
+		{
+			"url": "https://github.com/sumitdas76/talkative/releases/download/v{version}/TalkativeSetup.exe",
+			"architecture": "x64"
+		}
 	]
 }
