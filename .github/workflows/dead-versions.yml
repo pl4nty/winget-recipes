@@ -4,7 +4,7 @@ on:
   pull_request:
     paths:
       - .github/workflows/dead-versions.yml
-      - dead-versions.ts
+      - scripts/dead-versions.ts
   workflow_dispatch:
 
 concurrency:
@@ -35,7 +35,7 @@ jobs:
           install_args: bun
 
       - name: Find Dead Versions
-        run: bun dead-versions.ts | tee -a "$GITHUB_STEP_SUMMARY"
+        run: bun scripts/dead-versions.ts | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Upload Report
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

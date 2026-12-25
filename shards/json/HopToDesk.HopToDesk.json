@@ -3,7 +3,7 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://www.hoptodesk.com/download",
-		"regex": "data-file=\"HopToDesk64\\.exe\">v(?<version>\\d+(?:\\.\\d+)+),"
+		"regex": "Version</span> <b>(\\d+(?:\\.\\d+)+)</b>"
 	},
 	"urls": [
 		"https://dl.hoptodesk.com/releases/{version}/HopToDesk64.exe",
