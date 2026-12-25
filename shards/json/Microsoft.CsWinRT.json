@@ -1,13 +1,15 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "page-match",
-	"pageMatch": {
-		"url": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.cswinrt/index.json",
-		"regex": "\"(?<version>\\d+(?:\\.\\d+)+)\"(?=(?:,\\s*\"[^\"]*-[^\"]*\")*\\s*\\])"
+	"strategy": "github-release",
+	"github": {
+		"owner": "microsoft",
+		"repo": "CsWinRT",
+		"method": "api-list",
+		"tagRegex": "(?<=^\\d+\\.\\d+\\.\\d+)\\.\\d{6}\\.\\d+$"
 	},
 	"urls": [
 		{
-			"url": "https://globalcdn.nuget.org/packages/microsoft.windows.cswinrt.{version}.nupkg",
+			"url": "https://github.com/microsoft/CsWinRT/releases/download/{github.rawTag}/Microsoft.Windows.CsWinRT.{version}.nupkg",
 			"architecture": "neutral",
 			"nestedInstallerMatches": ["cswinrt.exe", "IIDOptimizer.exe"]
 		}

@@ -7,5 +7,5 @@
 		"method": "api-list",
 		"tagRegex": "^mechcad-v"
 	},
-	"urls": ["https://github.com/kittech197718/MCAD2026-releases/releases/download/{github.rawTag}/MECHCAD-Setup-v{version}.exe"]
+	"urls": ["https://github.com/kittech197718/MCAD2026-releases/releases/download/{github.rawTag}/MECHCAD-Setup-{version}.exe"]
 }

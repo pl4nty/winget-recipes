@@ -5,7 +5,8 @@
 		"owner": "kittech197718",
 		"repo": "MCAD2026-releases",
 		"method": "api-list",
-		"tagRegex": "^v(?=\\d)"
+		"tagRegex": "^mcad-v(?=\\d)"
 	},
-	"urls": ["https://github.com/kittech197718/MCAD2026-releases/releases/download/{github.rawTag}/MCAD2026-Setup-2026.exe"]
+	"version": "{version}.0.0",
+	"urls": ["https://github.com/kittech197718/MCAD2026-releases/releases/download/{github.rawTag}/MCAD2026-Setup-{version}.exe"]
 }
