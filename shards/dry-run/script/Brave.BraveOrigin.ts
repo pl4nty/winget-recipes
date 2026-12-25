@@ -18,9 +18,15 @@ export default defineShard(async () => {
 	return {
 		version: `${chromium}.${brave}`,
 		urls: () =>
-			['Setup32.exe', 'Setup.exe', 'SetupArm64.exe'].flatMap((suffix) => [
-				`${download}/BraveOriginStandaloneSilent${suffix}`,
-				`${download}/BraveOriginStandalone${suffix}`,
+			(
+				[
+					['Setup32.exe', 'x86'],
+					['Setup.exe', 'x64'],
+					['SetupArm64.exe', 'arm64'],
+				] as const
+			).flatMap(([suffix, architecture]) => [
+				{ url: `${download}/BraveOriginStandaloneSilent${suffix}`, architecture },
+				{ url: `${download}/BraveOriginStandalone${suffix}`, architecture },
 			]),
 	};
 });

@@ -1,12 +1,12 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "page-match",
-	"pageMatch": {
-		"url": "https://cdn.browseros.com/cli/latest/version.txt",
-		"regex": "^\\s*v?(\\d+(?:\\.\\d+)+)\\s*$"
-	},
-	"urls": [
-		"https://cdn.browseros.com/cli/v{version}/browseros-cli_{version}_windows_amd64.zip",
-		"https://cdn.browseros.com/cli/v{version}/browseros-cli_{version}_windows_arm64.zip"
-	]
+	"strategy": "github-release",
+	"github": {
+		"owner": "browseros-ai",
+		"repo": "BrowserOS",
+		"method": "api-sort",
+		"tagRegex": "^(?:browseros-cli-|cli/)v",
+		"perPage": 100,
+		"assetRegex": "^browseros-cli_.+_windows_(amd64|arm64)\\.zip$"
+	}
 }

@@ -6,6 +6,9 @@
 		"regex": "href=\"(\\d+(?:\\.\\d+)+)/\""
 	},
 	"urls": [
-		"https://www.measurekiller.com/downloads/{version}/Measure_Killer_Setup.exe"
+		{
+			"url": "https://www.measurekiller.com/downloads/{version}/Measure_Killer_Setup.exe",
+			"architecture": "x64"
+		}
 	]
 }

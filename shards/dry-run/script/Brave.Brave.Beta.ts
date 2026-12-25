@@ -1,26 +1,35 @@
 import { defineShard } from 'anthelion';
+import { githubClient } from 'anthelion/config';
 
-const base = 'https://versions.brave.com/latest';
+const installers = [
+	['Setup32.exe', 'x86'],
+	['Setup.exe', 'x64'],
+	['SetupArm64.exe', 'arm64'],
+] as const;
 
+// versions.brave.com lags behind GitHub for this channel. Releases are named "Beta v1.103.55 (Chromium 160.0.8195.60)" and
+// installers can be uploaded later, so take the newest Beta release that has all of them.
 export default defineShard(async () => {
-	const brave = (await fetch(`${base}/beta-windows-x64.version`).then((r) => r.text())).trim();
-	if (!/^\d+(?:\.\d+)+$/.test(brave)) throw new Error(`Unexpected Brave version: ${brave}`);
+	const { data: releases } = await githubClient.rest.repos.listReleases({
+		owner: 'brave',
+		repo: 'brave-browser',
+		per_page: 100,
+	});
 
-	// The package version is prefixed with the Chromium major version
-	const versions = (await fetch(`${base}/brave-versions.json`).then((r) => r.json())) as Record<
-		string,
-		{ dependencies?: { chrome?: string } }
-	>;
-	const chromium = /^(\d+)\./.exec(versions[`v${brave}`]?.dependencies?.chrome ?? '')?.[1];
-	if (!chromium) throw new Error(`Chromium version of Brave ${brave} not found`);
+	for (const release of releases) {
+		const name = /^Beta v(\d+(?:\.\d+)+)\b.*Chromium (\d+)\./.exec(release.name ?? '');
+		if (release.draft || !name) continue;
+		const urls = installers.flatMap(([suffix, architecture]) =>
+			['StandaloneSilentBeta', 'StandaloneBeta'].flatMap((kind) => {
+				const asset = release.assets.find((asset) => asset.name === `BraveBrowser${kind}${suffix}`);
+				return asset ? [{ url: asset.browser_download_url, architecture }] : [];
+			}),
+		);
+		if (urls.length < 2 * installers.length) continue;
 
-	const download = `https://github.com/brave/brave-browser/releases/download/v${brave}`;
-	return {
-		version: `${chromium}.${brave}`,
-		urls: () =>
-			['Setup32.exe', 'Setup.exe', 'SetupArm64.exe'].flatMap((suffix) => [
-				`${download}/BraveBrowserStandaloneSilentBeta${suffix}`,
-				`${download}/BraveBrowserStandaloneBeta${suffix}`,
-			]),
-	};
+		// The package version is prefixed with the Chromium major version
+		return { version: `${name[2]}.${name[1]}`, urls: () => urls };
+	}
+
+	throw new Error('No Brave Beta release with all Windows installers found');
 });

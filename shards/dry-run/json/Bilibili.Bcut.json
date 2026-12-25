@@ -6,6 +6,9 @@
 		"path": "data.version"
 	},
 	"urls": [
-		"data.package_download_url"
+		{
+			"url": "data.package_download_url",
+			"architecture": "x64"
+		}
 	]
 }

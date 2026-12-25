@@ -5,9 +5,7 @@
 		"url": [
 			"https://www.counterpath.com/downloads/Bria6ForWindows.php"
 		],
-		"regex": "/downloads/Bria_(\\d+(?:\\.\\d+)+_\\d+)\\.msi"
+		"regex": "/downloads/Bria_(?<major>\\d+)\\.(?<minor>\\d+)(?:\\.\\d+)*_(?<build>\\d+)(?<patch>\\d{4})\\.msi"
 	},
-	"version": {
-		"source": "product"
-	}
+	"version": "{captures.major}{captures.minor}.{captures.build}.{captures.patch}"
 }

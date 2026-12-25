@@ -7,7 +7,23 @@
 	},
 	"version": "{version}-{captures.mingw}-r{captures.release}",
 	"urls": [
-		"https://github.com/brechtsanders/winlibs_mingw/releases/download/{captures.tag}/winlibs-i686-posix-dwarf-gcc-{version}-mingw-w64msvcrt-{captures.mingw}-r{captures.release}.zip",
-		"https://github.com/brechtsanders/winlibs_mingw/releases/download/{captures.tag}/winlibs-x86_64-posix-seh-gcc-{version}-mingw-w64msvcrt-{captures.mingw}-r{captures.release}.zip"
+		{
+			"url": "https://github.com/brechtsanders/winlibs_mingw/releases/download/{captures.tag}/winlibs-i686-posix-dwarf-gcc-{version}-mingw-w64msvcrt-{captures.mingw}-r{captures.release}.zip",
+			"nestedInstallerMatches": [
+				"mingw*/bin/[!w]*.exe",
+				"mingw*/bin/w[!l]*.exe",
+				"mingw*/bin/wl-[!iu]*.exe",
+				"mingw*/bin/wl-info.exe"
+			]
+		},
+		{
+			"url": "https://github.com/brechtsanders/winlibs_mingw/releases/download/{captures.tag}/winlibs-x86_64-posix-seh-gcc-{version}-mingw-w64msvcrt-{captures.mingw}-r{captures.release}.zip",
+			"nestedInstallerMatches": [
+				"mingw*/bin/[!w]*.exe",
+				"mingw*/bin/w[!l]*.exe",
+				"mingw*/bin/wl-[!iu]*.exe",
+				"mingw*/bin/wl-info.exe"
+			]
+		}
 	]
 }
