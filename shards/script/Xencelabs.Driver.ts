@@ -15,11 +15,13 @@ export default defineShard(async () => {
 	const location = response.headers.get('location');
 	if (!location) throw new Error(`No installer redirect for Xencelabs driver ${version}`);
 	const url = new URL(location, 'https://download01.xencelabs.com').href;
-	if (!url.endsWith(`/XencelabsWin_${version}.exe`)) throw new Error(`Unexpected installer URL ${url}`);
+	const file = /\/(XencelabsWin_[\d.-]+)\.(exe|zip)$/.exec(url);
+	if (file?.[1] !== `XencelabsWin_${version}`) throw new Error(`Unexpected installer URL ${url}`);
 
 	return {
 		version,
-		urls: () => [url],
+		// Since 1.3.5-104 the installer ships inside a zip.
+		urls: () => [file[2] === 'zip' ? { url, nestedInstallerMatches: [`${file[1]}.exe`] } : url],
 		releaseNotes: { releaseNotesUrl: `https://www.xencelabs.com/support/release-notes/${notes}` },
 	};
 });

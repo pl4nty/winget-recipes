@@ -1,0 +1,26 @@
+import { defineShard } from 'anthelion';
+import { match } from 'anthelion/helpers';
+
+// The RP 10 release history lists every build under its own <h3>; only the
+// section for this version becomes the release notes, passed to the html
+// source as a data: URL.
+export default defineShard(async () => {
+	const html = await fetch('https://www.axure.com/release-history/rp10').then((response) => response.text());
+	const {
+		captures: { version, build },
+	} = match(html, /<h3>Axure RP (?<version>10\.0\.0\.(?<build>\d+))<\/h3>/);
+	const {
+		groups: [entry],
+	} = match(html, new RegExp(`<h3>Axure RP ${version.replaceAll('.', '\\.')}</h3>(?:<p><i>[\\s\\S]*?</i></p>)?([\\s\\S]*?)(?=<h3>|$)`));
+
+	return {
+		version,
+		urls: () => [{ url: `https://axure.cachefly.net/versions/10-0/AxureRP-Setup-${build}.exe`, architecture: 'x64' }],
+		releaseNotes: {
+			source: 'html',
+			sourceUrl: `data:text/html,${encodeURIComponent(entry)}`,
+			releaseNotesUrl: 'https://www.axure.com/release-history',
+			cleanup: false,
+		},
+	};
+});

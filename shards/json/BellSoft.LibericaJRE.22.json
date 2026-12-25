@@ -10,6 +10,6 @@
 		"https://download.bell-sw.com/java/{version}/bellsoft-jre{version}-windows-aarch64.msi"
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://bell-sw.com/pages/liberica-release-notes-{version|+|-}/"
+		"releaseNotesUrl": "https://docs.bell-sw.com/liberica-jdk/{version|+|b}/general/release-notes/"
 	}
 }

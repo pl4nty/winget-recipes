@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "sort-versions",
+	"sortVersions": {
+		"url": "https://groovy.jfrog.io/artifactory/dist-release-local/groovy-windows-installer/",
+		"regex": "href=\"groovy-(3\\.\\d+\\.\\d+)/\""
+	},
+	"urls": [
+		"https://groovy.jfrog.io/artifactory/dist-release-local/groovy-windows-installer/groovy-{version}/groovy-{version}.msi"
+	]
+}
