@@ -1,5 +1,5 @@
 import { defineShard } from 'anthelion';
-import { githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
 import { match } from 'anthelion/helpers';
 
 // The repo publishes a build every day and keeps only the last build of each month long term.
