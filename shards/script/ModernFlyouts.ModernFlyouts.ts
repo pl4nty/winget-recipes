@@ -10,7 +10,7 @@ export default defineShard(async () => {
 
 	return {
 		version,
-		urls: () => [{ url: asset.browser_download_url, architecture: 'x64' as const }],
+		urls: () => [asset.browser_download_url],
 		releaseNotes: { releaseNotesUrl: `https://github.com/ModernFlyouts-Community/ModernFlyouts/releases/tag/${release.rawTag}` },
 	};
 });
