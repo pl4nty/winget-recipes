@@ -4,7 +4,7 @@
 	"github": {
 		"owner": "seulleta",
 		"repo": "hjonkcli",
-		"tagRegex": "^v(?=\\d)"
+		"tagRegex": "(?<=^v?\\d+\\.\\d+)\\.(?=\\d+$)"
 	},
 	"urls": [
 		"https://github.com/seulleta/hjonkcli/releases/download/{github.rawTag}/hjonkcli.exe"
