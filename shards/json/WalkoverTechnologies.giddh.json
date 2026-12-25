@@ -1,11 +1,8 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "github-release",
-	"github": {
-		"owner": "Walkover-Web-Solution",
-		"repo": "Giddh-New-Angular4-App"
+	"strategy": "electron-builder",
+	"electronBuilder": {
+		"url": "https://s3-ap-south-1.amazonaws.com/app-giddh-test/prod/windows/latest/latest.yml"
 	},
-	"urls": [
-		"https://github.com/Walkover-Web-Solution/Giddh-New-Angular4-App/releases/download/{github.rawTag}/giddh.Setup.{version}.exe"
-	]
+	"replace": true
 }
