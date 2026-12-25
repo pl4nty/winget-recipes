@@ -5,7 +5,10 @@
 		"source": "display"
 	},
 	"urls": [
-		"https://us-prd-launcher-cdn-shadow-garden-mog.akamaized.net/launcher/mogInstaller.msi"
+		{
+			"url": "https://us-prd-launcher-cdn-shadow-garden-mog.akamaized.net/launcher/mogInstaller.msi",
+			"architecture": "x86"
+		}
 	],
 	"state": {
 		"source": "response-header",

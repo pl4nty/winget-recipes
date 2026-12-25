@@ -5,7 +5,10 @@
 		"source": "product"
 	},
 	"urls": [
-		"https://app.dayzlauncher.com/updates/setup_dzlauncher.exe"
+		{
+			"url": "https://app.dayzlauncher.com/updates/setup_dzlauncher.exe",
+			"architecture": "x64"
+		}
 	],
 	"state": {
 		"source": "response-header",

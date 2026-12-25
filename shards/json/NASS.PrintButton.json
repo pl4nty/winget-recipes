@@ -6,6 +6,9 @@
 		"repo": "PrintButton"
 	},
 	"urls": [
-		"https://github.com/manfred-mueller/PrintButton/releases/download/{github.rawTag}/PrintButton_setup-{version}.exe"
+		{
+			"url": "https://github.com/manfred-mueller/PrintButton/releases/download/{github.rawTag}/PrintButton_setup-{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }

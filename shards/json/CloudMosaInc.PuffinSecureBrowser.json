@@ -5,7 +5,10 @@
 		"source": "product"
 	},
 	"urls": [
-		"https://download.puffinbrowser.com/modern/win/PuffinSecureBrowser-latest.php"
+		{
+			"url": "https://download.puffinbrowser.com/modern/win/PuffinSecureBrowser-latest.php",
+			"architecture": "x64"
+		}
 	],
 	"state": {
 		"source": "response-header",

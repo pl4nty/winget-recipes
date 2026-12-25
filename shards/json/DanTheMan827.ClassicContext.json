@@ -6,6 +6,9 @@
 		"repo": "ClassicContext"
 	},
 	"urls": [
-		"https://github.com/DanTheMan827/ClassicContext/releases/download/{github.rawTag}/ClassicContext.exe"
+		{
+			"url": "https://github.com/DanTheMan827/ClassicContext/releases/download/{github.rawTag}/ClassicContext.exe",
+			"architecture": "x64"
+		}
 	]
 }

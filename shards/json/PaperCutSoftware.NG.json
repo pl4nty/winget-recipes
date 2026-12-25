@@ -7,7 +7,10 @@
 	},
 	"version": "{version}.{captures.build}",
 	"urls": [
-		"https://cdn.papercut.com/web/products/ng-mf/installers/ng/{captures.major}.x/pcng-setup-{version}.{captures.build}.exe"
+		{
+			"url": "https://cdn.papercut.com/web/products/ng-mf/installers/ng/{captures.major}.x/pcng-setup-{version}.{captures.build}.exe",
+			"architecture": "x64"
+		}
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.papercut.com/products/ng/release-history/all#{version|.|}"

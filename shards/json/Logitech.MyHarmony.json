@@ -5,7 +5,10 @@
 		"source": "display"
 	},
 	"urls": [
-		"https://app.myharmony.com/prod/win/1.0/MyHarmony-App.msi"
+		{
+			"url": "https://app.myharmony.com/prod/win/1.0/MyHarmony-App.msi",
+			"architecture": "x86"
+		}
 	],
 	"state": {
 		"source": "response-header",

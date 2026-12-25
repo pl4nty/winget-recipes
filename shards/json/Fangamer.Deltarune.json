@@ -5,7 +5,10 @@
 		"source": "product"
 	},
 	"urls": [
-		"https://thisisatestofthevideogamedeliverysystem.sfo2.cdn.digitaloceanspaces.com/SURVEY_PROGRAM_WINDOWS_ENGLISH.exe"
+		{
+			"url": "https://thisisatestofthevideogamedeliverysystem.sfo2.cdn.digitaloceanspaces.com/SURVEY_PROGRAM_WINDOWS_ENGLISH.exe",
+			"architecture": "x86"
+		}
 	],
 	"state": {
 		"source": "response-header",

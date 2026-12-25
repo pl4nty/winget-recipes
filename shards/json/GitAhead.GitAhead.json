@@ -6,6 +6,9 @@
 		"repo": "gitahead"
 	},
 	"urls": [
-		"https://github.com/gitahead/gitahead/releases/download/{github.rawTag}/GitAhead-win64-{version}.exe"
+		{
+			"url": "https://github.com/gitahead/gitahead/releases/download/{github.rawTag}/GitAhead-win64-{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }

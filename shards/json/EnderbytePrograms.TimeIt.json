@@ -6,6 +6,9 @@
 		"repo": "WinTimeIt"
 	},
 	"urls": [
-		"https://github.com/Enderbyte-Programs/WinTimeIt/releases/download/{github.rawTag}/wintimeit-{version}-setup.exe"
+		{
+			"url": "https://github.com/Enderbyte-Programs/WinTimeIt/releases/download/{github.rawTag}/wintimeit-{version}-setup.exe",
+			"architecture": "x64"
+		}
 	]
 }

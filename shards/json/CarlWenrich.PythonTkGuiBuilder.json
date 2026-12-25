@@ -5,7 +5,10 @@
 		"source": "display"
 	},
 	"urls": [
-		"https://sourceforge.net/projects/ptkgb/files/OldFiles/ptkgb.msi/download"
+		{
+			"url": "https://sourceforge.net/projects/ptkgb/files/OldFiles/ptkgb.msi/download",
+			"architecture": "neutral"
+		}
 	],
 	"state": {
 		"source": "response-header",

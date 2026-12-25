@@ -5,5 +5,10 @@
 		"url": "https://sourceforge.net/projects/iometer/rss?path=/iometer-stable",
 		"regex": "/iometer-stable/(\\d+(?:\\.\\d+)+)/iometer-\\d+(?:\\.\\d+)+-win32\\.i386-setup\\.exe"
 	},
-	"urls": ["https://sourceforge.net/projects/iometer/files/iometer-stable/{version}/iometer-{version}-win32.i386-setup.exe/download"]
+	"urls": [
+		{
+			"url": "https://sourceforge.net/projects/iometer/files/iometer-stable/{version}/iometer-{version}-win32.i386-setup.exe/download",
+			"architecture": "x86"
+		}
+	]
 }

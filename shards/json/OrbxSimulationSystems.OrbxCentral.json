@@ -6,6 +6,9 @@
 		"regex": "href=\"https://cdn\\.orbxdirect\\.com/software/central/(?<version>\\d+(?:\\.\\d+)+)-(?<hash>[0-9a-f]+)/orbx-central-\\d+(?:\\.\\d+)+\\.exe\""
 	},
 	"urls": [
-		"https://cdn.orbxdirect.com/software/central/{version}-{captures.hash}/orbx-central-{version}.exe"
+		{
+			"url": "https://cdn.orbxdirect.com/software/central/{version}-{captures.hash}/orbx-central-{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }

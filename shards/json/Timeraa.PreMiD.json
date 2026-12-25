@@ -7,6 +7,9 @@
 		"tagRegex": "^app-v"
 	},
 	"urls": [
-		"https://dl.premid.app/PreMiD-installer.exe"
+		{
+			"url": "https://dl.premid.app/PreMiD-installer.exe",
+			"architecture": "x64"
+		}
 	]
 }

@@ -6,6 +6,9 @@
 		"repo": "issues"
 	},
 	"urls": [
-		"https://github.com/careteditor/issues/releases/download/{github.rawTag}/CaretSetup.exe"
+		{
+			"url": "https://github.com/careteditor/issues/releases/download/{github.rawTag}/CaretSetup.exe",
+			"architecture": "x64"
+		}
 	]
 }

@@ -5,11 +5,15 @@
 		"source": "product"
 	},
 	"urls": [
-		"https://update.pushbullet.com/pushbullet_installer.exe"
+		{
+			"url": "https://update.pushbullet.com/pushbullet_installer.exe",
+			"architecture": "x86"
+		}
 	],
 	"state": {
 		"source": "response-header",
 		"url": "https://update.pushbullet.com/pushbullet_installer.exe",
 		"header": "etag"
-	}
+	},
+	"replace": true
 }

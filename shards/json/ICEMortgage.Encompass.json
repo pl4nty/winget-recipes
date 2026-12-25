@@ -4,7 +4,12 @@
 	"version": {
 		"source": "product"
 	},
-	"urls": ["https://download.elliemae.com/encompass/install/smartclient/enc360/EncompassDesktop.exe"],
+	"urls": [
+		{
+			"url": "https://download.elliemae.com/encompass/install/smartclient/enc360/EncompassDesktop.exe",
+			"architecture": "x86"
+		}
+	],
 	"state": {
 		"source": "response-header",
 		"url": "https://download.elliemae.com/encompass/install/smartclient/enc360/EncompassDesktop.exe",

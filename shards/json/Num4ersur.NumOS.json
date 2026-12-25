@@ -2,7 +2,12 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "static",
 	"version": { "source": "product" },
-	"urls": ["https://numos.vercel.app/NumOS.exe"],
+	"urls": [
+		{
+			"url": "https://numos.vercel.app/NumOS.exe",
+			"architecture": "x64"
+		}
+	],
 	"state": {
 		"source": "response-header",
 		"url": "https://numos.vercel.app/NumOS.exe",
