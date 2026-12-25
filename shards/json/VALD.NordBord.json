@@ -1,16 +1,12 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "display"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://support.vald.com/api/v2/help_center/en-au/articles/64946628907545.json",
+		"regex": "release-no\\\\?\">v(\\d+\\.\\d+\\.\\d+)<"
 	},
+	"version": "{version}.0",
 	"urls": [
-		"https://content.valdperformance.com/scorebord/NordBord.msi"
-	],
-	"state": {
-		"source": "response-header",
-		"url": "https://content.valdperformance.com/scorebord/NordBord.msi",
-		"header": "etag"
-	},
-	"replace": true
+		"https://vald-dashbord-content.s3.ap-southeast-2.amazonaws.com/scorebord/NordBord.{version}.msi"
+	]
 }
