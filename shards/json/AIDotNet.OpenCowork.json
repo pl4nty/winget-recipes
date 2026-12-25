@@ -3,9 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "AIDotNet",
-		"repo": "NextCoWork"
-	},
-	"urls": [
-		"https://github.com/AIDotNet/NextCoWork/releases/download/{github.rawTag}/nextcowork-{version}-setup.exe"
-	]
+		"repo": "NextCoWork",
+		"method": "api-latest",
+		"assetRegex": "^nextcowork-\\d+(?:\\.\\d+)+(?:-(?:x64|arm64))?-setup\\.exe$"
+	}
 }
