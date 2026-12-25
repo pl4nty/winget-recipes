@@ -1,0 +1,19 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "colobot",
+		"repo": "colobot",
+		"tagRegex": "^colobot-gold-"
+	},
+	"version": "alpha-{version|-alpha|}",
+	"urls": [
+		{
+			"url": "https://colobot.info/files/releases/{version}/colobot-gold-{version}-win64.zip",
+			"architecture": "x64",
+			"nestedInstallerMatches": [
+				"colobot.exe"
+			]
+		}
+	]
+}
