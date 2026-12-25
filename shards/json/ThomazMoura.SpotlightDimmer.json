@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "thomazmoura",
+		"repo": "spotlight-dimmer",
+		"method": "api-sort",
+		"tagRegex": "(?:-windows)?$",
+		"assetRegex": "^spotlight-dimmer-installer-(?:x64|arm64)\\.exe$"
+	}
+}
