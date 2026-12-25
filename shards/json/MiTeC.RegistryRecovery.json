@@ -2,23 +2,27 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "page-match",
 	"pageMatch": {
-		"url": "https://www.mitec.cz/wp/xml/vh_wrr.xml",
-		"regex": "<VERSION>(\\d+(?:\\.\\d+)+)</VERSION>"
+		"url": "https://www.mitec.cz/app_wrr.html",
+		"regex": "\"softwareVersion\":\\s*\"(\\d+(?:\\.\\d+)+)\""
 	},
 	"urls": [
 		{
-			"url": "https://www.mitec.cz/wp/files/WRR.zip",
+			"url": "https://www.mitec.cz/files/WRR.zip",
 			"architecture": "x86",
-			"nestedInstallerMatches": ["WRR.exe"]
+			"nestedInstallerMatches": [
+				"WRR.exe"
+			]
 		},
 		{
-			"url": "https://www.mitec.cz/wp/files/WRR.zip",
+			"url": "https://www.mitec.cz/files/WRR.zip",
 			"architecture": "x64",
-			"nestedInstallerMatches": ["WRR64.exe"]
+			"nestedInstallerMatches": [
+				"WRR64.exe"
+			]
 		}
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.mitec.cz/wp/xml/vh_wrr.xml"
+		"releaseNotesUrl": "https://www.mitec.cz/xml/app_wrr_vh.xml"
 	},
 	"cleanup": false,
 	"replace": true
