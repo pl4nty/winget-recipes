@@ -6,8 +6,7 @@
 		"platforms": ["windows-x86_64"]
 	},
 	"urls": [
-		"https://github.com/cristianobleve/chrono/releases/download/v{version}/Chrono_{version}_x64-setup.exe",
-		"https://github.com/cristianobleve/chrono/releases/download/v{version}/Chrono_{version}_x64_en-US.msi"
+		"https://github.com/cristianobleve/chrono/releases/download/v{version}/Chrono_{version}_x64-setup.exe"
 	],
 	"releaseNotes": {
 		"source": "github",

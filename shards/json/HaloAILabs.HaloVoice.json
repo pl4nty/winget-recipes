@@ -1,14 +1,11 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "display"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.halovoice.app/download",
+		"regex": "https://downloads\\.haloailabs\\.com/halovoice/Windows/Store/(\\d+(?:\\.\\d+)+)/HaloVoiceSetup\\.exe"
 	},
-	"urls": ["https://downloads.haloailabs.com/halovoice/Windows/App/HaloVoiceSetup.exe"],
-	"state": {
-		"source": "response-header",
-		"url": "https://downloads.haloailabs.com/halovoice/Windows/App/HaloVoiceSetup.exe",
-		"header": "etag"
-	},
-	"replace": true
+	"urls": [
+		"https://downloads.haloailabs.com/halovoice/Windows/Store/{version}/HaloVoiceSetup.exe"
+	]
 }
