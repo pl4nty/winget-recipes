@@ -5,6 +5,6 @@
 		"owner": "AIDotNet",
 		"repo": "NextCoWork",
 		"method": "api-latest",
-		"assetRegex": "^nextcowork-\\d+(?:\\.\\d+)+(?:-(?:x64|arm64))?-setup\\.exe$"
+		"assetRegex": "[Ww]in.*[Ss]etup\\.exe$"
 	}
 }
