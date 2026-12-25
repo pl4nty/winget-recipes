@@ -10,6 +10,9 @@
 		"tagRegex": "^release-"
 	},
 	"urls": [
-		"https://github.com/adobe/brackets/releases/download/{github.rawTag}/Brackets.Release.{version}.msi"
+		{
+			"url": "https://github.com/adobe/brackets/releases/download/{github.rawTag}/Brackets.Release.{version}.msi",
+			"architecture": "x86"
+		}
 	]
 }
