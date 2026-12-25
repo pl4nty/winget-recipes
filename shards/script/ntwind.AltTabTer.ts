@@ -13,11 +13,9 @@ export default defineShard(async () => {
 		html,
 		/<h2><a href="(?<link>blog\/alt-tab-terminator-v(?<short>\d+(?:\.\d+)+)[^"]*\.html)">[^<]*<\/a><\/h2>(?<notes>[\s\S]*?)(?=<p><a href="https:\/\/www\.ntwind\.com\/software\/alttabter\.html">|<hr \/>)/,
 	);
-	const parts = short.split('.');
-	while (parts.length < 4) parts.push('0');
 
 	return {
-		version: parts.join('.'),
+		version: short!,
 		// One setup installs the native 32-bit or 64-bit build, as upstream's neutral entry.
 		urls: () => [{ url: `https://www.ntwind.com/download/AltTabTer_${short}-setup.exe`, architecture: 'neutral' }],
 		releaseNotes: {
