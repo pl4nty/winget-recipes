@@ -1,0 +1,10 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "mrgodhani",
+		"repo": "raven-reader",
+		"method": "api-sort",
+		"assetRegex": "^Raven-Reader-Setup-[\\d.]+\\.exe$"
+	}
+}
