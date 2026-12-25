@@ -25,7 +25,7 @@ jobs:
 
       - name: Split Shards
         id: batches
-        run: echo "batches=[$(seq -s, 0 $((($(find shards -type f | wc -l) - 1) / 512)))]" >> "$GITHUB_OUTPUT"
+        run: echo "batches=[$(seq -s, 0 $((($(find shards/json shards/script -type f | wc -l) - 1) / 512)))]" >> "$GITHUB_OUTPUT"
 
   ignore-notifications:
     name: Ignore Notifications
@@ -64,9 +64,12 @@ jobs:
           install_args: bun
 
       - name: Select Batch
-        run: find shards -type f | sort | awk -v batch="$BATCH" 'int((NR - 1) / 512) != batch' | xargs -r rm
+        run: |
+          count=$((($(find shards/json shards/script -type f | wc -l) + 511) / 512))
+          find shards/json shards/script -type f | sort | awk -v batch="$(((BATCH + RUN) % count))" 'int((NR - 1) / 512) != batch' | xargs -r rm
         env:
           BATCH: ${{ matrix.batch }}
+          RUN: ${{ github.run_number }}
 
       - name: Install Dependencies
         run: bun ci --production

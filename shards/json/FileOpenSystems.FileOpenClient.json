@@ -2,13 +2,18 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "static",
 	"version": {
-		"source": "product"
+		"source": "file"
 	},
-	"urls": [{ "url": "https://plugin.fileopen.com/current/FileOpenInstaller.exe", "architecture": "x64" }],
+	"urls": [
+		"https://plugin.fileopen.com/current/FileOpenInstaller.exe"
+	],
 	"state": {
 		"source": "response-header",
 		"url": "https://plugin.fileopen.com/current/FileOpenInstaller.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://plugin.fileopen.com/all.aspx"
+	}
 }
