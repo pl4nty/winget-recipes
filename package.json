@@ -6,8 +6,7 @@
 		"test:shard": "anthelion-test"
 	},
 	"dependencies": {
-		"anthelion": "github:UnownPlain/anthelion-external#39a432dd719beb2cee77e5017de02ed9c3d496a2",
-		"fflate": "0.8.3"
+		"anthelion": "github:UnownPlain/anthelion-external#39a432dd719beb2cee77e5017de02ed9c3d496a2"
 	},
 	"patchedDependencies": {
 		"anthelion@github:UnownPlain/anthelion-external#39a432d": "patches/anthelion.patch"
