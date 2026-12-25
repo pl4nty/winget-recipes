@@ -1,0 +1,17 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.legroom.net/software/uniextract",
+		"regex": "Current Version: (\\d+(?:\\.\\d+)+),"
+	},
+	"urls": [
+		{
+			"url": "https://www.legroom.net/files/software/uniextract{version|.|}.exe",
+			"architecture": "x86"
+		}
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.legroom.net/files/software/uniextract_changelog.txt"
+	}
+}
