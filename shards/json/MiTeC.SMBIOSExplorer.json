@@ -2,19 +2,19 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "page-match",
 	"pageMatch": {
-		"url": "https://www.mitec.cz/wp/xml/vh_smbe.xml",
-		"regex": "<VERSION>(\\d+(?:\\.\\d+)+)</VERSION>"
+		"url": "https://www.mitec.cz/app_smbe.html",
+		"regex": "\"softwareVersion\":\\s*\"(\\d+(?:\\.\\d+)+)\""
 	},
 	"urls": [
 		{
-			"url": "https://www.mitec.cz/wp/files/SMBE.zip",
+			"url": "https://www.mitec.cz/files/SMBE.zip",
 			"architecture": "x86",
 			"nestedInstallerMatches": [
 				"SMBE.exe"
 			]
 		},
 		{
-			"url": "https://www.mitec.cz/wp/files/SMBE.zip",
+			"url": "https://www.mitec.cz/files/SMBE.zip",
 			"architecture": "x64",
 			"nestedInstallerMatches": [
 				"SMBE64.exe"
@@ -22,6 +22,7 @@
 		}
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.mitec.cz/wp/xml/vh_smbe.xml"
-	}
+		"releaseNotesUrl": "https://www.mitec.cz/xml/app_smbe_vh.xml"
+	},
+	"replace": true
 }
