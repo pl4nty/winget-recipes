@@ -1,0 +1,22 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "file"
+	},
+	"urls": [
+		{
+			"url": "https://bacon.secure.dyn.riotcdn.net/channels/public/x/installer/current/live.live.asia.exe",
+			"architecture": "x64"
+		}
+	],
+	"state": {
+		"source": "response-header",
+		"url": "https://bacon.secure.dyn.riotcdn.net/channels/public/x/installer/current/live.live.asia.exe",
+		"header": "etag"
+	},
+	"releaseNotes": {
+		"releaseNotesUrl": "https://playruneterra.com/en-us/news/tags/patch-notes/"
+	},
+	"replace": true
+}
