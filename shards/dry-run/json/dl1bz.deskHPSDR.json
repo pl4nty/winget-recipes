@@ -3,9 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "dl1bz",
-		"repo": "deskhpsdr"
-	},
-	"urls": [
-		"https://github.com/dl1bz/deskhpsdr/releases/download/{version}/Setup-deskHPSDR-{version}-win64.exe"
-	]
+		"repo": "deskhpsdr",
+		"method": "api-sort",
+		"assetRegex": "win(?:dows)?(?:64|-?x64|.*64).*\\.exe$"
+	}
 }

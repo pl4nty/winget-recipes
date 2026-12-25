@@ -6,6 +6,6 @@
 		"repo": "Subconscious",
 		"method": "api-sort",
 		"kind": "all",
-		"assetRegex": "^subconscious[-_.].*setup.*x64\\.exe$"
+		"assetRegex": "\\.(?:exe|msix)$"
 	}
 }
