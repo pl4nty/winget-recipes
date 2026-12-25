@@ -3,11 +3,11 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://www.dji.com/downloads/softwares/dji-assistant-2-consumer-drones-series",
-		"regex": "\"windows\":\\{\"links\":\\[[^\\]]*?/downloads/dji_assistant/(?<date>\\d{8})/DJI Assistant 2\\(Consumer Drones Series\\) (?<file>\\d+(?:\\.\\d+)+)\\.exe\"[^\\]]*\\],\"version\":\"(?<version>V\\d+(?:\\.\\d+)+)\"[\\s\\S]*?\"category\":\"Release Notes\"[^}]*?\"url\":\"(?<notes>https://dl\\.djicdn\\.com/[^\"]+\\.pdf)\""
+		"regex": "\"windows\":\\{\"links\":\\[[^\\]]*?\"url\":\"(?<url>https://[^\"/]+\\.djicdn\\.com/[^\"]+/DJI(?: |%20)Assistant(?: |%20)2\\(Consumer(?: |%20)Drones(?: |%20)Series\\)(?: |%20)\\d+(?:\\.\\d+)+\\.exe)\"[^\\]]*\\],\"version\":\"(?<version>V\\d+(?:\\.\\d+)+)\"[\\s\\S]*?\"category\":\"Release Notes\"[^}]*?\"url\":\"(?<notes>https://[^\"/]+\\.djicdn\\.com/[^\"]+\\.pdf)\""
 	},
 	"urls": [
 		{
-			"url": "https://dl.djicdn.com/downloads/dji_assistant/{captures.date}/DJI%20Assistant%202(Consumer%20Drones%20Series)%20{captures.file}.exe",
+			"url": "{captures.url| |%20}",
 			"architecture": "x86"
 		}
 	],
