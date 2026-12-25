@@ -3,10 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "ipasimulator",
-		"repo": "ipasim"
+		"repo": "ipasim",
+		"method": "api-latest",
+		"assetRegex": "^ipasim-build-v[\\d.]+-\\d{4}-\\d{2}-\\d{2}\\.zip$"
 	},
-	"version": "{version}.0",
-	"urls": [
-		"https://github.com/ipasimulator/ipasim/releases/download/{github.rawTag}/ipasim-build-v{version}-2023-01-01.zip"
-	]
+	"version": "{version}.0"
 }

@@ -6,9 +6,6 @@
 		"repo": "Celestia"
 	},
 	"urls": [
-		{
-			"url": "https://github.com/CelestiaProject/Celestia/releases/download/{github.rawTag}/celestia-{version}.exe",
-			"architecture": "x86"
-		}
+		"https://github.com/CelestiaProject/Celestia/releases/download/{github.rawTag}/celestia-{version}.exe"
 	]
 }

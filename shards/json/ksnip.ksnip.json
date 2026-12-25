@@ -6,9 +6,6 @@
 		"repo": "ksnip"
 	},
 	"urls": [
-		{
-			"url": "https://github.com/ksnip/ksnip/releases/download/{github.rawTag}/ksnip-{version}.msi",
-			"architecture": "x64"
-		}
+		"https://github.com/ksnip/ksnip/releases/download/{github.rawTag}/ksnip-{version}.msi"
 	]
 }

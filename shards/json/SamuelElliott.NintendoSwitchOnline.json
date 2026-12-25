@@ -6,9 +6,6 @@
 		"repo": "nxapi"
 	},
 	"urls": [
-		{
-			"url": "https://github.com/samuelthomas2774/nxapi/releases/download/{github.rawTag}/Nintendo.Switch.Online.Setup.{version}.exe",
-			"architecture": "x64"
-		}
+		"https://github.com/samuelthomas2774/nxapi/releases/download/{github.rawTag}/Nintendo.Switch.Online.Setup.{version}.exe"
 	]
 }
