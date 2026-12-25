@@ -7,5 +7,8 @@
 	},
 	"urls": [
 		"https://dl.geph.io/geph-releases/windows-stable/{version}/geph-windows-setup.exe"
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://t.me/gephannounce"
+	}
 }

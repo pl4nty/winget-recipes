@@ -11,5 +11,11 @@
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://fold.it/releases/{version}?update_group=main"
-	}
+	},
+	"state": {
+		"source": "response-header",
+		"url": "https://files.ipd.uw.edu/pub/foldit/Foldit-win_x64.exe",
+		"header": "etag"
+	},
+	"replace": true
 }

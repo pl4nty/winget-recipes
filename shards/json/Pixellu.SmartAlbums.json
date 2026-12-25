@@ -4,5 +4,8 @@
 	"redirectMatch": {
 		"url": ["https://click.smartalbums.com/downloads/smartalbums-windows/psa/x64"],
 		"regex": "/SmartAlbums-(\\d+(?:\\.\\d+)+)-x64\\.exe$"
+	},
+	"releaseNotes": {
+		"releaseNotesUrl": "https://help.smartalbums.com/search?query=SmartAlbums+{version}"
 	}
 }

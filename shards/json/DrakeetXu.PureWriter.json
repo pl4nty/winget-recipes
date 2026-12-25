@@ -7,5 +7,8 @@
 	},
 	"urls": [
 		"https://kuromi.drakeet.cn/PureWriter-{version}-Windows-x64.exe"
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://writer.drakeet.com/desktop"
+	}
 }

@@ -10,7 +10,8 @@ export default defineShard(async () => {
 		redirect: 'manual',
 	});
 	const location = redirect.headers.get('location');
-	if (!location || !/\/LoggerLite\d+Installer\.exe$/.test(location)) {
+	const release = /\/LoggerLite(\d+)Installer\.exe$/.exec(location ?? '')?.[1];
+	if (!location || !release) {
 		throw new Error(`Unexpected Logger Lite download redirect: ${location}`);
 	}
 	const url = new URL(location, 'https://www.vernier.com/').href;
@@ -22,6 +23,7 @@ export default defineShard(async () => {
 		version: { source: 'product' },
 		urls: () => [url],
 		state: `${url} ${etag}`,
+		releaseNotes: { releaseNotesUrl: `https://www2.vernier.com/manuals/LoggerLite${release}ReleaseNotes.pdf` },
 		replace: true,
 	};
 });

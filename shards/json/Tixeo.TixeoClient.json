@@ -4,13 +4,11 @@
 	"version": {
 		"source": "display"
 	},
-	"urls": [
-		"https://cloud.tixeo.com/meet/client-download/?binary=TixeoClientW3D_dzNkJTNBJTJGJTJGY2xvdWQudGl4ZW8uY29tJTJGbWVldCUyRg_custom.exe"
-	],
+	"urls": ["https://cloud.tixeo.com/meet-static/dl/client/TixeoClientW3D.exe"],
 	"state": {
 		"source": "response-header",
-		"url": "https://cloud.tixeo.com/meet/client-download/?binary=TixeoClientW3D_dzNkJTNBJTJGJTJGY2xvdWQudGl4ZW8uY29tJTJGbWVldCUyRg_custom.exe",
-		"header": "last-modified"
+		"url": "https://cloud.tixeo.com/meet-static/dl/client/TixeoClientW3D.exe",
+		"header": "etag"
 	},
 	"replace": true
 }
