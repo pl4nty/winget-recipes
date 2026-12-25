@@ -7,6 +7,10 @@
 	},
 	"urls": ["https://www.hdd-tool.com/download/NPE_technician.exe"],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.hdd-tool.com/download.html"
+		"source": "html",
+		"sourceUrl": "https://www.hdd-tool.com/version-history.html",
+		"regex": "<h2>Version {version}</h2>[\\s\\S]*?(<ul>[\\s\\S]*?</ul>)",
+		"releaseNotesUrl": "https://www.hdd-tool.com/download.html",
+		"cleanup": false
 	}
 }

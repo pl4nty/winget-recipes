@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "ImageOptim",
+		"repo": "gifski",
+		"assetRegex": "^gifski_[\\w.+-]+_x64_en-US\\.msi$",
+		"method": "api-sort",
+		"perPage": 100
+	}
+}

@@ -4,6 +4,8 @@
 	"github": {
 		"owner": "firezone",
 		"repo": "firezone",
+		"method": "api-list",
+		"perPage": 100,
 		"tagRegex": "^headless-client-"
 	},
 	"urls": [

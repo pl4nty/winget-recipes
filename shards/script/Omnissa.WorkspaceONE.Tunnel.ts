@@ -3,8 +3,10 @@ import { defineShard } from 'anthelion';
 // Omnissa's public Customer Connect API lists the current Windows download
 // group (WS1-TUNNEL-WIN-<yymm>) and its files with version and build numbers.
 // The installers themselves are served from packages.omnissa.com, named with
-// the release code and the per-architecture build.
+// the release code and the per-architecture build. The API answers 403 to
+// non-browser user agents.
 const api = 'https://customerconnect.omnissa.com/channel/public/api/v1.0';
+const headers = { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)' };
 
 type Group = { name: string; dlgList: { code: string; productId: string; releasePackageId: string }[] };
 type File = { fileName: string; build: string; version: string; title: string };
@@ -12,12 +14,14 @@ type File = { fileName: string; build: string; version: string; title: string };
 export default defineShard(async () => {
 	const { dlgEditionsLists } = (await fetch(
 		`${api}/products/getRelatedDLGList?locale=en_US&category=security_and_compliance&product=omnissa_workspace_one_tunnel&version=1_0&dlgType=PRODUCT_BINARY`,
+		{ headers },
 	).then((response) => response.json())) as { dlgEditionsLists: Group[] };
 	const group = dlgEditionsLists.find(({ name }) => name === 'Workspace ONE Tunnel for Windows')?.dlgList[0];
 	if (!group) throw new Error('Workspace ONE Tunnel for Windows download group not found');
 
 	const { downloadFiles } = (await fetch(
 		`${api}/dlg/details?locale=en_US&downloadGroup=${group.code}&productId=${group.productId}&rPId=${group.releasePackageId}`,
+		{ headers },
 	).then((response) => response.json())) as { downloadFiles: File[] };
 	const build = (arch: string) => {
 		const file = downloadFiles.find(({ fileName }) => fileName.startsWith(`WorkspaceOneTunnelInstaller.${arch}.`));
