@@ -1,5 +1,5 @@
 import { defineShard } from 'anthelion';
-import { isStateMatching, komac } from 'anthelion/helpers';
+import { komac } from 'anthelion/config';
 import ky from 'ky';
 
 const base = 'https://remoteplay.dl.playstation.net/remoteplay/module/win';
@@ -11,18 +11,8 @@ export default defineShard(async () => {
 		throw new Error('No ETag header found');
 	}
 
-	// The unversioned InstallShield bootstrapper carries the full build number (e.g. 9.5.0.08040) that
-	// names the versioned msi, so only analyse it when it has changed
-	if (
-		await isStateMatching({
-			packageIdentifier: 'PlayStation.PSRemotePlay',
-			state,
-			ignoreQuotes: true,
-		})
-	) {
-		return { version: { source: 'product' }, urls: () => [exe], state };
-	}
-
+	// The unversioned InstallShield bootstrapper (3 MB) carries the full build number (e.g. 9.5.0.08040)
+	// that names the versioned msi
 	const { versions } = await komac.analyzeInstaller(exe);
 	const version = versions.product?.trim();
 	if (!version) {
