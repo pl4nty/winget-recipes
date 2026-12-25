@@ -1,12 +1,15 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": { "source": "display" },
-	"urls": ["https://dl.xplicittrust.com/xtna-agent.msi"],
-	"state": {
-		"source": "response-header",
-		"url": "https://dl.xplicittrust.com/xtna-agent.msi",
-		"header": "etag"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://docs.xplicittrust.com/changelogs/",
+		"regex": "<h3 id=\"\\d+-\\d{8}\">(?<version>\\d+\\.\\d+) \\("
 	},
-	"replace": true
+	"version": "{version}.0",
+	"urls": [
+		"https://dl.xplicittrust.com/winget/{packageVersion}/xtna-agent.msi"
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://docs.xplicittrust.com/changelogs/"
+	}
 }
