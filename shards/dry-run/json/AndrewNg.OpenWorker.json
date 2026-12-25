@@ -1,0 +1,15 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "andrewyng",
+		"repo": "openworker"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/andrewyng/openworker/releases/download/v{version}/OpenWorker-windows-setup.exe",
+			"architecture": "x64"
+		},
+		"https://github.com/andrewyng/openworker/releases/download/v{version}/OpenWorker-windows.msi"
+	]
+}
