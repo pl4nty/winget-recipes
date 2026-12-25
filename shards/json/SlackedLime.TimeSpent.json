@@ -4,7 +4,7 @@
 	"github": {
 		"owner": "i-program-stuff",
 		"repo": "TimeSpent",
-		"method": "api-latest",
+		"method": "api-sort",
 		"assetRegex": "\\.exe$"
 	}
 }

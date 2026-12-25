@@ -5,5 +5,5 @@
 		"owner": "royshil",
 		"repo": "obs-backgroundremoval"
 	},
-	"urls": ["https://github.com/royshil/obs-backgroundremoval/releases/download/{version}/obs-backgroundremoval-{version}-windows-x64.zip"]
+	"urls": ["https://github.com/royshil/obs-backgroundremoval/releases/download/{version}/obs-backgroundremoval-{version}-windows-x64.msi"]
 }

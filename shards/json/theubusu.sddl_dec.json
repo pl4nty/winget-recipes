@@ -4,7 +4,8 @@
 	"github": {
 		"owner": "theubusu",
 		"repo": "sddl_dec",
-		"method": "api-latest",
+		"method": "api-sort",
+		"tagRegex": "^release_",
 		"assetRegex": "win"
 	}
 }

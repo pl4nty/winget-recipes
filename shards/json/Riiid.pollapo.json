@@ -3,9 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "pbkit",
-		"repo": "pbkit"
-	},
-	"urls": [
-		"https://github.com/pbkit/pbkit/releases/download/v{version}/pollapo-windows-installer.msi"
-	]
+		"repo": "pbkit",
+		"assetRegex": "^pollapo-windows-installer\\.msi$",
+		"method": "api-sort",
+		"perPage": 100
+	}
 }

@@ -4,7 +4,8 @@
 	"github": {
 		"owner": "succlz123",
 		"repo": "AcFun-Client-Multiplatform",
-		"method": "api-latest",
-		"assetRegex": "\\.msi$"
+		"method": "api-sort",
+		"assetRegex": "\\.msi$",
+		"perPage": 100
 	}
 }

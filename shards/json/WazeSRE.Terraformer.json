@@ -3,9 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "GoogleCloudPlatform",
-		"repo": "terraformer"
-	},
-	"urls": [
-		"https://github.com/GoogleCloudPlatform/terraformer/releases/download/{github.rawTag}/terraformer-all-windows-amd64"
-	]
+		"repo": "terraformer",
+		"method": "api-sort",
+		"assetRegex": "^terraformer-all-windows-amd64\\.(?:exe|zip)$"
+	}
 }

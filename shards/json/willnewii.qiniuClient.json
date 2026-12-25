@@ -3,9 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "willnewii",
-		"repo": "qiniuClient"
-	},
-	"urls": [
-		"https://github.com/willnewii/qiniuClient/releases/download/{github.rawTag}/qiniu.client-{version}-win.exe"
-	]
+		"repo": "qiniuClient",
+		"method": "api-sort",
+		"assetRegex": "\\.exe$"
+	}
 }

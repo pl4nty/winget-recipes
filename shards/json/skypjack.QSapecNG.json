@@ -3,9 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "skypjack",
-		"repo": "qsapecng"
-	},
-	"urls": [
-		"https://github.com/skypjack/qsapecng/releases/download/{github.rawTag}/QSapecNG-{version}-win32.exe"
-	]
+		"repo": "qsapecng",
+		"assetRegex": "^QSapecNG-[\\w.+-]+-win32\\.exe$",
+		"method": "api-sort",
+		"perPage": 100
+	}
 }

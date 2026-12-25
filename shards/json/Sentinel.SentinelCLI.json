@@ -4,7 +4,8 @@
 	"github": {
 		"owner": "sentinel-official",
 		"repo": "sentinel-dvpncli",
-		"method": "api-latest",
-		"assetRegex": "\\.exe$"
+		"method": "api-sort",
+		"assetRegex": "\\.exe$",
+		"perPage": 100
 	}
 }

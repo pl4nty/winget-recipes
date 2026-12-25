@@ -3,9 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "Shabinder",
-		"repo": "SpotiFlyer"
-	},
-	"urls": [
-		"https://github.com/Shabinder/SpotiFlyer/releases/download/{github.rawTag}/SpotiFlyer-{version}.msi"
-	]
+		"repo": "SpotiFlyer",
+		"assetRegex": "^SpotiFlyer-[\\w.+-]+\\.msi$",
+		"method": "api-sort",
+		"perPage": 100
+	}
 }

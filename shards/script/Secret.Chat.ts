@@ -19,7 +19,7 @@ export default defineShard(async () => {
 
 	return {
 		version,
-		urls: () => [`https://raw.githubusercontent.com/SagMeinenNamen/SecretChat/${commit}/Output/SecretChat-Installer.exe`],
+		urls: () => [`https://github.com/SagMeinenNamen/SecretChat/raw/${commit}/Output/SecretChat-Installer.exe`],
 		state: commit,
 		releaseNotes: {
 			releaseNotesUrl: `https://github.com/SagMeinenNamen/SecretChat/blob/${commit}/Update-Infos.md`,

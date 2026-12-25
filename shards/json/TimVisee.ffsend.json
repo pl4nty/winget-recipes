@@ -3,9 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "timvisee",
-		"repo": "ffsend"
-	},
-	"urls": [
-		"https://github.com/timvisee/ffsend/releases/download/{github.rawTag}/ffsend-{github.rawTag}-windows-x64-static.exe"
-	]
+		"repo": "ffsend",
+		"assetRegex": "^ffsend-[\\w.+-]+-windows-x64-static\\.exe$",
+		"method": "api-sort",
+		"perPage": 100
+	}
 }

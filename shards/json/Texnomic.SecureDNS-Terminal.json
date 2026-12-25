@@ -4,11 +4,9 @@
 	"github": {
 		"owner": "Texnomic",
 		"repo": "SecureDNS",
-		"method": "api-list",
-		"kind": "prerelease"
-	},
-	"versionRemove": "-alpha",
-	"urls": [
-		"https://github.com/Texnomic/SecureDNS/releases/download/{github.rawTag}/Texnomic.SecureDNS.Terminal-x64.msi"
-	]
+		"method": "api-sort",
+		"kind": "prerelease",
+		"tagRegex": "-alpha$",
+		"assetRegex": "Terminal-x64\\.msi$"
+	}
 }

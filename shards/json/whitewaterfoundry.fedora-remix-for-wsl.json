@@ -4,7 +4,8 @@
 	"github": {
 		"owner": "WhitewaterFoundry",
 		"repo": "Fedora-Remix-for-WSL",
-		"method": "api-latest"
+		"method": "api-sort",
+		"assetRegex": "\\.msixbundle$"
 	},
 	"version": "{version}.0"
 }
