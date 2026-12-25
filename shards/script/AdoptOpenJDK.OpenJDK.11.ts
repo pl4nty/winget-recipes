@@ -1,5 +1,5 @@
 import { defineShard } from 'anthelion';
-import { githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
 import { compareVersions } from 'anthelion/helpers';
 
 // The archived repository lists releases by creation date, and jdk-11.0.9.1+1 was published after jdk-11.0.11+9,
