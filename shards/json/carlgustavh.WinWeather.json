@@ -1,9 +1,7 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "github-release",
-	"version": {
-		"source": "product"
-	},
+	"version": "{version|.0.0|}",
 	"github": {
 		"owner": "carlgustavh",
 		"repo": "WinWeather",
