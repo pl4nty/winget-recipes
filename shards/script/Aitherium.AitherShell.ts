@@ -9,6 +9,7 @@ export default defineShard(async () => {
 		repo: 'awdk',
 		tagRegex: '^shell-v',
 		perPage: 100,
+		kind: 'all',
 	});
 
 	return {
