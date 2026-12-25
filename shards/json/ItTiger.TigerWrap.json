@@ -6,6 +6,9 @@
 		"repo": "TigerWrap"
 	},
 	"urls": [
-		{ "url": "https://github.com/rkozlowski/TigerWrap/releases/download/{github.rawTag}/TigerWrapSetup_0_9_1.exe", "architecture": "x64" }
+		{
+			"url": "https://github.com/rkozlowski/TigerWrap/releases/download/{github.rawTag}/TigerWrapSetup_{version|.|_}.exe",
+			"architecture": "x64"
+		}
 	]
 }
