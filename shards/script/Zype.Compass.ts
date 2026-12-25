@@ -1,6 +1,7 @@
 import { defineShard } from 'anthelion';
 import { compareVersions } from 'anthelion/helpers';
-import { getLatestFileCommit, githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
+import { getLatestFileCommit } from 'anthelion/github';
 
 // The vendor commits versioned MSIs (download/setup-<version>.msi) to the default branch instead of publishing releases.
 export default defineShard(async () => {
