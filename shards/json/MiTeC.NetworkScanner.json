@@ -2,20 +2,25 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "page-match",
 	"pageMatch": {
-		"url": "https://www.mitec.cz/wp/mns/",
-		"regex": "changelog-scroll-wrapper[\\s\\S]*?<b>(\\d+(?:\\.\\d+)+)</b>"
+		"url": "https://www.mitec.cz/app_netscan.html",
+		"regex": "\"softwareVersion\":\\s*\"(\\d+(?:\\.\\d+)+)\""
 	},
 	"urls": [
 		{
-			"url": "https://www.mitec.cz/wp/files/NetScanner.zip",
-			"nestedInstallerMatches": ["NetScanner.exe"]
+			"url": "https://www.mitec.cz/files/NetScan.zip",
+			"nestedInstallerMatches": [
+				"NetScan.exe"
+			]
 		},
 		{
-			"url": "https://www.mitec.cz/wp/files/NetScanner.zip",
-			"nestedInstallerMatches": ["NetScanner64.exe"]
+			"url": "https://www.mitec.cz/files/NetScan.zip",
+			"nestedInstallerMatches": [
+				"NetScan64.exe"
+			]
 		}
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.mitec.cz/wp/xml/vh_ns.xml"
-	}
+		"releaseNotesUrl": "https://www.mitec.cz/xml/app_netscan_vh.xml"
+	},
+	"replace": true
 }
