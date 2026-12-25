@@ -4,7 +4,8 @@
 	"github": {
 		"owner": "k-pet-group",
 		"repo": "BlueJ-Greenfoot",
-		"tagRegex": "^BLUEJ\\-RELEASE\\-"
+		"tagRegex": "^BLUEJ\\-RELEASE\\-",
+		"method": "api-list"
 	},
 	"urls": [
 		"https://github.com/k-pet-group/BlueJ-Greenfoot/releases/download/{github.rawTag}/BlueJ-windows-{version}.msi"

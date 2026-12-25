@@ -20,6 +20,9 @@ export default defineShard(async () => {
 
 	return {
 		version,
-		urls: () => [{ url, nestedInstallerMatches: ['Busylight4MS_Teams_Setup.msi'] }],
+		urls: () => [
+			{ url, architecture: 'x64', nestedInstallerMatches: ['Busylight4MS_Teams_ClientSide_Setup_64bit.msi'] },
+			{ url, architecture: 'x86', nestedInstallerMatches: ['Busylight4MS_Teams_ClientSide_Setup_32bit.msi'] },
+		],
 	};
 });

@@ -1,10 +1,15 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "product"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.codelyoko.fr/ifscl/download.cl",
+		"regex": "https://ifscl\\.b-cdn\\.net/standalone/IFSCL_(?<major>\\d)(?<minor>\\d+)X_Setup\\.exe"
 	},
+	"version": "{captures.major}.{captures.minor}",
 	"urls": [
-		"https://ifscl.b-cdn.net/standalone/IFSCL_47X_Setup.exe"
+		{
+			"url": "https://ifscl.b-cdn.net/standalone/IFSCL_{captures.major}{captures.minor}X_Setup.exe",
+			"architecture": "x64"
+		}
 	]
 }

@@ -6,5 +6,11 @@
 	},
 	"urls": [
 		"https://downloadapp.125339.com.cn/vi1/800000858.2Zm9yH3ZBdFUHGUXdVtWXG.download.UzChgh.exe"
-	]
+	],
+	"state": {
+		"source": "response-header",
+		"url": "https://downloadapp.125339.com.cn/vi1/800000858.2Zm9yH3ZBdFUHGUXdVtWXG.download.UzChgh.exe",
+		"header": "etag"
+	},
+	"replace": true
 }

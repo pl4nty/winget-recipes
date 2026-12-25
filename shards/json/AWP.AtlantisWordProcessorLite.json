@@ -1,14 +1,14 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "page-match",
-	"pageMatch": {
-		"url": "https://www.atlantiswordprocessor.com/en/",
-		"regex": "href=\"news/(?<news>[\\d_]+)\\.htm\">Release of version <b>(?<version>\\d+(?:\\.\\d+)+)</b>"
+	"strategy": "redirect-match",
+	"redirectMatch": {
+		"url": [
+			"https://www.atlantiswordprocessor.com/download/awp_lite_setup.exe"
+		],
+		"regex": "atlantis_word_processor_lite_(?<major>\\d+)_(?<minor>\\d+)_(?<patch>\\d+)_(?<build>\\d+)\\.exe"
 	},
-	"urls": [
-		"https://www.atlantiswordprocessor.com/download/awp_lite_setup.exe"
-	],
+	"version": "{captures.major}.{captures.minor}.{captures.patch}.{captures.build}",
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.atlantiswordprocessor.com/en/news/{captures.news}.htm"
+		"releaseNotesUrl": "https://www.atlantiswordprocessor.com/en/news/release_notes.php"
 	}
 }
