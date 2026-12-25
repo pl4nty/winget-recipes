@@ -6,6 +6,6 @@
 		"repo": "ai-usage-monitor"
 	},
 	"urls": [
-		"https://github.com/hadufer/ai-usage-monitor/releases/download/{github.rawTag}/claude-code-usage-monitor.exe"
+		"https://github.com/hadufer/ai-usage-monitor/releases/download/{github.rawTag}/ai-usage-monitor.exe"
 	]
 }
