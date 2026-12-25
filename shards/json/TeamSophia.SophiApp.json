@@ -2,10 +2,10 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "github-release",
 	"github": {
-		"owner": "Sophia-Community",
-		"repo": "SophiApp"
+		"owner": "farag2",
+		"repo": "SophiApp-for-Windows"
 	},
 	"urls": [
-		"https://github.com/Sophia-Community/SophiApp/releases/download/{github.rawTag}/SophiApp.zip"
+		"https://github.com/farag2/SophiApp-for-Windows/releases/download/{github.rawTag}/SophiApp.zip"
 	]
 }

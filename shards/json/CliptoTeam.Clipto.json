@@ -1,11 +1,13 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "github-release",
-	"github": {
-		"owner": "clipto-pro",
-		"repo": "Desktop"
+	"strategy": "electron-builder",
+	"electronBuilder": {
+		"url": "https://github.com/clipto-pro/Desktop/releases/latest/download/latest.yml"
 	},
-	"urls": [
-		"https://github.com/clipto-pro/Desktop/releases/download/{github.rawTag}/clipto-{version}.exe"
-	]
+	"releaseNotes": {
+		"source": "github",
+		"owner": "clipto-pro",
+		"repo": "Desktop",
+		"tag": "v{version}"
+	}
 }

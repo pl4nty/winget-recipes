@@ -6,6 +6,11 @@
 		"repo": "OpenKey"
 	},
 	"urls": [
-		"https://github.com/tuyenvm/OpenKey/releases/download/{github.rawTag}/OpenKey64-Windows-{version}-RC.zip"
+		{
+			"url": "https://github.com/tuyenvm/OpenKey/releases/download/{github.rawTag}/OpenKey64-Windows-{version}-RC.zip",
+			"nestedInstallerMatches": [
+				"OpenKey64.exe"
+			]
+		}
 	]
 }

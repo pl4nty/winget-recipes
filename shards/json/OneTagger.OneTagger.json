@@ -6,9 +6,6 @@
 		"repo": "onetagger"
 	},
 	"urls": [
-		{
-			"url": "https://github.com/Marekkon5/onetagger/releases/download/{github.rawTag}/OneTagger-windows-setup.exe",
-			"architecture": "x64"
-		}
+		"https://github.com/Marekkon5/onetagger/releases/download/{github.rawTag}/OneTagger-windows-setup.exe"
 	]
 }

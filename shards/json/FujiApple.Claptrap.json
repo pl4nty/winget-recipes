@@ -6,6 +6,9 @@
 		"repo": "claptrap"
 	},
 	"urls": [
-		"https://github.com/fujiapple852/claptrap/releases/download/{github.rawTag}/claptrap-{version}-x86_64-pc-windows-msvc.zip"
+		{
+			"url": "https://github.com/fujiapple852/claptrap/releases/download/{github.rawTag}/claptrap-{version}-x86_64-pc-windows-msvc.zip",
+			"nestedInstallerMatches": ["claptrap.exe"]
+		}
 	]
 }

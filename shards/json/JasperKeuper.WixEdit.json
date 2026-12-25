@@ -6,6 +6,6 @@
 		"repo": "WixEdit"
 	},
 	"urls": [
-		"https://github.com/WixEdit/WixEdit/releases/download/{github.rawTag}/WixEdit-{version}.msi"
+		"https://github.com/WixEdit/WixEdit/releases/download/v{version}/WixEdit-{version}.msi"
 	]
 }

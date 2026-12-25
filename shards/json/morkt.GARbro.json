@@ -6,6 +6,6 @@
 		"repo": "GARbro"
 	},
 	"urls": [
-		"https://github.com/morkt/GARbro/releases/download/{github.rawTag}/GARbro-v{version}-setup.exe"
+		"https://github.com/morkt/GARbro/releases/download/{github.rawTag}/GARbro-{github.rawTag}-setup.exe"
 	]
 }

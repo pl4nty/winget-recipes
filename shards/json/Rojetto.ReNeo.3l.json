@@ -6,6 +6,6 @@
 		"repo": "ReNeo"
 	},
 	"urls": [
-		"https://github.com/Rojetto/ReNeo/releases/download/{github.rawTag}/ReNeo_3l.zip"
+		"https://github.com/Rojetto/ReNeo/releases/download/v{version}/ReNeo_3l.zip"
 	]
 }

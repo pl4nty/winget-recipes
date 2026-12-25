@@ -5,7 +5,5 @@
 		"owner": "itldg",
 		"repo": "DocImageDownload"
 	},
-	"urls": [
-		"https://github.com/itldg/DocImageDownload/releases/download/{github.rawTag}/DocImageDownload.zip"
-	]
+	"urls": ["https://github.com/itldg/DocImageDownload/releases/download/{github.rawTag}/DocImageDownload.zip"]
 }
