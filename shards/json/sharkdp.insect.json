@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "sharkdp",
+		"repo": "insect",
+		"assetRegex": "^(?:insect-windows-x64\\.exe|insect-windows-x86\\.exe)$",
+		"method": "api-sort",
+		"perPage": 100
+	}
+}

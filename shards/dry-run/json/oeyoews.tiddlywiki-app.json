@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "oeyoews",
+		"repo": "tiddlywiki-app"
+	},
+	"urls": [
+		"https://github.com/oeyoews/tiddlywiki-app/releases/download/v{version}/tiddlywiki-app-{version}.exe"
+	]
+}
