@@ -5,6 +5,6 @@ export default defineShard({
 		repo: 'LinkUnbound',
 	},
 	urls: [
-		'https://github.com/rgment-dev/LinkUnbound/releases/download/v{version}/linkunbound-installer-{version}-windows-x86_64.exe',
+		'https://github.com/rgment-dev/LinkUnbound/releases/download/v{version}/tabear-installer-{version}-windows-x86_64.exe',
 	],
 });
