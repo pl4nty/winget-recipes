@@ -2,11 +2,11 @@ export default defineShard({
 	strategy: 'github-release',
 	github: {
 		owner: 'winsiderss',
-		repo: 'si-builds',
+		repo: 'systeminformer',
 	},
 	urls: [
 		{
-			url: 'https://github.com/winsiderss/si-builds/releases/download/{version}/systeminformer-build-release-setup.exe',
+			url: 'https://github.com/winsiderss/systeminformer/releases/download/v{version}/systeminformer-{version}-release-setup.exe',
 			overrides: {
 				Architecture: 'neutral',
 			},
