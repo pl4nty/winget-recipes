@@ -1,26 +1,21 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "display"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.flopzilla.com/download/",
+		"regex": "/(?<file>FlopzillaPro\\d+\\.msi)\"(?:(?!</a>)[\\s\\S])*?FlopzillaPro v(?<version>\\d+(?:\\.\\d+)+)<"
 	},
 	"urls": [
 		{
-			"url": "https://londongto.s3-accelerate.amazonaws.com/FlopzillaPro217.msi",
+			"url": "https://londongto.s3-accelerate.amazonaws.com/{captures.file}",
 			"architecture": "x64"
 		}
 	],
-	"state": {
-		"source": "response-header",
-		"url": "https://londongto.s3-accelerate.amazonaws.com/FlopzillaPro217.msi",
-		"header": "etag"
-	},
 	"releaseNotes": {
 		"source": "html",
 		"sourceUrl": "https://www.flopzilla.com/download/",
 		"regex": ">v{version} \\(\\d[^)]*\\)([\\s\\S]*?)(?=v\\d+\\.\\d+\\.\\d+ \\(\\d|</div>)",
 		"releaseNotesUrl": "https://www.flopzilla.com/download/",
 		"cleanup": false
-	},
-	"replace": true
+	}
 }

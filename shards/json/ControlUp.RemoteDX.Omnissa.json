@@ -1,18 +1,13 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "display"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.controlup.com/download-center/",
+		"regex": "curdx-windows-omnissa_(\\d+(?:\\.\\d+)+)\\.msi"
 	},
 	"urls": [
-		"https://downloads.controlup.com/RemoteDX/vmware/windows/curdx-windows-vmware.msi"
+		"https://downloads.controlup.com/RemoteDX/Omnissa/curdx-windows-omnissa_{version}.msi"
 	],
-	"state": {
-		"source": "response-header",
-		"url": "https://downloads.controlup.com/RemoteDX/vmware/windows/curdx-windows-vmware.msi",
-		"header": "etag"
-	},
-	"replace": true,
 	"releaseNotes": {
 		"source": "html",
 		"sourceUrl": "https://support.controlup.com/docs/remote-clients-plugins-latest",

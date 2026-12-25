@@ -1,23 +1,18 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "display"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.asus.com/campaign/GPU-Tweak-III/us/index.php",
+		"regex": "id=\"stable_list\"[\\s\\S]*?\\bv(?<version>\\d+(?:\\.\\d+)+)\\s*</h6>[\\s\\S]*?(?<file>GPU-Tweak-III-v\\d+\\.zip)"
 	},
 	"urls": [
-		"https://dlcdnets.asus.com/pub/ASUS/Graphic%20Card/Unique_Applications/GPU-Tweak-III-v2180.zip"
+		"https://dlcdnets.asus.com/pub/ASUS/Graphic%20Card/Unique_Applications/{captures.file}"
 	],
-	"state": {
-		"source": "response-header",
-		"url": "https://dlcdnets.asus.com/pub/ASUS/Graphic%20Card/Unique_Applications/GPU-Tweak-III-v2180.zip",
-		"header": "etag"
-	},
 	"releaseNotes": {
 		"source": "html",
 		"sourceUrl": "https://www.asus.com/campaign/GPU-Tweak-III/us/index.php",
-		"regex": "<h6 class=\"txt-bold\">\\s*v{version}\\s*</h6>\\s*</div>\\s*([\\s\\S]*?)<div class=\"download_box\">",
+		"regex": "<h6 class=\"txt-bold\">\\s*(?:<span[^>]*>[^<]*</span>)?\\s*v{version}\\s*</h6>\\s*</div>\\s*([\\s\\S]*?)<div class=\"download_box\">",
 		"releaseNotesUrl": "https://www.asus.com/campaign/GPU-Tweak-III/us/index.php#download",
 		"cleanup": false
-	},
-	"replace": true
+	}
 }

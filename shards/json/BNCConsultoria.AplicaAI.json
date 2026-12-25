@@ -12,5 +12,8 @@
 		"url": "https://aplicaai.app/download/AplicaAI-Local-Setup.exe",
 		"header": "etag"
 	},
+	"releaseNotes": {
+		"releaseNotesUrl": "https://aplicaai.app"
+	},
 	"replace": true
 }

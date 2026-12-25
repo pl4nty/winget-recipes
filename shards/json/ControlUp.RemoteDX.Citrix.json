@@ -1,19 +1,18 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "display"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.controlup.com/download-center/",
+		"regex": "curdx-windows-citrix_(\\d+(?:\\.\\d+)+)\\.msi"
 	},
 	"urls": [
-		"https://downloads.controlup.com/RemoteDX/citrix/windows/curdx-windows-citrix.msi"
+		"https://downloads.controlup.com/RemoteDX/citrix/windows/curdx-windows-citrix_{version}.msi"
 	],
-	"state": {
-		"source": "response-header",
-		"url": "https://downloads.controlup.com/RemoteDX/citrix/windows/curdx-windows-citrix.msi",
-		"header": "etag"
-	},
-	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://support.controlup.com/docs/remote-clients-plugins-latest"
+		"source": "html",
+		"sourceUrl": "https://support.controlup.com/docs/remote-clients-plugins-latest",
+		"regex": "<h2[^>]*>\\s*Windows {version}\\s*</h2>([\\s\\S]*?)(?=<h2|For previous versions)",
+		"releaseNotesUrl": "https://support.controlup.com/docs/remote-clients-plugins-latest",
+		"cleanup": false
 	}
 }

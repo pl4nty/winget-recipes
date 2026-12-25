@@ -14,6 +14,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://css-ig.net/submit/notes/pinga/{version|.|}"
+		"source": "html",
+		"sourceUrl": "https://css-ig.net/submit/changelog",
+		"regex": "<div id=\"pinga\"[\\s\\S]*?<strong>{version} — [\\s\\S]*?</strong>([\\s\\S]*?)(?=<strong>|</pre>)",
+		"releaseNotesUrl": "https://css-ig.net/submit/changelog",
+		"cleanup": false
 	}
 }
