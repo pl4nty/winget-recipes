@@ -2,13 +2,16 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "github-release",
 	"version": {
-		"source": "product"
+		"source": "file"
 	},
 	"github": {
 		"owner": "MojtabaTajik",
 		"repo": "WSBBuilder"
 	},
 	"urls": [
-		{ "url": "https://github.com/MojtabaTajik/WSBBuilder/releases/download/{github.rawTag}/WSBBuilder.exe", "architecture": "neutral" }
+		{
+			"url": "https://github.com/MojtabaTajik/WSBBuilder/releases/download/{github.rawTag}/WSBBuilder.exe",
+			"architecture": "neutral"
+		}
 	]
 }

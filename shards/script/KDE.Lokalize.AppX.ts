@@ -15,7 +15,7 @@ export default defineShard(async () => {
 	if (!branch) throw new Error('No Lokalize release branch found');
 
 	const listing = await fetch(`${base}/release-${branch}/windows/`).then((response) => response.text());
-	const file = listing.match(/href="(lokalize-release_[\d.]+-(\d+)-windows-cl-msvc2022-x86_64-sideload\.appx)"/);
+	const file = listing.match(/href="(lokalize-release_[\d.]+-(\d+)-windows-cl-msvc\d+-x86_64-sideload\.appx)"/);
 	if (!file) throw new Error(`No Lokalize appx found on release-${branch}`);
 
 	const releases = await fetch('https://download.kde.org/stable/release-service/').then((response) => response.text());

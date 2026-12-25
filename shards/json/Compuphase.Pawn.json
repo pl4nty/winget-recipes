@@ -3,10 +3,12 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://www.compuphase.com/pawn/pawn.htm",
-		"regex": "pawn/pawn-(?<version>\\d+(?:\\.\\d+)+)\\.exe"
+		"regex": "pawn-(\\d+\\.\\d+\\.\\d+)\\.exe"
 	},
-	"urls": [{ "url": "https://www.compuphase.com/pawn/pawn-{version}.exe", "architecture": "x86" }],
+	"urls": [
+		"https://www.compuphase.com/pawn/pawn-{version}.exe"
+	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://github.com/compuphase/pawn/releases/tag/v{version}"
+		"releaseNotesUrl": "https://www.compuphase.com/pawn/pawnhistory.htm"
 	}
 }

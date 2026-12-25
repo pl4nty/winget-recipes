@@ -1,9 +1,17 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "redirect-match",
-	"redirectMatch": {
-		"url": ["https://go.microsoft.com/fwlink/?linkid=2248541"],
-		"regex": "amd-software-cloud-edition-(?<version>\\d+\\.q\\d)-azure-[\\w-]+\\.exe$"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://learn.microsoft.com/en-us/azure/virtual-machines/windows/n-series-amd-driver-setup",
+		"regex": "href=\"(?<url>https://download\\.microsoft\\.com/[^\"]+AMD-Software-Cloud-Edition-[\\d.]+-Win11-azure(?:-v620)?\\.exe)\"[^>]*>(?<version>\\d+\\.Q\\d)<"
 	},
-	"version": "{version|q|Q}"
+	"urls": [
+		{
+			"url": "{captures.url}",
+			"architecture": "x64"
+		}
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://learn.microsoft.com/en-us/azure/virtual-machines/windows/n-series-amd-driver-setup"
+	}
 }

@@ -2,20 +2,14 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "page-match",
 	"pageMatch": {
-		"url": "https://installbuilder.com/download-step-2.html",
-		"regex": "installbuilder-(?<version>\\d+(?:\\.\\d+)+)-windows-installer\\.exe"
+		"url": "https://installbuilder.com/changelog.html",
+		"regex": "<h4>Version (\\d+(?:\\.\\d+)+) "
 	},
 	"urls": [
-		{
-			"url": "https://releases.installbuilder.com/installbuilder/installbuilder-qt-professional-{version}-windows-installer.exe",
-			"architecture": "x86"
-		},
-		{
-			"url": "https://releases.installbuilder.com/installbuilder/installbuilder-qt-professional-{version}-windows-x64-installer.exe",
-			"architecture": "x64"
-		}
+		"https://releases.installbuilder.com/installbuilder/installbuilder-qt-professional-{version}-windows-installer.exe",
+		"https://releases.installbuilder.com/installbuilder/installbuilder-qt-professional-{version}-windows-x64-installer.exe"
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://installbuilder.com/changelog"
+		"releaseNotesUrl": "https://installbuilder.com/changelog.html"
 	}
 }
