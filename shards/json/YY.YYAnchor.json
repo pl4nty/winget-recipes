@@ -1,12 +1,17 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": { "source": "product" },
-	"urls": [{ "url": "https://yydl.yy.com/client/yyanchor/3.10.0.0/YYAnchorSetup-3.10.0.0.exe", "architecture": "x64" }],
-	"state": {
-		"source": "response-header",
-		"url": "https://yydl.yy.com/client/yyanchor/3.10.0.0/YYAnchorSetup-3.10.0.0.exe",
-		"header": "etag"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.yy.com/yyweb/download/getLink?id=144&v=1",
+		"regex": "/client/yyanchor/(?<version>\\d+(?:\\.\\d+)+)/YYAnchorSetup_official-"
 	},
-	"replace": true
+	"version": {
+		"source": "product"
+	},
+	"urls": [
+		{
+			"url": "https://yydl.yy.com/client/yyanchor/{version}/YYAnchorSetup_official-{version}.exe",
+			"architecture": "x64"
+		}
+	]
 }
