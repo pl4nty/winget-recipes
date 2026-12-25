@@ -6,6 +6,7 @@
 		"repo": "mage"
 	},
 	"urls": [
-		"https://github.com/magefile/mage/releases/download/{github.rawTag}/mage_{version}_Windows-64bit.zip"
+		"https://github.com/magefile/mage/releases/download/{github.rawTag}/mage_{version}_Windows-64bit.zip",
+		"https://github.com/magefile/mage/releases/download/{github.rawTag}/mage_{version}_Windows-ARM.zip"
 	]
 }

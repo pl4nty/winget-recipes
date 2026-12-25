@@ -7,6 +7,9 @@
 	},
 	"version": "{version|_|.}",
 	"urls": [
-		"https://www.tradingpaints.com/downloader/tp_setup_{version}.msi"
+		{
+			"url": "https://www.tradingpaints.com/downloader/tp_setup_{version}.msi",
+			"architecture": "x86"
+		}
 	]
 }

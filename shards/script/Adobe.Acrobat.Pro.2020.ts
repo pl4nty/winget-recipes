@@ -1,10 +1,12 @@
 import { defineShard } from 'anthelion';
-import { isStateMatching, komac } from 'anthelion/helpers';
+import { komac } from 'anthelion/config';
+import { isStateMatching } from 'anthelion/helpers';
 import ky from 'ky';
 
 const url =
 	'https://trials.adobe.com/AdobeProducts/APRO/Acrobat_HelpX/win32/Acrobat_2020_Web_WWMUI.zip';
-const installer = { url, nestedInstallerMatches: ['Adobe Acrobat/Setup.exe'] };
+// Acrobat 2020 is 32-bit only
+const installer = { url, architecture: 'x86' as const, nestedInstallerMatches: ['Adobe Acrobat/Setup.exe'] };
 
 export default defineShard(async () => {
 	const state = (await ky.head(url, { timeout: 60_000, retry: 3 })).headers.get('etag');

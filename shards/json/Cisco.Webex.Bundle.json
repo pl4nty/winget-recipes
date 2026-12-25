@@ -12,5 +12,8 @@
 		"url": "https://binaries.webex.com/Webex-Desktop-Windows-x64-Combined-Gold/WebexBundle.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://help.webex.com/en-us/article/mqkve8/Webex-App-%7C-Release-notes"
+	}
 }

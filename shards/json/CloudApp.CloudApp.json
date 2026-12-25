@@ -5,7 +5,10 @@
 		"source": "display"
 	},
 	"urls": [
-		"https://s3.amazonaws.com/downloads.getcloudapp.com/windows/latest/CloudApp.msi"
+		{
+			"url": "https://s3.amazonaws.com/downloads.getcloudapp.com/windows/latest/CloudApp.msi",
+			"architecture": "x86"
+		}
 	],
 	"state": {
 		"source": "response-header",
