@@ -5,6 +5,7 @@ PackageIdentifier,Maintainers,Evidence
 0x4D44.mdmdview,pl4nty,
 0x90d.VideoDuplicateFinder.CLI,spectopo,
 0xErwin1.DBFlux,pl4nty,
+0xJacky.nginx-ui,0xJacky,https://github.com/0xJacky/nginx-ui/blob/90c63ab77748ad30a6b245503366a21cd973502f/.github/workflows/build.yml#L1343
 0xsline.OpenChatCut,spectopo,
 0xvasanth.Gespan,spectopo,
 105385294.PasswordGen,pl4nty,
@@ -76,6 +77,7 @@ PackageIdentifier,Maintainers,Evidence
 5rahim.Seanime,pl4nty,
 63BeetleSmurf.PinnyNotes,pl4nty,
 64Gram.64Gram,KarbitsCode,
+66HEX.Frame,66HEX,https://github.com/66HEX/frame/blob/9b584c454213a988271c525a29e0d7936fbddca1/.github/workflows/release.yml#L1300
 6m44yq5zq8-create.LuminaStock,spectopo,
 710leo.TokenDot,spectopo,
 777genius.AgentTeamsAI,spectopo,
@@ -429,6 +431,7 @@ AlanBulan.TuneFree,spectopo,
 AlanJhu.OXWUEEW,pl4nty,
 AlbersonMiranda.rpkg,pl4nty,
 albertony.npiperelay,pl4nty,
+AlbinAlm.Straumr,albinalm,https://github.com/albinalm/straumr/blob/main/.github/workflows/release.yml
 Albion.Online,pl4nty,
 AlbrechtL.WelleIO,pl4nty,
 ALCPU.CoreTemp,pl4nty,
@@ -810,6 +813,7 @@ Apache.Groovy.4,spectopo,
 Apache.Groovy.5,spectopo,
 Apache.Maka.Nightly,spectopo,
 Apache.OpenOffice,spectopo,
+Apache.Thrift,Jens-G,https://github.com/apache/thrift/blob/master/.github/workflows/winget.yml
 ApacheFriends.Xampp.8.1,spectopo,
 ApacheFriends.Xampp.8.2,spectopo,
 ApacheLounge.httpd,UnownBot,
@@ -1104,6 +1108,7 @@ AuthorityGate.HealthCheck,pl4nty,
 AuthorityGate.RackSight,pl4nty,
 AuthorityGate.RackSightIISServer,pl4nty,
 AuthorMore.PenpotDesktop,spectopo,
+AuthorSoftware.NVMWindows,coreybutler,https://github.com/nvm-windows/nvm/blob/84cc873fbe55a328e1f7b7b7dca9ff680ff88859/.github/workflows/winget.yml
 Authzed.SpiceDB,spectopo,
 Auto-Plugin.milkup,spectopo,
 autobrr.mkbrr,pl4nty,
@@ -1195,6 +1200,7 @@ AyibatariIbaba.Stopawu,pl4nty,
 Ayideyia.GUI-for-Clash,pl4nty,
 Ayideyia.GUI-for-SingBox,pl4nty,
 ayoisaiah.f2,ayoisaiah,https://github.com/ayoisaiah/f2/blob/master/.goreleaser.yml
+ayoisaiah.focus,ayoisaiah,https://github.com/ayoisaiah/focus/blob/master/.goreleaser.yml
 AyoubTadlaoui.logx,damn-good-b0t,
 AzaharEmu.Azahar,pl4nty,
 Azeus.Convene,UnownBot,
@@ -1352,6 +1358,7 @@ beekeeper-studio.beekeeper-studio,spectopo,
 Beeper.Beeper,spectopo,
 beeradmoore.dlss-swapper,UnownBot,
 BeeswaxPat.ScribDesktop,pl4nty,
+beeyev.telegram-owl,beeyev,https://github.com/beeyev/telegram-owl/blob/master/.goreleaser.yaml
 BelalovBM.ClaudeCodeTrafficLight,pl4nty,
 Belarc.Advisor,spectopo,
 Belfius.BelfiusConnector,spectopo,
@@ -1437,6 +1444,7 @@ BenjaminLarsson.Rtl_433.MSVC,UnownBot,
 BenjaminLSR.HandheldCompanion,damn-good-b0t,
 Benji377.Tooka,Benji377,https://github.com/Benji377/tooka/blob/main/.github/workflows/winget.yaml
 BenjiButten.MicMixer,benjibutten,https://github.com/benjibutten/MicMixer/blob/main/.github/workflows/release.yml
+BenjiButten.StreamDecky,benjibutten,https://github.com/benjibutten/StreamDecky/blob/HEAD/.github/workflows/release.yml
 BenJule.BambuStudio,pl4nty,
 BenModigell.Vibes,pl4nty,
 Bennewitz.Ninja.ClaudeForge,pl4nty,
@@ -1627,6 +1635,7 @@ Bloomberg.BloombergOfficeTools,spectopo,
 Bloomberg.BloombergTerminal,spectopo,
 BloopAI.VibeKanban,spectopo,
 Bloret.Launcher,damn-good-b0t,
+bloznelis.typioca,bloznelis,https://github.com/bloznelis/typioca/blob/master/.github/workflows/ci.yml
 Bluebeam.BluebeamOCR.21,spectopo,
 Bluebeam.Revu.20,pl4nty,
 Bluebeam.Revu.21,spectopo,
@@ -1667,6 +1676,7 @@ BogdanCalapod.pdq-cli,damn-good-b0t,
 BohdanKoudelka.FileSearchManager,KoudelkaB,https://github.com/KoudelkaB/win-search/blob/main/.github/workflows/release.yml
 Bome.SendSX,pl4nty,
 BOMIST.BOMIST,pl4nty,
+Bomly.BomlyCLI,bomly-guy,https://github.com/bomly-dev/bomly-cli/blob/main/.goreleaser.yaml
 BonsaiFoundation.Bonsai,pl4nty,
 Boof2015.Astra,Boof2015,https://github.com/Boof2015/astra/blob/dev/.github/workflows/publish-packages.yml
 BookStairs.bookhunter,spectopo,
@@ -1692,6 +1702,7 @@ Bosyun.BoardMix.CN,spectopo,
 Bosyun.Pixso,spectopo,
 Bosyun.Pixso.CN,spectopo,
 Bosyun.PixsoLocalFont,spectopo,
+BoundaryML.BAML,boundaryml-release-bot,https://github.com/BoundaryML/baml/blob/f7df176f4d38ae9205739bad2ee41344ffb07a1b/.github/workflows/release-baml-language.yml#L2137
 Bowerbird.Bowerbird,spectopo,
 Box.Box,spectopo,
 Box.BoxForOffice,spectopo,
@@ -1889,6 +1900,7 @@ ByteHawk.Kalima,spectopo,
 Bytello.BytelloShare,spectopo,
 ByteNess.AWSVault,damn-good-b0t,
 BytePioneer-AI.CodexHost,spectopo,
+Bytical.Nerva,piyushptiwari1,https://github.com/piyushptiwari1/nerva/blob/main/.github/workflows/release.yml
 Bytifi.Bytifi,pl4nty,
 BYVoid.OpenCC,pl4nty,
 BZFlag.BZFlag,UnownBot,
@@ -1898,6 +1910,7 @@ C-POPLO.Unreal-GUI,damn-good-b0t,
 c0re100.qBittorrent-Enhanced-Edition,c0re100,https://github.com/c0re100/qBittorrent-Enhanced-Edition/blob/v5_2_x/.github/workflows/winget.yml
 c3er.mdview,pl4nty,
 caarlos0.fork-cleaner,caarlos0,https://github.com/microsoft/winget-pkgs/pull/341574
+caarlos0.timer,caarlos0,https://github.com/caarlos0/timer/blob/main/goreleaser.yml
 CabinInteractive.HAMRSPro,pl4nty,
 CABS.SalesPrix,pl4nty,
 CABS.ScanPrix,pl4nty,
@@ -2000,6 +2013,7 @@ cawa-93.anime-library,pl4nty,
 cb4960.Capture2Text,pl4nty,
 Cboinn.DriverScanner,pl4nty,
 Ccache.Ccache,UnownBot,
+cccadet.omni-sql,cccadet,https://github.com/cccadet/omni-sql/blob/main/.github/workflows/release.yml
 ccccraz.cogmoteGO,damn-good-b0t,
 ccch1mneyyy.dsh-TUI,spectopo,
 CCExtractor.CCExtractor,cfsmp3,https://github.com/CCExtractor/ccextractor/blob/master/.github/workflows/publish_winget.yml
@@ -2074,8 +2088,12 @@ ChaosRecipeEnhancer.ChaosRecipeEnhancer,pl4nty,
 ChaosTic.Lorenz,pl4nty,
 chaosweasl.interva,pl4nty,
 CharlesMilette.TranslucentTB,damn-good-b0t;spectopo,
+charmbracelet.crush,charmcli,https://github.com/charmbracelet/crush/blob/1161b88cf965ee5f157025e99ec5abd3facd5f88/.goreleaser.yml#L285
+charmbracelet.freeze,charmcli,https://github.com/charmbracelet/freeze/blob/main/.goreleaser.yml
 charmbracelet.glow,pl4nty,
 charmbracelet.gum,pl4nty,
+charmbracelet.markscribe,charmcli,https://github.com/charmbracelet/markscribe/blob/master/.goreleaser.yml
+charmbracelet.melt,charmcli,https://github.com/charmbracelet/melt/blob/main/.goreleaser.yml
 charmbracelet.mods,pl4nty,
 charmbracelet.pop,pl4nty,
 charmbracelet.sequin,pl4nty,
@@ -2128,6 +2146,7 @@ Chiappina.SafeShot,pl4nty,
 ChidiWilliams.Buzz,pl4nty,
 Chill-Astro.Lamina,spectopo,
 Chill-Astro.TMM,spectopo,
+ChilliBits.CCom,marcauberer,https://github.com/compose-generator/ccom/blob/main/.github/workflows/publish.yml
 ChilliBits.ComposeGenerator,pl4nty,
 ChilliBits.Spice,pl4nty,
 ChilliCream.BananaCakePop,pl4nty,
@@ -2297,6 +2316,7 @@ CloudStack.Msty,spectopo,
 CloudStack.Msty.CPU,spectopo,
 Cloudstic.CLI,rmanibus,https://github.com/Cloudstic/cli/blob/main/.github/workflows/release.yml
 CloudTalk.Phone,pl4nty,
+CloudyWing.AiAccountManager,CloudyWing,https://github.com/CloudyWing/AiAccountManager/blob/main/.github/workflows/release.yml
 cloveric.TaroBird,spectopo,
 clsid2.mpc-hc,UnownBot,
 ClumsysLab.ClumsyLinkWatch,pl4nty,
@@ -2728,6 +2748,7 @@ DaCosySheeep.FactDownloader,pl4nty,
 dagaza.Qube,dagaza,https://github.com/dagaza/Qube/blob/main/.github/workflows/winget-submit.yml
 dagaza.Qube.CUDA,pl4nty,
 dagaza.Qube.Vulkan,dagaza,https://github.com/dagaza/Qube/blob/main/.github/workflows/winget-submit.yml
+Dagger.Cli,dagger-ci,https://github.com/dagger/dagger/blob/HEAD/.dagger/modules/cli-dev/release_package_managers.go
 Dahobr.JWMeetingPlayer,pl4nty,
 DaikiSuganuma.WinRemap,pl4nty,
 dail8859.NotepadNext,dail8859,https://github.com/dail8859/NotepadNext/blob/master/.github/workflows/post_release.yml
@@ -3339,6 +3360,7 @@ Duplicati.Duplicati,UnownBot,
 Duplicati.Duplicati.Beta,UnownBot,
 Duplicati.Duplicati.Canary,UnownBot,
 dusrdev.Seek,pl4nty,
+dustinblackman.oatmeal,dustinblackman,https://github.com/dustinblackman/oatmeal/blob/main/.goreleaser.yml
 Dutchview.Flexwhere,spectopo,
 DuxburySystems.DBT,spectopo,
 duyxyz.GIF-Overlay,duyxyz,https://github.com/duyxyz/GIF-Overlay/blob/main/.github/workflows/pipeline.yml
@@ -3653,6 +3675,7 @@ EmoFa.tsuzuki,pl4nty,
 EmoteInteractive.RemoteMouse,pl4nty,
 EmptyFlow.ArdorQuery,pl4nty,
 EMQ.MQTTX,spectopo,
+EmreO33.Snag,EmreO33,https://github.com/EmreO33/snag/blob/aff6251d5e33df21aeefb7bee9c74470e4c2b179/.github/workflows/release.yml#L351
 Emsisoft.EmergencyKit,pl4nty,
 emuell.restic-browser,emuell,https://github.com/emuell/restic-browser/blob/master/.github/workflows/winget.yml
 eMule.eMule,pl4nty,
@@ -3691,6 +3714,7 @@ epatels.CKImagePDFReducer,pl4nty,
 Ephemeral-AI-Lab.EphemeralSandbox,spectopo,
 Ephraem.InputBar,damn-good-b0t,
 Ephraem.PremiereCompanion,pl4nty,
+epi052.feroxbuster,epi052,https://github.com/epi052/feroxbuster/blob/main/.github/workflows/winget.yml
 EpicGames.EpicGamesLauncher,spectopo,
 EpicGames.EpicOnlineServices,spectopo,
 EpicGames.EpicOnlineServicesSDK.CSharp,UnownBot,
@@ -3966,6 +3990,7 @@ Fenzhi.tagLyst,spectopo,
 Feodor2.Mypal,damn-good-b0t,
 feraxhp.grp,pl4nty,
 Ferdium.Ferdium,pl4nty,
+Ferdium.Ferdium.Beta,Alphrag,https://github.com/ferdium/ferdium-app/blob/develop/.github/workflows/winget-bucket-update.yml
 Ferdium.Ferdium.Nightly,pl4nty,
 Feridoun.MeetingRecorder,pl4nty,
 Feritzcan2.TermLoop,spectopo,
@@ -4185,6 +4210,7 @@ FrankBijnen.ExifToolGUI,damn-good-b0t,
 FrankZhu.ZManagerCLI,damn-good-b0t,
 franmatesic.wintaskbarutil,pl4nty,
 frathe.picfetch,pl4nty,
+FreakJS.FreakJS,joaogabriel343,https://github.com/lucas-s-santos/FreakJS/blob/main/.github/workflows/release.yml
 FredEmmott.FredsControllerTester,pl4nty,
 FredEmmott.HandTrackedCockpitClicking,pl4nty,
 FredEmmott.OpenKneeboard,openkneeboard-bot,https://github.com/OpenKneeboard/OpenKneeboard/blob/master/.github/workflows/winget.yml
@@ -4235,6 +4261,7 @@ FSPProductions.FileHasher,pl4nty,
 fsprojects.Paket,pl4nty,
 fstl.fstl,pl4nty,
 fstubner.netscli,fstubner,https://github.com/fstubner/netscli/blob/main/.github/workflows/publish.yml
+fstubner.netscli.gui,fstubner,https://github.com/fstubner/netscli/blob/40dde387dc47646c938917de58b492dcb4dc2b20/.github/workflows/publish.yml
 FTB.App,pl4nty,
 FujiApple.Claptrap,pl4nty,
 FujiApple.Trippy,pl4nty,
@@ -4285,6 +4312,7 @@ galacius.Galacius,pl4nty,
 GAM-Team.gam.Portable,damn-good-b0t,
 GAM-Team.GotYourBack,damn-good-b0t,
 Gamani.GIFMovieGear,pl4nty,
+GamaPlatform.Gama,gama-bot,https://github.com/gama-platform/gama/blob/main/.github/workflows/travis-publish-third-party.yaml
 Game1024.OpenSpeedy,pl4nty,
 GameGodS3.DropPoint,pl4nty,
 GameshowPro.BgRaster,damn-good-b0t,
@@ -4484,6 +4512,7 @@ GiulioSorrentino.wheelofnumfortune.avalonia,damn-good-b0t,
 GiulioSorrentino.WinDateFrom,pl4nty,
 GiulioSorrentino.wxBriscola,pl4nty,
 Giuspen.Cherrytree,pl4nty,
+gjergj.testmyapp,Gjergj,https://github.com/Gjergj/testmyapp/blob/main/.goreleaser.yaml
 Gjlumsden.Copilocal,gjlumsden,https://github.com/garylumsden/copilocal/blob/main/.github/workflows/release.yml
 Gkinsman.Grove,pl4nty,
 gkurt.agent-hardware,spectopo,
@@ -4636,6 +4665,7 @@ gopass.gopass-jsonapi,pl4nty,
 goplus.xgo,damn-good-b0t,
 goptics.vizb,pl4nty,
 GoreCode.GoreGraph,gorecodecom,https://github.com/gorecodecom/goregraph/blob/main/.goreleaser.yaml
+goreleaser.goreleaser,goreleaserbot,https://github.com/goreleaser/goreleaser/blob/2cc6ec6c65db7e226f6bb1903e222df713e7ad6f/.goreleaser.yaml#L213
 goreleaser.goreleaser-pro,pl4nty,
 goreleaser.mcp,goreleaserbot,https://github.com/goreleaser/mcp/blob/main/.goreleaser.yaml
 goreleaser.nfpm,goreleaserbot,https://github.com/goreleaser/nfpm/blob/main/.goreleaser.yml
@@ -4695,6 +4725,7 @@ GrangerHub.Tremulous,spectopo,
 Granola.Granola,spectopo,
 grapedjuice.ytm-rs,spectopo,
 Graphcool.GraphQLPlayground,pl4nty,
+Graphixa.FontGet,Graphixa,https://github.com/Graphixa/FontGet/blob/main/.goreleaser.yaml
 GraphPad.Prism,spectopo,
 Graphviz.Graphviz,spectopo,
 grapplerobotics.GrappleHook,pl4nty,
@@ -4871,6 +4902,7 @@ Hashicorp.TerraformLanguageServer,spectopo,
 Hashicorp.Vagrant,spectopo,
 Hashicorp.Vault,UnownBot,
 Hashicorp.Waypoint,pl4nty,
+HashimKarim.UsageStat.Alpha,hashimkarim,https://github.com/hashimkarim/usagestat/blob/HEAD/.github/workflows/publish-packages.yml
 Hasleo.BackupSuiteFree,pl4nty,
 HasNate618.Glyph,pl4nty,
 Hass.Agent,damn-good-b0t,
@@ -5202,6 +5234,7 @@ i2van.hourglass,pl4nty,
 i2van.WinNumTip,pl4nty,
 i3-Technologies.i3ALLSYNC.4,spectopo,
 iA.iAWriter,spectopo,
+iamAzeem.spancopy,iamazeem,https://github.com/iamazeem/spancopy/blob/main/.github/workflows/ci.yml
 IAMCloud.CloudDriveMapperV3,pl4nty,
 iAmCorey.Wake,spectopo,
 iammodev.YAKC,pl4nty,
@@ -5243,6 +5276,8 @@ ic005k.OCAuxiliaryTools,pl4nty,
 ICE.ICEXL,spectopo,
 IcecreamApps.IcecreamEbookReader,pl4nty,
 IcecreamApps.PDFCandy,pl4nty,
+Icehunter.conduit,Icehunter,https://github.com/Icehunter/conduit/blob/main/.goreleaser.yml
+Icehunter.dune-admin,Icehunter,https://github.com/Icehunter/dune-admin/blob/main/.goreleaser.yml
 Iceni.InfixPDFEditor,spectopo,
 iChemLabs.ChemDoodle,spectopo,
 iChemLabs.ChemDoodle3D,spectopo,
@@ -5427,6 +5462,7 @@ InterlinkGlobal.Interly,pl4nty,
 Interlynk.lynk-mcp,interlynk-support-bot,https://github.com/interlynk-io/lynk-mcp/blob/main/.goreleaser.yaml
 Intermedia.Unite,spectopo,
 Intermedia.UniteTeamsDesktopPlugin,spectopo,
+InternetData.CLI,UmanShahzad,https://github.com/internetdata/cli/blob/v1.8.0/.github/workflows/release.yml
 InternetData.Mmdb,UmanShahzad,https://github.com/internetdata/mmdb/blob/main/.github/workflows/release.yml
 Internxt.Drive,damn-good-b0t,
 InterviewAiMate.InterviewAiMate,spectopo,
@@ -5933,6 +5969,7 @@ jonasmusall.texpaste,pl4nty,
 JonatanHeyman.Heynote,spectopo,
 JonathanMarler.msvcup,spectopo,
 joncampbell123.DOSBox-X,pl4nty,
+jonpas.ArmaQDL,jonpas,https://github.com/jonpas/ArmaQDL/blob/master/.github/workflows/publish.yml
 Jontio.Jaero,pl4nty,
 jonx.Ferail,spectopo,
 jopemachine.Arvis,pl4nty,
@@ -5963,6 +6000,7 @@ jpalaniselvam.myna,pl4nty,
 jpassing.elevate,pl4nty,
 JPersson77.LGTVCompanion,JPersson77,https://github.com/JPersson77/LGTVCompanion/blob/master/.github/workflows/winget-releaser.yml
 JPEXS.FFDec,pl4nty,
+jpicklyk.LogTapper,jpicklyk,https://github.com/jpicklyk/LogTapper/blob/HEAD/.github/workflows/publish-packages.yml
 jpmens.jo,pl4nty,
 jqlang.jq,UnownBot,
 JqyModi.CodexMultiLauncher,spectopo,
@@ -6032,6 +6070,7 @@ Juwan.Zephyr,Juwan-Hwang,https://github.com/Juwan-Hwang/Zephyr/blob/main/.github
 JvanKatwijk.Qt-DAB,UnownBot,
 JvanKatwijk.Qt-DAB.Scalar,pl4nty,
 jvondev.apposition,jvondev,https://github.com/jvondev/apposition-releases/blob/main/.github/workflows/winget.yml
+jvonscheidt.ibkr-etaxstatement,jvonscheidt,https://github.com/jvonscheidt/ibkr-etaxstatement/blob/7008c8ad23ca85c35bddd01b74ff895cc6e4c4c1/.github/workflows/release.yml
 jvonscheidt.m3u-viewer,jvonscheidt,https://github.com/jvonscheidt/m3u-viewer/blob/main/.github/workflows/release.yml
 JYH1878.KimiCodeBar,pl4nty,
 jzbz.rPGP,pl4nty,
@@ -6052,6 +6091,7 @@ Kafan.MiniBrowser,spectopo,
 kagg886.Pixiv-MultiPlatform,damn-good-b0t,
 kaieye.StudiumX,spectopo,
 KaiKramer.KeyStoreExplorer,spectopo,
+kairoaraujo.tufie,kairoaraujo,https://github.com/kairoaraujo/tufie/blob/main/.goreleaser.yaml
 Kaitai.StructCompiler,pl4nty,
 Kaizen3C.KaizenCLI,pl4nty,
 Kajitsy.Emilia,damn-good-b0t,
@@ -6203,6 +6243,8 @@ keakon.Chord,spectopo,
 keathmilligan.stunt,pl4nty,
 keathmilligan.unfk,pl4nty,
 Kebler.Kebler,pl4nty,
+Keboola.KeboolaCLI,KeboolaAsCodeBot,https://github.com/keboola/keboola-as-code/blob/main/.github/workflows/release-cli.yml
+Keboola.KeboolaCLI2,KeboolaAsCodeBot,https://github.com/keboola/cli/blob/main/.github/workflows/release-kbagent.yml
 KeePassRDP.KeePassRDP,pl4nty,
 KeePassXCTeam.KeePassXC,spectopo,
 KeeperSecurity.Commander,damn-good-b0t,
@@ -6219,6 +6261,7 @@ kelibiao.kelibiao,spectopo,
 KellerSystems.Vantablack,pl4nty,
 KellyBrazil.jc,damn-good-b0t,
 KellyElton.Max.Backup,damn-good-b0t,
+KellyLford.QuickMail,kellylford,https://github.com/kellylford/QuickMail/blob/main/.github/workflows/winget-submit.yml
 kelteseth.ScreenPlay.Beta,pl4nty,
 Kensington.KensingtonKonnect,spectopo,
 Kensington.TrueHue,spectopo,
@@ -6240,6 +6283,7 @@ kevinboss.haus,kevinboss,https://github.com/kevinboss/haus/blob/main/.github/wor
 kevinboss.port,kevinboss,https://github.com/kevinboss/port/blob/master/.github/workflows/winget.yml
 KevinBralten.Png2Ico,pl4nty,
 KevinBralten.UMDT,pl4nty,
+KevinDoremy.SearchDeadCode,KevinDoremy,https://github.com/KevinDoremy/SearchDeadCode/blob/main/.github/workflows/release.yml
 KevinGoedecke.Doop,spectopo,
 KevinGosse.ClipPing,kevingosse,https://github.com/kevingosse/ClipPing/blob/master/.github/workflows/publish-winget.yml
 KevinOBytes.RemoteKu,spectopo,
@@ -6312,6 +6356,7 @@ Kiwix.KiwixJS.Electron,pl4nty,
 Kiwix.WikiMed,pl4nty,
 Kiwix.WikiMed.Electron,pl4nty,
 Kiwix.Wikivoyage.Electron,pl4nty,
+kjanat.actionlint,kjanat,https://github.com/kjanat/actionlint/blob/905124e0c2ce74dd322b5f3189d232a75a0ec462/.github/workflows/release.yml#L169
 kkamegawa.lastexecrecord,pl4nty,
 kkamegawa.Relaypublisher,pl4nty,
 kkamegawa.syncwingetlink,pl4nty,
@@ -6381,6 +6426,7 @@ KreativAnders.FinanzGecko,pl4nty,
 Krekel81.Netorizer,pl4nty,
 KristenMcWilliam.Nyrna,spectopo,
 KristianKiel.BILLEVO,pl4nty,
+kristofferR.Chatpane,kristofferR,https://github.com/kristofferR/Chatpane/blob/main/.github/workflows/winget.yml
 kristofferR.IPTVChecker,damn-good-b0t,
 KRTirtho.Flemozi,pl4nty,
 KRTirtho.Spotube,damn-good-b0t,
@@ -6593,11 +6639,13 @@ Lexicool.Lexibar.RU,pl4nty,
 lexmount.Moli,spectopo,
 Lexora.LexoraBuddy,spectopo,
 lexoyo.silex-desktop,pl4nty,
+lezli01.Vincent,lezli01,https://github.com/lezli01/vincent/blob/master/.goreleaser.yaml
 lgdd.lfr-cli,pl4nty,
 LGinC.EarthBackground,pl4nty,
 LGUG2Z.komokana,LGUG2Z,https://github.com/LGUG2Z/komokana/blob/master/.github/workflows/windows.yml
 LGUG2Z.komorebi,LGUG2Z,https://github.com/LGUG2Z/komorebi/blob/master/.github/workflows/windows.yaml
 LGUG2Z.komorebi.Nightly,pl4nty,
+LGUG2Z.masir,LGUG2Z,https://github.com/LGUG2Z/masir/blob/master/.github/workflows/windows.yaml
 LGUG2Z.whkd,LGUG2Z,https://github.com/LGUG2Z/whkd/blob/master/.github/workflows/windows.yaml
 LGUplus.UplusWorksMessenger,pl4nty,
 lhvy.pipes-rs,damn-good-b0t,
@@ -6650,6 +6698,7 @@ limboprog.TaseDeck,pl4nty,
 Lime.Lime,spectopo,
 Lin-Feng-Liu.YesterFold,spectopo,
 lin-ycv.EverythingCmdPal,pl4nty,
+lin-ycv.EverythingPowerToys,lin-ycv,https://github.com/lin-ycv/EverythingPowerToys/blob/main/.github/workflows/packageManagers.yml
 Linakesi.LazyCatCloud,spectopo,
 Line6.Line6Monkey,pl4nty,
 LinearOrbit.Linear,spectopo,
@@ -7076,6 +7125,7 @@ MartinPospisil.Gleanvolt,pl4nty,
 martinrotter.RSSGuard5,pl4nty,
 MartinStorsjo.LLVM-MinGW.MSVCRT,spectopo,
 MartinStorsjo.LLVM-MinGW.UCRT,spectopo,
+martona.clipp,martona,https://github.com/martona/clipp/blob/master/.github/workflows/winget.yml
 martona.gig,pl4nty,
 martona.mstsfence,pl4nty,
 martona.WM_NIGHT,pl4nty,
@@ -7232,6 +7282,7 @@ mengdu.Duckcat,spectopo,
 MengshengWu.xtop,pl4nty,
 mentebinaria.dz6,damn-good-b0t,
 mentebinaria.retoolkit,spectopo,
+meop.WinEnvEdit,meop,https://github.com/meop/WinEnvEdit/blob/main/.github/workflows/pipeline.yaml
 Meowrypto.CoinPulse,pl4nty,
 MercatorOcean.Copernicus-Marine-Toolbox,pl4nty,
 Mercurial.Mercurial,spectopo,
@@ -7732,6 +7783,7 @@ MKLabs.StarUML,spectopo,
 MKProj.Minerva,pl4nty,
 MladenPrajdic.SSMSToolsPack,spectopo,
 mlcousek.ClaudeUsageTray,pl4nty,
+mlhpdx.SimplestLoadBalancer,mlhpdx,https://github.com/mlhpdx/SimplestLoadBalancer/blob/master/.github/workflows/release-msi.yml
 MLMGames.Imagot,damn-good-b0t,
 MLMGames.Pomodorot,mlm-games,https://github.com/mlm-games/pomodorot/blob/main/.github/workflows/export_releases.yml
 MLMGames.VeloDown,damn-good-b0t,
@@ -8278,6 +8330,7 @@ Muddyblack.Tidesi,pl4nty,
 Mudlet.Mudlet,pl4nty,
 muesli.duf,UnownBot,
 muffinista.before-dawn,damn-good-b0t,
+MuhamedUsman.Letshare,MuhamedUsman,https://github.com/MuhamedUsman/letshare/blob/main/.goreleaser.yaml
 MuhammadFareezIqmal.IIUMSchedule,pl4nty,
 MuhammadFareezIqmal.SeriLink,pl4nty,
 Muhammed87643.Funkin,pl4nty,
@@ -8481,6 +8534,7 @@ Neokapi.Kapi,asgeirf,https://github.com/neokapi/neokapi/blob/main/.github/workfl
 Neokapi.KapiCli,asgeirf,https://github.com/neokapi/neokapi/blob/main/.github/workflows/winget.yml
 Neosku.AviUtl2-Catalog,Neosku,https://github.com/Neosku/aviutl2-catalog/blob/main/.github/workflows/winget.yml
 neosubhamoy.neodlp,neosubhamoy,https://github.com/neosubhamoy/neodlp/blob/main/.github/workflows/publish-to-winget.yml
+neosubhamoy.pytubepp-helper,neosubhamoy,https://github.com/neosubhamoy/pytubepp-helper/blob/main/.github/workflows/publish.yml
 Neovide.Neovide,UnownBot,
 Neovim.Neovim,UnownBot;damn-good-b0t,
 Neovim.Neovim.Nightly,pl4nty,
@@ -8736,6 +8790,7 @@ NIUBI.PartitionEditor.Server,pl4nty,
 NIUBI.PartitionEditor.Technician,pl4nty,
 NixieTechLLC.Lait,damn-good-b0t,
 Nixye.Turnaw,pl4nty,
+nkdAgility.AzureDevOpsMigrationTools,MrHinsh,https://github.com/nkdAgility/azure-devops-migration-tools/blob/main/.github/workflows/main.yml
 nkdAgility.AzureDevOpsMigrationTools.Preview,pl4nty,
 nkiyohara.Corresync,pl4nty,
 Nlitesoft.NTLite,pl4nty,
@@ -8802,6 +8857,7 @@ NotionRepackaged.NotionEnhanced,pl4nty,
 Notro.SkEditor,pl4nty,
 nouli-ai.nouli,spectopo,
 nova-ime.Nova,spectopo,
+Nova_Max.XBatteryStatus,tommaier123,https://github.com/tommaier123/XBatteryStatus/blob/master/.github/workflows/create_winget_release.yml
 NovaBACKUPCorporation.NovaBACKUP,pl4nty,
 NovabenchInc.Novabench,pl4nty,
 Novacura.FlowClient,spectopo,
@@ -8891,6 +8947,7 @@ NWEA.NWEASecureTestingBrowser,spectopo,
 Nwflower.Reims-Go,spectopo,
 Nxdus.Lomra,spectopo,
 NxShellTeam.NxShell,pl4nty,
+NxTSolutions.Timeshit,NoahNxT,https://github.com/NoahNxT/Toggl2Timeshit/blob/main/.github/workflows/publish-winget.yml
 nyakang.NyaTerm,spectopo,
 Nyassistant.DiscordAiNetworkBot,pl4nty,
 NymTech.NymVPNClient,pl4nty,
@@ -9317,6 +9374,7 @@ Otakora.Dogu,pl4nty,
 OtfriedCheong.Ipe,pl4nty,
 OtterBrowserTeam.OtterBrowser,pl4nty,
 Ottomated.CrewLink,pl4nty,
+OttoZumkeller.QR-CodeReader,ottozumkeller,https://github.com/ottozumkeller/QR-Code-Reader/blob/main/.github/workflows/winget_release.yml
 otya128.winevdm,pl4nty,
 OutageDeck.CLI,pl4nty,
 Outcasts.AppPromoVideo,pl4nty,
@@ -9889,6 +9947,7 @@ Prowise.TouchServiceTool.NFC,spectopo,
 Proxyman.Proxyman,spectopo,
 PRQL.prqlc,prql-bot,https://github.com/PRQL/prql/blob/main/.github/workflows/release.yaml
 PRRPCHT.Fulgur,spectopo,
+prskr.git-age,prskr,https://github.com/prskr/git-age/blob/main/.goreleaser.yaml
 prsyahmi.WicHeic,damn-good-b0t,
 PS.KubeDevDashboard,pl4nty,
 psb140306.star_zip,pl4nty,
@@ -9945,6 +10004,7 @@ PWPW.SigillumManager,spectopo,
 PWPW.SigillumSign,spectopo,
 PXStudio.OpenPnt,pl4nty,
 pyfa.pyfa,spectopo,
+Pylogmon.pot,Pylogmon,https://github.com/pot-app/pot-desktop/blob/master/.github/workflows/package.yml
 PyPA.Hatch,spectopo,
 PyPy.PyPy.2.7,pl4nty,
 PyPy.PyPy.3.11,pl4nty,
@@ -10032,6 +10092,7 @@ QPDF.QPDF,damn-good-b0t,
 QQ.RobloxStudioCN,pl4nty,
 QQRM.BrightWheel,pl4nty,
 QQRM.RustSwitcher,pl4nty,
+qr243vbi.NekoBox,qr243vbi,https://github.com/qr243vbi/nekobox/blob/main/script/trigger_winget_pkgs.sh
 QSL.4nec2,pl4nty,
 QSTech.Fusion,pl4nty,
 QTextPad.QTextPad,pl4nty,
@@ -10058,6 +10119,7 @@ Quavon.Tarn,spectopo,
 Qubernetic.copia-cli,q-soriarty,https://github.com/qubernetic/copia-cli/blob/main/.github/workflows/winget.yml
 Querz.MCASelector,pl4nty,
 QuestPDF.Companion,pl4nty,
+Quetzalcohuatl.FastMarkdownViewer,Quetzalcohuatl,https://github.com/Quetzalcohuatl/fastmarkdownviewer/blob/HEAD/.github/workflows/distribution.yml
 queueRAM.Texture64,pl4nty,
 quick-lint.quick-lint-js,spectopo,
 Quicken.Quicken,pl4nty,
@@ -10111,6 +10173,7 @@ RadioSky.RadioEyes,spectopo,
 RadioSky.RadioJupiter.Pro,spectopo,
 RadioSky.Spectrograph,spectopo,
 Radius.Radius,damn-good-b0t,
+radj307.volume-control,radj307,https://github.com/radj307/volume-control/blob/main/.github/workflows/winget.yaml
 RadolynLabs.AyuGramDesktop,UnownBot;damn-good-b0t,
 RafalZG.ClaudeSessionsSidekick,RafalZG,https://github.com/RafalZG/claude-sessions-sidekick/blob/main/.github/workflows/winget.yml
 Rafostar.Clapper,damn-good-b0t,
@@ -10194,6 +10257,7 @@ rchase999.scratchtext,pl4nty,
 RClone-Manager.rclone-manager,Hakanbaban53,https://github.com/Zarestia-Dev/rclone-manager/blob/master/.github/workflows/publish-winget.yml
 Rclone.Rclone,pl4nty,
 RcloneUI.RcloneUI,FTCHD,https://github.com/rclone-ui/rclone-ui/blob/main/.github/workflows/release-native-winget.yml
+rcmaehl.MSEdgeRedirect,rcmaehl,https://github.com/rcmaehl/MSEdgeRedirect/blob/main/.github/workflows/winget-submission.yml
 rcmaehl.WhyNotWin11,pl4nty,
 rdimitrov.tuf-client,pl4nty,
 RDPilot.RDPilot,pl4nty,
@@ -10286,6 +10350,7 @@ ReliantLabs.Reliant,spectopo,
 Relic.Relic,pl4nty,
 relmer.Casso,pl4nty,
 relmer.MatrixRain,relmer,https://github.com/relmer/MatrixRain/blob/master/.github/workflows/release.yml
+relmer.RCDir,relmer,https://github.com/relmer/RCDir/blob/master/.github/workflows/release.yml
 relmer.TCDir,relmer,https://github.com/relmer/TCDir/blob/master/.github/workflows/release.yml
 Reloaded-Project.Reloaded-II,damn-good-b0t,
 Relux.ReluxDesktop,spectopo,
@@ -10734,6 +10799,7 @@ sandboxlab.HippoScan,pl4nty,
 Sandip124.BatteryNotifier,Sandip124,https://github.com/Sandip124/BatteryNotifier/blob/master/.github/workflows/build-and-release.yml
 SanDisk.Dashboard,spectopo,
 SanDisk.PrivateAccess,pl4nty,
+Sandover.Ergo,sandover,https://github.com/sandover/ergo/blob/main/.goreleaser.yaml
 sandreas.tone,pl4nty,
 SandroMani.gImageReader,spectopo,
 SandwichFox.mbcord,pl4nty,
@@ -10811,6 +10877,7 @@ schemacrawler.schemacrawler,schemacrawler,https://github.com/schemacrawler/Schem
 SchemaSmith.SchemaSmith,pl4nty,
 schild-report.schild-report,pl4nty,
 SchildiChat.SchildiChat,pl4nty,
+Schlaubi.Tonbrett,tonbrett-ci,https://github.com/DRSchlaubi/tonbrett/blob/main/.github/workflows/ci.yml
 schn4ppi.SyncManga,schn4ppi,https://github.com/schn4ppi/SyncManga/blob/main/.github/workflows/winget.yml
 SchneeHertz.PiDeepSeekPet,spectopo,
 Schniz.fnm,spectopo,
@@ -10890,6 +10957,7 @@ SecurityEyeSoftware.SecurityEye,pl4nty,
 SecurityRonin.blazehash,securityronin-bot,https://github.com/SecurityRonin/blazehash/blob/main/.github/workflows/release.yml
 SecurityRonin.disk4n6,securityronin-bot,https://github.com/SecurityRonin/disk-forensic/blob/main/.github/workflows/release.yml
 SecurityRonin.sqlite4n6,securityronin-bot,https://github.com/SecurityRonin/sqlite-forensic/blob/main/.github/workflows/release.yml
+SecurityRonin.timeglyph,securityronin-bot,https://github.com/SecurityRonin/timeglyph/blob/main/.github/workflows/release.yml
 SecurityXploded.Exe64bitDetector,pl4nty,
 SecurStack.CLI,pl4nty,
 sedwards2009.extraterm,damn-good-b0t,
@@ -11150,6 +11218,7 @@ Sipeed.PicoClaw,spectopo,
 siper.Youamp,damn-good-b0t,
 sipgate.sipgatesoftphone,pl4nty,
 SirAllap.AgentGlass,spectopo,
+SirCab.SirCab,massimopaganigh,https://github.com/massimopaganigh/SirCab/blob/main/.github/workflows/release_build.yml
 SirCab.SirCabCLI,pl4nty,
 SirCab.SirCabUI,pl4nty,
 SirDiabo.GithubLauncher,pl4nty,
@@ -11210,6 +11279,7 @@ sluicesync.sluice,pl4nty,
 SM5BSZ.Linrad,pl4nty,
 Smallstep.step,pl4nty,
 Smallstep.step-ca,pl4nty,
+SmapItProject.SmapIt,studzt,https://github.com/studzt/SmapIt/blob/master/.github/workflows/winget-release.yml
 SMART.SMARTEducationSoftware,spectopo,
 SmartBear.ReadyAPI,spectopo,
 SmartBear.ReadyAPILoadUIAgent,spectopo,
@@ -11254,6 +11324,7 @@ Snesnopic.Mseedout,pl4nty,
 Snesnopic.Qadmimes,pl4nty,
 Snesnopic.Rdbcpp,pl4nty,
 Snesnopic.Vbrfix,pl4nty,
+SnifferLP.Mnemo,SnifferLP,https://github.com/SnifferLP/Mnemo/blob/main/.github/workflows/winget-release.yml
 Snijderlab.AlignCli,pl4nty,
 Snijderlab.Annotator,spectopo,
 SnipeGroupLimited.Snipe,pl4nty,
@@ -11462,6 +11533,7 @@ SosomLab.NexaDir.Portable,kiros33,https://github.com/SosomLab/nexa-dir3/blob/mai
 SosomLab.NexaMarkdownViewer,kiros33,https://github.com/kiros33/sosomlab-nexa-viewer/blob/main/.github/workflows/winget.yml
 SosomLab.NexaMemKeeper,pl4nty,
 SosomLab.NexaMemKeeper.Portable,pl4nty,
+SosomLab.NexaSQL,kiros33,https://github.com/SosomLab/nexa-sql/blob/main/.github/workflows/publish-windows-packages.yml
 SosomLab.nShiftSpace,pl4nty,
 Soulseek.SoulseekQt,pl4nty,
 SoulsGuild.SoulStack,co-cy,https://github.com/souls-guild/soul-stack/blob/main/.goreleaser.yaml
@@ -11712,6 +11784,7 @@ Stormix.DeadlockModManager,pl4nty,
 StormshieldSAS.HiveSwarming,pl4nty,
 StormShynn.DevFinder,pl4nty,
 str4d.rage,damn-good-b0t,
+stratusadv.constellation,braydencstratusadv,https://github.com/stratusadv/constellation/blob/main/.github/workflows/release.yml
 StrawberryPerl.StrawberryPerl,damn-good-b0t,
 strayge.tray-monitor,pl4nty,
 Stream-Pi.Client,pl4nty,
@@ -11824,7 +11897,9 @@ SUSE.SUSE.15SP6,spectopo,
 susu3304.InsaneMarmotMatrixLanguage,damn-good-b0t,
 Suwayomi.Suwayomi-Server,Syer10,https://github.com/Suwayomi/Suwayomi-Server/blob/master/.github/workflows/winget.yml
 Suwayomi.Tachidesk-JUI,pl4nty,
+Suwayomi.Tachidesk-Sorayomi,DattatreyaReddy,https://github.com/Suwayomi/Tachidesk-Sorayomi/blob/main/.github/workflows/publish.yml
 Suwayomi.Tachidesk-VaadinUI,aless2003,https://github.com/Suwayomi/Suwayomi-VaadinUI/blob/master/.github/workflows/publish-winget-release.yaml
+suzuki-shunsuke.circleci-config-merge,suzuki-shunsuke,https://github.com/suzuki-shunsuke/circleci-config-merge/blob/main/.goreleaser.yml
 suzuki-shunsuke.ghtkn,UnownBot,
 suzuki-shunsuke.pinact,UnownBot,
 SvenRowoldt.MidiKey2Key,pl4nty,
@@ -11954,6 +12029,8 @@ TaiStudio.Sofia,pl4nty,
 taizod1024.redis-windows-fork,damn-good-b0t,
 Takeshi.Sumifold,damn-good-b0t,
 TaKO8Ki.gobang,pl4nty,
+TakuyaTsuchida.ReControl,takuyatsuchida,https://github.com/takuyatsuchida/ReControl/blob/main/.github/workflows/publish.yaml
+talhelper.talhelper,budimanjojo,https://github.com/budimanjojo/talhelper/blob/master/.goreleaser.yaml
 Talkdesk.Talkdesk,spectopo,
 TallboyConsulting.Yachito,pl4nty,
 Talyh.The,pl4nty,
@@ -12203,6 +12280,7 @@ TextTimeline.Importer,pl4nty,
 tg123.oci-to-wsl,damn-good-b0t,
 TGRMNSoftware.BulkRenameUtility,spectopo,
 TGRMNSoftware.ViceVersaPro,pl4nty,
+Tgstation.Server,Cyberboss,https://github.com/tgstation/tgstation-server/blob/dev/.github/workflows/ci-pipeline.yml
 th-ch.YouTubeMusic,pl4nty,
 Th0rgal.ShardLauncher,damn-good-b0t,
 ThaddeusMcCleary.Seatsmart,damn-good-b0t,
@@ -12367,6 +12445,7 @@ Thunderhead.WxClient,UnownBot,
 Thunderhead.WxSolution,UnownBot,
 Thunderhead.WxVoice,UnownBot,
 Thurbeen.thurbox,damn-good-b0t,
+Thwani.Uhm,Thwani47,https://github.com/Thwani47/uhm/blob/master/.github/workflows/winget.yaml
 thxnlo.tether,pl4nty,
 TIANLI0.THRM,pl4nty,
 tianma-if.EdgeEver,spectopo,
@@ -12477,6 +12556,7 @@ tonhowtf.OmniGet,pl4nty,
 TONresistor.TONBrowser,pl4nty,
 TonyAntony.DashBeam,spectopo,
 TonyD365.YTKTV,TonyD365-Agent,https://github.com/TonyD365/YTKTV/blob/main/.github/workflows/release.yml
+tonythethompson.numan,tonythethompson,https://github.com/tonythethompson/numan/blob/master/.github/workflows/winget.yml
 tonythethompson.QuickShell,pl4nty,
 tonythethompson.QuickShellforCmdPal,pl4nty,
 tonythethompson.QuickShellforRun,pl4nty,
@@ -12759,6 +12839,7 @@ Urlscan.urlscan-cli,damn-good-b0t,
 urwithajit9.evnx,urwithajit9,https://github.com/urwithajit9/evnx/blob/main/.github/workflows/release.yml
 usagirei.3DSThemeEditor,pl4nty,
 UsamaEjaz.PeekWin,damn-good-b0t,
+USBTree.USBTree,AOzmond,https://github.com/AOzmond/usb-tree/blob/main/.github/workflows/release-winget.yml
 User123.KeyboardMouseInteraction,damn-good-b0t,
 usual2970.Certimate,spectopo,
 UsualExpat.SpecWatcher,pl4nty,
@@ -13385,6 +13466,7 @@ Wfrog.Wfrog.SVN,pl4nty,
 wfunction.SwiftSearch,pl4nty,
 WGlunz.pstoedit,pl4nty,
 WGTunnel.WGTunnel,zaneschepke,https://github.com/wgtunnel/desktop/blob/master/.github/workflows/publish-winget.yml
+Wharflab.Tally,tinovyatkin,https://github.com/wharflab/tally/blob/main/.github/workflows/release.yml
 WhatPulse.WhatPulse,pl4nty,
 wherewhere.APKInstaller.Classic,pl4nty,
 wherewhere.WSATools,pl4nty,
@@ -13429,6 +13511,7 @@ williampeterpaul.RowSurf,spectopo,
 willibrandon.dotsider,pl4nty,
 willibrandon.dotsider-mcp,pl4nty,
 willibrandon.pgtail,willibrandon,https://github.com/willibrandon/pgtail/blob/main/.github/workflows/release.yml
+willibrandon.picket,willibrandon,https://github.com/willibrandon/picket/blob/main/.github/workflows/release.yml
 willibrandon.postern,pl4nty,
 willibrandon.scout,pl4nty,
 willvelida.code-minions,pl4nty,
@@ -13663,6 +13746,7 @@ Xanthus58.ValorantRandomizer,pl4nty,
 XaoSProject.XaoS,damn-good-b0t,
 XarQ.XarQ,spectopo,
 xarthurx.Whisperi,damn-good-b0t,
+xavidop.cxcli,xavidop,https://github.com/xavidop/dialogflow-cx-cli/blob/master/.goreleaser.yml
 XavierRoche.HTTrack,pl4nty,
 XBMCFoundation.Kodi,UnownBot;spectopo,
 XBOX.cli.*,esrp-winget-prod[bot],
@@ -13776,6 +13860,7 @@ XTLS.Xray-core,damn-good-b0t,
 xuantiandaozun.Shiguang,spectopo,
 XuanyuanLuoxue.XCLI,pl4nty,
 XueshiQiao.NetstatCat,pl4nty,
+XueshiQiao.PastePaw,XueshiQiao,https://github.com/XueshiQiao/PastePaw/blob/main/.github/workflows/release.yml
 XuruDragon.XuruVOIPClient,XuruDragon,https://github.com/XuruDragon/XuruVOIP/blob/main/.github/workflows/publish_winget.yml
 xushengfeng.eSearch,damn-good-b0t,
 xvitaly.MicroHostsEditor,pl4nty,
@@ -13879,6 +13964,7 @@ Youku.Youku,spectopo,
 YOUNES-2-wq.CachyMonitor,pl4nty,
 younland.ApiGo,spectopo,
 younland.RcloneDrive,spectopo,
+yourmoln.moligeek,yourmoln,https://github.com/yourmoln/moligeek/blob/main/.github/workflows/winget.yml
 youtube-dl.youtube-dl,pl4nty,
 youtube-dl.youtube-dl.nightly,pl4nty,
 YouXiao.YXCalendar,spectopo,
