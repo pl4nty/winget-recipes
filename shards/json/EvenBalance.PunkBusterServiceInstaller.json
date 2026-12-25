@@ -1,10 +1,12 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "display"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://evenbalance.com/en/downloads",
+		"regex": "PBSVC \\(PunkBuster Services\\)[\\s\\S]*?Version (\\d+(?:\\.\\d+)+)"
 	},
 	"urls": [
-		"http://punkbuster.com/downloads/pbsvc/pbsvc.exe"
-	]
+		"https://evenbalance.com/en/downloads/pbsvc"
+	],
+	"replace": true
 }

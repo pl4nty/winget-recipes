@@ -1,16 +1,11 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "product"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.epson.eu/en_EU/support/sc/epson-workforce-pro-wf-6590dwf/s/s1411?selected-os=Windows%2011",
+		"regex": "EpsonNet Config Portable \\(v(?<version>\\d+(?:\\.\\d+)+)\\)</span>[\\s\\S]*?href=\"(?<url>https://download\\.epson-europe\\.com/[^\"]+\\.zip)\""
 	},
 	"urls": [
-		"https://download.epson-europe.com/pub/download/6733/epson673308eu.zip"
-	],
-	"state": {
-		"source": "response-header",
-		"url": "https://download.epson-europe.com/pub/download/6733/epson673308eu.zip",
-		"header": "etag"
-	},
-	"replace": true
+		"{captures.url}"
+	]
 }

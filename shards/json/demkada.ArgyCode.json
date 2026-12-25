@@ -1,11 +1,11 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "github-release",
-	"github": {
-		"owner": "demkada",
-		"repo": "argy-code"
+	"strategy": "json",
+	"json": {
+		"url": "https://releases.argy.cloud/code/latest.json",
+		"path": "version"
 	},
 	"urls": [
-		"https://github.com/demkada/argy-code/releases/download/{github.rawTag}/argy-windows-x64.zip"
+		"https://releases.argy.cloud/code/v{version}/argy-windows-x64.zip"
 	]
 }

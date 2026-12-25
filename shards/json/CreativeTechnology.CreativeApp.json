@@ -1,10 +1,14 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
+	"strategy": "page-match",
 	"version": {
 		"source": "product"
 	},
+	"pageMatch": {
+		"url": "https://support.creative.com/Products/ProductDetails.aspx?prodID=23691",
+		"regex": "CreativeAppSetup_(\\d+(?:\\.\\d+)+)\\.exe"
+	},
 	"urls": [
-		"https://files.creative.com/creative/bin/apps/swureleases/win/creativeapp/release/CreativeAppSetup_1.24.05.01.exe"
+		"https://files.creative.com/creative/bin/apps/swureleases/win/creativeapp/release/CreativeAppSetup_{version}.exe"
 	]
 }
