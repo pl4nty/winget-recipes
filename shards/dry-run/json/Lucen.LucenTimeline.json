@@ -1,0 +1,15 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "product"
+	},
+	"urls": [
+		{
+			"url": "https://img.lucensoftware.com/website/content/download/install/latest/LucenTimelinePreExtracted.zip",
+			"nestedInstallerMatches": [
+				"LucenTimeline.msi"
+			]
+		}
+	]
+}
