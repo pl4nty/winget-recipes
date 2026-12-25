@@ -6,6 +6,7 @@
 		"repo": "sddl_dec",
 		"method": "api-sort",
 		"tagRegex": "^release_",
-		"assetRegex": "win"
+		"assetRegex": "win.*\\.(?:zip|exe)$|\\.exe$",
+		"kind": "all"
 	}
 }
