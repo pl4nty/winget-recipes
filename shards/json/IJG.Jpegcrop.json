@@ -1,0 +1,15 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "sort-versions",
+	"sortVersions": {
+		"url": "https://jpegclub.org/preview/jpegcrop.txt",
+		"regex": "(?<![\\d.])(\\d{4}(?:\\.\\d+)?)(?=[,:-])"
+	},
+	"urls": [
+		{ "url": "https://jpegclub.org/jpegcrop.exe", "architecture": "x86" }
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://jpegclub.org/preview/jpegcrop.txt"
+	},
+	"replace": true
+}
