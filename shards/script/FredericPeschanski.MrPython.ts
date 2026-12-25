@@ -1,5 +1,5 @@
 import { defineShard } from 'anthelion';
-import { githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
 import { compareVersions } from 'anthelion/helpers';
 
 // Installers are committed to the win-installer branch as mrpython_<x_y_z[beta]>_install_FR.exe.

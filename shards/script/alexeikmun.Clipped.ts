@@ -1,5 +1,5 @@
 import { defineShard } from 'anthelion';
-import { githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
 import { compareVersions } from 'anthelion/helpers';
 
 // The vendor commits installers to releases/download/ on the tray_icon branch (no GitHub releases).
