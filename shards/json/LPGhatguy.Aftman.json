@@ -8,10 +8,6 @@
 	"urls": [
 		{
 			"url": "https://github.com/LPGhatguy/aftman/releases/download/{github.rawTag}/aftman-{version}-windows-x86_64.zip",
-			"architecture": "x86"
-		},
-		{
-			"url": "https://github.com/LPGhatguy/aftman/releases/download/{github.rawTag}/aftman-{version}-windows-x86_64.zip",
 			"architecture": "x64"
 		}
 	]

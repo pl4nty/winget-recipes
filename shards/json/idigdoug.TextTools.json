@@ -16,7 +16,11 @@
 		},
 		{
 			"url": "https://github.com/idigdoug/TextTools/releases/download/{github.rawTag}/TextUtils-ARM-64.zip",
-			"architecture": "arm64"
+			"architecture": "arm64",
+			"nestedInstallerMatches": [
+				"wargs.exe",
+				"wconv.exe"
+			]
 		}
 	]
 }

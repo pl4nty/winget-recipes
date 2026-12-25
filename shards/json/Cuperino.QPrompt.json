@@ -5,6 +5,6 @@
 		"owner": "Cuperino",
 		"repo": "QPrompt-Teleprompter",
 		"method": "api-sort",
-		"assetRegex": "^QPrompt-[\\d.]+-x86_64-Windows\\.exe$"
+		"assetRegex": "^QPrompt-[\\d.]+(?:-\\d+)?-x86_64-Windows\\.exe$"
 	}
 }
