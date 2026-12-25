@@ -8,6 +8,9 @@
 		"kind": "prerelease"
 	},
 	"urls": [
-		"https://github.com/sachabruttin/CosmosDbExplorer/releases/download/{github.rawTag}/install.exe"
+		{
+			"url": "https://github.com/sachabruttin/CosmosDbExplorer/releases/download/{github.rawTag}/install.exe",
+			"architecture": "x64"
+		}
 	]
 }
