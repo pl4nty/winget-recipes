@@ -4,10 +4,8 @@
 	"github": {
 		"owner": "yatli",
 		"repo": "fvim",
-		"tagRegex": "\\+.*$"
-	},
-	"urls": [
-		"https://github.com/yatli/fvim/releases/download/{github.rawTag}/fvim-win-x64-{github.rawTag}.zip",
-		"https://github.com/yatli/fvim/releases/download/{github.rawTag}/fvim-win-arm64-{github.rawTag}.zip"
-	]
+		"tagRegex": "\\+.*$",
+		"method": "api-list",
+		"assetRegex": "^fvim-win-(?:x64|arm64)-.*\\.zip$"
+	}
 }
