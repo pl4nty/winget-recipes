@@ -18,7 +18,10 @@ export default defineShard(async () => {
 		const dir = `${ROOT}${version}/glocom/`;
 		const urls = [`${dir}gloCOM-${version}.exe`, `${dir}gloCOM-${version}.msix`];
 		const found = await Promise.all(urls.map((url) => fetch(url, { method: 'HEAD' }).then((response) => response.ok)));
-		if (found.every(Boolean)) return { version, urls: () => urls };
+		if (found.every(Boolean)) {
+			// winget-pkgs always uses four parts (7.6.2 is 7.6.2.0)
+			return { version: version.split('.').length === 3 ? `${version}.0` : version, urls: () => urls };
+		}
 	}
 	throw new Error('No Bicom Systems release with gloCOM Windows installers found');
 });

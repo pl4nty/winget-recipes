@@ -3,9 +3,10 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://pan.baidu.com/disk/cmsdata?platform=guanjia",
-		"regex": "\"url\":\"(?<url>https://issuepcdn\\.baidupcs\\.com/issue/netdisk/yunguanjia/BaiduNetdisk_(?<version>\\d+\\.\\d+\\.\\d+)\\.\\d+\\.exe)\""
+		"regex": "\"url\":\"(?<url>https://issuepcdn\\.baidupcs\\.com/issue/netdisk/yunguanjia/BaiduNetdisk_(?<version>\\d+\\.\\d+\\.\\d+)\\.(?<build>\\d+)\\.exe)\""
 	},
 	"urls": [
-		"{captures.url}"
+		"{captures.url}",
+		"https://issuepcdn.baidupcs.com/issue/netdisk/yunguanjia/x64/BaiduNetdisk_{version}.{captures.build}_x64.exe"
 	]
 }

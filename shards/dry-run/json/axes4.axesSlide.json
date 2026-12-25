@@ -7,6 +7,9 @@
 	},
 	"version": "{version|_|.}.0",
 	"urls": [
-		"{captures.url}"
+		{
+			"url": "{captures.url}",
+			"architecture": "x64"
+		}
 	]
 }

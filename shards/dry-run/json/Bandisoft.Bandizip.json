@@ -6,13 +6,9 @@
 		"regex": "class=\"cell1\">v(\\d+(?:\\.\\d+)+)<"
 	},
 	"urls": [
-		{
-			"url": "https://bandisoft.app/bandizip/BANDIZIP-SETUP-STD-ALL.EXE",
-			"architecture": "x86"
-		},
 		"https://bandisoft.app/bandizip/BANDIZIP-SETUP-STD-X64.EXE",
 		{
-			"url": "https://bandisoft.app/bandizip/BANDIZIP-SETUP-STD-ALL.EXE",
+			"url": "https://bandisoft.app/bandizip/BANDIZIP-SETUP-STD-A64.EXE",
 			"architecture": "arm64"
 		}
 	],
