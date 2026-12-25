@@ -10,7 +10,7 @@
 		},
 		"path": "results.0.extensions.0.versions.0.version"
 	},
-	"version": { "source": "display" },
-	"urls": ["{data.results.0.extensions.0.versions.0.assetUri}/Microsoft.DataTools.IntegrationServices.exe"],
+	"version": { "source": "product" },
+	"urls": ["results.0.extensions.0.versions.0.files.0.source"],
 	"state": { "source": "value", "value": "{version}" }
 }
