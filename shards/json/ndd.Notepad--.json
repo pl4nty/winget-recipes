@@ -7,9 +7,9 @@
 		"tagRegex": "^notepad-v"
 	},
 	"urls": [
-		"https://gitee.com/cxasm/notepad--/releases/download/v{version}/Notepad--v{version}-plugin-Installer.exe",
-		"https://gitee.com/cxasm/notepad--/releases/download/v{version}/Notepad--v{version}-plugin-Installer.exe",
-		"https://github.com/cxasm/notepad--/releases/download/{github.rawTag}/Notepad--v{version}-plugin-Installer.exe",
-		"https://github.com/cxasm/notepad--/releases/download/{github.rawTag}/Notepad--v{version}-plugin-Installer.exe"
+		{
+			"url": "https://github.com/cxasm/notepad--/releases/download/{github.rawTag}/Notepad--v{version}-plugin-Installer.exe",
+			"architecture": "x64"
+		}
 	]
 }

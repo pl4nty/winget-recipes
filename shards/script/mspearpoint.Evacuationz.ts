@@ -1,5 +1,6 @@
 import { defineShard } from 'anthelion';
-import { getLatestFileCommit, githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
+import { getLatestFileCommit } from 'anthelion/github';
 import { compareVersions } from 'anthelion/helpers';
 
 // Evacuationz has no releases: each version is an MSI named Evacuationz-<major>-<minor>[-<patch>].msi
@@ -16,7 +17,7 @@ export default defineShard(async () => {
 
 	return {
 		version: latest.version,
-		urls: () => [`https://raw.githubusercontent.com/mspearpoint/Evacuationz/${commit}/${latest.name}`],
+		urls: () => [`https://github.com/mspearpoint/Evacuationz/raw/${commit}/${latest.name}`],
 		releaseNotes: { releaseNotesUrl: 'https://github.com/mspearpoint/Evacuationz' },
 	};
 });

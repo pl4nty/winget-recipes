@@ -3,9 +3,10 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://www.active-undelete.com/",
-		"regex": "New version (\\d+(?:\\.\\d+)+) released"
+		"regex": ">Version (\\d+(?:\\.\\d+)+)</span>"
 	},
 	"urls": [
 		"https://download.lsoft.net/undelete-demo.exe"
-	]
+	],
+	"replace": true
 }
