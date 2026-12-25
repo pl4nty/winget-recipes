@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "sqfcyily",
+		"repo": "deva"
+	},
+	"urls": [
+		"https://github.com/sqfcyily/deva/releases/download/v{version}/Deva-{version}-setup.exe"
+	]
+}

@@ -5,8 +5,10 @@
 		"owner": "palermostest25",
 		"repo": "Calculator",
 		"method": "api-list",
-		"tagRegex": "^Calculator\\d"
+		"kind": "all",
+		"tagRegex": "^Calculator(?=\\d)"
 	},
-	"versionRemove": "Calculator",
-	"urls": ["https://github.com/palermostest25/Calculator/releases/download/{github.rawTag}/Installer.Requires.Python.exe"]
+	"urls": [
+		"https://github.com/palermostest25/Calculator/releases/download/{github.rawTag}/Installer.Requires.Python.exe"
+	]
 }

@@ -1,17 +1,11 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "product"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://hetmanrecovery.com/file-repair-software",
+		"regex": "\"softwareVersion\":\\s*\"(\\d+(?:\\.\\d+)+)\""
 	},
-	"urls": [
-		"https://hetmanrecovery.com/download/hetman_file_repair.exe"
-	],
-	"state": {
-		"source": "response-header",
-		"url": "https://hetmanrecovery.com/download/hetman_file_repair.exe",
-		"header": "etag"
-	},
+	"urls": ["https://hetmanrecovery.com/download/hetman_file_repair.exe"],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://hetmanrecovery.com/hetman_file_repair_version_history.htm"
 	},

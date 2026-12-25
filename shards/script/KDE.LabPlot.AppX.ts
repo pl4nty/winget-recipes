@@ -63,16 +63,15 @@ async function appxVersion(url: string): Promise<string> {
 
 export default defineShard(async () => {
 	const listing = await fetch(`${base}/`).then((r) => r.text());
-	const build = [...listing.matchAll(/labplot-master-(\d+)-windows-cl-msvc2022-x86_64-sideload\.appx"/g)]
-		.map((m) => m[1] as string)
-		.sort(compareVersions)
+	const latest = [...listing.matchAll(/labplot-master-(\d+)-windows-cl-msvc\d+-x86_64-sideload\.appx(?=")/g)]
+		.sort((a, b) => compareVersions(a[1]!, b[1]!))
 		.at(-1);
-	if (!build) throw new Error('No LabPlot sideload AppX found');
-	const url = `${base}/labplot-master-${build}-windows-cl-msvc2022-x86_64-sideload.appx`;
+	if (!latest) throw new Error('No LabPlot sideload AppX found');
+	const url = `${base}/${latest[0]}`;
 
 	return {
 		version: await appxVersion(url),
-		state: build,
+		state: latest[1],
 		urls: () => [url],
 	};
 });

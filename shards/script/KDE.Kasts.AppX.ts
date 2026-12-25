@@ -69,17 +69,14 @@ export default defineShard(async () => {
 	const branch = branches.at(-1);
 	if (!branch) throw new Error('No Kasts release branch found');
 	const listing = await fetch(`${base}/release-${branch}/windows/`).then((r) => r.text());
-	const regex = new RegExp(`kasts-release_${branch.replace('.', '\\.')}-(\\d+)-windows-cl-msvc2022-x86_64-sideload\\.appx"`, 'g');
-	const build = [...listing.matchAll(regex)]
-		.map((m) => m[1] as string)
-		.sort(compareVersions)
-		.at(-1);
-	if (!build) throw new Error(`No Kasts sideload AppX in release-${branch}`);
-	const url = `${base}/release-${branch}/windows/kasts-release_${branch}-${build}-windows-cl-msvc2022-x86_64-sideload.appx`;
+	const regex = new RegExp(`kasts-release_${branch.replace('.', '\\.')}-(\\d+)-windows-cl-msvc\\d+-x86_64-sideload\\.appx(?=")`, 'g');
+	const latest = [...listing.matchAll(regex)].sort((a, b) => compareVersions(a[1]!, b[1]!)).at(-1);
+	if (!latest) throw new Error(`No Kasts sideload AppX in release-${branch}`);
+	const url = `${base}/release-${branch}/windows/${latest[0]}`;
 
 	return {
 		version: await appxVersion(url),
-		state: `${branch}-${build}`,
+		state: `${branch}-${latest[1]}`,
 		urls: () => [url],
 	};
 });

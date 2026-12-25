@@ -3,12 +3,13 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://remotly.com/api/download",
-		"regex": "files/remotly_pc_(\\d+(?:_\\d+)+)_setup\\.exe"
+		"regex": "files/remotly_pc_(?<build>\\d+(?:_\\d+)+)_setup\\.exe"
 	},
-	"version": {
-		"source": "product"
-	},
+	"version": "{captures.build|_|.}.0",
 	"urls": [
-		"https://downloads.mirillis.com/files/remotly_pc_{version}_setup.exe"
-	]
+		"https://downloads.mirillis.com/files/remotly_pc_{captures.build}_setup.exe"
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://community.remotly.com/"
+	}
 }
