@@ -3,9 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "SkEditorTeam",
-		"repo": "SkEditor"
-	},
-	"urls": [
-		"https://github.com/SkEditorTeam/SkEditor/releases/download/{github.rawTag}/SkEditorInstaller.msi"
-	]
+		"repo": "SkEditor",
+		"method": "api-list",
+		"assetRegex": "^SkEditorInstaller\\.msi$"
+	}
 }
