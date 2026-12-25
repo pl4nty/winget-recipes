@@ -82,7 +82,7 @@ export default defineShard(async () => {
 
 	const dir = `${base}${branch.name}/windows/`;
 	const build = [
-		...(await getText(dir)).matchAll(/href="(ruqola-[\d.]+-(\d+)-windows-cl-msvc2022-x86_64-sideload\.appx)"/g),
+		...(await getText(dir)).matchAll(/href="(ruqola-[\d.]+-(\d+)-windows-cl-msvc\d+-x86_64-sideload\.appx)"/g),
 	]
 		.map(([, file, number]) => ({ file: file!, number: Number(number) }))
 		.toSorted((a, b) => b.number - a.number)[0];

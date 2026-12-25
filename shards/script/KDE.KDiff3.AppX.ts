@@ -70,7 +70,7 @@ const dir = 'https://cdn.kde.org/ci-builds/sdk/kdiff3/master/windows/';
 export default defineShard(async () => {
 	const response = await fetch(dir);
 	if (!response.ok) throw new Error(`${dir} returned ${response.status}`);
-	const build = [...(await response.text()).matchAll(/href="(kdiff3-master-(\d+)-windows-cl-msvc2022-x86_64-sideload\.appx)"/g)]
+	const build = [...(await response.text()).matchAll(/href="(kdiff3-master-(\d+)-windows-cl-msvc\d+-x86_64-sideload\.appx)"/g)]
 		.map(([, file, number]) => ({ file: file!, number: Number(number) }))
 		.toSorted((a, b) => b.number - a.number)[0];
 	if (!build) throw new Error(`no sideload appx found in ${dir}`);
