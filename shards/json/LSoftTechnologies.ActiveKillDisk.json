@@ -1,8 +1,9 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "file"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.killdisk.com/history.htm",
+		"regex": "Active@ KillDisk v\\.(\\d+\\.\\d+\\.\\d+)"
 	},
 	"urls": [
 		{
@@ -12,11 +13,6 @@
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.killdisk.com/history.htm#responsive-example-table"
-	},
-	"state": {
-		"source": "response-header",
-		"url": "https://download.lsoft.net/KillDisk-Freeware-Setup.exe",
-		"header": "etag"
 	},
 	"replace": true
 }
