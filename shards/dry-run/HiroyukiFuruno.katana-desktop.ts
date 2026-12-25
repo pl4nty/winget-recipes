@@ -1,10 +1,10 @@
 export default defineShard({
 	strategy: 'github-release',
 	github: {
-		owner: 'HiroyukiFuruno',
+		owner: 'yukiyukiyukihiro',
 		repo: 'KatanA',
 	},
 	urls: [
-		'https://github.com/HiroyukiFuruno/KatanA/releases/download/v{version}/KatanA-windows-x86_64.msi',
+		'https://github.com/yukiyukiyukihiro/KatanA/releases/download/v{version}/KatanA-windows-x86_64.msi',
 	],
 });
