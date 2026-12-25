@@ -5,7 +5,8 @@
 		"owner": "1lck",
 		"repo": "viff"
 	},
+	"version": "vv{version}",
 	"urls": [
-		"https://github.com/1lck/viff/releases/download/{version}/viff-{version}-windows-amd64-setup.exe"
+		"https://github.com/1lck/viff/releases/download/v{version}/viff-v{version}-windows-amd64-setup.exe"
 	]
 }

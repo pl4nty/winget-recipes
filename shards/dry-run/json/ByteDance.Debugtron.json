@@ -5,7 +5,7 @@
 		"owner": "pd4d10",
 		"repo": "debugtron",
 		"method": "api-list",
-		"kind": "prerelease"
+		"kind": "all"
 	},
 	"urls": [
 		"https://github.com/pd4d10/debugtron/releases/download/v{version}/Debugtron-{version}-Setup-x86.exe",

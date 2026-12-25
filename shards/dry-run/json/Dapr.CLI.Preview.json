@@ -8,6 +8,6 @@
 		"kind": "prerelease"
 	},
 	"urls": [
-		"https://github.com/dapr/cli/releases/download/v{version}/dapr.msi"
+		{ "url": "https://github.com/dapr/cli/releases/download/v{version}/dapr.msi", "architecture": "x64" }
 	]
 }

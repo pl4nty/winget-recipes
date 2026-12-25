@@ -6,7 +6,6 @@
 		"repo": "camunda-modeler"
 	},
 	"urls": [
-		"https://github.com/camunda/camunda-modeler/releases/download/v{version}/camunda-modeler-{version}-win-ia32.zip",
-		"https://github.com/camunda/camunda-modeler/releases/download/v{version}/camunda-modeler-{version}-win-x64.zip"
+		{ "url": "https://github.com/camunda/camunda-modeler/releases/download/v{version}/camunda-modeler-{version}-win-x64.zip", "architecture": "x64" }
 	]
 }

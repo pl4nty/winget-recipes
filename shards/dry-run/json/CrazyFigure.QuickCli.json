@@ -6,6 +6,6 @@
 		"repo": "QuickCli"
 	},
 	"urls": [
-		"https://github.com/CrazyFigure/QuickCli/releases/download/v{version}/QuickCli-Setup.exe"
+		{ "url": "https://github.com/CrazyFigure/QuickCli/releases/download/v{version}/QuickCli-Setup.exe", "architecture": "x64" }
 	]
 }

@@ -6,6 +6,6 @@
 		"repo": "deskripple"
 	},
 	"urls": [
-		"https://github.com/DeskRipple/deskripple/releases/download/v{version}/DeskRipple-beta-Setup.exe"
+		{ "url": "https://github.com/DeskRipple/deskripple/releases/download/v{version}/DeskRipple-beta-Setup.exe", "architecture": "x64" }
 	]
 }

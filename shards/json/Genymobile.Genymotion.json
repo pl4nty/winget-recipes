@@ -7,5 +7,8 @@
 	},
 	"urls": [
 		{ "url": "https://dl.genymotion.com/releases/genymotion-{version}/genymotion-{version}.exe", "architecture": "x64" }
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://docs.genymotion.com/changelog/desktop/3_x/"
+	}
 }

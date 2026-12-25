@@ -4,7 +4,10 @@
 	"github": {
 		"owner": "cline",
 		"repo": "cline",
-		"tagRegex": "^desktop-v"
+		"tagRegex": "^desktop-v",
+		"method": "api-sort",
+		"kind": "all",
+		"perPage": 100
 	},
 	"urls": [
 		"https://github.com/cline/cline/releases/download/{github.rawTag}/Cline_{version}_x64-setup.exe"

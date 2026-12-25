@@ -3,9 +3,7 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "conda-forge",
-		"repo": "miniforge",
-		"method": "api-list",
-		"kind": "prerelease"
+		"repo": "miniforge"
 	},
 	"urls": [
 		"https://github.com/conda-forge/miniforge/releases/download/{version}/Miniforge3-{version}-Windows-x86_64.exe"

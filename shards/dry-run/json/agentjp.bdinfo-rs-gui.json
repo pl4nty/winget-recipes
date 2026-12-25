@@ -4,7 +4,10 @@
 	"github": {
 		"owner": "agentjp",
 		"repo": "bdinfo-rs",
-		"tagRegex": "^gui-v"
+		"tagRegex": "^gui-v",
+		"method": "api-sort",
+		"kind": "all",
+		"perPage": 100
 	},
 	"urls": [
 		"https://github.com/agentjp/bdinfo-rs/releases/download/{github.rawTag}/bdinfo-rs-gui-x86_64-pc-windows-msvc.msi",

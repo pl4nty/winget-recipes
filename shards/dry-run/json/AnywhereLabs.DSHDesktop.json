@@ -3,9 +3,7 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "anywhere-labs",
-		"repo": "dsh-desktop",
-		"method": "api-list",
-		"kind": "prerelease"
+		"repo": "dsh-desktop"
 	},
 	"urls": [
 		"https://github.com/anywhere-labs/dsh-desktop/releases/download/v{version}/DSH-NEXT-{version}-x64-Setup.exe"

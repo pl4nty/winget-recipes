@@ -6,6 +6,6 @@
 		"repo": "agentdb"
 	},
 	"urls": [
-		"https://github.com/hvrcharon1/agentdb/releases/download/{version}/agentdb-x86_64-pc-windows-msvc.zip"
+		"https://github.com/hvrcharon1/agentdb/releases/download/v{version}/agentdb-x86_64-pc-windows-msvc.zip"
 	]
 }

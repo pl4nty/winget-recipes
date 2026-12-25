@@ -4,7 +4,10 @@
 	"github": {
 		"owner": "firezone",
 		"repo": "firezone",
-		"tagRegex": "^gui-client-"
+		"tagRegex": "^gui-client-",
+		"method": "api-sort",
+		"kind": "all",
+		"perPage": 100
 	},
 	"urls": [
 		"https://github.com/firezone/firezone/releases/download/{github.rawTag}/firezone-client-gui-windows_{version}_x86_64.msi",

@@ -6,6 +6,6 @@
 		"repo": "ReportGenerator"
 	},
 	"urls": [
-		"https://github.com/danielpalme/ReportGenerator/releases/download/v{version}/ReportGenerator_{version}.zip"
+		{ "url": "https://github.com/danielpalme/ReportGenerator/releases/download/v{version}/ReportGenerator_{version}.zip", "architecture": "x64" }
 	]
 }

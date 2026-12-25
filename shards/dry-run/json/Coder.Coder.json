@@ -3,7 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "coder",
-		"repo": "coder"
+		"repo": "coder",
+		"method": "api-sort",
+		"perPage": 100
 	},
 	"urls": [
 		"https://github.com/coder/coder/releases/download/v{version}/coder_{version}_windows_amd64.zip",

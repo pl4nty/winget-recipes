@@ -4,8 +4,8 @@
 	"github": {
 		"owner": "fernandotonon",
 		"repo": "QtMeshEditor",
-		"method": "api-list",
-		"kind": "prerelease"
+		"method": "api-sort",
+		"perPage": 100
 	},
 	"urls": [
 		"https://github.com/fernandotonon/QtMeshEditor/releases/download/{version}/QtMeshEditor-{version}-bin-Windows.zip"

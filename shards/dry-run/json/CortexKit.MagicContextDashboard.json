@@ -4,7 +4,10 @@
 	"github": {
 		"owner": "cortexkit",
 		"repo": "magic-context",
-		"tagRegex": "^dashboard-v"
+		"tagRegex": "^dashboard-v",
+		"method": "api-sort",
+		"kind": "all",
+		"perPage": 100
 	},
 	"urls": [
 		"https://github.com/cortexkit/magic-context/releases/download/{github.rawTag}/magic-context-dashboard-windows-x64.exe",

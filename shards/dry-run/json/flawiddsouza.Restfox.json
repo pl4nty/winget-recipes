@@ -6,6 +6,9 @@
 		"repo": "Restfox"
 	},
 	"urls": [
-		"https://github.com/flawiddsouza/Restfox/releases/download/v{version}/Restfox-{version}.Setup.exe"
+		{
+			"url": "https://github.com/flawiddsouza/Restfox/releases/download/v{version}/Restfox-{version}.Setup.exe",
+			"architecture": "x64"
+		}
 	]
 }

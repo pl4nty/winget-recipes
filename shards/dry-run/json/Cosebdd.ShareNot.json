@@ -6,6 +6,6 @@
 		"repo": "ShareNot"
 	},
 	"urls": [
-		"https://github.com/Cosebdd/ShareNot/releases/download/v{version}/ShareNot-{version}-setup-x64.exe"
+		{ "url": "https://github.com/Cosebdd/ShareNot/releases/download/v{version}/ShareNot-{version}-setup-x64.exe", "architecture": "x64" }
 	]
 }

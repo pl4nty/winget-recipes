@@ -6,6 +6,6 @@
 		"repo": "sbx-releases"
 	},
 	"urls": [
-		"https://github.com/docker/sbx-releases/releases/download/v{version}/DockerSandboxes.msi"
+		{ "url": "https://github.com/docker/sbx-releases/releases/download/v{version}/DockerSandboxes.msi", "architecture": "x64" }
 	]
 }

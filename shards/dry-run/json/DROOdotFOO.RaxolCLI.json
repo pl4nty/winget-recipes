@@ -4,7 +4,10 @@
 	"github": {
 		"owner": "DROOdotFOO",
 		"repo": "raxol",
-		"tagRegex": "^raxol-cli-v"
+		"tagRegex": "^raxol-cli-v",
+		"method": "api-sort",
+		"kind": "all",
+		"perPage": 100
 	},
 	"urls": [
 		"https://github.com/DROOdotFOO/raxol/releases/download/{github.rawTag}/raxol_cli_windows.exe"

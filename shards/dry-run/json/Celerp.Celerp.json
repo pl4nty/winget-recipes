@@ -6,6 +6,6 @@
 		"repo": "celerp"
 	},
 	"urls": [
-		"https://github.com/celerp/celerp/releases/download/v{version}/Celerp-Setup.exe"
+		{ "url": "https://github.com/celerp/celerp/releases/download/v{version}/Celerp-Setup.exe", "architecture": "x64" }
 	]
 }

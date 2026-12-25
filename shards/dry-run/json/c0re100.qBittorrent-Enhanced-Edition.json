@@ -7,6 +7,6 @@
 		"tagRegex": "^release-"
 	},
 	"urls": [
-		"https://github.com/c0re100/qBittorrent-Enhanced-Edition/releases/download/{github.rawTag}/qbittorrent_{version}_x64_setup.exe"
+		"https://github.com/c0re100/qBittorrent-Enhanced-Edition/releases/download/{github.rawTag}/qbittorrent_enhanced_{version}_x64_setup.exe"
 	]
 }

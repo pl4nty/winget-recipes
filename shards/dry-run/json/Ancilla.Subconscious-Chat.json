@@ -3,9 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "Ancilla-Company",
-		"repo": "Subconscious"
-	},
-	"urls": [
-		"https://github.com/Ancilla-Company/Subconscious/releases/download/v{version}/subconscious-setup-x64.exe"
-	]
+		"repo": "Subconscious",
+		"method": "api-sort",
+		"kind": "all",
+		"assetRegex": "^subconscious[-_.].*setup.*x64\\.exe$"
+	}
 }

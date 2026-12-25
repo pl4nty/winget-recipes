@@ -6,7 +6,6 @@
 		"repo": "etterna"
 	},
 	"urls": [
-		"https://github.com/etternagame/etterna/releases/download/v{version}/Etterna-{version}-win32.exe",
-		"https://github.com/etternagame/etterna/releases/download/v{version}/Etterna-{version}-win64.exe"
+		{ "url": "https://github.com/etternagame/etterna/releases/download/v{version}/Etterna-{version}-win64.exe", "architecture": "x64" }
 	]
 }

@@ -6,6 +6,6 @@
 		"repo": "ClipboardPro-Official"
 	},
 	"urls": [
-		"https://github.com/mitul002/ClipboardPro-Official/releases/download/v{version}/ClipboardPro-Setup.exe"
+		{ "url": "https://github.com/mitul002/ClipboardPro-Official/releases/download/v{version}/ClipboardPro-Setup.exe", "architecture": "x64" }
 	]
 }

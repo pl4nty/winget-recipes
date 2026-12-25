@@ -5,7 +5,8 @@
 		"owner": "emuell",
 		"repo": "restic-browser"
 	},
+	"version": "vv{version}",
 	"urls": [
-		"https://github.com/emuell/restic-browser/releases/download/{version}/Restic-Browser-{version}-windows.zip"
+		"https://github.com/emuell/restic-browser/releases/download/v{version}/Restic-Browser-v{version}-windows.zip"
 	]
 }

@@ -3,7 +3,10 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "esengine",
-		"repo": "DeepSeek-Reasonix"
+		"repo": "DeepSeek-Reasonix",
+		"tagRegex": "^v",
+		"method": "api-sort",
+		"perPage": 100
 	},
 	"urls": [
 		"https://github.com/esengine/DeepSeek-Reasonix/releases/download/v{version}/reasonix-windows-amd64.zip",

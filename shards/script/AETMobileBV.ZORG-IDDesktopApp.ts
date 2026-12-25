@@ -1,5 +1,6 @@
 import { defineShard } from 'anthelion';
-import { komac, match } from 'anthelion/helpers';
+import { komac } from 'anthelion/config';
+import { match } from 'anthelion/helpers';
 import ky from 'ky';
 
 const url = 'https://www.vzvz.nl/media/downloads/zorg-id-desktop-app-windows/download';

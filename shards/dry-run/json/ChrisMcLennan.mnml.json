@@ -5,7 +5,8 @@
 		"owner": "chris-mclennan",
 		"repo": "mnml"
 	},
+	"version": "vv{version}",
 	"urls": [
-		"https://github.com/chris-mclennan/mnml/releases/download/{version}/mnml-x86_64-pc-windows-gnu.msi"
+		"https://github.com/chris-mclennan/mnml/releases/download/v{version}/mnml-x86_64-pc-windows-gnu.msi"
 	]
 }

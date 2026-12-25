@@ -3,9 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "deut-lab",
-		"repo": "Handy"
-	},
-	"urls": [
-		"https://github.com/deut-lab/Handy/releases/download/v{version}/Handy.Voice_{version}_x64-setup.exe"
-	]
+		"repo": "Handy",
+		"tagRegex": "^v?oice-v",
+		"method": "api-sort",
+		"assetRegex": "x64-setup\\.exe$"
+	}
 }

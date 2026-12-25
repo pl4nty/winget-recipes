@@ -4,7 +4,10 @@
 	"github": {
 		"owner": "esengine",
 		"repo": "DeepSeek-Reasonix",
-		"tagRegex": "^desktop-v"
+		"tagRegex": "^desktop-v",
+		"method": "api-sort",
+		"kind": "all",
+		"perPage": 100
 	},
 	"urls": [
 		"https://github.com/esengine/DeepSeek-Reasonix/releases/download/{github.rawTag}/Reasonix-windows-amd64-installer.exe"

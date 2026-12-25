@@ -1,5 +1,5 @@
 import { defineShard } from 'anthelion';
-import { githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
 
 // Tags are rel-X-Y-Z and the Windows installer is sometimes uploaded after the
 // release is published, so take the newest stable release that has it.

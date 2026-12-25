@@ -3,7 +3,11 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "agentjp",
-		"repo": "bdinfo-rs"
+		"repo": "bdinfo-rs",
+		"tagRegex": "^v",
+		"method": "api-sort",
+		"kind": "all",
+		"perPage": 100
 	},
 	"urls": [
 		"https://github.com/agentjp/bdinfo-rs/releases/download/v{version}/bdinfo-rs-x86_64-pc-windows-msvc.zip",
