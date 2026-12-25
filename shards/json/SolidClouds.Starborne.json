@@ -14,5 +14,6 @@
 	},
 	"releaseNotes": {
 		"releaseNotesUrl": "https://starborne.com/"
-	}
+	},
+	"replace": true
 }

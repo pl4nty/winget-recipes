@@ -5,6 +5,6 @@
 		"owner": "Serg-Norseman",
 		"repo": "GEDKeeper",
 		"method": "api-latest",
-		"assetRegex": "win64.*\\.zip$"
+		"assetRegex": "^gedkeeper_\\d+(?:\\.\\d+)+_win64\\.zip$"
 	}
 }
