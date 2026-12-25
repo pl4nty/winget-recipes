@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.halovoice.app/download",
+		"regex": "https://downloads\\.haloailabs\\.com/halovoice/Windows/Store/(\\d+(?:\\.\\d+)+)/HaloVoiceSetup\\.exe"
+	},
+	"urls": [
+		"https://downloads.haloailabs.com/halovoice/Windows/Store/{version}/HaloVoiceSetup.exe"
+	]
+}
