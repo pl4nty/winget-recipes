@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Kanaries",
+		"repo": "Rath",
+		"method": "api-sort",
+		"kind": "all",
+		"tagRegex": "(?:-beta)?$",
+		"assetRegex": "Setup.*\\.exe$"
+	}
+}
