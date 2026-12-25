@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "product"
+	},
+	"urls": [
+		{
+			"url": "https://files.flashbackrecorder.com/vidconverter_setup.exe",
+			"architecture": "x64"
+		}
+	],
+	"replace": true
+}
