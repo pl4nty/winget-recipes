@@ -3,9 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "asdfjkl",
-		"repo": "yahb"
-	},
-	"urls": [
-		"https://github.com/asdfjkl/yahb/releases/download/{github.rawTag}/yahb_setup.exe"
-	]
+		"repo": "yahb",
+		"method": "api-latest",
+		"assetRegex": "^yahb_(?:setup\\.exe|\\d+(?:\\.\\d+)+_portable\\.zip)$"
+	}
 }
