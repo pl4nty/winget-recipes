@@ -3,9 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "ImageProcessing-ElectronicPublications",
-		"repo": "scantailor-experimental"
-	},
-	"urls": [
-		"https://github.com/ImageProcessing-ElectronicPublications/scantailor-experimental/releases/download/{github.rawTag}/scantailor-experimental-{version}-X86-64-install.exe"
-	]
+		"repo": "scantailor-experimental",
+		"method": "api-latest",
+		"assetRegex": "^scantailor-experimental-[\\d.]+-(?:X86-32|X86-64|ARM64-Qt6)-install\\.exe$"
+	}
 }
