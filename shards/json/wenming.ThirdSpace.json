@@ -3,10 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "wenming-ma",
-		"repo": "ThirdSpace"
-	},
-	"urls": [
-		"https://github.com/wenming-ma/ThirdSpace/releases/download/{github.rawTag}/ThirdSpace_{version}.msi",
-		"https://github.com/wenming-ma/ThirdSpace/releases/download/{github.rawTag}/ThirdSpace_{version}_x64-setup.exe"
-	]
+		"repo": "ThirdSpace",
+		"method": "api-sort",
+		"assetRegex": "^ThirdSpace_[\\d.]+(?:_x64.*)?\\.(?:msi|exe)$"
+	}
 }
