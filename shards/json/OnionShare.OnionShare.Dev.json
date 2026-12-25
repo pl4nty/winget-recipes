@@ -8,7 +8,9 @@
 		"kind": "prerelease"
 	},
 	"urls": [
-		"https://github.com/onionshare/onionshare/releases/download/{github.rawTag}/OnionShare-win64-{version}.msi",
-		"https://github.com/onionshare/onionshare/releases/download/{github.rawTag}/OnionShare-win32-{version}.msi"
+		{
+			"url": "https://github.com/onionshare/onionshare/releases/download/{github.rawTag}/OnionShare-win64-{version}.msi",
+			"architecture": "x64"
+		}
 	]
 }

@@ -18,9 +18,10 @@ export default defineShard(async () => {
 	}
 	if (!url) throw new Error(`No Dropbox link found for ${name}`);
 
+	// The nested exe is a 32-bit self-extractor for the 64-bit app.
 	return {
 		version,
-		urls: () => [{ url, nestedInstallerMatches: [`${name}/${name}.exe`] }],
+		urls: () => [{ url, architecture: 'x64' as const, nestedInstallerMatches: [`${name}/${name}.exe`] }],
 		releaseNotes: { releaseNotesUrl: 'https://coeiroink.com/download' },
 	};
 });

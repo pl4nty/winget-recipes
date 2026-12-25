@@ -6,7 +6,10 @@
 		"regex": "Current Version: (\\d+(?:\\.\\d+)+),"
 	},
 	"urls": [
-		"https://www.legroom.net/files/software/autoflac{version|.|}.exe"
+		{
+			"url": "https://www.legroom.net/files/software/autoflac{version|.|}.exe",
+			"architecture": "x86"
+		}
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.legroom.net/files/software/autoflac_changelog.txt"

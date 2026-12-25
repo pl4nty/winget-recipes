@@ -1,19 +1,19 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "github-commit",
-	"github": {
-		"owner": "harelzadok",
-		"repo": "asmrun",
-		"path": "asmrun Installer.exe"
-	},
+	"strategy": "static",
 	"version": {
 		"source": "file"
 	},
 	"urls": [
-		"https://raw.githubusercontent.com/harelzadok/asmrun/{github.commit}/asmrun%20Installer.exe"
+		{
+			"url": "https://harelzadok.github.io/asmrun/asmrun%20Installer.exe",
+			"architecture": "x64"
+		}
 	],
 	"state": {
-		"source": "value",
-		"value": "{github.commit}"
-	}
+		"source": "response-header",
+		"url": "https://harelzadok.github.io/asmrun/asmrun%20Installer.exe",
+		"header": "etag"
+	},
+	"replace": true
 }

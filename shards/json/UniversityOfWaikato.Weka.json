@@ -2,11 +2,14 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "page-match",
 	"pageMatch": {
-		"url": "https://sourceforge.net/projects/weka/rss",
-		"regex": "/files/(?<dir>weka-\\d+-\\d+)/(?<version>\\d+(?:\\.\\d+)+)/weka-[\\d-]+-azul-zulu-windows\\.exe/download"
+		"url": "https://sourceforge.net/projects/weka/rss?path=/weka-3-9",
+		"regex": "/files/(?<dir>weka-\\d+-\\d+)/(?<version>\\d+(?:\\.\\d+)+)/weka-[\\d-]+-(?<jdk>[a-z-]+)-x64-windows\\.exe/download"
 	},
 	"urls": [
-		"https://sourceforge.net/projects/weka/files/{captures.dir}/{version}/weka-{version|.|-}-azul-zulu-windows.exe/download"
+		{
+			"url": "https://sourceforge.net/projects/weka/files/{captures.dir}/{version}/weka-{version|.|-}-{captures.jdk}-x64-windows.exe/download",
+			"architecture": "x64"
+		}
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://ml.cms.waikato.ac.nz/weka/downloading"

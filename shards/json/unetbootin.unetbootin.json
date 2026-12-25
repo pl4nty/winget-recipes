@@ -6,6 +6,9 @@
 		"repo": "unetbootin"
 	},
 	"urls": [
-		"https://github.com/unetbootin/unetbootin/releases/download/{github.rawTag}/unetbootin-windows-{version}.exe"
+		{
+			"url": "https://github.com/unetbootin/unetbootin/releases/download/{github.rawTag}/unetbootin-windows-{version}.exe",
+			"architecture": "x86"
+		}
 	]
 }

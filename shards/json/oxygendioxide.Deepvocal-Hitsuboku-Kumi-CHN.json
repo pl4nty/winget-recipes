@@ -6,6 +6,9 @@
 		"repo": "hitsuboku-kumi-zh-deepvocal"
 	},
 	"urls": [
-		"https://github.com/oxygen-dioxide/hitsuboku-kumi-zh-deepvocal/releases/download/{github.rawTag}/Hitsuboku-Kumi-Chinese-deepvocal-{version}-dvtb2.exe"
+		{
+			"url": "https://github.com/oxygen-dioxide/hitsuboku-kumi-zh-deepvocal/releases/download/{github.rawTag}/Hitsuboku-Kumi-Chinese-deepvocal-{version}-dvtb2.exe",
+			"architecture": "x64"
+		}
 	]
 }

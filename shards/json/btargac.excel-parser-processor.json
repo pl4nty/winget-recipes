@@ -6,6 +6,9 @@
 		"repo": "excel-parser-processor"
 	},
 	"urls": [
-		"https://github.com/btargac/excel-parser-processor/releases/download/{github.rawTag}/Excel-Parser-Processor-Web-Setup-{version}.exe"
+		{
+			"url": "https://github.com/btargac/excel-parser-processor/releases/download/{github.rawTag}/Excel-Parser-Processor-Web-Setup-{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }

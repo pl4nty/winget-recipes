@@ -5,7 +5,10 @@
 		"source": "file"
 	},
 	"urls": [
-		"https://bacon.secure.dyn.riotcdn.net/channels/public/x/installer/current/live.live.asia.exe"
+		{
+			"url": "https://bacon.secure.dyn.riotcdn.net/channels/public/x/installer/current/live.live.asia.exe",
+			"architecture": "x64"
+		}
 	],
 	"state": {
 		"source": "response-header",

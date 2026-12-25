@@ -6,6 +6,9 @@
 		"regex": "^(\\d+(?:\\.\\d+)+)"
 	},
 	"urls": [
-		"https://data.trezor.io/bridge/{version}/trezor-bridge-{version}-win32-install.exe"
+		{
+			"url": "https://data.trezor.io/bridge/{version}/trezor-bridge-{version}-win32-install.exe",
+			"architecture": "x64"
+		}
 	]
 }
