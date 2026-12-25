@@ -4,7 +4,7 @@
 	"github": {
 		"owner": "remioapp",
 		"repo": "releases",
-		"method": "api-list",
+		"method": "api-sort",
 		"tagRegex": "-win$",
 		"assetRegex": "^Remio-Client-Windows-x64-Setup\\.exe$"
 	}
