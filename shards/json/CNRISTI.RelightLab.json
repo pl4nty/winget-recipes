@@ -4,9 +4,8 @@
 	"github": {
 		"owner": "cnr-isti-vclab",
 		"repo": "relight",
-		"tagRegex": "^RelightLab\\-"
-	},
-	"urls": [
-		"https://github.com/cnr-isti-vclab/relight/releases/download/{github.rawTag}/RelightLab{version}-windows.exe"
-	]
+		"tagRegex": "^RelightLab\\-",
+		"method": "api-sort",
+		"assetRegex": "^RelightLab\\d+(?:\\.\\d+)+-windows\\.(?:exe|zip)$"
+	}
 }
