@@ -1,0 +1,15 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://docs.byte-physics.de/ipt/changelog.html",
+		"regex": "<h2>(\\d+\\.\\d+) - \\d{4}-"
+	},
+	"version": "{version}.0",
+	"urls": [
+		"https://docs.byte-physics.de/ipt-static/installer/{version}.0/ipt-installer-{version}.0-win64.exe"
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://docs.byte-physics.de/ipt/changelog.html"
+	}
+}
