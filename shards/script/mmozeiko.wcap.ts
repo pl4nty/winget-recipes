@@ -1,5 +1,5 @@
 import { defineShard } from 'anthelion';
-import { githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
 
 // The binaries live unversioned in the repository wiki, so the ETag of the x64 build tracks
 // changes, and the version is the date of the latest commit to the source repository.
