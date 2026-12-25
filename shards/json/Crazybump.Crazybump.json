@@ -1,0 +1,15 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "http://crazybump.com/",
+		"regex": "release/CrazyBumpSetup(?<major>\\d)(?<minor>\\d+)\\.exe"
+	},
+	"version": "{captures.major}.{captures.minor}",
+	"urls": [
+		{
+			"url": "http://crazybump.com/release/CrazyBumpSetup{captures.major}{captures.minor}.exe",
+			"architecture": "x86"
+		}
+	]
+}
