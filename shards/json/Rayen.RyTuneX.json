@@ -1,7 +1,6 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "github-release",
-	"github": { "owner": "rayenghanmi", "repo": "RyTuneX" },
-	"version": "{version}.0",
-	"urls": ["https://github.com/rayenghanmi/RyTuneX/releases/download/v{version}/RyTuneXSetup.exe"]
+	"github": { "owner": "rayenghanmi", "repo": "RyTuneX", "method": "api-latest", "assetRegex": "^RyTuneX.*\\.exe$" },
+	"version": "{version}.0"
 }

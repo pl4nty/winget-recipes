@@ -18,10 +18,7 @@ export default defineShard(async () => {
 
 	return {
 		version: pad(raw),
-		urls: () => [
-			`https://download.oracle.com/java/26/archive/jdk-${raw}_windows-x64_bin.msi`,
-			`https://download.oracle.com/java/26/archive/jdk-${raw}_windows-x64_bin.exe`,
-		],
+		urls: () => [`https://download.oracle.com/java/26/archive/jdk-${raw}_windows-x64_bin.msi`],
 		releaseNotes: {
 			releaseNotesUrl: 'https://www.oracle.com/java/technologies/javase/26-relnote-issues.html',
 		},

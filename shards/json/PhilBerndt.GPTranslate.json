@@ -1,9 +1,0 @@
-{
-	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "github-release",
-	"github": {
-		"owner": "philberndt",
-		"repo": "GPTranslate"
-	},
-	"urls": ["https://github.com/philberndt/GPTranslate/releases/download/v{version}/GPTranslate_{version}_x64-setup.exe"]
-}

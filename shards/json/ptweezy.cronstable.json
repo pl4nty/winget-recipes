@@ -7,8 +7,6 @@
 	},
 	"urls": [
 		"https://github.com/ptweezy/cronstable/releases/download/{version}/cronstable-windows-amd64-setup.exe",
-		"https://github.com/ptweezy/cronstable/releases/download/{version}/cronstable-windows-arm64-setup.exe",
-		"https://github.com/ptweezy/cronstable/releases/download/{version}/cronstable-windows-amd64.msi",
-		"https://github.com/ptweezy/cronstable/releases/download/{version}/cronstable-windows-arm64.msi"
+		"https://github.com/ptweezy/cronstable/releases/download/{version}/cronstable-windows-arm64-setup.exe"
 	]
 }
