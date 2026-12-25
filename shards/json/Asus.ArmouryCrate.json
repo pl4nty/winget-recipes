@@ -1,16 +1,13 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "product"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.asus.com/supportonly/armoury%20crate/helpdesk_download/",
+		"regex": "Armoury Crate Version:<br/>-\\s*Version (\\d+\\.\\d+\\.\\d+)<"
 	},
+	"version": "{version}.0",
 	"urls": [
 		"https://dlcdnets.asus.com/pub/ASUS/mb/14Utilities/ArmouryCrateInstallTool.zip"
 	],
-	"state": {
-		"source": "response-header",
-		"url": "https://dlcdnets.asus.com/pub/ASUS/mb/14Utilities/ArmouryCrateInstallTool.zip",
-		"header": "etag"
-	},
 	"replace": true
 }
