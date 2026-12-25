@@ -7,8 +7,9 @@
 	"github": {
 		"owner": "burkeholland",
 		"repo": "mirror-me",
-		"method": "api-list",
+		"method": "api-sort",
 		"kind": "all",
-		"assetRegex": "^(?:MirrorMe\\-\\d+\\.\\d+\\.\\d+\\-windows\\-x64\\.zip)$"
+		"assetRegex": "^(?:MirrorMe\\-\\d+\\.\\d+\\.\\d+\\-windows\\-x64\\.zip)$",
+		"tagRegex": "-preview\\.\\d+$"
 	}
 }
