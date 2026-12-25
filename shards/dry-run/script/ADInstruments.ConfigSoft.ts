@@ -1,8 +1,9 @@
 import { defineShard } from 'anthelion';
 import { match } from 'anthelion/helpers';
+import { text } from '../lib/fetch.ts';
 
 export default defineShard(async () => {
-	const page = await fetch('https://www.adinstruments.com/support/downloads/windows/configsoft').then((response) => response.text());
+	const page = await text('https://www.adinstruments.com/support/downloads/windows/configsoft');
 	const {
 		groups: [link],
 	} = match(page, /href="([^"]+\.zip)"/i, 'No .zip link found');

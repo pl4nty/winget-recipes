@@ -1,18 +1,30 @@
 import { defineShard } from 'anthelion';
-import { match } from 'anthelion/helpers';
-import { link } from '../lib/fetch.ts';
+import { compareVersions, match } from 'anthelion/helpers';
 
-// Sky's update API needs a client certificate, so read the public download pages instead.
-const pages = {
-	gb: 'https://www.sky.com/watch/sky-go/windows',
-	de: 'https://www.sky.de/sky-go',
-	it: 'https://www.sky.it/skygo',
-	at: 'https://www.sky.at/sky-x',
-};
+const base = 'https://desktopclient.ott.sky.com/skygodesktop';
+const apps = [
+	['GB', 'SkyGo'],
+	['DE', 'SkyGo'],
+	['IT', 'SkyGo'],
+	['AT', 'SkyX'],
+] as const;
+
+// Sky's update API needs a client certificate and the download pages link unversioned installers,
+// so read ProductVersion from the version resource at the start of each installer.
+async function productVersion(country: string, app: string) {
+	const response = await fetch(`${base}/${country}/${app}Installer.exe`, { headers: { range: 'bytes=0-1048575' } });
+	if (response.status !== 206) throw new Error(`${country} installer returned ${response.status}`);
+	const text = Buffer.from(await response.arrayBuffer()).toString('utf16le');
+	return match(text, /ProductVersion\0+(\d+(?:\.\d+)+)/).groups[0];
+}
 
 export default defineShard(async () => {
-	const urls = await Promise.all(Object.entries(pages).map(([country, page]) => link(page, new RegExp(`Sky\\w+_production_[\\d.]+_${country}_production\\.exe`))));
-	const versions = new Set(urls.map((url) => match(url, /_production_(\d+(?:\.\d+)+)_/).groups[0]));
-	if (versions.size > 1) throw new Error(`Inconsistent versions: ${[...versions].join(', ')}`);
-	return { version: [...versions][0]!, urls: () => urls };
+	const versions = await Promise.all(apps.map(([country, app]) => productVersion(country, app)));
+	// Countries update on different days. The oldest of their versions is available in all of them.
+	const version = versions.sort(compareVersions)[0]!;
+	const short = version.replace(/\.0$/, '');
+	return {
+		version,
+		urls: () => apps.map(([country, app]) => `${base}/${country}/production/${short}/${app}_production_${short}_${country.toLowerCase()}_production.exe`),
+	};
 });

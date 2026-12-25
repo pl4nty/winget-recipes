@@ -1,3 +1,12 @@
-import { lancom } from '../lib/LANCOM.ts';
+import { defineShard } from 'anthelion';
+import { match } from 'anthelion/helpers';
+import { link } from '../lib/fetch.ts';
 
-export default lancom(/\/LANconfig-[\d.]+-[^"']*\.exe/);
+// LANCOM downloads are on Rohde & Schwarz's site. File names pad version parts with zeros (10.94.0052), the manifests do not.
+export default defineShard(async () => {
+	const url = await link('https://rs-nc.rohde-schwarz.com/en/downloads', /\/LANconfig-[\d.]+-[^"\']*\.exe/);
+	const {
+		groups: [version],
+	} = match(url, /-(\d+(?:\.\d+)+)-/);
+	return { version: `${version.replace(/(?<=^|\.)0+(?=\d)/g, '')}.0`, urls: () => [url] };
+});

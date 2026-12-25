@@ -1,11 +1,11 @@
 import { defineShard } from 'anthelion';
 import { match } from 'anthelion/helpers';
-import { link } from '../lib/fetch.ts';
 
+// The download button opens the exe with window.open(). The site shows browser user agents a waiting page, so use a plain fetch.
 export default defineShard(async () => {
-	const url = await link('https://www.dev47apps.com/droidcam/windows/', /DroidCam\.Setup\.[\d.]+\.exe/);
+	const page = await fetch('https://www.dev47apps.com/droidcam/windows/').then((response) => response.text());
 	const {
-		groups: [version],
-	} = match(url, /Setup\.(\d+(?:\.\d+)+)\.exe/);
+		groups: [url, version],
+	} = match(page, /(https:\/\/files\.dev47apps\.net\/win\/DroidCam\.Setup\.(\d+(?:\.\d+)+)\.exe)/);
 	return { version, urls: () => [url] };
 });

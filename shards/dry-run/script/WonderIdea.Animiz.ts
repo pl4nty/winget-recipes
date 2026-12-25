@@ -1,16 +1,14 @@
 import { defineShard } from 'anthelion';
-import { latestUpstreamVersion } from '../lib/winget.ts';
 
 type Update = { CurrentVersionNumber?: string; FileURL: string };
 
 export default defineShard(async () => {
-	const current = await latestUpstreamVersion('WonderIdea.Animiz');
 	const [x86, x64] = await Promise.all(
 		['32', '64'].map((digit) =>
-			fetch(`https://animiz.com/update/animiz-update-info.php?${new URLSearchParams({ version: current, os: 'Windows 10', digit })}`).then((response) => response.json() as Promise<Update>),
+			fetch(`https://animiz.com/update/animiz-update-info.php?version=1.0.0&os=Windows+10&digit=${digit}`).then((response) => response.json() as Promise<Update>),
 		),
 	);
-	if (!x64!.CurrentVersionNumber) throw new Error(`No update after ${current}`);
+	if (!x64!.CurrentVersionNumber) throw new Error('No version in the update response');
 	if (x86!.CurrentVersionNumber !== x64!.CurrentVersionNumber) throw new Error('Inconsistent versions detected');
 	const path = (url: string) => {
 		const parsed = new URL(url);

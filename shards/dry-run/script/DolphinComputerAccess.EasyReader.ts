@@ -1,13 +1,8 @@
 import { defineShard } from 'anthelion';
-import { text } from '../lib/fetch.ts';
-import { latestUpstreamVersion } from '../lib/winget.ts';
+import { link } from '../lib/fetch.ts';
 
-// The update feed lists the next pseudo installer under the folder of the current version.
+// The product page links EasyReader_2026_07.exe; only the exe has the full version (2026.0.7.746).
 export default defineShard(async () => {
-	const [major, , , build] = (await latestUpstreamVersion('DolphinComputerAccess.EasyReader')).split('.');
-	const prefix = `http://www.dolphinuk.co.uk/updates/EasyReader/${major}${build}/`;
-	const catalog = await text(`${prefix}file.cat`);
-	const pseudo = catalog.match(/ED\d+\.exe/)?.[0];
-	if (!pseudo) throw new Error(`No update listed in ${prefix}file.cat`);
-	return { version: { source: 'product' }, urls: () => [new URL(pseudo, prefix).href] };
+	const url = await link('https://yourdolphin.com/EasyReader', /\/EasyReader_\d+_\d+\.exe/);
+	return { version: { source: 'product' }, urls: () => [url] };
 });

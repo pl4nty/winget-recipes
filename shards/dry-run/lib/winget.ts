@@ -1,4 +1,4 @@
-import { githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
 import { compareVersions } from 'anthelion/helpers';
 
 // Latest version of a package in microsoft/winget-pkgs, for update endpoints that need the current version.

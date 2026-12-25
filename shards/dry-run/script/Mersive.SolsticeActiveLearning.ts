@@ -1,7 +1,8 @@
 import { defineShard } from 'anthelion';
-import { resolve } from '../lib/fetch.ts';
+import { link, resolve } from '../lib/fetch.ts';
 
+// The page can link an older file name that redirects to the newest one.
 export default defineShard(async () => {
-	const url = await resolve('https://www.mersive.com/files/41694/');
+	const url = await resolve(await link('https://www.mersive.com/downloads', /\/ActiveLearning-[\d.]+\.msi/), { method: 'HEAD' });
 	return { version: { source: 'product' }, urls: () => [url] };
 });
