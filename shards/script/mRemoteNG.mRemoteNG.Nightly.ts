@@ -1,5 +1,5 @@
 import { defineShard } from 'anthelion';
-import { githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
 import { match } from 'anthelion/helpers';
 
 // Nightly tags look like 20261002-v1.78.2-NB-(3725) (older ones 2023.03.03-v1.77.3-nb), packaged as 1.78.2.3725.
