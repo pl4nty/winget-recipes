@@ -7,11 +7,11 @@
 	},
 	"urls": [
 		{
-			"url": "https://update.milvus.com.br/downloads/{version}/x64/Milvus.Helpdesk.Agente.Setup.msi",
+			"url": "http://update.milvus.com.br/downloads/{version}/x64/Milvus.Helpdesk.Agente.Setup.msi",
 			"architecture": "x64"
 		},
 		{
-			"url": "https://update.milvus.com.br/downloads/{version}/x86/Milvus.Helpdesk.Agente.Setup.msi",
+			"url": "http://update.milvus.com.br/downloads/{version}/x86/Milvus.Helpdesk.Agente.Setup.msi",
 			"architecture": "x86"
 		}
 	]

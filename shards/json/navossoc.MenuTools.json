@@ -6,6 +6,9 @@
 		"repo": "MenuTools"
 	},
 	"urls": [
-		"https://github.com/navossoc/MenuTools/releases/download/{github.rawTag}/menutools-setup-{version}.exe"
+		{
+			"url": "https://github.com/navossoc/MenuTools/releases/download/{github.rawTag}/menutools-setup-{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }

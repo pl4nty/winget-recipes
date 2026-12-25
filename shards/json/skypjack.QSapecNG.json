@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "skypjack",
+		"repo": "qsapecng",
+		"assetRegex": "^QSapecNG-[\\w.+-]+-win32\\.exe$",
+		"method": "api-sort",
+		"perPage": 100
+	}
+}

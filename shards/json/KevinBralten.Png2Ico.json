@@ -9,6 +9,9 @@
 		"source": "display"
 	},
 	"urls": [
-		"https://github.com/kbralten/png2ico/releases/download/{github.rawTag}/Png2Ico-{github.rawTag}-installer.msi"
+		{
+			"url": "https://github.com/kbralten/png2ico/releases/download/{github.rawTag}/Png2Ico-{github.rawTag}-installer.msi",
+			"architecture": "x64"
+		}
 	]
 }
