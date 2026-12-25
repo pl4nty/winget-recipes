@@ -1,9 +1,0 @@
-{
-	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "github-release",
-	"github": {
-		"owner": "normlanguage",
-		"repo": "Norm"
-	},
-	"urls": ["https://github.com/normlanguage/Norm/releases/download/v{version}/norm.exe"]
-}

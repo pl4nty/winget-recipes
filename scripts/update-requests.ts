@@ -59,8 +59,8 @@ for (const issue of issues.values()) {
 }
 
 const covered = new Set<string>();
-for await (const shard of glob('shards/{json,script}/*.{json,ts}'))
-	covered.add(basename(shard).replace(/\.(json|ts)$/, '').toLowerCase());
+for await (const shard of glob('shards/*.ts'))
+	covered.add(basename(shard).replace(/\.ts$/, '').toLowerCase());
 for (const row of (await readFile('maintainers.csv', 'utf8')).trim().split('\n').slice(1))
 	covered.add(row.split(',')[0]!.toLowerCase());
 // Open, merged and closed shard PRs all count: a closed one is a decision. Ten pages at a time.

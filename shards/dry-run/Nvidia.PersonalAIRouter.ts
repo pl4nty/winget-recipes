@@ -1,0 +1,11 @@
+export default defineShard({
+	strategy: 'github-release',
+	github: {
+		owner: 'NVIDIA',
+		repo: 'Personal-AI-Router',
+	},
+	urls: [
+		'https://github.com/NVIDIA/Personal-AI-Router/releases/download/v{version}/NVPAIR-Setup-{version}-x64.exe',
+		'https://github.com/NVIDIA/Personal-AI-Router/releases/download/v{version}/NVPAIR-Setup-{version}-arm64.exe',
+	],
+});

@@ -1,7 +1,0 @@
-{
-	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "todesktop",
-	"todesktop": {
-		"appId": "240718bnjmcfyp4"
-	}
-}

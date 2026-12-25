@@ -1,0 +1,18 @@
+import { versionHistory } from '../../scripts/shards-lib/Cjwdev';
+
+export default defineShard({
+	strategy: 'static',
+	version: {
+		source: 'display',
+	},
+	urls: [
+		{
+			url: 'https://cjwdev.com/Software/ADPhotoEdit/ADPhotoEditSetup.zip',
+			overrides: {
+				Architecture: 'x86',
+			},
+			nestedInstallerMatches: ['ADPhotoEditFreeSetup.exe'],
+		},
+	],
+	releaseNotes: versionHistory('ADPhotoEdit'),
+});
