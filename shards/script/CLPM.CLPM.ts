@@ -35,5 +35,8 @@ export default defineShard(async () => {
 				nestedInstallerMatches: [`clpm-${version}-windows-amd64/bin/clpm.exe`],
 			},
 		],
+		releaseNotes: {
+			releaseNotesUrl: `https://gitlab.common-lisp.net/clpm/clpm/-/blob/v${version}/CHANGELOG.org?ref_type=tags`,
+		},
 	};
 });

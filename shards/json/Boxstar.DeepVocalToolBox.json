@@ -10,7 +10,7 @@
 		{
 			"url": "https://dl.deep-vocal.com/toolbox/Setup_DeepVocalToolBox_{version}.zip",
 			"nestedInstallerMatches": [
-				"Setup_DeepVocalToolBox_{version}.exe"
+				"Setup_DeepVocalToolBox_"
 			]
 		}
 	],

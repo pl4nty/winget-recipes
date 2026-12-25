@@ -7,8 +7,7 @@
 	},
 	"version": "{captures.major}.{captures.minor}.{captures.patch}",
 	"urls": [
-		"https://www.helpandmanual.com/download/help-and-manual-setup-v{captures.major}{captures.minor}{captures.patch}.exe",
-		"https://www.helpandmanual.com/download/help-and-manual-setup-v{captures.major}{captures.minor}{captures.patch}.msi"
+		"https://www.helpandmanual.com/download/help-and-manual-setup-v{captures.major}{captures.minor}{captures.patch}.exe"
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.helpandmanual.com/news/"

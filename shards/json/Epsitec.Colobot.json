@@ -8,6 +8,12 @@
 	},
 	"version": "alpha-{version|-alpha|}",
 	"urls": [
-		"https://colobot.info/files/releases/{version}/colobot-gold-{version}-win-installer.exe"
+		{
+			"url": "https://colobot.info/files/releases/{version}/colobot-gold-{version}-win64.zip",
+			"architecture": "x64",
+			"nestedInstallerMatches": [
+				"colobot.exe"
+			]
+		}
 	]
 }
