@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "xiph",
+		"repo": "flac"
+	},
+	"urls": [
+		"https://github.com/xiph/flac/releases/download/{version}/flac-{version}-win.zip"
+	]
+}
