@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.aladin.co.kr/events/wevent.aspx?EventId=212360",
+		"regex": "https://cdn\\.ebook\\.aladin\\.co\\.kr/viewer/pc/ebook-v(?<version>\\d+(?:\\.\\d+)+)\\.exe"
+	},
+	"urls": [
+		{
+			"url": "https://cdn.ebook.aladin.co.kr/viewer/pc/ebook-v{version}.exe",
+			"architecture": "x86"
+		}
+	]
+}
