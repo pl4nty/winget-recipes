@@ -8,7 +8,8 @@ export default defineShard(async () => {
 		repo: 'SB-SSD-Temps-Releases',
 		tagRegex: '^SB_SSD_Temps_[vV]',
 		sortByVersion: true,
-		assetRegex: '^SB_SSD_Temps_v[\\d.]+\\.exe$',
+		kind: 'all',
+		assetRegex: '\\.exe$',
 	});
 
 	return {
