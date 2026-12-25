@@ -5,12 +5,10 @@
 		"url": "https://www.ronsplace.ca/staticlink/product/linkr/download",
 		"regex": "Rons WebLynx<br/><small>(\\d+(?:\\.\\d+)+)</small>"
 	},
-	"urls": ["https://www.ronsplace.ca/contentproduct/linkr/setup.exe"],
+	"urls": [
+		"https://www.ronsplace.ca/contentproduct/linkr/setup.exe"
+	],
 	"releaseNotes": {
-		"source": "html",
-		"sourceUrl": "https://www.ronsplace.ca/staticlink/product/linkr/history",
-		"regex": "<h3 id=\"version-{version}\">[^<]*</h3>([\\s\\S]*?)(?=<h3|</div>)",
-		"releaseNotesUrl": "https://www.ronsplace.ca/staticlink/product/linkr/history#version-{version}",
-		"cleanup": false
+		"releaseNotesUrl": "https://www.ronsplace.ca/staticlink/product/linkr/history"
 	}
 }

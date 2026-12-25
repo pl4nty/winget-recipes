@@ -1,15 +1,19 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "static",
-	"version": { "source": "display" },
-	"urls": [{ "url": "https://www.softmaker.net/down/freeoffice2024.msi", "architecture": "x64" }],
+	"version": {
+		"source": "display"
+	},
+	"urls": [
+		{
+			"url": "https://www.softmaker.net/down/freeoffice2024.msi",
+			"architecture": "x64"
+		}
+	],
 	"state": {
 		"source": "response-header",
 		"url": "https://www.softmaker.net/down/freeoffice2024.msi",
 		"header": "etag"
 	},
-	"replace": true,
-	"releaseNotes": {
-		"releaseNotesUrl": "https://www.freeoffice.com/en/download/servicepacks"
-	}
+	"replace": true
 }

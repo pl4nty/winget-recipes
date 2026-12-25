@@ -7,7 +7,7 @@
 	"releaseNotes": {
 		"source": "html",
 		"sourceUrl": "https://billevo.de/updates",
-		"regex": "<span[^>]*>BILLEVO</span><span[^>]*>{version}</span></div>([\\s\\S]*?)</article>",
+		"regex": "<span class=\"updates-entry__ver\">{version}</span>[\\s\\S]*?</summary>([\\s\\S]*?)</details>",
 		"releaseNotesUrl": "https://billevo.de/updates",
 		"cleanup": false
 	}

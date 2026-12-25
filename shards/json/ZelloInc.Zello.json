@@ -6,9 +6,9 @@
 	},
 	"releaseNotes": {
 		"source": "html",
-		"sourceUrl": "https://zello.com/release-notes/desktop/",
-		"regex": "<h2>v{version}</h2>([\\s\\S]*?)(?=<hr>|<h2>|</div>)",
-		"releaseNotesUrl": "https://zello.com/release-notes/desktop/",
+		"sourceUrl": "https://zello.com/downloads/desktop/",
+		"regex": "<h3[^>]*>Version (?:<!-- -->)?{version}</h3>\\s*<p[^>]*>[^<]*</p>([\\s\\S]*?)</article>",
+		"releaseNotesUrl": "https://zello.com/downloads/desktop/",
 		"cleanup": false
 	}
 }
