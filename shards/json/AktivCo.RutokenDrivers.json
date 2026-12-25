@@ -12,5 +12,12 @@
 		"url": "https://download.rutoken.ru/Rutoken/Drivers/Current/rtDrivers.x64.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://www.rutoken.ru/support/release/drivers.html",
+		"regex": "<div class='text release-history-text'>(\\s*<h3[^>]*>\\s*<a[^>]*>\\s*<span>[^<]*\\D{version|0|0?}\\D[\\s\\S]*?)</div>",
+		"releaseNotesUrl": "https://www.rutoken.ru/support/release/drivers.html",
+		"cleanup": false
+	}
 }

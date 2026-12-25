@@ -12,5 +12,12 @@
 		"url": "https://freevirtualkeyboard.com/FreeVKSetup.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://freevirtualkeyboard.blogspot.com/",
+		"regex": "<h3 class='post-title[^>]*>\\s*<a[^>]*>[^<]*?(?<![\\d.]){version|.0|(?:\\.0)?}(?![\\d.])[^<]*</a>\\s*</h3>(?:(?!<h3)[\\s\\S])*?<div class='post-body[^>]*>([\\s\\S]*?)<div style='clear: both;'></div>",
+		"releaseNotesUrl": "https://freevirtualkeyboard.blogspot.com/",
+		"cleanup": false
+	}
 }

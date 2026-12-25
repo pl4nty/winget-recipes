@@ -14,6 +14,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://help.electronic.us/support/solutions/articles/44002214674-what-s-new-in-this-version-of-serial-port-monitor"
+		"source": "html",
+		"sourceUrl": "https://help.electronic.us/support/solutions/articles/44002214674-what-s-new-in-this-version-of-serial-port-monitor",
+		"regex": "\\[Build (?:<[^>]*>)*{version}(?:<[^>]*>)*\\][\\s\\S]*?(<ul[\\s\\S]*?</ul>)",
+		"releaseNotesUrl": "https://help.electronic.us/support/solutions/articles/44002214674-what-s-new-in-this-version-of-serial-port-monitor",
+		"cleanup": false
 	}
 }

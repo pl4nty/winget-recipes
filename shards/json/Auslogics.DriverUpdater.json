@@ -7,7 +7,11 @@
 	},
 	"urls": ["https://downloads.auslogics.com/en/driver-updater/auslogics-driver-updater-setup.exe"],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.auslogics.com/en/software/driver-updater/ajax/history/"
+		"source": "html",
+		"sourceUrl": "https://www.auslogics.com/en/software/driver-updater/ajax/history/",
+		"regex": "d-history-version\">{version}</span>\\s*(<ul class=\"d-history-changes\">[\\s\\S]*?</ul>)",
+		"releaseNotesUrl": "https://www.auslogics.com/en/software/driver-updater/ajax/history/",
+		"cleanup": false
 	},
 	"replace": true
 }

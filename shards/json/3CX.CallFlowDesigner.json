@@ -9,7 +9,11 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.3cx.com/blog/change-log/vad-change-log/"
+		"source": "html",
+		"sourceUrl": "https://www.3cx.com/blog/change-log/vad-change-log/",
+		"regex": "(<h2[^>]*><span[^>]*>Version {version},[\\s\\S]*?)(?=<h2)",
+		"releaseNotesUrl": "https://www.3cx.com/blog/change-log/vad-change-log/",
+		"cleanup": false
 	},
 	"replace": true
 }

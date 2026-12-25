@@ -7,5 +7,12 @@
 	},
 	"urls": [
 		"https://screenbits.com/downloads/packages/Screenbits.Installer-{version}-x64.msi"
-	]
+	],
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://screenbits.com/release-notes",
+		"regex": "<h3>Version {version}</h3>\\s*([\\s\\S]*?)</div>",
+		"releaseNotesUrl": "https://screenbits.com/release-notes",
+		"cleanup": false
+	}
 }

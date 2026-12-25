@@ -12,5 +12,8 @@
 		"url": "https://www.donationcoder.com/Software/Mouser/screenshotcaptor/downloads/ScreenshotCaptorSetup.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.donationcoder.com/Software/Mouser/screenshotcaptor/help/versionhistory.htm"
+	}
 }

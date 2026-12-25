@@ -13,7 +13,11 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.bauerapps.com/rightnote-release-history/#:~:text=6.6.0"
+		"source": "html",
+		"sourceUrl": "https://www.bauerapps.com/rightnote-release-history/",
+		"regex": "version {version|.0|}</strong></p>([\\s\\S]*?)(?=<p><strong>|</div>)",
+		"releaseNotesUrl": "https://www.bauerapps.com/rightnote-release-history/",
+		"cleanup": false
 	},
 	"replace": true
 }

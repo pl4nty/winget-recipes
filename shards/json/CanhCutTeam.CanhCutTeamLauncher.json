@@ -15,5 +15,12 @@
 		"url": "https://download.canhcutteam.com/Launcher/CanhCutTeam_Setup.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://canhcutteam.com/launcher/",
+		"regex": "<span class=\"cl-v\">{version}</span>[\\s\\S]*?(<ul class=\"cl-list\"[\\s\\S]*?</ul>)",
+		"releaseNotesUrl": "https://canhcutteam.com/launcher/#changelog",
+		"cleanup": false
+	}
 }

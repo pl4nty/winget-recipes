@@ -5,6 +5,10 @@
 		"url": "https://piston.feed-the-beast.com/app/latest.yml"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.feed-the-beast.com/ftb-app/changes"
+		"source": "html",
+		"sourceUrl": "https://www.feed-the-beast.com/ftb-app/changes",
+		"regex": "<h2[^>]*id=\"{version}\"[^>]*>[\\s\\S]*?<div class=\"changelog[^\"]*\">([\\s\\S]*?)(?=<div class=\"[^\"]*changeLogEntry|<h2|<footer)",
+		"releaseNotesUrl": "https://www.feed-the-beast.com/ftb-app/changes#{version}",
+		"cleanup": false
 	}
 }

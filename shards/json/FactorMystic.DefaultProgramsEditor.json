@@ -13,7 +13,11 @@
 		"header": "last-modified"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://defaultprogramseditor.com/changelog"
+		"source": "html",
+		"sourceUrl": "https://defaultprogramseditor.com/changelog",
+		"regex": "Version {version} \\([^)]*\\)\\s*([\\s\\S]*?)(?=\\sVersion \\d+\\.\\d|$)",
+		"releaseNotesUrl": "https://defaultprogramseditor.com/changelog",
+		"cleanup": false
 	},
 	"replace": true
 }

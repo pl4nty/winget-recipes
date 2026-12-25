@@ -8,5 +8,12 @@
 		"url": "https://outlookclient.exclaimer.net/csua/Exclaimer.CloudSignatureUpdateAgent.Install.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://kbsupport.exclaimer.com/kb/guide/en/exclaimer-signature-update-agent-windows-version-release-history-IWazJRkxTk/Steps/5192950",
+		"regex": "<td>\\s*<p>{version|.0.0|}</p></td>\\s*<td>([\\s\\S]*?)</td>\\s*</tr>",
+		"releaseNotesUrl": "https://kbsupport.exclaimer.com/kb/guide/en/exclaimer-signature-update-agent-windows-version-release-history-IWazJRkxTk/Steps/5192950",
+		"cleanup": false
+	}
 }
