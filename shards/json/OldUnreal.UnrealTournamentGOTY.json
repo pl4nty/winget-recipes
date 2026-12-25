@@ -1,7 +1,11 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": "469",
+	"strategy": "github-release",
+	"github": {
+		"owner": "OldUnreal",
+		"repo": "UnrealTournamentPatches",
+		"tagRegex": "[a-z].*$"
+	},
 	"urls": ["https://github.com/OldUnreal/FullGameInstallers/releases/download/windows-game-installers/UT_GOTY.exe"],
 	"state": {
 		"source": "response-header",
