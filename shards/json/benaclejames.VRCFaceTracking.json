@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "benaclejames",
+		"repo": "VRCFaceTracking",
+		"method": "api-sort",
+		"assetRegex": "\\.msix$",
+		"perPage": 100
+	}
+}

@@ -18,7 +18,8 @@ export default defineShard(async () => {
 
 	return {
 		version,
-		urls: () => [setup, portable],
+		// The NSIS setup stub is x86, but winget-pkgs files the installer as x64.
+		urls: () => [{ url: setup, architecture: 'x64' }, portable],
 		releaseNotes: { releaseNotesUrl: release._links.self },
 	};
 });
