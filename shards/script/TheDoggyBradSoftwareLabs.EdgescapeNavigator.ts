@@ -12,7 +12,11 @@ export default defineShard(async () => {
 	return {
 		version: tag.replaceAll(',', '.'),
 		urls: () => [
-			`https://github.com/thedoggybrad/edgescape_navigator/releases/download/${encodeURIComponent(tag)}/setup.exe`,
+			{
+				url: `https://github.com/thedoggybrad/edgescape_navigator/releases/download/${encodeURIComponent(tag)}/setup.exe`,
+				// setup.exe is a 32-bit Inno Setup stub for the x64 app.
+				architecture: 'x64',
+			},
 		],
 		releaseNotes: {
 			releaseNotesUrl: `https://github.com/thedoggybrad/edgescape_navigator/releases/tag/${release.rawTag}`,

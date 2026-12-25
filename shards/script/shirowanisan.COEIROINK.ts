@@ -20,7 +20,8 @@ export default defineShard(async () => {
 
 	return {
 		version,
-		urls: () => [{ url, nestedInstallerMatches: [`${name}/${name}.exe`] }],
+		// The nested exe is a 32-bit self-extractor for the x64 app.
+		urls: () => [{ url, architecture: 'x64', nestedInstallerMatches: [`${name}/${name}.exe`] }],
 		releaseNotes: { releaseNotesUrl: 'https://coeiroink.com/download' },
 	};
 });

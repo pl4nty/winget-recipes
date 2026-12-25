@@ -7,6 +7,12 @@
 		],
 		"regex": "/ROCCAT_Swarm_(\\d+(?:\\.\\d+)+)\\.zip$"
 	},
+	"urls": [
+		{
+			"url": "https://cdn.turtlebeach.com/device/software-standalone/roccat--swarm/ROCCAT_Swarm_{version}.zip",
+			"architecture": "x86"
+		}
+	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://support.turtlebeach.com/s/downloads?language=en_US#/76/Roccat/ROCCAT-Swarm"
 	}

@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "OpenChemistry",
+		"repo": "avogadroapp"
+	},
+	"urls": [
+		"https://github.com/OpenChemistry/avogadroapp/releases/download/{version}/Avogadro2-{version}-win64.exe"
+	]
+}

@@ -6,6 +6,9 @@
 		"regex": "href=\"Denemo(\\d+(?:\\.\\d+)+)Installer\\.exe\""
 	},
 	"urls": [
-		"https://www.denemo.org/~rshann/Denemo{version}Installer.exe"
+		{
+			"url": "https://www.denemo.org/~rshann/Denemo{version}Installer.exe",
+			"architecture": "x86"
+		}
 	]
 }

@@ -6,6 +6,9 @@
 		"repo": "VideoSpeedConversionTool"
 	},
 	"urls": [
-		"https://github.com/kooyoseb/VideoSpeedConversionTool/releases/download/{github.rawTag}/VideoSpeedConversionTool.setup.exe"
+		{
+			"url": "https://github.com/kooyoseb/VideoSpeedConversionTool/releases/download/{github.rawTag}/VideoSpeedConversionTool.setup.exe",
+			"architecture": "x64"
+		}
 	]
 }

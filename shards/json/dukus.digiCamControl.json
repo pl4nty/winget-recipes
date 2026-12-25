@@ -6,6 +6,9 @@
 		"regex": "/files/digiCamControlsetup_(\\d+(?:\\.\\d+)+)\\.exe"
 	},
 	"urls": [
-		"https://sourceforge.net/projects/digicamcontrol/files/digiCamControlsetup_{version}.exe/download"
+		{
+			"url": "https://sourceforge.net/projects/digicamcontrol/files/digiCamControlsetup_{version}.exe/download",
+			"architecture": "x86"
+		}
 	]
 }

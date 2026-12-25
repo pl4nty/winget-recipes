@@ -6,6 +6,9 @@
 		"repo": "CCA-Win"
 	},
 	"urls": [
-		"https://github.com/ThePacielloGroup/CCA-Win/releases/download/{github.rawTag}/CCA{version}.exe"
+		{
+			"url": "https://github.com/ThePacielloGroup/CCA-Win/releases/download/{github.rawTag}/CCA{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }
