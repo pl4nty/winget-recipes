@@ -1,5 +1,6 @@
 import { defineShard } from 'anthelion';
-import { isStateMatching, komac, match } from 'anthelion/helpers';
+import { komac } from 'anthelion/config';
+import { isStateMatching, match } from 'anthelion/helpers';
 
 // api.fixkon.com/download redirects to the newest installer, but neither the
 // redirect nor any page names its version. Upstream pins each manifest to
