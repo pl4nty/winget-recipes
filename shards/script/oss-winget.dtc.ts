@@ -1,5 +1,6 @@
 import { defineShard } from 'anthelion';
-import { getLatestFileCommit, githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
+import { getLatestFileCommit } from 'anthelion/github';
 import { compareVersions } from 'anthelion/helpers';
 
 // oss-winget commits each build to packages/dtc/<version>/ in its storage repo,
