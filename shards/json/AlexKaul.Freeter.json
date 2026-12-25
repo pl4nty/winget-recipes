@@ -6,6 +6,9 @@
 		"repo": "v1-releases"
 	},
 	"urls": [
-		"https://github.com/FreeterApp/v1-releases/releases/download/{github.rawTag}/FreeterSetup.exe"
+		{
+			"url": "https://github.com/FreeterApp/v1-releases/releases/download/{github.rawTag}/FreeterSetup.exe",
+			"architecture": "x86"
+		}
 	]
 }

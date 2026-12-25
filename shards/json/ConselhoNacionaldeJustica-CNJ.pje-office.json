@@ -5,7 +5,10 @@
 		"source": "product"
 	},
 	"urls": [
-		"https://cnj-pje-programs.s3-sa-east-1.amazonaws.com/pje-office/PJeOffice.exe"
+		{
+			"url": "https://cnj-pje-programs.s3-sa-east-1.amazonaws.com/pje-office/PJeOffice.exe",
+			"architecture": "x64"
+		}
 	],
 	"state": {
 		"source": "response-header",

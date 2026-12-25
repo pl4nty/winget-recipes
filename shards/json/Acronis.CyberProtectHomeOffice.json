@@ -5,7 +5,10 @@
 		"source": "product"
 	},
 	"urls": [
-		"https://dl.acronis.com/u/AcronisCyberProtectHomeOffice.exe"
+		{
+			"url": "https://dl.acronis.com/u/AcronisCyberProtectHomeOffice.exe",
+			"architecture": "x64"
+		}
 	],
 	"state": {
 		"source": "response-header",
@@ -14,5 +17,6 @@
 	},
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.acronis.com/en-us/support/updates/changes.html?p=41675"
-	}
+	},
+	"replace": true
 }

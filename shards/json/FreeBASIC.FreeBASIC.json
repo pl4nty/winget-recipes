@@ -6,7 +6,10 @@
 		"file": "FreeBASIC-{version}-win32.exe"
 	},
 	"urls": [
-		"https://sourceforge.net/projects/fbc/files/FreeBASIC-{version}/Binaries-Windows/FreeBASIC-{version}-win32.exe/download"
+		{
+			"url": "https://sourceforge.net/projects/fbc/files/FreeBASIC-{version}/Binaries-Windows/FreeBASIC-{version}-win32.exe/download",
+			"architecture": "x86"
+		}
 	],
 	"cleanup": false
 }

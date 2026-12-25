@@ -5,7 +5,10 @@
 		"source": "product"
 	},
 	"urls": [
-		"https://download.binarymark.com/packages/pid0160506t.exe"
+		{
+			"url": "https://download.binarymark.com/packages/pid0160506t.exe",
+			"architecture": "x64"
+		}
 	],
 	"state": {
 		"source": "response-header",
@@ -14,5 +17,6 @@
 	},
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.binarymark.com/products/batch-image-processor"
-	}
+	},
+	"replace": true
 }

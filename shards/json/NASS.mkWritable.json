@@ -6,6 +6,9 @@
 		"repo": "mkWritable"
 	},
 	"urls": [
-		"https://github.com/manfred-mueller/mkWritable/releases/download/{github.rawTag}/mkWritable_setup-{version}.exe"
+		{
+			"url": "https://github.com/manfred-mueller/mkWritable/releases/download/{github.rawTag}/mkWritable_setup-{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }

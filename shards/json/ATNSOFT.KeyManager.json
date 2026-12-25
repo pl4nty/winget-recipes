@@ -7,9 +7,13 @@
 	},
 	"version": "{version}.0.{captures.build}",
 	"urls": [
-		"https://atnsoft.com/downloads/keymanager_setup.exe"
+		{
+			"url": "https://atnsoft.com/downloads/keymanager_setup.exe",
+			"architecture": "x86"
+		}
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.atnsoft.com/keymanager/versions/"
-	}
+	},
+	"replace": true
 }

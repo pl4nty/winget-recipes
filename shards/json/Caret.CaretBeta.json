@@ -6,6 +6,9 @@
 		"repo": "releases-beta"
 	},
 	"urls": [
-		"https://github.com/careteditor/releases-beta/releases/download/{github.rawTag}/caret-beta-setup.exe"
+		{
+			"url": "https://github.com/careteditor/releases-beta/releases/download/{github.rawTag}/caret-beta-setup.exe",
+			"architecture": "x64"
+		}
 	]
 }

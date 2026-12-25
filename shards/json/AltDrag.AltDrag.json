@@ -6,6 +6,9 @@
 		"repo": "altdrag"
 	},
 	"urls": [
-		"https://github.com/stefansundin/altdrag/releases/download/{github.rawTag}/AltDrag-{version}.exe"
+		{
+			"url": "https://github.com/stefansundin/altdrag/releases/download/{github.rawTag}/AltDrag-{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }

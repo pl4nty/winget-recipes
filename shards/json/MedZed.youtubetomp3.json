@@ -6,6 +6,9 @@
 		"repo": "Electron-Youtube-to-Mp3-Converter"
 	},
 	"urls": [
-		"https://github.com/MedZed/Electron-Youtube-to-Mp3-Converter/releases/download/{github.rawTag}/Youtube-mp3.exe"
+		{
+			"url": "https://github.com/MedZed/Electron-Youtube-to-Mp3-Converter/releases/download/{github.rawTag}/Youtube-mp3.exe",
+			"architecture": "x64"
+		}
 	]
 }

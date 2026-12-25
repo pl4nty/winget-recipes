@@ -4,7 +4,12 @@
 	"version": {
 		"source": "product"
 	},
-	"urls": ["https://www.winshell.org/WinShellSetup.exe"],
+	"urls": [
+		{
+			"url": "https://www.winshell.org/WinShellSetup.exe",
+			"architecture": "x64"
+		}
+	],
 	"state": {
 		"source": "response-header",
 		"url": "https://www.winshell.org/WinShellSetup.exe",
