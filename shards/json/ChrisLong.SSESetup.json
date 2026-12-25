@@ -3,14 +3,10 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://www.ssesetup.com/download.html",
-		"regex": "(?<file>SSESetup(?<version>\\d+-\\d+)\\.exe)"
+		"regex": "SSESetup[\\d-]+\\.exe\">[^<]*</a>\\s*<i>Version (\\d+(?:\\.\\d+)+)"
 	},
-	"version": "{version|-|.}",
 	"urls": [
-		{
-			"url": "https://www.ssesetup.com/downloads/{captures.file}",
-			"architecture": "x86"
-		}
+		"https://www.ssesetup.com/downloads/SSESetup{version|.|-}.exe"
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.ssesetup.com/changelog.html"

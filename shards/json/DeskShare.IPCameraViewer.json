@@ -5,18 +5,12 @@
 		"source": "product"
 	},
 	"urls": [
-		{
-			"url": "https://www.deskshare.com/download/ipcv/IPCameraViewer.exe",
-			"architecture": "x86"
-		}
+		"https://www.deskshare.com/download/ipcv/IPCameraViewer.exe"
 	],
 	"state": {
 		"source": "response-header",
 		"url": "https://www.deskshare.com/download/ipcv/IPCameraViewer.exe",
-		"header": "etag"
-	},
-	"releaseNotes": {
-		"releaseNotesUrl": "https://www.deskshare.com/ip-camera-viewer.aspx"
+		"header": "last-modified"
 	},
 	"replace": true
 }

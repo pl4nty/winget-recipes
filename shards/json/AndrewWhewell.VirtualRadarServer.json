@@ -3,19 +3,7 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://www.virtualradarserver.co.uk/Download.aspx",
-		"regex": "Version (\\d+\\.\\d+\\.\\d+)<br"
+		"regex": "id=\"server-collapse\"[\\s\\S]*?Version (\\d+(?:\\.\\d+)+)<br"
 	},
-	"urls": [
-		{
-			"url": "https://www.virtualradarserver.co.uk/Files/VirtualRadarSetup-x64.exe",
-			"architecture": "x64"
-		},
-		{
-			"url": "https://www.virtualradarserver.co.uk/Files/VirtualRadarSetup.exe",
-			"architecture": "x86"
-		}
-	],
-	"releaseNotes": {
-		"releaseNotesUrl": "https://www.virtualradarserver.co.uk/Download.aspx"
-	}
+	"urls": ["https://www.virtualradarserver.co.uk/Files/VirtualRadarSetup-x64.exe", "https://www.virtualradarserver.co.uk/Files/VirtualRadarSetup.exe"]
 }

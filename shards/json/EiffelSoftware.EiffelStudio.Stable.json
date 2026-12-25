@@ -2,8 +2,8 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "page-match",
 	"pageMatch": {
-		"url": "https://account.eiffel.com/downloads/channel/stable",
-		"regex": "/cdn/EiffelStudio/(?<version>\\d+\\.\\d+)/(?<rev>\\d+)/Eiffel_\\d+\\.\\d+_rev_\\d+-win64\\.msi"
+		"url": "https://account.eiffel.com/downloads",
+		"regex": "EiffelStudio/(?<version>\\d+\\.\\d+)/(?<rev>\\d+)/Eiffel_\\d+\\.\\d+_rev_\\d+-win64\\.msi"
 	},
 	"urls": [
 		{

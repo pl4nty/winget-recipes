@@ -3,9 +3,12 @@
 	"strategy": "sourceforge",
 	"sourceforge": {
 		"project": "docfetcher",
-		"file": "docfetcher_{version}_win32_setup.exe"
+		"file": "DocFetcher-{version}-Windows-64bit-Setup.exe"
 	},
 	"urls": [
-		"https://sourceforge.net/projects/docfetcher/files/docfetcher/{version}/docfetcher_{version}_win32_setup.exe/download"
+		{
+			"url": "https://sourceforge.net/projects/docfetcher/files/docfetcher/{version}/DocFetcher-{version}-Windows-64bit-Setup.exe/download",
+			"architecture": "x64"
+		}
 	]
 }
