@@ -21,7 +21,10 @@ export default defineShard(async () => {
 	}
 
 	const analysis = await komac.analyzeInstaller(installers[0]!);
-	const display = analysis.installers[0]?.appsAndFeaturesEntries[0]?.displayVersion ?? analysis.versions.product;
+	const display =
+		analysis.installers.flatMap((i) => i.appsAndFeaturesEntries).find((e) => e.displayVersion)?.displayVersion ??
+		analysis.installers.find((i) => i.versions.product)?.versions.product ??
+		analysis.versions.product;
 	const version = display?.replace(/^(\d+\.\d+\.\d+)\.0$/, '$1');
 	if (!version) throw new Error('No version found in the installer');
 
