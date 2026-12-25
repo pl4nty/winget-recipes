@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "mean00",
+		"repo": "avidemux2"
+	},
+	"urls": [
+		"https://github.com/mean00/avidemux2/releases/download/{version}/Avidemux_{version}.VC++.64bits.exe"
+	]
+}
