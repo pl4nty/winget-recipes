@@ -3,7 +3,7 @@ import { match } from 'anthelion/helpers';
 import { inflateRawSync } from 'node:zlib';
 
 // The vendor ships only an unversioned zip and the exe's version resource is 0.0.0.0, so the version comes from the string embedded in the exe.
-// QtTermTCP64.zip is no longer linked from the product page and still holds an older build; it is kept because upstream lists it.
+// QtTermTCP64.zip is left out: it is no longer linked from the product page and still holds an older build, so this version is wrong for it.
 const URL = 'https://www.cantab.net/users/john.wiseman/Downloads/QtTermTCP.zip';
 const ENTRY = 'Release/QtTermTCP.exe';
 
@@ -32,15 +32,13 @@ function readEntry(zip: Buffer, name: string): Buffer {
 export default defineShard(async () => {
 	const response = await fetch(URL);
 	if (!response.ok) throw new Error(`Failed to download ${URL}: ${response.status}`);
-	const state = response.headers.get('etag') ?? response.headers.get('last-modified');
-	if (!state) throw new Error('No ETag or Last-Modified header found');
 
 	const exe = readEntry(Buffer.from(await response.arrayBuffer()), ENTRY);
 	const version = match(exe.toString('latin1'), /\b(0\.0\.0\.\d+)\b/, 'No version string found in QtTermTCP.exe').groups[0];
 
 	return {
 		version,
-		urls: () => ['https://www.cantab.net/users/john.wiseman/Downloads/QtTermTCP64.zip', URL],
-		state,
+		urls: () => [URL],
+		replace: true,
 	};
 });
