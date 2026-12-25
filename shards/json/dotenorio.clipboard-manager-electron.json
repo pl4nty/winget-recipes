@@ -3,9 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "dotenorio",
-		"repo": "clipboard-manager-electron"
-	},
-	"urls": [
-		"https://github.com/dotenorio/clipboard-manager-electron/releases/download/{github.rawTag}/clipboard-manager-electron.Setup.{version}.exe"
-	]
+		"repo": "clipboard-manager-electron",
+		"method": "api-sort",
+		"assetRegex": "^clipboard-manager-electron[. -]Setup[. -][\\d.]+\\.exe$"
+	}
 }
