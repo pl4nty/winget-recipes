@@ -5,7 +5,8 @@
 		"owner": "CosineAI",
 		"repo": "cli",
 		"method": "api-list",
-		"tagRegex": "^(?=\\d)"
+		"tagRegex": "^(?=\\d)",
+		"kind": "all"
 	},
 	"urls": [
 		"https://github.com/CosineAI/cli/releases/download/{version}/cos-windows-amd64.zip"
