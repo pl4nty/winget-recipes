@@ -12,5 +12,8 @@
 		"url": "https://download.circleback.ai/windows/nsis/x64",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://circleback.ai/releases"
+	}
 }
