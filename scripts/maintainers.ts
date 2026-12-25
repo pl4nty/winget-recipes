@@ -47,10 +47,21 @@ async function dumplings() {
 	return ids;
 }
 
+// Reads both the flat layout (shards/*.ts) and the older json and script folders.
 async function shards(dir: string) {
-	return (await files(dir, 'shards/{json,script}/*.{json,ts}')).map((path) =>
-		basename(path).replace(/\.(json|ts)$/, ''),
-	);
+	const ids: string[] = [];
+	for (const path of await files(dir, 'shards/{*.ts,json/*.json,script/*.ts}')) {
+		if (!path.endsWith('.Group.ts')) {
+			ids.push(basename(path).replace(/\.(json|ts)$/, ''));
+			continue;
+		}
+		// A group file exports one shard for each Id.
+		const group = (await readFile(join(dir, path), 'utf8')).split(/^export default \{$/m)[1] ?? '';
+		const members = [...group.matchAll(/^\t'([^']+)': /gm)].map(([, id]) => id!);
+		if (!members.length) throw new Error(`Found no package Ids in ${path}`);
+		ids.push(...members);
+	}
+	return ids;
 }
 
 async function anthelion() {
@@ -120,7 +131,10 @@ const row = (id: string) => {
 
 await Promise.all(
 	Object.entries(bots).map(async ([bot, list]) => {
-		for (const id of await list()) row(id).maintainers.add(bot);
+		const ids = await list();
+		// An empty list means the source moved, not that the bot dropped every package.
+		if (!ids.length) throw new Error(`Found no packages for ${bot}`);
+		for (const id of ids) row(id).maintainers.add(bot);
 	}),
 );
 
