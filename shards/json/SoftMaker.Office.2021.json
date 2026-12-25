@@ -20,7 +20,6 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.softmaker.com/en/softmaker-office-whatsnew"
-	},
-	"replace": true
+		"releaseNotesUrl": "https://www.softmaker.com/en/download/servicepacks"
+	}
 }

@@ -3,13 +3,10 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://www.csparks.com/Relative/index.html",
-		"regex": "href=\"RelativeSetup-(\\d+(?:\\.\\d+)+)\\.exe\""
+		"regex": "RelativeSetup-(\\d+(?:\\.\\d+)+)\\.exe"
 	},
 	"urls": [
-		{
-			"url": "https://www.csparks.com/Relative/RelativeSetup-{version}.exe",
-			"architecture": "x86"
-		}
+		"https://www.csparks.com/Relative/RelativeSetup-{version}.exe"
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.csparks.com/Relative/index.html"

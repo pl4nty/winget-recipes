@@ -5,18 +5,12 @@
 		"source": "display"
 	},
 	"urls": [
-		{
-			"url": "https://www.greenlinknetworks.com/assets/downloads/greenlink_softphone.msi",
-			"architecture": "x86"
-		}
+		"https://www.greenlinknetworks.com/assets/downloads/greenlink_softphone.msi"
 	],
 	"state": {
 		"source": "response-header",
 		"url": "https://www.greenlinknetworks.com/assets/downloads/greenlink_softphone.msi",
 		"header": "etag"
-	},
-	"releaseNotes": {
-		"releaseNotesUrl": "https://www.greenlinknetworks.com/download"
 	},
 	"replace": true
 }

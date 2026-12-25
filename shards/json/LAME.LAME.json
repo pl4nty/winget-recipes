@@ -3,15 +3,15 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://www.rarewares.org/mp3-lame-bundle.php",
-		"regex": "files/mp3/lame-(\\d+(?:\\.\\d+)+)-x64\\.zip"
+		"regex": "files/mp3/lame-(\\d+(?:\\.\\d+)+)-static-x64\\.zip"
 	},
 	"urls": [
 		{
-			"url": "https://www.rarewares.org/files/mp3/lame-{version}-x86.zip",
+			"url": "https://www.rarewares.org/files/mp3/lame-{version}-static-win32.zip",
 			"architecture": "x86"
 		},
 		{
-			"url": "https://www.rarewares.org/files/mp3/lame-{version}-x64.zip",
+			"url": "https://www.rarewares.org/files/mp3/lame-{version}-static-x64.zip",
 			"architecture": "x64"
 		}
 	],
