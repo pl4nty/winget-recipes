@@ -4,10 +4,9 @@
 	"github": {
 		"owner": "MazeratorGame",
 		"repo": "Mazerator",
-		"method": "api-list",
-		"kind": "all"
-	},
-	"urls": [
-		"https://github.com/MazeratorGame/Mazerator/releases/download/v{version}/mazerator-setup-win64.exe"
-	]
+		"method": "api-sort",
+		"kind": "all",
+		"assetRegex": "^mazerator-setup-win64\\.exe$",
+		"perPage": 100
+	}
 }

@@ -21,7 +21,8 @@ export default defineShard(async () => {
 
 	return {
 		version: latest.version,
-		urls: () => [latest.asset.browser_download_url],
+		// The Inno Setup stub is 32-bit, but winget-pkgs declares the package x64.
+		urls: () => [{ url: latest.asset.browser_download_url, architecture: 'x64' }],
 		releaseNotes: {
 			releaseNotesUrl: release.html_url,
 		},

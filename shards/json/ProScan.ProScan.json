@@ -15,6 +15,10 @@
 		}
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.proscan.org/proscan_whats_new.html"
+		"source": "html",
+		"sourceUrl": "https://www.proscan.org/proscan_whats_new.html",
+		"regex": "<b>Version {version}</b>[\\s\\S]*?(<ul>[\\s\\S]*?</ul>)",
+		"releaseNotesUrl": "https://www.proscan.org/proscan_whats_new.html",
+		"cleanup": false
 	}
 }
