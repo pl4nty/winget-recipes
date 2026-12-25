@@ -13,6 +13,6 @@
 		"https://download.bell-sw.com/java/{version}/bellsoft-jdk{version}-windows-aarch64-full.msi"
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://docs.bell-sw.com/liberica-jdk/{version|+|b}/general/release-notes/"
+		"releaseNotesUrl": "https://docs.bell-sw.com/liberica-jdk/{data.0.version|+|b}/general/release-notes/"
 	}
 }
