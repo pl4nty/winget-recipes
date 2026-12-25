@@ -1,5 +1,6 @@
 import { defineShard } from 'anthelion';
-import { isStateMatching, komac } from 'anthelion/helpers';
+import { komac } from 'anthelion/config';
+import { isStateMatching } from 'anthelion/helpers';
 import ky from 'ky';
 
 // The download button's link 302s to a dated CDN path (cidian/static/<major.minor>/<yymmdd>/YoudaoDictSetup.exe).
