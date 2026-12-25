@@ -5,5 +5,8 @@
 		"url": "https://www.diskinternals.com/raid-recovery/",
 		"regex": "\"softwareVersion\":\"(\\d+(?:\\.\\d+)+)\""
 	},
-	"urls": ["https://eu.diskinternals.com/download/Raid_Recovery.exe"]
+	"urls": [
+		"https://eu.diskinternals.com/download/Raid_Recovery.exe"
+	],
+	"replace": true
 }
