@@ -1,5 +1,5 @@
 import { defineShard } from 'anthelion';
-import { githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
 import { compareVersions } from 'anthelion/helpers';
 
 export default defineShard(async () => {
