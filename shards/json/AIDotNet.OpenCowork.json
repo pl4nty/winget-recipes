@@ -1,0 +1,10 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "AIDotNet",
+		"repo": "NextCoWork",
+		"method": "api-latest",
+		"assetRegex": "[Ww]in.*[Ss]etup\\.exe$"
+	}
+}
