@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "hdfsyu",
+		"repo": "ASCIIEngine"
+	},
+	"urls": [
+		"https://github.com/hdfsyu/ASCIIEngine/releases/download/v{version}/ASCIIEngine.msi"
+	]
+}
