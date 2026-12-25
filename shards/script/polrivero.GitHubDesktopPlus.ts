@@ -14,8 +14,6 @@ export default defineShard(async () => {
 		urls: () => [
 			`https://github.com/desktop-plus/desktop-plus/releases/download/${tag}/DesktopPlus-${tag}-windows-x64.exe`,
 			`https://github.com/desktop-plus/desktop-plus/releases/download/${tag}/DesktopPlus-${tag}-windows-arm64.exe`,
-			`https://github.com/desktop-plus/desktop-plus/releases/download/${tag}/DesktopPlus-${tag}-windows-x64.msi`,
-			`https://github.com/desktop-plus/desktop-plus/releases/download/${tag}/DesktopPlus-${tag}-windows-arm64.msi`,
 		],
 		releaseNotes: { source: 'github', owner: 'desktop-plus', repo: 'desktop-plus', tag, cleanup: false },
 	};

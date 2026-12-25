@@ -3,7 +3,7 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://www.burnaware.com/download.html",
-		"regex": "downloads/burnaware_premium_(\\d+(?:\\.\\d+)+)\\.exe"
+		"regex": "downloads/burnaware_premium_(?<version>\\d+(?:\\.\\d+)+)\\.exe"
 	},
 	"urls": [
 		"https://www.burnaware.com/downloads/burnaware_premium_{version}.exe",
