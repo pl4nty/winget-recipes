@@ -10,6 +10,10 @@
 		"https://taskslinger.net/download/v{version}/winget/arm64.exe"
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://taskslinger.net/changelog/"
+		"source": "html",
+		"sourceUrl": "https://taskslinger.net/changelog/",
+		"regex": "<article[^>]*id=\"v{version|.|-}\"[^>]*>([\\s\\S]*?)</article>",
+		"releaseNotesUrl": "https://taskslinger.net/changelog/#v{version|.|-}",
+		"cleanup": false
 	}
 }

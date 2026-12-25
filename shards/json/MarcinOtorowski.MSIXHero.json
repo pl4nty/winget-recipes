@@ -3,5 +3,12 @@
 	"strategy": "appinstaller",
 	"appinstaller": {
 		"url": "https://msixhero.net/msix-hero.appinstaller"
+	},
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://msixhero.net/category/release/feed/",
+		"regex": "<title>MSIX Hero (?:{version}|{version|.0.0|}|{version|.0.0|.0}|{version|.0|})(?=</title>|:)(?:(?!</item>)[\\s\\S])*?<content:encoded><!\\[CDATA\\[([\\s\\S]*?)\\]\\]></content:encoded>",
+		"releaseNotesUrl": "https://msixhero.net/category/release/",
+		"cleanup": false
 	}
 }

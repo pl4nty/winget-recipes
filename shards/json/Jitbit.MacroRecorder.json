@@ -12,5 +12,12 @@
 		"url": "https://static.jitbit.com/mr/MacroRecorderSetup.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://www.jitbit.com/macro-recorder/versionhistory/",
+		"regex": "<a name=\"{version}\"></a>Macro Recorder[^<]*</h2>[\\s\\S]*?(<div class=\"[^\"]*prose\"[\\s\\S]*?</div>)",
+		"releaseNotesUrl": "https://www.jitbit.com/macro-recorder/versionhistory/",
+		"cleanup": false
+	}
 }

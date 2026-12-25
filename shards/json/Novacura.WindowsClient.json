@@ -13,5 +13,8 @@
 		"url": "https://public.novacura.com/public-storage/client-cloud-installers/Flow%20Connect%20-%20Windows%20Client.exe",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://docs.novacura.com/flow-connect/this-is-flow-connect/whats-new/change-log"
+	}
 }

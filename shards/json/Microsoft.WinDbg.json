@@ -3,6 +3,10 @@
 	"strategy": "appinstaller",
 	"appinstaller": { "url": "https://aka.ms/windbg/download" },
 	"releaseNotes": {
-		"releaseNotesUrl": "https://learn.microsoft.com/windows-hardware/drivers/debuggercmds/windbg-release-notes"
+		"source": "html",
+		"sourceUrl": "https://learn.microsoft.com/windows-hardware/drivers/debuggercmds/windbg-release-notes",
+		"regex": "<h2 id=\"[^\"]*\">{version}</h2>([\\s\\S]*?)(?=<h2)",
+		"releaseNotesUrl": "https://learn.microsoft.com/windows-hardware/drivers/debuggercmds/windbg-release-notes#{version|.|}",
+		"cleanup": false
 	}
 }

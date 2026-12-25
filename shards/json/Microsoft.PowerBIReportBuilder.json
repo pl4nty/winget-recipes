@@ -5,6 +5,10 @@
 		"id": 105942
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://learn.microsoft.com/en-us/power-bi/paginated-reports/paginated-reports-change-log"
+		"source": "html",
+		"sourceUrl": "https://learn.microsoft.com/en-us/power-bi/paginated-reports/paginated-reports-change-log",
+		"regex": "<p>Version {version}, released[^<]*</p>\\s*(<ul>[\\s\\S]*?</ul>)",
+		"releaseNotesUrl": "https://learn.microsoft.com/en-us/power-bi/paginated-reports/paginated-reports-change-log",
+		"cleanup": false
 	}
 }

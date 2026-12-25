@@ -14,6 +14,10 @@
 	},
 	"replace": true,
 	"releaseNotes": {
-		"releaseNotesUrl": "https://learn.microsoft.com/officeupdates/current-channel"
+		"source": "html",
+		"sourceUrl": "https://learn.microsoft.com/officeupdates/current-channel",
+		"regex": "\\(Build {version|16.0.|}\\)</em></p>([\\s\\S]*?)(?=<h2)",
+		"releaseNotesUrl": "https://learn.microsoft.com/officeupdates/current-channel",
+		"cleanup": false
 	}
 }

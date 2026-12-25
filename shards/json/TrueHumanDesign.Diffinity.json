@@ -8,6 +8,12 @@
 		"url": "https://truehumandesign.se/download/diffinityInstaller.exe",
 		"header": "last-modified"
 	},
-	"releaseNotes": { "releaseNotesUrl": "https://truehumandesign.se/s_diffinity.php#versionhistory" },
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://truehumandesign.se/s_diffinity.php",
+		"regex": "\\[Diffinity {version|.0|(?:\\.0)?}\\][^<]*<i>[^<]*</i>\\s*<br/>([\\s\\S]*?)(?=\\[Diffinity |<a name=)",
+		"releaseNotesUrl": "https://truehumandesign.se/s_diffinity.php#versionhistory",
+		"cleanup": false
+	},
 	"replace": true
 }

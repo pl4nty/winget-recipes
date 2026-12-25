@@ -1,19 +1,18 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "product"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://lee-soft.com/vistart/",
+		"regex": "Download ViStart (?<version>\\d+(?:\\.\\d+)+)[\\s\\S]*?/bin/(?<file>windows-start-menu-vistart-\\d+\\.exe)"
 	},
 	"urls": [
-		"https://lee-soft.com/bin/windows-start-menu-vistart-8105344.exe"
+		"https://lee-soft.com/bin/{captures.file}"
 	],
-	"state": {
-		"source": "response-header",
-		"url": "https://lee-soft.com/bin/windows-start-menu-vistart-8105344.exe",
-		"header": "etag"
-	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://lee-soft.com/vistart/whats-new/"
-	},
-	"replace": true
+		"source": "html",
+		"sourceUrl": "https://lee-soft.com/vistart/whats-new/",
+		"regex": "<h1>ViStart is now on {version}</h1>[\\s\\S]*?<h2>What changed</h2>\\s*(<ul>[\\s\\S]*?</ul>)",
+		"releaseNotesUrl": "https://lee-soft.com/vistart/whats-new/",
+		"cleanup": false
+	}
 }

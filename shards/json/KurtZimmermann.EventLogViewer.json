@@ -7,6 +7,10 @@
 	},
 	"urls": ["https://kurtzimmermann.com/files/EventLogViewer.exe"],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://kurtzimmermann.com/downev_en.html"
+		"source": "html",
+		"sourceUrl": "https://kurtzimmermann.com/downev_en.html",
+		"regex": "(v{version} \\([^)]*\\)[\\s\\S]*?)(?=<a |<br>\\s*<br>\\s*<a)",
+		"releaseNotesUrl": "https://kurtzimmermann.com/downev_en.html",
+		"cleanup": false
 	}
 }

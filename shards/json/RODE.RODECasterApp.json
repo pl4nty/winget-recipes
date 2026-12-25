@@ -13,5 +13,12 @@
 		"url": "https://update.rode.com/rc-app/RODECaster_App_WIN.zip",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"source": "html",
+		"sourceUrl": "https://update.rode.com/notes/rodecaster-app/",
+		"regex": "Version {version}\\s*</button>[\\s\\S]*?<div class=\"card-body\">([\\s\\S]*?)<!-- Version End",
+		"releaseNotesUrl": "https://rode.com/en-int/release-notes/rodecaster-app",
+		"cleanup": false
+	}
 }

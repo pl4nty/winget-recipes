@@ -9,6 +9,10 @@
 		"regex": "^(?:SurfaceHub_Recovery_v\\d+\\.\\d+\\.\\d+\\.\\d+\\.msi)$"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://learn.microsoft.com/en-us/surface-hub/surface-hub-recovery-tool#version-history"
+		"source": "html",
+		"sourceUrl": "https://learn.microsoft.com/en-us/surface-hub/surface-hub-recovery-tool",
+		"regex": "<h3 id=\"version-v{version|.|}\">[^<]*</h3>([\\s\\S]*?)(?=<h3|</div>)",
+		"releaseNotesUrl": "https://learn.microsoft.com/en-us/surface-hub/surface-hub-recovery-tool#version-v{version|.|}",
+		"cleanup": false
 	}
 }
