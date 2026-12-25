@@ -1,5 +1,6 @@
 import { defineShard } from 'anthelion';
-import { isStateMatching, komac } from 'anthelion/helpers';
+import { komac } from 'anthelion/config';
+import { isStateMatching } from 'anthelion/helpers';
 import ky from 'ky';
 
 const packageIdentifier = 'Thales.SafeNetAuthenticationClient';
@@ -27,8 +28,9 @@ export default defineShard(async () => {
 	const result = { urls: () => [...installers], releaseNotes: { releaseNotesUrl: page }, state };
 
 	// The zip is ~150 MB, so only analyse it when it has changed. Anthelion skips the update on a
-	// matching state before it resolves the version.
-	if (await isStateMatching({ packageIdentifier, state, ignoreQuotes: true })) {
+	// matching state before it resolves the version, but a dry run ignores the state and needs it.
+	const dryRun = process.argv.includes('--dry-run');
+	if (!dryRun && (await isStateMatching({ packageIdentifier, state, ignoreQuotes: true }))) {
 		return { ...result, version: { source: 'product' } };
 	}
 
