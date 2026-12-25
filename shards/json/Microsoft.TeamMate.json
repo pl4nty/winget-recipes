@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "microsoft",
+		"repo": "TeamMate",
+		"tagRegex": "(?:\\+|%2B)Branch\\..*$"
+	},
+	"urls": [
+		"https://github.com/microsoft/TeamMate/releases/download/{github.rawTag}/Microsoft.Tools.TeamMate.msi"
+	]
+}
