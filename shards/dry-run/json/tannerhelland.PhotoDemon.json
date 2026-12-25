@@ -6,6 +6,9 @@
 		"repo": "PhotoDemon"
 	},
 	"urls": [
-		"https://github.com/tannerhelland/PhotoDemon/releases/download/v{version}/PhotoDemon-{version}.zip"
+		{
+			"url": "https://github.com/tannerhelland/PhotoDemon/releases/download/v{version}/PhotoDemon-{version}.zip",
+			"architecture": "x86"
+		}
 	]
 }

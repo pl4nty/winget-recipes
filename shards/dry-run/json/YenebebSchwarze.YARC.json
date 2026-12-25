@@ -3,9 +3,7 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "yenebeb",
-		"repo": "yarc",
-		"method": "api-list",
-		"kind": "prerelease"
+		"repo": "yarc"
 	},
 	"urls": [
 		"https://github.com/yenebeb/yarc/releases/download/v{version}/YARC-Setup-{version}-x64.exe",

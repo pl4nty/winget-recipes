@@ -6,6 +6,6 @@
 		"repo": "Tauon"
 	},
 	"urls": [
-		"https://github.com/Taiko2k/Tauon/releases/download/{version}/librespot.exe"
+		"https://github.com/Taiko2k/Tauon/releases/download/v{version}/TauonMusicBox-windows-installer.exe"
 	]
 }

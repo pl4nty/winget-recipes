@@ -6,6 +6,6 @@
 		"repo": "table-view"
 	},
 	"urls": [
-		"https://github.com/vantoan1511/table-view/releases/download/{version}/setup.exe"
+		"https://github.com/vantoan1511/table-view/releases/download/v{version}/setup.exe"
 	]
 }

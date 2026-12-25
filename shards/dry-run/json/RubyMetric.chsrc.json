@@ -3,12 +3,11 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "RubyMetric",
-		"repo": "chsrc",
-		"method": "api-list",
-		"kind": "prerelease"
+		"repo": "chsrc"
 	},
 	"urls": [
 		"https://github.com/RubyMetric/chsrc/releases/download/v{version}/chsrc-x86-windows.exe",
-		"https://github.com/RubyMetric/chsrc/releases/download/v{version}/chsrc-x64-windows.exe"
+		"https://github.com/RubyMetric/chsrc/releases/download/v{version}/chsrc-x64-windows.exe",
+		"https://github.com/RubyMetric/chsrc/releases/download/v{version}/chsrc-arm64-windows.exe"
 	]
 }

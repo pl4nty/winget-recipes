@@ -4,9 +4,10 @@
 	"github": {
 		"owner": "oneclick",
 		"repo": "rubyinstaller2",
-		"tagRegex": "^RubyInstaller-",
 		"method": "api-list",
-		"kind": "prerelease"
+		"kind": "stable",
+		"tagRegex": "^RubyInstaller-(?=3\\.3\\.)",
+		"perPage": 100
 	},
 	"urls": [
 		"https://github.com/oneclick/rubyinstaller2/releases/download/{github.rawTag}/rubyinstaller-devkit-{version}-x86.exe",

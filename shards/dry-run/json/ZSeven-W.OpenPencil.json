@@ -3,10 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "ZSeven-W",
-		"repo": "openpencil"
-	},
-	"urls": [
-		"https://github.com/ZSeven-W/openpencil/releases/download/v{version}/OpenPencil-{version}-x64-win-setup.exe",
-		"https://github.com/ZSeven-W/openpencil/releases/download/v{version}/OpenPencil-{version}-arm64-win-setup.exe"
-	]
+		"repo": "op-studio",
+		"method": "api-sort",
+		"kind": "all",
+		"assetRegex": "^OpenPencil-[\\d.]+-(x64|arm64)-win-setup\\.exe$"
+	}
 }

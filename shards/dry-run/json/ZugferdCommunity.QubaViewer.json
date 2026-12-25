@@ -3,9 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "ZUGFeRD",
-		"repo": "quba-viewer"
-	},
-	"urls": [
-		"https://github.com/ZUGFeRD/quba-viewer/releases/download/v{version}/Quba.{version}.msi"
-	]
+		"repo": "quba-viewer",
+		"method": "api-latest",
+		"assetRegex": "^Quba.*\\.msi$"
+	}
 }

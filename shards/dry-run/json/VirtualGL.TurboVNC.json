@@ -6,6 +6,6 @@
 		"repo": "turbovnc"
 	},
 	"urls": [
-		"https://github.com/TurboVNC/turbovnc/releases/download/{version}/TurboVNC-{version}-arm64.exe"
+		"https://github.com/TurboVNC/turbovnc/releases/download/{version}/TurboVNC-{version}-x64.exe"
 	]
 }

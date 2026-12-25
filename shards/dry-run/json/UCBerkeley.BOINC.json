@@ -4,10 +4,9 @@
 	"github": {
 		"owner": "BOINC",
 		"repo": "boinc",
-		"tagRegex": "^client_release/8\\.2/"
-	},
-	"urls": [
-		"https://github.com/BOINC/boinc/releases/download/{github.rawTag}/boinc_{version}_windows_x86_64.exe",
-		"https://github.com/BOINC/boinc/releases/download/{github.rawTag}/boinc_{version}_windows_arm64.exe"
-	]
+		"method": "api-sort",
+		"tagRegex": "^client_release/\\d+\\.\\d+/",
+		"perPage": 100,
+		"assetRegex": "^boinc_[\\d.]+_windows_(x86_64|arm64)\\.exe$"
+	}
 }

@@ -6,6 +6,9 @@
 		"repo": "TokenTracker"
 	},
 	"urls": [
-		"https://github.com/xiufengsun/TokenTracker/releases/download/v{version}/TokenTracker-Setup.exe"
+		{
+			"url": "https://github.com/xiufengsun/TokenTracker/releases/download/v{version}/TokenTracker-Setup.exe",
+			"architecture": "x64"
+		}
 	]
 }

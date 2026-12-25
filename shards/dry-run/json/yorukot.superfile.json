@@ -5,8 +5,9 @@
 		"owner": "yorukot",
 		"repo": "superfile"
 	},
+	"version": "v{version}",
 	"urls": [
-		"https://github.com/yorukot/superfile/releases/download/{version}/superfile-windows-{version}-amd64.zip",
-		"https://github.com/yorukot/superfile/releases/download/{version}/superfile-windows-{version}-arm64.zip"
+		"https://github.com/yorukot/superfile/releases/download/{github.rawTag}/superfile-windows-{github.rawTag}-amd64.zip",
+		"https://github.com/yorukot/superfile/releases/download/{github.rawTag}/superfile-windows-{github.rawTag}-arm64.zip"
 	]
 }

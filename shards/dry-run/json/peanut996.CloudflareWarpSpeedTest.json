@@ -6,6 +6,6 @@
 		"repo": "CloudflareWarpSpeedTest"
 	},
 	"urls": [
-		"https://github.com/puzige/CloudflareWarpSpeedTest/releases/download/{version}/CloudflareWarpSpeedTest-{version}-windows-amd64.zip"
+		"https://github.com/puzige/CloudflareWarpSpeedTest/releases/download/v{version}/CloudflareWarpSpeedTest-v{version}-windows-amd64.zip"
 	]
 }

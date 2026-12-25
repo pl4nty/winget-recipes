@@ -3,9 +3,7 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "vim",
-		"repo": "vim-win32-installer",
-		"method": "api-list",
-		"kind": "prerelease"
+		"repo": "vim-win32-installer"
 	},
 	"urls": [
 		"https://github.com/vim/vim-win32-installer/releases/download/v{version}/gvim_{version}_x86.exe",

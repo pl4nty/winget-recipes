@@ -6,6 +6,9 @@
 		"repo": "openreader"
 	},
 	"urls": [
-		"https://github.com/sparshsam/openreader/releases/download/v{version}/OpenReader-Setup.exe"
+		{
+			"url": "https://github.com/sparshsam/openreader/releases/download/v{version}/OpenReader-Setup.exe",
+			"architecture": "x64"
+		}
 	]
 }

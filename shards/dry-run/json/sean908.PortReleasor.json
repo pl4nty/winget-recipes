@@ -5,7 +5,7 @@
 		"owner": "sean908",
 		"repo": "PortReleasor",
 		"method": "api-list",
-		"kind": "prerelease"
+		"kind": "all"
 	},
 	"urls": [
 		"https://github.com/sean908/PortReleasor/releases/download/v{version}/prls-windows-amd64.exe",

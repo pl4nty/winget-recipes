@@ -7,6 +7,9 @@
 	},
 	"urls": [
 		"https://github.com/TEdit/Terraria-Map-Editor/releases/download/{version}/TEdit-stable-Setup.exe",
-		"https://github.com/TEdit/Terraria-Map-Editor/releases/download/{version}/TEdit-stable-Portable.zip"
+		{
+			"url": "https://github.com/TEdit/Terraria-Map-Editor/releases/download/{version}/TEdit-stable-Portable.zip",
+			"architecture": "x64"
+		}
 	]
 }

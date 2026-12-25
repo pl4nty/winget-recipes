@@ -3,7 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "RythenGlyth",
-		"repo": "masterclass-dl"
+		"repo": "masterclass-dl",
+		"method": "api-list",
+		"tagRegex": "^v(?=\\d)"
 	},
 	"urls": [
 		"https://github.com/RythenGlyth/masterclass-dl/releases/download/v{version}/masterclass-dl-windows-arm64.zip",

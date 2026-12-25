@@ -6,6 +6,6 @@
 		"repo": "rage"
 	},
 	"urls": [
-		"https://github.com/str4d/rage/releases/download/{version}/rage-{version}-x86_64-windows.zip"
+		"https://github.com/str4d/rage/releases/download/v{version}/rage-v{version}-x86_64-windows.zip"
 	]
 }

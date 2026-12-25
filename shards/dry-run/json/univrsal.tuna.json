@@ -6,6 +6,6 @@
 		"repo": "tuna"
 	},
 	"urls": [
-		"https://github.com/univrsal/tuna/releases/download/v{version}/tuna-{version}-windows-x64-Installer.exe"
+		"https://github.com/univrsal/tuna/releases/download/{github.rawTag}/tuna-{version}-windows-x64-Installer.exe"
 	]
 }

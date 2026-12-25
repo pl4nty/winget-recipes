@@ -5,7 +5,8 @@
 		"owner": "toitlang",
 		"repo": "toit",
 		"method": "api-list",
-		"kind": "prerelease"
+		"kind": "all",
+		"tagRegex": "^v(?=2\\.)"
 	},
 	"urls": [
 		"https://github.com/toitlang/toit/releases/download/v{version}/toit-windows-x64-installer.exe"

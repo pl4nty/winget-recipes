@@ -6,6 +6,9 @@
 		"repo": "vial-gui"
 	},
 	"urls": [
-		"https://github.com/vial-kb/vial-gui/releases/download/v{version}/Vial-v{version}-setup.exe"
+		{
+			"url": "https://github.com/vial-kb/vial-gui/releases/download/v{version}/Vial-v{version}-setup.exe",
+			"architecture": "x64"
+		}
 	]
 }

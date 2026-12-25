@@ -6,6 +6,9 @@
 		"repo": "VNC4FREE"
 	},
 	"urls": [
-		"https://github.com/theswarmlord36/VNC4FREE/releases/download/v{version}/VNC4FREE.Setup.-.Program.Files.exe"
+		{
+			"url": "https://github.com/theswarmlord36/VNC4FREE/releases/download/v{version}/VNC4FREE.Setup.-.Program.Files.exe",
+			"architecture": "x64"
+		}
 	]
 }

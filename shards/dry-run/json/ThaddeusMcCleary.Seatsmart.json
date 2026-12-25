@@ -6,6 +6,9 @@
 		"repo": "seatsmart-FHSU"
 	},
 	"urls": [
-		"https://github.com/thaddeusm/seatsmart-FHSU/releases/download/v{version}/Seatsmart-Setup-{version}.exe"
+		{
+			"url": "https://github.com/thaddeusm/seatsmart-FHSU/releases/download/v{version}/Seatsmart-Setup-{version}.exe",
+			"architecture": "x86"
+		}
 	]
 }

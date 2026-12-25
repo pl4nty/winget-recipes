@@ -6,6 +6,9 @@
 		"repo": "wasmer"
 	},
 	"urls": [
-		"https://github.com/wasmerio/wasmer/releases/download/v{version}/wasmer-windows.exe"
+		{
+			"url": "https://github.com/wasmerio/wasmer/releases/download/v{version}/wasmer-windows.exe",
+			"architecture": "x64"
+		}
 	]
 }

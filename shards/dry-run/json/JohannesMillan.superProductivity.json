@@ -6,6 +6,7 @@
 		"repo": "super-productivity"
 	},
 	"urls": [
-		"https://github.com/super-productivity/super-productivity/releases/download/{version}/Super-Productivity-Setup.exe"
+		"https://github.com/super-productivity/super-productivity/releases/download/v{version}/Super-Productivity-Setup-x64.exe",
+		"https://github.com/super-productivity/super-productivity/releases/download/v{version}/Super-Productivity-Setup-arm64.exe"
 	]
 }

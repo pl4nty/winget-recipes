@@ -3,9 +3,7 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "squalou",
-		"repo": "google-chat-linux",
-		"method": "api-list",
-		"kind": "prerelease"
+		"repo": "google-chat-linux"
 	},
 	"urls": [
 		"https://github.com/squalou/google-chat-linux/releases/download/{version}/google-chat-linux_Setup_{version}.exe"

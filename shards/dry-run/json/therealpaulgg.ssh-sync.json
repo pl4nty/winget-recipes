@@ -5,8 +5,9 @@
 		"owner": "therealpaulgg",
 		"repo": "ssh-sync"
 	},
+	"version": "v{version}",
 	"urls": [
-		"https://github.com/therealpaulgg/ssh-sync/releases/download/{version}/ssh-sync-setup-amd64.exe",
-		"https://github.com/therealpaulgg/ssh-sync/releases/download/{version}/ssh-sync-setup-arm64.exe"
+		"https://github.com/therealpaulgg/ssh-sync/releases/download/{github.rawTag}/ssh-sync-setup-amd64.exe",
+		"https://github.com/therealpaulgg/ssh-sync/releases/download/{github.rawTag}/ssh-sync-setup-arm64.exe"
 	]
 }

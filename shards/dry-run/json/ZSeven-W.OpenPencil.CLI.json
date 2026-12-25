@@ -3,10 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "ZSeven-W",
-		"repo": "openpencil"
-	},
-	"urls": [
-		"https://github.com/ZSeven-W/openpencil/releases/download/v{version}/op-cli-windows-x86_64.zip",
-		"https://github.com/ZSeven-W/openpencil/releases/download/v{version}/op-cli-windows-aarch64.zip"
-	]
+		"repo": "op-studio",
+		"method": "api-sort",
+		"kind": "all",
+		"assetRegex": "^op-cli-windows-(x86_64|aarch64)\\.zip$"
+	}
 }

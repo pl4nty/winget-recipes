@@ -6,6 +6,9 @@
 		"repo": "coscli"
 	},
 	"urls": [
-		"https://github.com/tencentyun/coscli/releases/download/v{version}/coscli-v{version}-windows-386.exe"
+		{
+			"url": "https://github.com/tencentyun/coscli/releases/download/v{version}/coscli-v{version}-windows-386.exe",
+			"architecture": "x86"
+		}
 	]
 }

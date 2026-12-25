@@ -3,9 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "tanshuai",
-		"repo": "alphabiz"
-	},
-	"urls": [
-		"https://github.com/tanshuai/alphabiz/releases/download/{version}/alphabiz-{version}.msi"
-	]
+		"repo": "alphabiz",
+		"method": "api-sort",
+		"perPage": 100,
+		"assetRegex": "^alphabiz-\\d+(?:\\.\\d+)+\\.msi$"
+	}
 }

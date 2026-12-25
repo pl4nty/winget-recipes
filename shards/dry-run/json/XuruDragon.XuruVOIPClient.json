@@ -3,11 +3,10 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "XuruDragon",
-		"repo": "XuruVOIP",
-		"method": "api-list",
-		"kind": "prerelease"
+		"repo": "XuruVOIP"
 	},
+	"version": "{version}.0",
 	"urls": [
-		"https://github.com/XuruDragon/XuruVOIP/releases/download/{version}/XuruVoipClient-win-x64.msi"
+		"https://github.com/XuruDragon/XuruVOIP/releases/download/{github.rawTag}/XuruVoipClient-win-x64.msi"
 	]
 }

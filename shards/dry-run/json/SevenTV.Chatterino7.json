@@ -3,7 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "SevenTV",
-		"repo": "chatterino7"
+		"repo": "chatterino7",
+		"method": "api-list",
+		"tagRegex": "^v(?=7\\.\\d+\\.\\d+$)"
 	},
 	"urls": [
 		"https://github.com/SevenTV/chatterino7/releases/download/v{version}/Chatterino7.Portable.zip"

@@ -5,9 +5,10 @@
 		"owner": "tbphp",
 		"repo": "gpt-load",
 		"method": "api-list",
-		"kind": "prerelease"
+		"kind": "all",
+		"tagRegex": "^v(?!1\\.)"
 	},
 	"urls": [
-		"https://github.com/tbphp/gpt-load/releases/download/{version}/gpt-load-windows-setup.exe"
+		"https://github.com/tbphp/gpt-load/releases/download/v{version}/gpt-load-windows-setup.exe"
 	]
 }

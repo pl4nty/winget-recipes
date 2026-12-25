@@ -6,7 +6,10 @@
 		"repo": "launcher"
 	},
 	"urls": [
-		"https://github.com/runelite/launcher/releases/download/{version}/RuneLiteSetup32.exe",
+		{
+			"url": "https://github.com/runelite/launcher/releases/download/{version}/RuneLiteSetup32.exe",
+			"architecture": "x86"
+		},
 		"https://github.com/runelite/launcher/releases/download/{version}/RuneLiteSetup.exe",
 		"https://github.com/runelite/launcher/releases/download/{version}/RuneLiteSetupAArch64.exe"
 	]

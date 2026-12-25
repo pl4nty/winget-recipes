@@ -6,6 +6,6 @@
 		"repo": "hiddify-app"
 	},
 	"urls": [
-		"https://github.com/hiddify/hiddify-app/releases/download/{version}/hiddify-windows-x64-setup.zip"
+		"https://github.com/hiddify/hiddify-app/releases/download/v{version}/Hiddify-Windows-Setup-x64.exe"
 	]
 }
