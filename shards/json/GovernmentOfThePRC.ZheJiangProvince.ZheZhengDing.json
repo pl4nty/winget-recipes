@@ -5,5 +5,10 @@
 		"url": "https://www.ding.zj.gov.cn/pc/index.html",
 		"regex": "DingTalkGov_v(\\d+(?:\\.\\d+)+-Release\\.\\d+)\\.exe"
 	},
-	"urls": ["https://gov-cdn-pro.ding.zj.gov.cn/pc/DingTalkGov_v{version}.exe"]
+	"urls": [
+		"https://gov-cdn-pro.ding.zj.gov.cn/pc/DingTalkGov_v{version}.exe"
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.ding.zj.gov.cn/pc/index.html#/"
+	}
 }

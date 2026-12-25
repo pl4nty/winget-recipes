@@ -5,6 +5,8 @@
 		"url": "https://www.tweaknow.com/AutoDark.php",
 		"regex": "<p>\\s*Version (\\d+(?:\\.\\d+)+) \\("
 	},
-	"urls": ["https://tweaknow.com/Downloads/AutoDark{version|.|}.exe"],
+	"urls": [
+		{ "url": "https://tweaknow.com/Downloads/AutoDark{version|.|}.exe", "architecture": "x64" }
+	],
 	"cleanup": false
 }

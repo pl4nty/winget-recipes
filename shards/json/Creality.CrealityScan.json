@@ -6,7 +6,6 @@
 		"regex": "file2-cdn\\.creality\\.com/file/(?<hash>[0-9a-f]{32})/CrealityScan_win_(?<version>\\d+(?:\\.\\d+)+(?:-\\d+)?)\\.exe"
 	},
 	"urls": [
-		"https://file2-cdn.creality.com/file/{captures.hash}/CrealityScan_win_{version}.exe",
-		"https://file-cdn.creality.com/file/{captures.hash}/CrealityScan_win_{version}.exe"
+		"https://file2-cdn.creality.com/file/{captures.hash}/CrealityScan_win_{version}.exe"
 	]
 }
