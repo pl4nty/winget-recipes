@@ -1,0 +1,22 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "display"
+	},
+	"urls": [
+		{
+			"url": "https://cjwdev.com/Software/ADTidy/ADTidyInstaller.zip",
+			"nestedInstallerMatches": [
+				"ADTidyClient.exe"
+			]
+		}
+	],
+	"releaseNotes": {
+		"source": "plain-text",
+		"sourceUrl": "https://cjwdev.com/Software/ADTidy/VersionHistory.txt",
+		"regex": "\\nVersion {version}[^\\S\\n]*\\r?\\n\\s*([\\s\\S]*?)\\s*(?=\\nVersion |$)",
+		"releaseNotesUrl": "https://cjwdev.com/Software/ADTidy/VersionHistory.txt",
+		"cleanup": false
+	}
+}

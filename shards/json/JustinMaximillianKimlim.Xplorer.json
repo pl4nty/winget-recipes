@@ -4,8 +4,8 @@
 	"github": {
 		"owner": "kimlimjustin",
 		"repo": "xplorer",
-		"method": "api-list",
-		"kind": "prerelease"
+		"method": "api-sort",
+		"kind": "all"
 	},
 	"urls": [
 		"https://github.com/kimlimjustin/xplorer/releases/download/{github.rawTag}/Xplorer_{version}_x64.msi"

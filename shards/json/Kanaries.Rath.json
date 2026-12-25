@@ -3,10 +3,10 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "Kanaries",
-		"repo": "Rath"
-	},
-	"urls": [
-		"https://github.com/Kanaries/Rath/releases/download/{github.rawTag}/Kanaries.Rath.Setup.{version}.exe",
-		"https://github.com/Kanaries/Rath/releases/download/{github.rawTag}/Kanaries.Rath.Setup.{version}.exe"
-	]
+		"repo": "Rath",
+		"method": "api-sort",
+		"kind": "all",
+		"tagRegex": "(?:-beta)?$",
+		"assetRegex": "Setup.*\\.exe$"
+	}
 }

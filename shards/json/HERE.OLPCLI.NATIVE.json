@@ -4,7 +4,7 @@
 	"github": {
 		"owner": "heremaps",
 		"repo": "homebrew-olp-cli",
-		"method": "api-latest",
-		"assetRegex": "^cli_\\d+(?:\\.\\d+)+-\\d+(?:\\.\\d+)+-installer\\.msi$"
+		"method": "api-sort",
+		"assetRegex": "^cli_[\\d.]+-[\\d.]+-native-image\\.exe$"
 	}
 }

@@ -3,7 +3,7 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://sourceforge.net/projects/gnuwin32/rss?path=/m4",
-		"regex": "/gnuwin32/files/m4/(?<version>\\d+(?:\\.\\d+)+(?:-\\d+)?)/m4-"
+		"regex": "/gnuwin32/files/m4/(?<version>\\d+(?:\\.\\d+)+(?:-\\d+)?)/m4-\\k<version>-setup\\.exe"
 	},
 	"version": "{version}.0",
 	"urls": [

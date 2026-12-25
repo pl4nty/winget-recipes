@@ -2,13 +2,13 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "page-match",
 	"pageMatch": {
-		"url": "https://www.mitec.cz/wp/xml/vh_pm.xml",
+		"url": "https://www.mitec.cz/xml/app_pm_vh.xml",
 		"regex": "<VERSION>(\\d+(?:\\.\\d+)+)</VERSION>"
 	},
 	"urls": [
-		"https://www.mitec.cz/wp/files/PMInstall.exe"
+		"https://www.mitec.cz/files/PMInstall.exe"
 	],
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.mitec.cz/wp/xml/vh_pm.xml"
+		"releaseNotesUrl": "https://www.mitec.cz/xml/app_pm_vh.xml"
 	}
 }

@@ -3,9 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "monsterkodi",
-		"repo": "clippo"
-	},
-	"urls": [
-		"https://github.com/monsterkodi/clippo/releases/download/{github.rawTag}/clippo-{version}-setup.exe"
-	]
+		"repo": "clippo",
+		"method": "api-sort",
+		"assetRegex": "setup.*\\.exe$"
+	}
 }

@@ -4,7 +4,8 @@
 	"github": {
 		"owner": "open-source-labs",
 		"repo": "ReacType",
-		"method": "api-latest",
-		"assetRegex": "\\.(?:msi|exe)$"
+		"method": "api-sort",
+		"assetRegex": "\\.(?:msi|exe)$",
+		"perPage": 100
 	}
 }

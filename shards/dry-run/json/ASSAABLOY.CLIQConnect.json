@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://cliqconnect.assaabloy.com/updates.xml",
+		"regex": "fileName=\\\"CLIQ_Connect_windows-x64_[\\d_]+\\.exe\\\"[^>]*\\snewVersion=\\\"(\\d+(?:\\.\\d+)+)\\\""
+	},
+	"urls": [
+		"https://cliqconnect.assaabloy.com/CLIQ_Connect_windows-x64_{version|.|_}.exe"
+	]
+}

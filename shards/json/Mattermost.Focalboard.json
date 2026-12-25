@@ -4,7 +4,8 @@
 	"github": {
 		"owner": "mattermost-community",
 		"repo": "focalboard",
-		"method": "api-latest",
-		"assetRegex": "win.*\\.zip$"
+		"method": "api-sort",
+		"assetRegex": "win.*\\.zip$",
+		"perPage": 100
 	}
 }

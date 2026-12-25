@@ -4,7 +4,9 @@
 	"github": {
 		"owner": "turtl",
 		"repo": "desktop",
-		"method": "api-latest",
-		"assetRegex": "windows64\\.msi$"
+		"method": "api-sort",
+		"assetRegex": "windows64\\.msi$",
+		"perPage": 100,
+		"tagRegex": "(?<=^v?\\d+(?:\\.\\d+)+)(?:-(?!rc|beta|alpha).*)?$"
 	}
 }
