@@ -1,0 +1,17 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://jpegmini.com/downloads/windows",
+		"regex": "downloads/pro/win/JPEGmini%20Pro%20(?<major>\\d+)-Setup-(?<version>\\d+(?:\\.\\d+)+)-x64\\.exe"
+	},
+	"urls": [
+		{
+			"url": "https://assets.jpegmini.com/downloads/pro/win/JPEGmini%20Pro%20{captures.major}-Setup-{version}-x64.exe",
+			"architecture": "x64"
+		}
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://jpegmini.com/downloads/windows"
+	}
+}
