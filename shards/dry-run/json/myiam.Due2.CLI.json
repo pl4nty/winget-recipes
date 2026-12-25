@@ -6,7 +6,8 @@
 		"repo": "homebrew-tap",
 		"tagRegex": "^due2-cli-v",
 		"method": "api-sort",
-		"perPage": 100
+		"perPage": 100,
+		"kind": "all"
 	},
 	"urls": [
 		"https://github.com/myiam-io/homebrew-tap/releases/download/{github.rawTag}/due2-cli-{version}-windows-x64.zip"
