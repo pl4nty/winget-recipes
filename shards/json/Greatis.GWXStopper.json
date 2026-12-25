@@ -3,15 +3,15 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://greatis.com/blog/what-is-gwx-gwx-exe",
-		"regex": "GWX Stopper version: (\\d+(?:\\.\\d+)+)\\."
+		"regex": "GWX Stopper version: (?<version>\\d+(?:\\.\\d+)+)"
 	},
 	"urls": [
 		{
 			"url": "https://www.greatis.com/stop-gwx-from-startup.zip",
-			"architecture": "x86"
+			"nestedInstallerMatches": [
+				"GWXStopper_setup.exe"
+			]
 		}
 	],
-	"releaseNotes": {
-		"releaseNotesUrl": "https://greatis.com/blog/what-is-gwx-gwx-exe"
-	}
+	"replace": true
 }

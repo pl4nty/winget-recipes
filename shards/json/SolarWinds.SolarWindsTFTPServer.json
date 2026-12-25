@@ -6,7 +6,7 @@
 		{
 			"url": "https://downloads.solarwinds.com/solarwinds/Release/FreeTool/SolarWinds-TFTP-Server.zip",
 			"architecture": "x86",
-			"nestedInstallerMatches": ["TFTPInstaller.msi"]
+			"nestedInstallerMatches": ["SolarWinds-TFTP-Server.msi"]
 		}
 	],
 	"state": {

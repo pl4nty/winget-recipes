@@ -2,11 +2,11 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "github-release",
 	"github": {
-		"owner": "kanywst",
+		"owner": "dyokto",
 		"repo": "y509"
 	},
 	"urls": [
-		"https://github.com/kanywst/y509/releases/download/{github.rawTag}/y509-{version}-windows-amd64.zip",
-		"https://github.com/kanywst/y509/releases/download/{github.rawTag}/y509-{version}-windows-arm64.zip"
+		"https://github.com/dyokto/y509/releases/download/{github.rawTag}/y509-{version}-windows-amd64.zip",
+		"https://github.com/dyokto/y509/releases/download/{github.rawTag}/y509-{version}-windows-arm64.zip"
 	]
 }
