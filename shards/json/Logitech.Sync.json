@@ -5,7 +5,7 @@
 		"source": "product"
 	},
 	"urls": [
-		"https://software.vc.logitech.com/downloads/sync/LogiSyncApp-Setup.exe"
+		{ "url": "https://software.vc.logitech.com/downloads/sync/LogiSyncApp-Setup.exe", "architecture": "x64" }
 	],
 	"state": {
 		"source": "response-header",

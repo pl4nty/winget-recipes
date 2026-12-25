@@ -3,11 +3,11 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://jpegmini.com/downloads/windows",
-		"regex": "Version (\\d+(?:\\.\\d+)+)"
+		"regex": "downloads/pro/win/JPEGmini%20Pro%20(?<major>\\d+)-Setup-(?<version>\\d+(?:\\.\\d+)+)-x64\\.exe"
 	},
 	"urls": [
 		{
-			"url": "https://assets.jpegmini.com/downloads/pro/win/JPEGminiPro_installer_{version|.|_}.msi",
+			"url": "https://assets.jpegmini.com/downloads/pro/win/JPEGmini%20Pro%20{captures.major}-Setup-{version}-x64.exe",
 			"architecture": "x64"
 		}
 	],

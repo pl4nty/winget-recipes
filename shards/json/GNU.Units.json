@@ -6,6 +6,6 @@
 		"regex": "units-(\\d+(?:\\.\\d+)+)-setup\\.exe"
 	},
 	"urls": [
-		"https://ftp.gnu.org/gnu/units/windows/units-{version}-setup.exe"
+		{ "url": "https://ftp.gnu.org/gnu/units/windows/units-{version}-setup.exe", "architecture": "x64" }
 	]
 }

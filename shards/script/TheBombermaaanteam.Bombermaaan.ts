@@ -9,7 +9,10 @@ export default defineShard(async () => {
 	return {
 		version,
 		urls: () => [
-			`https://sourceforge.net/projects/bombermaaan/files/1%20-%20Bombermaaan%20Stable/${folder}/Bombermaaan_${version}_setup.exe/download`,
+			{
+				url: `https://sourceforge.net/projects/bombermaaan/files/1%20-%20Bombermaaan%20Stable/${folder}/Bombermaaan_${version}_setup.exe/download`,
+				architecture: 'x64',
+			},
 		],
 	};
 });

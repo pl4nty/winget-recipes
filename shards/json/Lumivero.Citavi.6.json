@@ -5,15 +5,15 @@
 		"source": "display"
 	},
 	"urls": [
-		{
-			"url": "https://citavibackoffice.blob.core.windows.net/setup/Citavi6Setup.msi",
-			"architecture": "neutral"
-		}
+		{ "url": "https://citavibackoffice.blob.core.windows.net/setup/Citavi6Setup.msi", "architecture": "x64" }
 	],
 	"state": {
 		"source": "response-header",
 		"url": "https://citavibackoffice.blob.core.windows.net/setup/Citavi6Setup.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.citavi.com/de/news"
+	}
 }

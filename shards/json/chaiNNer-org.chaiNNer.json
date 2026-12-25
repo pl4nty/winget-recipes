@@ -6,6 +6,6 @@
 		"repo": "chaiNNer"
 	},
 	"urls": [
-		"https://github.com/chaiNNer-org/chaiNNer/releases/download/{github.rawTag}/chaiNNer-{version}-windows-setup.exe"
+		{ "url": "https://github.com/chaiNNer-org/chaiNNer/releases/download/{github.rawTag}/chaiNNer-{version}-windows-setup.exe", "architecture": "x64" }
 	]
 }

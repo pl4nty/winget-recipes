@@ -6,6 +6,6 @@
 		"regex": "updates/ordnettpluss-(?<version>\\d+(?:\\.\\d+)+)\\.msi"
 	},
 	"urls": [
-		"https://stordnettplussprod.blob.core.windows.net/updates/ordnettpluss-{version}.msi"
+		{ "url": "https://stordnettplussprod.blob.core.windows.net/updates/ordnettpluss-{version}.msi", "architecture": "x64" }
 	]
 }

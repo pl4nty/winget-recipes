@@ -5,7 +5,7 @@
 		"source": "product"
 	},
 	"urls": [
-		"https://joytokey.net/download/JoyToKeySetup_en.exe"
+		{ "url": "https://joytokey.net/download/JoyToKeySetup_en.exe", "architecture": "x64" }
 	],
 	"state": {
 		"source": "response-header",

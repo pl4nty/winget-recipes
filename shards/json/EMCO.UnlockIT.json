@@ -3,11 +3,11 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://emcosoftware.com/unlock-it/download",
-		"regex": "Version\\s+(?<version>7\\.\\d+\\.\\d+)"
+		"regex": "Version\\s+(?<version>(?<major>\\d+)\\.\\d+\\.\\d+)"
 	},
 	"urls": [
 		{
-			"url": "https://storage.emcosoftware.com/download/archive/unlockit/v7/UnLockITSetup-{version}.exe",
+			"url": "https://storage.emcosoftware.com/download/archive/unlockit/v{captures.major}/UnLockITSetup-{version}.exe",
 			"architecture": "neutral"
 		}
 	],

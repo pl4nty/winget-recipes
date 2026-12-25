@@ -7,6 +7,6 @@
 		"tagRegex": "-.*$"
 	},
 	"urls": [
-		"https://github.com/clementine-player/Clementine/releases/download/{github.rawTag}/ClementineSetup-{github.rawTag}.exe"
+		{ "url": "https://github.com/clementine-player/Clementine/releases/download/{github.rawTag}/ClementineSetup-{github.rawTag}.exe", "architecture": "x64" }
 	]
 }

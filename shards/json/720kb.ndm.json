@@ -6,6 +6,6 @@
 		"repo": "ndm"
 	},
 	"urls": [
-		"https://github.com/720kb/ndm/releases/download/{github.rawTag}/ndm-{version}.exe"
+		{ "url": "https://github.com/720kb/ndm/releases/download/{github.rawTag}/ndm-{version}.exe", "architecture": "x64" }
 	]
 }

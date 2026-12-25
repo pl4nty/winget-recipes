@@ -6,7 +6,7 @@
 		"regex": "Software Version: </span></b>(?<version>\\d+(?:\\.\\d+)+)</li>[\\s\\S]*?download01\\.logi\\.com(?<path>/web/ftp/pub/techsupport/unifying/unifying\\d+\\.exe)"
 	},
 	"urls": [
-		"https://download01.logi.com{captures.path}"
+		{ "url": "https://download01.logi.com{captures.path}", "architecture": "x64" }
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://support.logi.com/hc/en-us/articles/5316378315287"

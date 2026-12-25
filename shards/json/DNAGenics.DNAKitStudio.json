@@ -5,7 +5,9 @@
 		"url": "https://dnagenics.com/dna-kit-studio",
 		"regex": "downloads/DnaKitStudio-PublicRelease-(?<version>\\d+\\.\\d+)(?<rest>(?:\\.\\d+)*)\\.zip"
 	},
-	"urls": ["https://dgadmixstorage.blob.core.windows.net/downloads/DnaKitStudio-PublicRelease-{version}{captures.rest}.zip"],
+	"urls": [
+		{ "url": "https://dgadmixstorage.blob.core.windows.net/downloads/DnaKitStudio-PublicRelease-{version}{captures.rest}.zip", "architecture": "x64" }
+	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://dnagenics.com/dna-kit-studio"
 	}
