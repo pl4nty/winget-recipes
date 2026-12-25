@@ -5,6 +5,6 @@
 		"owner": "javalikescript",
 		"repo": "luajls",
 		"method": "api-sort",
-		"assetRegex": "^luajls-(?:.*-)?5\\.4-x86_64-windows.*\\.zip$"
+		"assetRegex": "^luajls-5\\.4-x86_64-windows.*\\.zip$"
 	}
 }
