@@ -6,8 +6,12 @@
 	},
 	"github": {
 		"owner": "weolar",
-		"repo": "xpchrome",
-		"method": "api-latest",
-		"assetRegex": "^M\\d+xp\\.zip$"
-	}
+		"repo": "xpchrome"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/weolar/xpchrome/releases/download/{github.rawTag}/M115xp.zip",
+			"architecture": "x86"
+		}
+	]
 }

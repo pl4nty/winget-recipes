@@ -6,6 +6,9 @@
 		"repo": "goldendict"
 	},
 	"urls": [
-		"https://github.com/goldendict/goldendict/releases/download/{github.rawTag}/GoldenDict-{version}-Install.exe"
+		{
+			"url": "https://github.com/goldendict/goldendict/releases/download/{github.rawTag}/GoldenDict-{version}-Install.exe",
+			"architecture": "x86"
+		}
 	]
 }

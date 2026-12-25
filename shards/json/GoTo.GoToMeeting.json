@@ -7,5 +7,9 @@
 		],
 		"regex": "/builds/g2m/(?<build>\\d+)/G2MSetup(?<major>\\d+)\\.(?<minor>\\d+)\\.\\k<build>_IT\\.msi"
 	},
-	"version": "{captures.major}.{captures.minor}.0.{captures.build}"
+	"version": "{captures.major}.{captures.minor}.0.{captures.build}",
+	"urls": [
+		"https://builds.cdn.getgo.com/builds/g2m/{captures.build}/G2MSetup{captures.major}.{captures.minor}.{captures.build}_IT.msi",
+		"https://builds.cdn.getgo.com/builds/g2m/{captures.build}/G2MSetup{captures.major}.{captures.minor}.{captures.build}_IT.msi"
+	]
 }

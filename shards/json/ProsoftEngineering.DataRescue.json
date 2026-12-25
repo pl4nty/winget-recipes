@@ -6,6 +6,9 @@
 		"regex": "downloads\\.prosofteng\\.com/dr/Data_Rescue_(\\d+\\.\\d+\\.\\d+)(?<suffix>[A-Za-z0-9]*)\\.exe"
 	},
 	"urls": [
-		"https://downloads.prosofteng.com/dr/Data_Rescue_{version}{captures.suffix}.exe"
+		{
+			"url": "https://downloads.prosofteng.com/dr/Data_Rescue_{version}{captures.suffix}.exe",
+			"architecture": "x86"
+		}
 	]
 }

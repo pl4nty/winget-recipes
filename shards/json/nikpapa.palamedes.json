@@ -6,6 +6,9 @@
 		"repo": "Palamedes"
 	},
 	"urls": [
-		"https://github.com/nikpapa/Palamedes/releases/download/{github.rawTag}/Polygammon_install_{version}.exe"
+		{
+			"url": "https://github.com/nikpapa/Palamedes/releases/download/{github.rawTag}/Polygammon_install_{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }

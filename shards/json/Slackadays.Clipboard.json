@@ -3,9 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "Slackadays",
-		"repo": "Clipboard"
-	},
-	"urls": [
-		"https://github.com/Slackadays/Clipboard/releases/download/{github.rawTag}/clipboard-windows-amd64.zip"
-	]
+		"repo": "Clipboard",
+		"method": "api-latest",
+		"assetRegex": "^clipboard-windows-(?:amd64|arm64)\\.zip$"
+	}
 }
