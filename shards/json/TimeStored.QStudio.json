@@ -20,7 +20,7 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.timestored.com/qstudio/release-notes"
+		"releaseNotesUrl": "https://www.timestored.com/qstudio/download"
 	},
 	"replace": true
 }

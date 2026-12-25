@@ -1,5 +1,5 @@
 import { defineShard } from 'anthelion';
-import { githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
 
 // Later packaging releases (0.12.6-2 and up, 0.12.6.1-*) only carry macOS/Linux builds,
 // so take the newest release that has the MSVC 2015 win64 installer.

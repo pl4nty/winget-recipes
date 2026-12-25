@@ -1,14 +1,13 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "product"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.passmark.com/products/wirelessmonitor/history.php",
+		"regex": "[Vv](?<major>\\d+\\.\\d+)(?:\\.|[\\s\\S]{0,60}?[Bb]uild\\s*)(?<build>\\d+)"
 	},
+	"version": "{captures.major}.{captures.build}",
 	"urls": [
-		{
-			"url": "https://www.passmark.com/downloads/wirelessmon.exe",
-			"architecture": "x86"
-		}
+		"https://www.passmark.com/downloads/wirelessmon.exe"
 	],
 	"state": {
 		"source": "response-header",
@@ -16,7 +15,7 @@
 		"header": "etag"
 	},
 	"releaseNotes": {
-		"releaseNotesUrl": "https://www.passmark.com/products/wirelessmonitor/history.php"
+		"releaseNotesUrl": "https://www.passmark.com/products/wirelessmonitor/"
 	},
 	"replace": true
 }

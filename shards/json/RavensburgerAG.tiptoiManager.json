@@ -1,12 +1,15 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": { "source": "display" },
-	"urls": [{ "url": "https://cdn.ravensburger.de/db/Installer/tiptoi_Manager_Installer.exe", "architecture": "neutral" }],
-	"state": {
-		"source": "response-header",
-		"url": "https://cdn.ravensburger.de/db/Installer/tiptoi_Manager_Installer.exe",
-		"header": "last-modified"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.tiptoi.de/manager",
+		"regex": "https://files\\.tiptoi\\.ravensburger\\.cloud/Installer/(\\d+\\.\\d+)/tiptoi_Manager_Installer\\.exe"
 	},
-	"replace": true
+	"version": "{version}.0",
+	"urls": [
+		{
+			"url": "https://files.tiptoi.ravensburger.cloud/Installer/{version}/tiptoi_Manager_Installer.exe",
+			"architecture": "neutral"
+		}
+	]
 }
