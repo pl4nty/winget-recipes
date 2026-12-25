@@ -7,7 +7,13 @@
 		"tagRegex": "^llvmorg-"
 	},
 	"urls": [
-		"https://github.com/llvm/llvm-project/releases/download/{github.rawTag}/LLVM-{version}-win64.msi",
-		"https://github.com/llvm/llvm-project/releases/download/{github.rawTag}/LLVM-{version}-woa64.msi"
+		{
+			"url": "https://github.com/llvm/llvm-project/releases/download/{github.rawTag}/LLVM-{version}-win64.msi",
+			"architecture": "x64"
+		},
+		{
+			"url": "https://github.com/llvm/llvm-project/releases/download/{github.rawTag}/LLVM-{version}-woa64.msi",
+			"architecture": "arm64"
+		}
 	]
 }

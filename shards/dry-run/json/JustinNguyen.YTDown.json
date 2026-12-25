@@ -3,9 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "JustinNguyen9979",
-		"repo": "YTDown"
-	},
-	"urls": [
-		"https://github.com/JustinNguyen9979/YTDown/releases/download/{version}/YTDown-{version}-Windows-Setup.exe"
-	]
+		"repo": "YTDown",
+		"method": "api-sort",
+		"perPage": 100,
+		"assetRegex": "^YTDown-.*-Windows-Setup\\.exe$"
+	}
 }

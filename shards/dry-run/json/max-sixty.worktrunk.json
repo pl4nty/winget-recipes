@@ -5,7 +5,8 @@
 		"owner": "max-sixty",
 		"repo": "worktrunk"
 	},
+	"version": "vv{version}",
 	"urls": [
-		"https://github.com/max-sixty/worktrunk/releases/download/{version}/worktrunk-x86_64-pc-windows-msvc.zip"
+		"https://github.com/max-sixty/worktrunk/releases/download/{github.rawTag}/worktrunk-x86_64-pc-windows-msvc.zip"
 	]
 }

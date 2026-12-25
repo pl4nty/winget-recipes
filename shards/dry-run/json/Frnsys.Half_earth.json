@@ -6,6 +6,6 @@
 		"repo": "half_earth"
 	},
 	"urls": [
-		"https://github.com/frnsys/half_earth/releases/download/{version}/half-earth-socialism-{version}-x86_64-windows.zip"
+		"https://github.com/frnsys/half_earth/releases/download/v{version}/half-earth-socialism-v{version}-x86_64-windows.zip"
 	]
 }

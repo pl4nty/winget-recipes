@@ -6,6 +6,13 @@
 		"repo": "majsoul-plus"
 	},
 	"urls": [
-		"https://github.com/MajsoulPlus/majsoul-plus/releases/download/v{version}/Majsoul_Plus-{version}-win32-Setup.exe"
+		{
+			"url": "https://github.com/MajsoulPlus/majsoul-plus/releases/download/v{version}/Majsoul_Plus-{version}-win32-Setup.exe",
+			"architecture": "x86"
+		},
+		{
+			"url": "https://github.com/MajsoulPlus/majsoul-plus/releases/download/v{version}/Majsoul_Plus-{version}-win32-Setup.exe",
+			"architecture": "x64"
+		}
 	]
 }

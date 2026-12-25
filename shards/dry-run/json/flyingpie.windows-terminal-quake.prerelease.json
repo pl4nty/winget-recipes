@@ -5,7 +5,8 @@
 		"owner": "flyingpie",
 		"repo": "windows-terminal-quake",
 		"method": "api-list",
-		"kind": "prerelease"
+		"kind": "prerelease",
+		"tagRegex": "^v(?=\\d+\\.\\d+\\.\\d+-)"
 	},
 	"urls": [
 		"https://github.com/flyingpie/windows-terminal-quake/releases/download/v{version}/win-x64_self-contained.zip"

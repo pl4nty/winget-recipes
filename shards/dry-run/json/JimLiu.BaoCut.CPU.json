@@ -5,8 +5,7 @@
 		"owner": "JimLiu",
 		"repo": "baocut",
 		"tagRegex": "^baocut-v",
-		"method": "api-list",
-		"kind": "prerelease"
+		"method": "api-list"
 	},
 	"urls": [
 		"https://github.com/JimLiu/baocut/releases/download/{github.rawTag}/BaoCut-{version}-win-x64-setup.exe"

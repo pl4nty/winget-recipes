@@ -3,9 +3,10 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "inspoaibox",
-		"repo": "Mshell"
+		"repo": "Mshell",
+		"tagRegex": "^V"
 	},
 	"urls": [
-		"https://github.com/inspoaibox/Mshell/releases/download/V{version}/MShell-Setup-{version}.exe"
+		"https://github.com/inspoaibox/Mshell/releases/download/{github.rawTag}/MShell-Setup-{version}.exe"
 	]
 }

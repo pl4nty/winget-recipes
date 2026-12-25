@@ -6,6 +6,9 @@
 		"repo": "HDT-Releases"
 	},
 	"urls": [
-		"https://github.com/HearthSim/HDT-Releases/releases/download/v{version}/HDT-Installer.exe"
+		{
+			"url": "https://github.com/HearthSim/HDT-Releases/releases/download/v{version}/HDT-Installer.exe",
+			"architecture": "x64"
+		}
 	]
 }

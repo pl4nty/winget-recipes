@@ -7,6 +7,6 @@
 		"tagRegex": "^grain-v"
 	},
 	"urls": [
-		"https://github.com/grain-lang/grain/releases/download/{github.rawTag}/grain-win-x64.exe"
+		"https://github.com/grain-lang/grain/releases/download/{github.rawTag}/grain-win-x64.zip"
 	]
 }

@@ -7,6 +7,9 @@
 	},
 	"urls": [
 		"https://github.com/mltframework/shotcut/releases/download/v{version}/shotcut-win64-{version}.exe",
-		"https://github.com/mltframework/shotcut/releases/download/v{version}/shotcut-win_ARM-{version}.exe"
+		{
+			"url": "https://github.com/mltframework/shotcut/releases/download/v{version}/shotcut-win_ARM-{version}.exe",
+			"architecture": "arm64"
+		}
 	]
 }

@@ -6,6 +6,9 @@
 		"repo": "Pdf-Tools-Csharp"
 	},
 	"urls": [
-		"https://github.com/LoayCpp/Pdf-Tools-Csharp/releases/download/v{version}/PDF.Tools.setup.exe"
+		{
+			"url": "https://github.com/LoayCpp/Pdf-Tools-Csharp/releases/download/v{version}/PDF.Tools.setup.exe",
+			"architecture": "x64"
+		}
 	]
 }

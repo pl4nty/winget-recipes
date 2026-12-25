@@ -1,12 +1,13 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "github-release",
+	"version": "vv{version}",
 	"github": {
 		"owner": "izantech",
 		"repo": "yup"
 	},
 	"urls": [
-		"https://github.com/izantech/yup/releases/download/{version}/yup-x86_64-pc-windows-msvc.zip",
-		"https://github.com/izantech/yup/releases/download/{version}/yup-aarch64-pc-windows-msvc.zip"
+		"https://github.com/izantech/yup/releases/download/v{version}/yup-x86_64-pc-windows-msvc.zip",
+		"https://github.com/izantech/yup/releases/download/v{version}/yup-aarch64-pc-windows-msvc.zip"
 	]
 }

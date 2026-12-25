@@ -6,6 +6,9 @@
 		"repo": "OlapPivotTableExtensions"
 	},
 	"urls": [
-		"https://github.com/OlapPivotTableExtensions/OlapPivotTableExtensions/releases/download/v{version}/OLAP.PivotTable.Extensions.Setup.v{version}.exe"
+		{
+			"url": "https://github.com/OlapPivotTableExtensions/OlapPivotTableExtensions/releases/download/v{version}/OLAP.PivotTable.Extensions.Setup.v{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }

@@ -3,9 +3,7 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "instruqt",
-		"repo": "cli",
-		"method": "api-list",
-		"kind": "prerelease"
+		"repo": "cli"
 	},
 	"urls": [
 		"https://github.com/instruqt/cli/releases/download/{version}/instruqt-windows-amd64.zip",

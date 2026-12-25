@@ -6,6 +6,6 @@
 		"repo": "Commander"
 	},
 	"urls": [
-		"https://github.com/Keeper-Security/Commander/releases/download/{version}/keeper-commander-windows-{version}.exe"
+		"https://github.com/Keeper-Security/Commander/releases/download/v{version}/keeper-commander-windows-v{version}.exe"
 	]
 }

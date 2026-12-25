@@ -6,6 +6,9 @@
 		"repo": "LuaTools"
 	},
 	"urls": [
-		"https://github.com/madoiscool/LuaTools/releases/download/v{version}/LuaTools-win-Portable.zip"
+		{
+			"url": "https://github.com/madoiscool/LuaTools/releases/download/v{version}/LuaTools-win-Portable.zip",
+			"architecture": "x64"
+		}
 	]
 }

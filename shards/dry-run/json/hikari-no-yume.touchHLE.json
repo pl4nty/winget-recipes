@@ -3,9 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "touchHLE",
-		"repo": "touchHLE"
-	},
-	"urls": [
-		"https://github.com/touchHLE/touchHLE/releases/download/v{version}/touchHLE_v{version}_Windows_x86_64.zip"
-	]
+		"repo": "touchHLE",
+		"method": "api-sort",
+		"perPage": 100,
+		"assetRegex": "^touchHLE.*Windows.*x86_64.*\\.zip$"
+	}
 }

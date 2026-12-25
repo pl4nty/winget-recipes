@@ -6,6 +6,9 @@
 		"repo": "babysmash"
 	},
 	"urls": [
-		"https://github.com/shanselman/babysmash/releases/download/v{version}/BabySmash-Setup.exe"
+		{
+			"url": "https://github.com/shanselman/babysmash/releases/download/v{version}/BabySmash-Setup.exe",
+			"architecture": "x64"
+		}
 	]
 }

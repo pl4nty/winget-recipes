@@ -6,6 +6,9 @@
 		"repo": "LumiTracker"
 	},
 	"urls": [
-		"https://github.com/LumiOwO/LumiTracker/releases/download/v{version}/LumiTracker_v{version}_Setup.exe"
+		{
+			"url": "https://github.com/LumiOwO/LumiTracker/releases/download/v{version}/LumiTracker_v{version}_Setup.exe",
+			"architecture": "x64"
+		}
 	]
 }

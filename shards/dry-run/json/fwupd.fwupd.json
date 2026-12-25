@@ -3,9 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "fwupd",
-		"repo": "fwupd"
-	},
-	"urls": [
-		"https://github.com/fwupd/fwupd/releases/download/{version}/fwupd-{version}-setup-x86_64.msi"
-	]
+		"repo": "fwupd",
+		"method": "api-sort",
+		"perPage": 100,
+		"assetRegex": "^fwupd-.*-setup-x86_64\\.msi$"
+	}
 }

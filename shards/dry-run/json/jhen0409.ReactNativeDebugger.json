@@ -6,6 +6,9 @@
 		"repo": "react-native-debugger"
 	},
 	"urls": [
-		"https://github.com/jhen0409/react-native-debugger/releases/download/v{version}/react_native_debugger-{version}-setup.exe"
+		{
+			"url": "https://github.com/jhen0409/react-native-debugger/releases/download/v{version}/react_native_debugger-{version}-setup.exe",
+			"architecture": "x64"
+		}
 	]
 }

@@ -6,6 +6,9 @@
 		"repo": "LenovoLegionToolkit"
 	},
 	"urls": [
-		"https://github.com/LenovoLegionToolkit-Team/LenovoLegionToolkit/releases/download/v{version}/LenovoLegionToolkitSetup-v{version}.exe"
+		{
+			"url": "https://github.com/LenovoLegionToolkit-Team/LenovoLegionToolkit/releases/download/v{version}/LenovoLegionToolkitSetup-v{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }

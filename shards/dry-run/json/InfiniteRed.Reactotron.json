@@ -4,7 +4,9 @@
 	"github": {
 		"owner": "infinitered",
 		"repo": "reactotron",
-		"tagRegex": "^reactotron-app@"
+		"tagRegex": "^reactotron-app@",
+		"method": "api-list",
+		"perPage": 100
 	},
 	"urls": [
 		"https://github.com/infinitered/reactotron/releases/download/{github.rawTag}/Reactotron.{version}.msi",

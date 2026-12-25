@@ -3,10 +3,11 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "FrankBijnen",
-		"repo": "ExifToolGui"
+		"repo": "ExifToolGui",
+		"tagRegex": "^V"
 	},
 	"urls": [
-		"https://github.com/FrankBijnen/ExifToolGui/releases/download/V{version}/ExifToolGUI.exe",
-		"https://github.com/FrankBijnen/ExifToolGui/releases/download/V{version}/ExifToolGUI_X64.exe"
+		"https://github.com/FrankBijnen/ExifToolGui/releases/download/{github.rawTag}/ExifToolGUI.exe",
+		"https://github.com/FrankBijnen/ExifToolGui/releases/download/{github.rawTag}/ExifToolGUI_X64.exe"
 	]
 }

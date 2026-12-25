@@ -6,6 +6,6 @@
 		"repo": "netscli"
 	},
 	"urls": [
-		"https://github.com/fstubner/netscli/releases/download/{version}/netscli-windows-x86_64.exe"
+		"https://github.com/fstubner/netscli/releases/download/v{version}/netscli-windows-x86_64.exe"
 	]
 }

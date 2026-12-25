@@ -6,6 +6,6 @@
 		"repo": "pi-app"
 	},
 	"urls": [
-		"https://github.com/justhil/pi-app/releases/download/v{version}/pi.Desktop-Setup-{version}-x64.exe"
+		"https://github.com/justhil/pi-app/releases/download/v{version}/pi-Desktop-Setup-{version}-x64.exe"
 	]
 }

@@ -4,8 +4,7 @@
 	"github": {
 		"owner": "hoppscotch",
 		"repo": "releases",
-		"method": "api-list",
-		"kind": "prerelease"
+		"method": "api-latest"
 	},
 	"urls": [
 		"https://github.com/hoppscotch/releases/releases/download/v{version}/Hoppscotch_win_x64.msi"
