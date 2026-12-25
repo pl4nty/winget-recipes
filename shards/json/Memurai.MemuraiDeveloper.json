@@ -3,7 +3,7 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://www.memurai.com/get-memurai",
-		"regex": "\"aws_file_valkey_windows\":\"https://download\\.memurai\\.com/Memurai-Developer/(?<version>\\d+(?:\\.\\d+)+)/Memurai-Developer-v[\\d.]+\\.msi\""
+		"regex": "memurai-var=\"MEMURAI_VALKEY_WINDOWS_VERSION_SHORT\">(?<version>\\d+(?:\\.\\d+)+)<"
 	},
 	"urls": [
 		"https://dist.memurai.com/releases/Memurai-Developer/{version}/Memurai-Developer-v{version}.msi"
