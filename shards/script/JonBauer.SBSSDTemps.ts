@@ -9,7 +9,7 @@ export default defineShard(async () => {
 		tagRegex: '^SB_SSD_Temps_[vV]',
 		sortByVersion: true,
 		kind: 'all',
-		assetRegex: '\\.exe$',
+		assetRegex: '^SB_SSD_Temps.*\\.(?:exe|zip)$',
 	});
 
 	return {
