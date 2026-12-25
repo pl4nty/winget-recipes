@@ -1,0 +1,10 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "popcorn-time-ru",
+		"repo": "popcorn-desktop",
+		"method": "api-sort",
+		"assetRegex": "^Popcorn-Time-.*-win(?:32|64)-Setup\\.exe$"
+	}
+}
