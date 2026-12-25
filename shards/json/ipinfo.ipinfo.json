@@ -6,6 +6,6 @@
 		"repo": "cli",
 		"tagRegex": "^ipinfo\\-",
 		"method": "api-sort",
-		"assetRegex": "^(?:ipinfo_\\d+\\.\\d+\\.\\d+_windows_\\d+\\.zip|ipinfo_\\d+\\.\\d+\\.\\d+_windows_amd64\\.zip|ipinfo_\\d+\\.\\d+\\.\\d+_windows_arm64\\.zip)$"
+		"assetRegex": "^ipinfo_\\d+\\.\\d+\\.\\d+_windows_(?:386|amd64|arm|arm64)\\.zip$"
 	}
 }
