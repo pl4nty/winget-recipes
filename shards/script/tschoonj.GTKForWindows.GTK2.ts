@@ -1,5 +1,5 @@
 import { defineShard } from 'anthelion';
-import { githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
 import { match } from 'anthelion/helpers';
 
 // Releases are tagged by date and the newest ones only ship GTK3, so this takes the newest
