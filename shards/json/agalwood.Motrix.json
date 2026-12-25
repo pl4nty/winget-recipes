@@ -6,6 +6,10 @@
 		"repo": "Motrix"
 	},
 	"urls": [
-		"https://github.com/agalwood/Motrix/releases/download/{github.rawTag}/Motrix-Setup-{version}.exe"
+		{
+			"url": "https://github.com/agalwood/Motrix/releases/download/{github.rawTag}/Motrix-Setup-{version}.exe",
+			"architecture": "neutral"
+		},
+		"https://github.com/agalwood/Motrix/releases/download/{github.rawTag}/Motrix-Setup-{version}-arm64.exe"
 	]
 }
