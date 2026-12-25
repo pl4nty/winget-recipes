@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "nickg",
+		"repo": "nvc",
+		"tagRegex": "^r"
+	},
+	"urls": [
+		"https://github.com/nickg/nvc/releases/download/{github.rawTag}/nvc-{version}.msi"
+	]
+}
