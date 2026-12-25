@@ -6,6 +6,9 @@
 		"repo": "gow"
 	},
 	"urls": [
-		"https://github.com/bmatzelle/gow/releases/download/{github.rawTag}/Gow-{version}.exe"
+		{
+			"url": "https://github.com/bmatzelle/gow/releases/download/{github.rawTag}/Gow-{version}.exe",
+			"architecture": "x86"
+		}
 	]
 }

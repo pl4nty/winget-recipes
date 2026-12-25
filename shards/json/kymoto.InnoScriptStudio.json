@@ -5,7 +5,10 @@
 		"source": "product"
 	},
 	"urls": [
-		"https://www.kymoto.org/downloads/ISStudio_Latest.exe"
+		{
+			"url": "https://www.kymoto.org/downloads/ISStudio_Latest.exe",
+			"architecture": "x86"
+		}
 	],
 	"state": {
 		"source": "response-header",

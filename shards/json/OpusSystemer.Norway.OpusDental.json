@@ -6,6 +6,9 @@
 		"regex": "Opus Dental og OpusMessageService - Versjon (\\d+(?:\\.\\d+)+)</h3>"
 	},
 	"urls": [
-		"https://ftp3.opusdental.se/no/OpusDental{version|.|}norway.msi"
+		{
+			"url": "https://ftp3.opusdental.se/no/OpusDental{version|.|}norway.msi",
+			"architecture": "x86"
+		}
 	]
 }

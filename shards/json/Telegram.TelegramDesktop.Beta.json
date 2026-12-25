@@ -8,6 +8,9 @@
 		"kind": "prerelease"
 	},
 	"urls": [
-		"https://github.com/telegramdesktop/tdesktop/releases/download/{github.rawTag}/tsetup-x64.{version}.beta.exe"
+		{
+			"url": "https://github.com/telegramdesktop/tdesktop/releases/download/{github.rawTag}/td-setup-win-x64-{version}-beta.exe",
+			"architecture": "x64"
+		}
 	]
 }

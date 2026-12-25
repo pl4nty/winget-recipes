@@ -6,7 +6,10 @@
 		"regex": "arrayfire\\.gateway\\.scarf\\.sh/windows/(?<version>\\d+(?:\\.\\d+)+)/(?<cuda>\\d+(?:\\.\\d+)+)/ArrayFire\\.exe"
 	},
 	"urls": [
-		"https://arrayfire.s3.amazonaws.com/{version}/ArrayFire-v{version}-CUDA-{captures.cuda}.exe"
+		{
+			"url": "https://arrayfire.s3.amazonaws.com/{version}/ArrayFire-v{version}-CUDA-{captures.cuda}.exe",
+			"architecture": "x64"
+		}
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://github.com/arrayfire/arrayfire/releases/tag/v{version}"

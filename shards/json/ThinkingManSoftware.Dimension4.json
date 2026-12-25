@@ -6,7 +6,10 @@
 		"regex": "href=\"d4time(?<file>\\d+)\\.msi\">Download Dimension 4 v(?<version>\\d+(?:\\.\\d+)+)"
 	},
 	"urls": [
-		"http://thinkman.com/dimension4/d4time{captures.file}.msi"
+		{
+			"url": "http://thinkman.com/dimension4/d4time{captures.file}.msi",
+			"architecture": "x86"
+		}
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "http://thinkman.com/dimension4/download.htm"

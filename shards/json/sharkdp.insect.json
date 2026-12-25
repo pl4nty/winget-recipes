@@ -3,10 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "sharkdp",
-		"repo": "insect"
-	},
-	"urls": [
-		"https://github.com/sharkdp/insect/releases/download/{github.rawTag}/insect-windows-x64.exe",
-		"https://github.com/sharkdp/insect/releases/download/{github.rawTag}/insect-windows-x86.exe"
-	]
+		"repo": "insect",
+		"assetRegex": "^(?:insect-windows-x64\\.exe|insect-windows-x86\\.exe)$",
+		"method": "api-sort",
+		"perPage": 100
+	}
 }

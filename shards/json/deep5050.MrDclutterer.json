@@ -6,6 +6,9 @@
 		"repo": "Mr.Dclutterer"
 	},
 	"urls": [
-		"https://github.com/dpnkrpl/Mr.Dclutterer/releases/download/{github.rawTag}/Mr.Dclutterer.Setup.{version}.exe"
+		{
+			"url": "https://github.com/dpnkrpl/Mr.Dclutterer/releases/download/{github.rawTag}/Mr.Dclutterer.Setup.{version}.exe",
+			"architecture": "x86"
+		}
 	]
 }
