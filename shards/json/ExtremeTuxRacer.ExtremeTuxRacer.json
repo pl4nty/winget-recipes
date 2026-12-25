@@ -1,15 +1,14 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "page-match",
-	"pageMatch": {
-		"url": "https://sourceforge.net/projects/extremetuxracer/rss?path=/releases",
-		"regex": "/files/releases/(?<version>\\d+(?:\\.\\d+)+)/(?<file>[^/<]*\\.msi)/download"
+	"strategy": "sourceforge",
+	"sourceforge": {
+		"project": "extremetuxracer",
+		"file": "{version}/ExtremeTuxRacer.msi"
 	},
-	"version": "{version}.0",
+	"version": {
+		"source": "display"
+	},
 	"urls": [
-		{
-			"url": "https://sourceforge.net/projects/extremetuxracer/files/releases/{version}/{captures.file}/download",
-			"architecture": "x64"
-		}
+		"https://sourceforge.net/projects/extremetuxracer/files/releases/{version}/ExtremeTuxRacer.msi/download"
 	]
 }

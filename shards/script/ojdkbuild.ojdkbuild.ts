@@ -1,5 +1,5 @@
 import { defineShard } from 'anthelion';
-import { githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
 
 // winget-pkgs files OpenJDK 8u<update>-<release>.b<build> as 1.8.<update><release>.<build>
 // (java-1.8.0-openjdk-1.8.0.332-1.b09 is 1.8.3321.9). The x86 MSI has its own "-x86" release.
