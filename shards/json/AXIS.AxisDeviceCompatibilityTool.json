@@ -6,7 +6,10 @@
 		"regex": "/DeviceCompatibilityTool/(\\d+(?:\\.\\d+)+)/\\\""
 	},
 	"urls": [
-		"https://www.axis.com/ftp/pub_soft/cam_srv/acs_tool/DeviceCompatibilityTool/{version}/All_files/AXISDeviceCompatibilityToolSetup.exe"
+		{
+			"url": "https://www.axis.com/ftp/pub_soft/cam_srv/acs_tool/DeviceCompatibilityTool/{version}/All_files/AXISDeviceCompatibilityToolSetup.exe",
+			"architecture": "x64"
+		}
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.axis.com/products/axis-camera-station-device-compatibility-tool"

@@ -1,22 +1,17 @@
 import { defineShard } from 'anthelion';
-import { match } from 'anthelion/helpers';
 
-// Imagination publishes PVRTexTool as PVRTexToolSetup-<year>_R<n>.msi on its CDN. The latest
-// SDK release (REL-<yy>.<n>) comes from the release notes; a tool is not always
-// re-uploaded for every release, so the newest existing MSI is used and its
-// version is read from the MSI.
+// Imagination publishes PVRTexTool as PVRTexToolSetup-<year>_R<n>.msi on its CDN, but no page
+// links the current file and not every SDK release re-uploads the tool. Look for the newest
+// MSI from this year's releases backwards; its version is read from the MSI.
 export default defineShard(async () => {
-	const notes = await (await fetch('https://developer.imaginationtech.com/downloads/latest-release-notes/')).text();
-	const {
-		captures: { year, release },
-	} = match(notes, /\/blob\/REL-(?<year>\d{2})\.(?<release>\d)\//, 'No SDK release found in the release notes');
-
-	let y = 2000 + Number(year);
-	let r = Number(release);
-	for (let attempt = 0; attempt < 4; attempt++) {
-		const url = `https://cdn.imgtec.com/sdk/OFFLINE/PVRTexToolSetup-${y}_R${r}.msi`;
-		const response = await fetch(url, { method: 'HEAD' });
-		if (response.ok) {
+	const year = new Date().getUTCFullYear();
+	for (const y of [year, year - 1]) {
+		for (const r of [4, 3, 2, 1]) {
+			const url = `https://cdn.imgtec.com/sdk/OFFLINE/PVRTexToolSetup-${y}_R${r}.msi`;
+			const response = await fetch(url, { method: 'HEAD' });
+			// The CDN answers 403 for files that do not exist.
+			if (response.status === 403 || response.status === 404) continue;
+			if (!response.ok) throw new Error(`${url} returned ${response.status}`);
 			const etag = response.headers.get('etag') ?? response.headers.get('last-modified') ?? '';
 			return {
 				version: { source: 'display' },
@@ -28,11 +23,6 @@ export default defineShard(async () => {
 				replace: true,
 			};
 		}
-		if (r > 1) r--;
-		else {
-			y--;
-			r = 2;
-		}
 	}
-	throw new Error('No PVRTexTool MSI found for the latest SDK releases');
+	throw new Error('No PVRTexTool MSI found for this year or last year');
 });

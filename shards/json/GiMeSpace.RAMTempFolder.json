@@ -5,7 +5,10 @@
 		"source": "product"
 	},
 	"urls": [
-		"https://gimespace.com/GMSRAMTemp.exe"
+		{
+			"url": "https://gimespace.com/GMSRAMTemp.exe",
+			"architecture": "x64"
+		}
 	],
 	"state": {
 		"source": "response-header",

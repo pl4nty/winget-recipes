@@ -2,7 +2,10 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "static",
 	"version": { "source": "product" },
-	"urls": ["https://cdn.electronic.us/products/flexihub/windows/download/flexihub.exe"],
+	"urls": [{
+			"url": "https://cdn.electronic.us/products/flexihub/windows/download/flexihub.exe",
+			"architecture": "x64"
+		}],
 	"state": {
 		"source": "response-header",
 		"url": "https://cdn.electronic.us/products/flexihub/windows/download/flexihub.exe",
@@ -10,5 +13,6 @@
 	},
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.flexihub.com/download.html"
-	}
+	},
+	"replace": true
 }
