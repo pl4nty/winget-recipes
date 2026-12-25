@@ -4,8 +4,11 @@
 	"github": {
 		"owner": "EutropicAI",
 		"repo": "Final2x",
-		"method": "api-sort",
-		"assetRegex": "-windows-(x64|arm64)-setup\\.exe$"
+		"method": "api-list",
+		"assetRegex": "-windows-(x64|arm64)-setup\\.exe$",
+		"tagRegex": "^"
 	},
-	"version": { "source": "display" }
+	"version": {
+		"source": "display"
+	}
 }
