@@ -9,11 +9,5 @@
 		],
 		"regex": "MouseKeyboardCenter_[a-z0-9]+_ENG_(\\d+(?:\\.\\d+)+)\\.exe"
 	},
-	"version": {
-		"source": "product"
-	},
-	"state": {
-		"source": "value",
-		"value": "{version}"
-	}
+	"version": "{version}.137.0"
 }
