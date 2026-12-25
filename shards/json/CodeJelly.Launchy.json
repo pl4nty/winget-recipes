@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "karlinjf",
+		"repo": "launchy"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/karlinjf/launchy/releases/download/{github.rawTag}/launchy-{version}-win64-setup.exe",
+			"architecture": "x64"
+		}
+	]
+}
