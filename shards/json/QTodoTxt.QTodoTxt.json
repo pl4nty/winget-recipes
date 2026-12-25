@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "QTodoTxt",
+		"repo": "QTodoTxt"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/QTodoTxt/QTodoTxt/releases/download/{github.rawTag}/qtodotxt_{version}.exe",
+			"architecture": "x86"
+		}
+	]
+}
