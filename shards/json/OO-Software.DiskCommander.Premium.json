@@ -6,8 +6,7 @@
 		"regex": "/download/current/oodiskcommander\"[^>]*>[^<]*</a></span><span class=\"downloads__build\"[^>]*>Version (\\d+(?:\\.\\d+)+)<"
 	},
 	"urls": [
-		"https://package.oo-software.com/winget/diskcommander/{version}/oodiskcommander_{version}_premium_eng_x64.msi",
-		"https://package.oo-software.com/winget/diskcommander/{version}/oodiskcommander_{version}_premium_deu_x64.msi"
+		"https://package.oo-software.com/winget/diskcommander/{version}/oodiskcommander_{version}_premium_x64.msi"
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.oo-software.com/en/oodiskcommander/changelog"
