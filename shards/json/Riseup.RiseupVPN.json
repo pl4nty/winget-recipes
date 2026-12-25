@@ -3,7 +3,7 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://downloads.leap.se/RiseupVPN/windows/lastver",
-		"regex": "(\\d+(?:\\.\\d+)+)"
+		"regex": "^\\s*(\\d+(?:\\.\\d+)+)\\s*$"
 	},
-	"urls": [{ "url": "https://downloads.leap.se/RiseupVPN/windows/RiseupVPN-installer-{version}.exe", "architecture": "x64" }]
+	"urls": ["https://downloads.leap.se/RiseupVPN/windows/RiseupVPN-installer-{version}.exe"]
 }
