@@ -6,6 +6,7 @@
 		"repo": "Deltempo"
 	},
 	"urls": [
-		"https://github.com/Beso1227/Deltempo/releases/download/{github.rawTag}/Deltempo.exe"
+		"https://github.com/Beso1227/Deltempo/releases/download/{github.rawTag}/Deltempo.exe",
+		"https://github.com/Beso1227/Deltempo/releases/download/{github.rawTag}/Deltempo-arm64.exe"
 	]
 }
