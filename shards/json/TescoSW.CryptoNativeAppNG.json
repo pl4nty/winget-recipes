@@ -1,9 +1,9 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "page-match",
-	"pageMatch": {
-		"url": "https://download.tescosw.cz/crypto/files/cryptong/",
-		"regex": "Installer-Crypto-Native-App-NG-v(\\d+(?:\\.\\d+)+)-x64-MUI\\.msi"
+	"strategy": "json",
+	"json": {
+		"url": "https://download.tescosw.cz/crypto/files/cryptong_updates.json",
+		"path": "0.Version"
 	},
 	"urls": [
 		"https://download.tescosw.cz/crypto/files/cryptong/Installer-Crypto-Native-App-NG-v{version}-x86-MUI.msi",
