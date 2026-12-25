@@ -7,7 +7,7 @@ import { match } from 'anthelion/helpers';
 const MSI = /\/Recly-(?<version>\d+(?:\.\d+)+)\.msi$/i;
 
 export default defineShard(async () => {
-	const release = await getLatestRelease({ owner: 'rokrokss', repo: 'recly', kind: 'all', assetRegex: '^Recly-\\d+(?:\\.\\d+)+\\.msi$' });
+	const release = await getLatestRelease({ owner: 'rokrokss', repo: 'recly', kind: 'all', sortByVersion: true, tagRegex: '-build\\.\\d+$', assetRegex: '^Recly-\\d+(?:\\.\\d+)+\\.msi$' });
 	const url = release.urls().find((url) => MSI.test(url));
 	const {
 		captures: { version },
