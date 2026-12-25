@@ -1,10 +1,18 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "product"
+	"strategy": "redirect-match",
+	"redirectMatch": {
+		"url": [
+			"https://www.dingtalk.com/win/d/qd=oversea"
+		],
+		"regex": "/overseas/DingTalk_v(?<version>\\d+(?:\\.\\d+){2})\\.(?<build>\\d+)\\.exe",
+		"method": "get"
 	},
+	"version": "{version}-Release.{captures.build}",
 	"urls": [
-		{ "url": "https://dtapp-pub.dingtalk.com/dingtalk-desktop/win_installer/Release/overseas/DingTalk_v8.2.13.260209001.exe", "architecture": "x64" }
+		{
+			"url": "https://dtapp-pub.dingtalk.com/dingtalk-desktop/win_installer/Release/overseas/DingTalk_v{version}.{captures.build}.exe",
+			"architecture": "x64"
+		}
 	]
 }
