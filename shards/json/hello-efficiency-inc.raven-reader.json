@@ -3,9 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "mrgodhani",
-		"repo": "raven-reader"
-	},
-	"urls": [
-		"https://github.com/mrgodhani/raven-reader/releases/download/{github.rawTag}/Raven-Reader-Setup-{version}.exe"
-	]
+		"repo": "raven-reader",
+		"method": "api-sort",
+		"assetRegex": "^Raven-Reader-Setup-[\\d.]+\\.exe$"
+	}
 }
