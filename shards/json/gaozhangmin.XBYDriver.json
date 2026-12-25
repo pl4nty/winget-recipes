@@ -3,10 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "gaozhangmin",
-		"repo": "boxplayer"
-	},
-	"urls": [
-		"https://github.com/gaozhangmin/boxplayer/releases/download/{github.rawTag}/boxplayer-{version}-win-x64.exe",
-		"https://github.com/gaozhangmin/boxplayer/releases/download/{github.rawTag}/boxplayer-{version}-win-arm64.exe"
-	]
+		"repo": "boxplayer",
+		"method": "api-latest",
+		"assetRegex": "^boxplayer-[\\d.]+-win-(?:x64|arm64|ia32)\\.exe$"
+	}
 }
