@@ -1,5 +1,6 @@
 import { defineShard } from 'anthelion';
-import { getLatestRelease, getReleaseByTag, githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
+import { getLatestRelease, getReleaseByTag } from 'anthelion/github';
 
 const owner = 'Beep6581';
 const repo = 'RawTherapee';
