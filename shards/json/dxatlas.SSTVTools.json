@@ -5,12 +5,17 @@
 		"source": "product"
 	},
 	"urls": [
-		"https://dxatlas.com/SstvTools/Files/SstvTools.zip"
+		{
+			"url": "https://dxatlas.com/SstvTools/Files/SstvTools.zip",
+			"nestedInstallerMatches": [
+				"Setup.exe"
+			]
+		}
 	],
 	"state": {
 		"source": "response-header",
 		"url": "https://dxatlas.com/SstvTools/Files/SstvTools.zip",
-		"header": "etag"
+		"header": "last-modified"
 	},
 	"replace": true
 }

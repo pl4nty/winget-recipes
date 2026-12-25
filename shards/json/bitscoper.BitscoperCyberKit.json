@@ -7,6 +7,6 @@
 		"tagRegex": "\\+\\d+$"
 	},
 	"urls": [
-		{ "url": "https://github.com/bitscoper/bitscoper_cyberkit/releases/download/{github.rawTag}/Windows_x64_Executable.zip", "architecture": "x64" }
+		"https://github.com/bitscoper/bitscoper_cyberkit/releases/download/{github.rawTag}/Windows_x64_Executable.zip"
 	]
 }

@@ -5,9 +5,7 @@
 		"owner": "markusschwenk",
 		"repo": "midieditor",
 		"method": "api-list",
-		"kind": "prerelease"
-	},
-	"urls": [
-		"https://github.com/markusschwenk/midieditor/releases/download/{github.rawTag}/MidiEditor-{version}-Setup.exe"
-	]
+		"kind": "all",
+		"assetRegex": "^MidiEditor-\\d+(?:\\.\\d+)+-Setup\\.exe$"
+	}
 }
