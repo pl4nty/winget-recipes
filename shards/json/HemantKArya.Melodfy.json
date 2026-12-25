@@ -5,6 +5,6 @@
 		"owner": "HemantKArya",
 		"repo": "Melodfy",
 		"method": "api-sort",
-		"assetRegex": "^Melodfy_v[\\d.]+(?:\\+\\d+)?_Win\\.exe$"
+		"assetRegex": "^Melodfy(?:-Windows-x64-Setup|_v[\\d.]+(?:\\+\\d+)?_Win)\\.exe$"
 	}
 }
