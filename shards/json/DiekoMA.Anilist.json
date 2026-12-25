@@ -6,6 +6,7 @@
 		"repo": "AnilistExt",
 		"tagRegex": "^(?:AnilistExt-v)?",
 		"method": "api-sort",
-		"assetRegex": "^Anilist-Setup-[\\d.]+-(?:x64|arm64)\\.exe$"
+		"assetRegex": "^Anilist-Setup-[\\d.]+-(?:x64|arm64)\\.exe$",
+		"kind": "all"
 	}
 }

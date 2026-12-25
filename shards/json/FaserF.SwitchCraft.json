@@ -5,6 +5,8 @@
 		"owner": "FaserF",
 		"repo": "SwitchCraft",
 		"method": "api-sort",
-		"assetRegex": "^SwitchCraft-(?:Setup|windows)\\.exe$"
+		"assetRegex": "^SwitchCraft.*\\.exe$",
+		"kind": "all",
+		"perPage": 100
 	}
 }
