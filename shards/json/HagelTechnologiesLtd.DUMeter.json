@@ -3,9 +3,14 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://www.hageltech.com/dumeter/download",
-		"regex": "\"softwareVersion\":\"(\\d+(?:\\.\\d+)+)\""
+		"regex": "\"softwareVersion\":\"(?<version>(?<major>\\d+)(?:\\.\\d+)+)\""
 	},
-	"urls": [{ "url": "https://dl.hageltech.com/DUMeter-v9-Install.exe", "architecture": "x64" }],
+	"urls": [
+		{
+			"url": "https://dl.hageltech.com/dumeter/windows/{version}/DUMeter-v{captures.major}-Install.exe",
+			"architecture": "x86"
+		}
+	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.hageltech.com/dumeter/news"
 	}

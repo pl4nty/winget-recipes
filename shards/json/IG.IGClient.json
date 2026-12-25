@@ -1,8 +1,10 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "static",
-	"version": { "source": "product" },
-	"urls": [{ "url": "https://content.indiegalacdn.com/common/IGClientSetup.exe", "architecture": "x64" }],
+	"version": {
+		"source": "product"
+	},
+	"urls": ["https://content.indiegalacdn.com/common/IGClientSetup.exe"],
 	"state": {
 		"source": "response-header",
 		"url": "https://content.indiegalacdn.com/common/IGClientSetup.exe",

@@ -1,18 +1,11 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": { "source": "display" },
-	"urls": [
-		{
-			"url": "https://dxatlas.com/HamVna/Files/HamVna.zip",
-			"architecture": "x64",
-			"nestedInstallerMatches": ["HamVnaSetup.exe"]
-		}
-	],
-	"state": {
-		"source": "response-header",
-		"url": "https://dxatlas.com/HamVna/Files/HamVna.zip",
-		"header": "last-modified"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://dxatlas.com/HamVna/",
+		"regex": ">Ham VNA (?<version>\\d+\\.\\d+)</font>"
 	},
-	"replace": true
+	"urls": [
+		"https://dxatlas.com/HamVna/Files/HamVna.zip"
+	]
 }

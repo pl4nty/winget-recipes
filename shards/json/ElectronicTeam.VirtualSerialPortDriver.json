@@ -3,10 +3,10 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://www.virtual-serial-port.org/",
-		"regex": "\"softwareVersion\": \"(\\d+(?:\\.\\d+)+)\""
+		"regex": "class=\"softwareVersion\">(\\d+(?:\\.\\d+)+)<"
 	},
 	"urls": [
-		{ "url": "https://cdn.electronic.us/products/vspd/windows/download/vspd.exe", "architecture": "x64" },
-		{ "url": "https://cdn.electronic.us/products/vspd/windows/download/vspd.exe", "architecture": "x86" }
-	]
+		"https://cdn.electronic.us/products/vspd/windows/download/vspd.exe"
+	],
+	"replace": true
 }
