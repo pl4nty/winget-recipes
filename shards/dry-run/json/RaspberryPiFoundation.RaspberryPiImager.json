@@ -6,6 +6,9 @@
 		"repo": "rpi-imager"
 	},
 	"urls": [
-		"https://github.com/raspberrypi/rpi-imager/releases/download/v{version}/imager-v{version}.exe"
+		{
+			"url": "https://github.com/raspberrypi/rpi-imager/releases/download/v{version}/imager_{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }

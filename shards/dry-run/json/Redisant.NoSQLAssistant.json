@@ -3,9 +3,14 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "chenjing1294",
-		"repo": "nosql-assistant-release"
+		"repo": "nosql-assistant-release",
+		"method": "api-sort",
+		"kind": "all"
 	},
 	"urls": [
-		"https://github.com/chenjing1294/nosql-assistant-release/releases/download/v{version}/NoSqlAssistant-{version}-windows.zip"
+		{
+			"url": "https://github.com/chenjing1294/nosql-assistant-release/releases/download/v{version}/NoSqlAssistant-{version}-windows.zip",
+			"architecture": "x64"
+		}
 	]
 }

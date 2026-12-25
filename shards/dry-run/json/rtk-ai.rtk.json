@@ -6,6 +6,6 @@
 		"repo": "rtk"
 	},
 	"urls": [
-		"https://github.com/rtk-ai/rtk/releases/download/{version}/rtk-x86_64-pc-windows-msvc.zip"
+		"https://github.com/rtk-ai/rtk/releases/download/v{version}/rtk-x86_64-pc-windows-msvc.zip"
 	]
 }

@@ -3,9 +3,7 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "odin-lang",
-		"repo": "Odin",
-		"method": "api-list",
-		"kind": "prerelease"
+		"repo": "Odin"
 	},
 	"urls": [
 		"https://github.com/odin-lang/Odin/releases/download/{version}/odin-windows-amd64-{version}.zip"

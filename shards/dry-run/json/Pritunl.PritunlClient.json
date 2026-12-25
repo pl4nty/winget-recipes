@@ -6,6 +6,9 @@
 		"repo": "pritunl-client"
 	},
 	"urls": [
-		"https://github.com/pritunl/pritunl-client/releases/download/{version}/Pritunl.exe"
+		{
+			"url": "https://github.com/pritunl/pritunl-client/releases/download/{version}/Pritunl.exe",
+			"architecture": "x64"
+		}
 	]
 }

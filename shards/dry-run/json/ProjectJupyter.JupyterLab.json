@@ -3,9 +3,7 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "jupyterlab",
-		"repo": "jupyterlab-desktop",
-		"method": "api-list",
-		"kind": "prerelease"
+		"repo": "jupyterlab-desktop"
 	},
 	"urls": [
 		"https://github.com/jupyterlab/jupyterlab-desktop/releases/download/v{version}/JupyterLab-Setup-Windows-x64.exe"

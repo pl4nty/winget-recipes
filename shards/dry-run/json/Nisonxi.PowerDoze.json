@@ -6,6 +6,9 @@
 		"repo": "PowerDoze_releases"
 	},
 	"urls": [
-		"https://github.com/Nisonxi/PowerDoze_releases/releases/download/v{version}/PowerDoze_Setup_v{version}.exe"
+		{
+			"url": "https://github.com/Nisonxi/PowerDoze_releases/releases/download/v{version}/PowerDoze_Setup_v{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }

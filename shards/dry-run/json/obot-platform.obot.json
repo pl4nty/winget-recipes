@@ -5,8 +5,9 @@
 		"owner": "obot-platform",
 		"repo": "obot"
 	},
+	"version": "vv{version}",
 	"urls": [
-		"https://github.com/obot-platform/obot/releases/download/{version}/obot_{version}_windows_amd64.zip",
-		"https://github.com/obot-platform/obot/releases/download/{version}/obot_{version}_windows_arm64.zip"
+		"https://github.com/obot-platform/obot/releases/download/{github.rawTag}/obot_{github.rawTag}_windows_amd64.zip",
+		"https://github.com/obot-platform/obot/releases/download/{github.rawTag}/obot_{github.rawTag}_windows_arm64.zip"
 	]
 }

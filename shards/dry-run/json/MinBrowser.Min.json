@@ -6,6 +6,6 @@
 		"repo": "min"
 	},
 	"urls": [
-		"https://github.com/minbrowser/min/releases/download/v{version}/min-{version}-ia32-setup.exe"
+		"https://github.com/minbrowser/min/releases/download/v{version}/min-{version}-setup.exe"
 	]
 }

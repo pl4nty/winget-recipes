@@ -3,7 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "posit-dev",
-		"repo": "ark"
+		"repo": "ark",
+		"method": "api-sort",
+		"kind": "all"
 	},
 	"urls": [
 		"https://github.com/posit-dev/ark/releases/download/{version}/ark-{version}-windows-x64.zip"

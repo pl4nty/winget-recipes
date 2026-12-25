@@ -3,9 +3,14 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "elguala9",
-		"repo": "Speedy"
+		"repo": "Speedy",
+		"method": "api-sort",
+		"kind": "all"
 	},
 	"urls": [
-		"https://github.com/elguala9/Speedy/releases/download/v{version}/speedy-setup-{version}.exe"
+		{
+			"url": "https://github.com/elguala9/Speedy/releases/download/v{version}/speedy-setup-{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }
