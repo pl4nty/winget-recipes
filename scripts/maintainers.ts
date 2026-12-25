@@ -27,7 +27,7 @@ async function dumplings() {
 		if (
 			config.Skip ||
 			config.CheckVersionOnly ||
-			!/\$this\.(Submit|CompleteInstallerUpdates)\(/.test(script)
+			!/\b(Complete-DumplingsTaskUpdate|Submit-DumplingsTaskManifest)\b/.test(script)
 		)
 			continue;
 		ids.push(
@@ -43,6 +43,8 @@ async function dumplings() {
 			for (const [, locale] of locales.matchAll(/'([^']+)'/g))
 				if (locale !== 'en-US') ids.push(`${config.WinGetIdentifier}.${locale === 'multi' ? 'MSIX' : locale}`);
 	}
+	// This fixed entry would hide an empty list from the check below.
+	if (!ids.length) throw new Error('Found no submitting tasks in SpecterShell/Dumplings');
 	ids.push('BtbN.FFmpeg.*');
 	return ids;
 }
