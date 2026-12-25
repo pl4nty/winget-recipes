@@ -4,7 +4,7 @@
 	"github": {
 		"owner": "Yutaka-Sawada",
 		"repo": "MultiPar",
-		"method": "api-latest",
-		"assetRegex": "^MultiPar\\d+_setup\\.exe$"
+		"method": "api-sort",
+		"assetRegex": "^MultiPar\\d{3}_setup\\.exe$"
 	}
 }
