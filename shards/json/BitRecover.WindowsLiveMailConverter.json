@@ -5,6 +5,11 @@
 		"url": "https://www.bitrecover.com/windows-live-mail-converter/",
 		"regex": "\"softwareVersion\"\\s*:\\s*\"(\\d+(?:\\.\\d+)+)\""
 	},
-	"urls": ["https://dl.bitrecover.com/bitrecover-windows-live-mail-converter-wizard.exe"],
+	"urls": [
+		{
+			"url": "https://dl.bitrecover.com/bitrecover-windows-live-mail-converter-wizard.exe",
+			"architecture": "x86"
+		}
+	],
 	"replace": true
 }

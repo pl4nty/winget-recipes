@@ -3,10 +3,10 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "M336G",
-		"repo": "music-library-player-app"
-	},
-	"urls": [
-		"https://github.com/M336G/music-library-player-app/releases/download/{github.rawTag}/music-library-player-app_{version}_x64-setup.exe",
-		"https://github.com/M336G/music-library-player-app/releases/download/{github.rawTag}/music-library-player-app_{version}_arm64-setup.exe"
-	]
+		"repo": "music-library-player-app",
+		"method": "api-sort",
+		"perPage": 100,
+		"tagRegex": "^v?(?=\\d)",
+		"assetRegex": "^(?:music-library-player-app_[\\w.+-]+_x64-setup\\.exe|music-library-player-app_[\\w.+-]+_arm64-setup\\.exe)$"
+	}
 }

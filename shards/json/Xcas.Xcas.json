@@ -3,9 +3,13 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://www-fourier.univ-grenoble-alpes.fr/~parisse/install_en.html",
-		"regex": "HREF=\"giac/xcasinst\\.exe\">[^<]*</A> \\((\\d+(?:\\.\\d+)+),"
+		"regex": "href=\"giac/xcaswininst\\.exe\">64 bits[^<]*</a> \\((\\d+(?:\\.\\d+)+)"
 	},
 	"urls": [
-		"https://www-fourier.univ-grenoble-alpes.fr/~parisse/giac/xcasinst.exe"
-	]
+		{
+			"url": "https://www-fourier.univ-grenoble-alpes.fr/~parisse/giac/xcaswininst.exe",
+			"architecture": "x64"
+		}
+	],
+	"replace": true
 }

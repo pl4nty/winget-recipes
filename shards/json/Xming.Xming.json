@@ -6,5 +6,13 @@
 		"file": "Xming-{version}-setup.exe"
 	},
 	"version": "{version|-|.}",
-	"urls": ["https://sourceforge.net/projects/xming/files/Xming/{packageVersion}/Xming-{version}-setup.exe/download"]
+	"urls": [
+		{
+			"url": "https://sourceforge.net/projects/xming/files/Xming/{packageVersion}/Xming-{version}-setup.exe/download",
+			"architecture": "x86"
+		}
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "http://www.straightrunning.com/XmingNotes/release2.php#head-58"
+	}
 }

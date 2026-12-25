@@ -3,9 +3,10 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "visit-dav",
-		"repo": "visit"
-	},
-	"urls": [
-		"https://github.com/visit-dav/visit/releases/download/{github.rawTag}/visit{version}_x64.exe"
-	]
+		"repo": "visit",
+		"method": "api-sort",
+		"perPage": 100,
+		"tagRegex": "^v?(?=\\d)",
+		"assetRegex": "^visit[\\w.+-]+_x64\\.exe$"
+	}
 }

@@ -6,6 +6,9 @@
 		"repo": "brackets"
 	},
 	"urls": [
-		"https://github.com/brackets-cont/brackets/releases/download/{github.rawTag}/Brackets-{version}.exe"
+		{
+			"url": "https://github.com/brackets-cont/brackets/releases/download/{github.rawTag}/Brackets-{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }
