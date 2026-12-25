@@ -1,0 +1,9 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.cutepdf.com/Products/CutePDF/writer.asp",
+		"regex": "Ver\\. (\\d+(?:\\.\\d+)+)"
+	},
+	"urls": ["https://www.cutepdf.com/download/CuteWriter.zip"]
+}

@@ -7,6 +7,9 @@
 	},
 	"urls": [
 		"https://mx-app-blob-prod.maxon.net/mx-package-production/installer/windows/maxon/cinema4d/releases/{version}/{captures.file}",
-		"https://mx-app-blob-prod.maxon.net/mx-package-production/installer/winarm/maxon/cinema4d/releases/{version}/{captures.file|_Win.exe|_WinArm.exe}"
+		{
+			"url": "https://mx-app-blob-prod.maxon.net/mx-package-production/installer/winarm/maxon/cinema4d/releases/{version}/{captures.file|_Win.exe|_WinArm.exe}",
+			"architecture": "arm64"
+		}
 	]
 }
