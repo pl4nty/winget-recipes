@@ -3,7 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "VirtualDrivers",
-		"repo": "Virtual-Display-Driver"
+		"repo": "Virtual-Display-Driver",
+		"method": "api-sort",
+		"assetRegex": "^VDD\\.Control\\.[\\d.]+\\.zip$"
 	},
 	"urls": [
 		{
