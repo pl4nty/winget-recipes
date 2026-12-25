@@ -3,13 +3,10 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://uz7.ho.ua/packetradio.htm",
-		"regex": "href=\"/modem_beta/soundmodem(?<version>(?<major>\\d)(?<minor>\\d+))\\.zip\""
+		"regex": "modem_beta/soundmodem(?<major>\\d)(?<minor>\\d{2})\\.zip"
 	},
 	"version": "{captures.major}.{captures.minor}",
 	"urls": [
-		{
-			"url": "https://uz7.ho.ua/modem_beta/soundmodem{version}.zip",
-			"architecture": "x86"
-		}
+		"https://uz7.ho.ua/modem_beta/soundmodem{captures.major}{captures.minor}.zip"
 	]
 }

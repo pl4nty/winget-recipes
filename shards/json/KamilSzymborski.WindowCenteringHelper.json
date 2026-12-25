@@ -4,7 +4,10 @@
 	"version": {
 		"source": "product"
 	},
-	"urls": [{ "url": "https://kamilszymborski.github.io/WindowCenteringHelper-SE.exe", "architecture": "x64" }],
+	"urls": [
+		"https://kamilszymborski.github.io/WindowCenteringHelper-SE.exe",
+		"https://kamilszymborski.github.io/WindowCenteringHelper-SE.exe"
+	],
 	"state": {
 		"source": "response-header",
 		"url": "https://kamilszymborski.github.io/WindowCenteringHelper-SE.exe",

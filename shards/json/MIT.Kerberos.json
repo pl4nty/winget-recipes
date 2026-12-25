@@ -3,11 +3,13 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://kerberos.org/dist/index.html",
-		"regex": "kfw/(?<dir>[\\d.]+)/kfw-(?<version>\\d+\\.\\d+)-amd64\\.msi"
+		"regex": "kfw/(?<dir>[\\d.]+)/kfw-(?<version>\\d+\\.\\d+)\\.msi"
 	},
 	"version": "{version}.0",
 	"urls": [
-		{ "url": "https://kerberos.org/dist/kfw/{captures.dir}/kfw-{version}-amd64.msi", "architecture": "x64" },
-		{ "url": "https://kerberos.org/dist/kfw/{captures.dir}/kfw-{version}-i386.msi", "architecture": "x86" }
+		{
+			"url": "https://kerberos.org/dist/kfw/{captures.dir}/kfw-{version}.msi",
+			"architecture": "x64"
+		}
 	]
 }

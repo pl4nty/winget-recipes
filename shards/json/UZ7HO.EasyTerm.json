@@ -6,10 +6,8 @@
 		"regex": "href=\"/apps/easyterm(?<version>(?<major>\\d)(?<minor>\\d+))\\.zip\""
 	},
 	"version": "{captures.major}.{captures.minor}",
-	"urls": [
-		{
-			"url": "https://uz7.ho.ua/apps/easyterm{version}.zip",
-			"architecture": "x86"
-		}
-	]
+	"urls": ["https://uz7.ho.ua/apps/easyterm{captures.major}{captures.minor}.zip"],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://uz7.ho.ua/packetradio.htm"
+	}
 }
