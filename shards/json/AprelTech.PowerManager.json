@@ -10,6 +10,7 @@
 	"state": {
 		"source": "response-header",
 		"url": "https://apreltech.com/Downloads/PowerManagerSetup.msi",
-		"header": "last-modified"
-	}
+		"header": "content-length"
+	},
+	"replace": true
 }
