@@ -3,10 +3,12 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://www.sleepfiles.com/OSCAR/",
-		"regex": "/OSCAR/(1\\.\\d+(?:\\.\\d+)+)\\.html"
+		"regex": "/OSCAR/(?<version>\\d+(?:\\.\\d+)+)/OSCAR-\\k<version>-Win64\\.exe"
 	},
 	"urls": [
-		"https://www.sleepfiles.com/OSCAR/{version}/OSCAR-{version}-Win64.exe",
-		"https://www.sleepfiles.com/OSCAR/{version}/OSCAR-{version}-Win32.exe"
+		{
+			"url": "https://www.sleepfiles.com/OSCAR/{version}/OSCAR-{version}-Win64.exe",
+			"architecture": "x64"
+		}
 	]
 }
