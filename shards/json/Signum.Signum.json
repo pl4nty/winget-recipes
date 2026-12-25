@@ -2,8 +2,9 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "redirect-match",
 	"redirectMatch": {
-		"url": ["https://appbank.pw/signum/download.php?platform=windows"],
-		"regex": "/signum/releases/(?<version>\\d+(?:\\.\\d+)+)-b(?<build>\\d+)\\.exe$"
-	},
-	"urls": ["https://appbank.pw/signum/releases/{version}-b{captures.build}.exe"]
+		"url": [
+			"https://appbank.pw/signum/download.php?platform=windows"
+		],
+		"regex": "/signum/releases/Signum_(\\d+(?:\\.\\d+)+)-b\\d+_Setup\\.exe$"
+	}
 }

@@ -1,17 +1,16 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": { "source": "product" },
+	"strategy": "github-release",
+	"github": {
+		"owner": "mattlin1-code",
+		"repo": "PingAlert"
+	},
 	"urls": [
 		{
-			"url": "https://www.smartbooth.com/download/winget/pingalert.zip",
-			"nestedInstallerMatches": ["pingalert.exe"]
+			"url": "https://github.com/mattlin1-code/PingAlert/releases/download/v{version}/PingAlert-{version}-winget-x64.zip",
+			"nestedInstallerMatches": [
+				"pingalert.exe"
+			]
 		}
-	],
-	"state": {
-		"source": "response-header",
-		"url": "https://www.smartbooth.com/download/winget/pingalert.zip",
-		"header": "last-modified"
-	},
-	"replace": true
+	]
 }

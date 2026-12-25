@@ -3,8 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "shrimqy",
-		"repo": "Sefirah",
-		"method": "api-sort",
-		"assetRegex": "\\.[Mm]sixbundle$"
-	}
+		"repo": "Sefirah"
+	},
+	"urls": [
+		"https://github.com/shrimqy/Sefirah/releases/download/v{version}/sefirah-{version}-win-x86-x64-arm64.Msixbundle"
+	]
 }

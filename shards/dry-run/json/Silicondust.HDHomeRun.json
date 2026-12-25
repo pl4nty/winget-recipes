@@ -2,7 +2,9 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "redirect-match",
 	"redirectMatch": {
-		"url": ["https://download.silicondust.com/hdhomerun/hdhomerun_windows.exe"],
+		"url": [
+			"https://download.silicondust.com/hdhomerun/hdhomerun_windows.exe"
+		],
 		"regex": "^(?<url>https://download\\.silicondust\\.com/hdhomerun/hdhomerun_windows_\\d{8}\\.exe)$"
 	},
 	"version": {
@@ -10,9 +12,5 @@
 	},
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.silicondust.com/support/downloads/"
-	},
-	"state": {
-		"source": "value",
-		"value": "{captures.url}"
 	}
 }

@@ -1,17 +1,16 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": { "source": "product" },
+	"strategy": "github-release",
+	"github": {
+		"owner": "mattlin1-code",
+		"repo": "CPUAlert"
+	},
 	"urls": [
 		{
-			"url": "https://www.smartbooth.com/download/winget/cpualert.zip",
-			"nestedInstallerMatches": ["cpualert.exe"]
+			"url": "https://github.com/mattlin1-code/CPUAlert/releases/download/v{version}/CPUAlert-{version}-winget-x64.zip",
+			"nestedInstallerMatches": [
+				"cpualert.exe"
+			]
 		}
-	],
-	"state": {
-		"source": "response-header",
-		"url": "https://www.smartbooth.com/download/winget/cpualert.zip",
-		"header": "last-modified"
-	},
-	"replace": true
+	]
 }
