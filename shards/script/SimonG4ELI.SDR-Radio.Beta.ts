@@ -34,5 +34,7 @@ export default defineShard(async () => {
 	return {
 		version: latest.version,
 		urls: () => latest.urls,
+		// Every beta installs as DisplayVersion 3.4, which winget-pkgs allows in one version only.
+		replace: true,
 	};
 });
