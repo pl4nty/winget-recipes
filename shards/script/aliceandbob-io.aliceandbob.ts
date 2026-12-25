@@ -1,5 +1,5 @@
 import { defineShard } from 'anthelion';
-import { githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
 import { compareVersions } from 'anthelion/helpers';
 
 // The vendor marks its betas as full releases and published v1.0.0 after 1.1.0-beta.2, so take the

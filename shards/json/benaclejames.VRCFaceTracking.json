@@ -4,7 +4,8 @@
 	"github": {
 		"owner": "benaclejames",
 		"repo": "VRCFaceTracking",
-		"method": "api-latest",
-		"assetRegex": "\\.msix$"
+		"method": "api-sort",
+		"assetRegex": "\\.msix$",
+		"perPage": 100
 	}
 }

@@ -8,6 +8,9 @@
 		"kind": "prerelease"
 	},
 	"urls": [
-		"https://github.com/forecaster-cyber/Picaso_open-source/releases/download/{github.rawTag}/Picaso.exe"
+		{
+			"url": "https://github.com/forecaster-cyber/Picaso_open-source/releases/download/{github.rawTag}/Picaso.exe",
+			"architecture": "x64"
+		}
 	]
 }

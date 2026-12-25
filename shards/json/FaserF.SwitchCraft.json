@@ -4,11 +4,7 @@
 	"github": {
 		"owner": "FaserF",
 		"repo": "SwitchCraft",
-		"method": "api-list",
-		"kind": "prerelease"
-	},
-	"urls": [
-		"https://github.com/FaserF/SwitchCraft/releases/download/{github.rawTag}/SwitchCraft-Setup.exe",
-		"https://github.com/FaserF/SwitchCraft/releases/download/{github.rawTag}/SwitchCraft-windows.exe"
-	]
+		"method": "api-sort",
+		"assetRegex": "^SwitchCraft-(?:Setup|windows)\\.exe$"
+	}
 }

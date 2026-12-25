@@ -2,7 +2,7 @@ import { defineShard } from 'anthelion';
 import { getLatestRelease } from 'anthelion/github';
 
 // The vendor publishes the version on a `release-<a.b.c.d>` release and the winget installers on a
-// separate `winget-<n>` release whose tag carries no version, so both releases are read here.
+// separate `winget-<n>` release whose tag carries no version, so both releases are read here. The winget releases are not marked stable.
 export default defineShard(async () => {
 	const owner = 'A-Star100';
 	const repo = 'simpliplay-desktop';
@@ -11,8 +11,8 @@ export default defineShard(async () => {
 			throw new Error(`No stable release-<version> release: ${error}`);
 		},
 	);
-	const winget = await getLatestRelease({ owner, repo, tagRegex: '^winget-(?=\\d+$)', perPage: 100 }).catch((error: unknown) => {
-		throw new Error(`No stable winget-<n> release: ${error}`);
+	const winget = await getLatestRelease({ owner, repo, tagRegex: '^winget-(?=\\d+$)', kind: 'all', perPage: 100 }).catch((error: unknown) => {
+		throw new Error(`No winget-<n> release: ${error}`);
 	});
 	const version = release.version;
 

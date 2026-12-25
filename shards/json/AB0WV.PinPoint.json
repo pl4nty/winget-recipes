@@ -3,7 +3,7 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://www.pinpointaprs.com/download.html",
-		"regex": "Latest Stable Version</h2>[\\s\\S]*?href=\"Pinpoint_v(\\d+\\.\\d+)_build_(?<build>\\d+)\\.msi\""
+		"regex": "Latest stable version</span>[\\s\\S]*?href=\"Pinpoint_v(\\d+\\.\\d+)_build_(?<build>\\d+)\\.msi\""
 	},
 	"version": "{version}-{captures.build}",
 	"urls": [

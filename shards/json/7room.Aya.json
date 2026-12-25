@@ -10,7 +10,7 @@
 	"urls": [
 		{
 			"url": "https://github.com/7room/aya/releases/download/{github.rawTag}/Aya.Setup.{version}.exe",
-			"architecture": "neutral"
+			"architecture": "x64"
 		}
 	]
 }

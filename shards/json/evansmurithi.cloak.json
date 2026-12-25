@@ -3,10 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "evansmurithi",
-		"repo": "cloak"
-	},
-	"urls": [
-		"https://github.com/evansmurithi/cloak/releases/download/{github.rawTag}/cloak-v{version}-x86_64-pc-windows-msvc.zip",
-		"https://github.com/evansmurithi/cloak/releases/download/{github.rawTag}/cloak-v{version}-i686-pc-windows-msvc.zip"
-	]
+		"repo": "cloak",
+		"assetRegex": "^(?:cloak-v[\\w.+-]+-x86_64-pc-windows-msvc\\.zip|cloak-v[\\w.+-]+-i686-pc-windows-msvc\\.zip)$",
+		"method": "api-sort",
+		"perPage": 100
+	}
 }
