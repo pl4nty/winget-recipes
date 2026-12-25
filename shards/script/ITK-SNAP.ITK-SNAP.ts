@@ -2,7 +2,7 @@ import { defineShard } from 'anthelion';
 import { match } from 'anthelion/helpers';
 
 // Stable releases live in /itk-snap/<version>/ on SourceForge and the installer
-// name carries a build date, so take the newest stable folder, then its file.
+// name varies (itksnap-4.4.0-20250909-win64-AMD64.exe, itksnap-4.6.0-windows-x64.exe), so take the newest stable folder, then its file.
 export default defineShard(async () => {
 	const listing = await fetch('https://sourceforge.net/projects/itk-snap/files/itk-snap/').then((response) =>
 		response.text(),
@@ -22,7 +22,7 @@ export default defineShard(async () => {
 	);
 	const {
 		captures: { file },
-	} = match(feed, new RegExp(`/itk-snap/${version.replaceAll('.', '\\.')}/(?<file>itksnap-${version.replaceAll('.', '\\.')}(?:-\\d+)?-win64-AMD64\\.exe)`));
+	} = match(feed, new RegExp(`/itk-snap/${version.replaceAll('.', '\\.')}/(?<file>itksnap-${version.replaceAll('.', '\\.')}(?:-\\d+)?-(?:win64-AMD64|windows-x64)\\.exe)`));
 
 	return {
 		version,

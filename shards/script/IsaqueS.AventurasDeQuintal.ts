@@ -1,5 +1,5 @@
 import { defineShard } from 'anthelion';
-import { githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
 import { match } from 'anthelion/helpers';
 
 // Tags are short (1.0) while the MSI and upstream PackageVersion carry the full

@@ -1,5 +1,5 @@
 import { defineShard } from 'anthelion';
-import { githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
 import { match } from 'anthelion/helpers';
 
 // The vendor's download page links the Windows installer in the Pingus/downloads
