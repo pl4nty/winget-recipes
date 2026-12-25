@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "reginaldo-builds",
+		"repo": "posterizador.py"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/reginaldo-builds/posterizador.py/releases/download/{github.rawTag}/Posterizador-Setup.exe",
+			"architecture": "x64"
+		}
+	]
+}
