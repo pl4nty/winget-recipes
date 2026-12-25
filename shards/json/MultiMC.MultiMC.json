@@ -1,24 +1,19 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": {
-		"source": "product"
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://files.multimc.org/downloads/builds.html",
+		"regex": "<strong>(\\d+(?:\\.\\d+)+)</strong></td><td>(?:(?!</td>).)*>stable</span>"
 	},
 	"urls": [
 		{
-			"url": "https://files.multimc.org/downloads/mmc-develop-win32.zip",
+			"url": "https://files.multimc.org/downloads/archive/{version}/MultiMC-{version}-windows-x86-qt5.6.zip",
 			"nestedInstallerMatches": [
 				"MultiMC/MultiMC.exe"
 			]
 		}
 	],
-	"state": {
-		"source": "response-header",
-		"url": "https://files.multimc.org/downloads/mmc-develop-win32.zip",
-		"header": "etag"
-	},
 	"releaseNotes": {
 		"releaseNotesUrl": "https://multimc.org/posts/index.html"
-	},
-	"replace": true
+	}
 }

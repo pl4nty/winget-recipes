@@ -4,7 +4,9 @@
 	"github": {
 		"owner": "LongSoft",
 		"repo": "UEFITool",
-		"tagRegex": "^A"
+		"tagRegex": "^A",
+		"method": "api-list",
+		"kind": "all"
 	},
 	"version": "{version}-alpha",
 	"urls": [
