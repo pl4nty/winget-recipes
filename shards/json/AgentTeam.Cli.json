@@ -3,9 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "stick109",
-		"repo": "agent-team-releases"
-	},
-	"urls": [
-		"https://github.com/stick109/agent-team-releases/releases/download/{github.rawTag}/agentteam-win-x64.exe"
-	]
+		"repo": "agent-team-releases",
+		"method": "api-latest",
+		"assetRegex": "^agentteam-win-(?:x64|arm64)\\.exe$"
+	}
 }
