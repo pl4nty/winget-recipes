@@ -291,6 +291,9 @@ function formatDifference(version: string, latest: string) {
 	if (a.some((part, i) => padded(part, b[i]!) || padded(b[i]!, part))) return 'different zero padding';
 }
 
+// Text after the numeric core (-insider, -beta.1, +hash), which a stable Id's upstream versions usually lack.
+const suffix = (version: string) => version.replace(/^\D*\d+(?:[.+_-]\d+)*/, '');
+
 const separators = (version: string) => [...new Set(version.replace(/[\w]/g, ''))].sort().join('');
 
 // A package Id ending in one of these is a prerelease channel of the package without it.
@@ -424,6 +427,8 @@ const dryRunValues: Rule = async (shards, report) => {
 				.some((upstream) => !formatDifference(version, upstream) && separators(upstream) === separators(latest))
 		)
 			report(shard, `${name}: dry run version ${version} is not written like ${latest}: ${formatDifference(version, latest)}`);
+		else if (suffix(version) && !versions.slice(-3).some(suffix))
+			report(shard, `${name}: dry run version ${version} has suffix "${suffix(version)}", unlike recent upstream versions`);
 		const line = versionLine(shard);
 		if (line && versionLine(shard, latest) && !versionLine(shard, version))
 			report(shard, `${name}: dry run version ${version} is not in the ${line} line of the package Id, unlike ${latest}`);
