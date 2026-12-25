@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "remioapp",
+		"repo": "releases",
+		"method": "api-sort",
+		"tagRegex": "-win$",
+		"assetRegex": "^Remio-Client-Windows-x64-Setup\\.exe$",
+		"perPage": 100,
+		"kind": "all"
+	}
+}
