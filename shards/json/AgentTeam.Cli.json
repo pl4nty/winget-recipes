@@ -1,0 +1,10 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "stick109",
+		"repo": "agent-team-releases",
+		"method": "api-latest",
+		"assetRegex": "^agentteam-win-(?:x64|arm64)\\.exe$"
+	}
+}
