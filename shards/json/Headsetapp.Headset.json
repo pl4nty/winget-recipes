@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "headsetapp",
+		"repo": "headset-electron"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/headsetapp/headset-electron/releases/download/{github.rawTag}/headset-{version}-setup.exe",
+			"architecture": "x64"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "product"
+	},
+	"urls": [
+		{
+			"url": "https://download.puffinbrowser.com/modern/win/PuffinSecureBrowser-latest.php",
+			"architecture": "x64"
+		}
+	],
+	"state": {
+		"source": "response-header",
+		"url": "https://download.puffinbrowser.com/modern/win/PuffinSecureBrowser-latest.php",
+		"header": "content-length"
+	},
+	"replace": true
+}

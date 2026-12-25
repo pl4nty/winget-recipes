@@ -1,0 +1,19 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "display"
+	},
+	"urls": [
+		{
+			"url": "https://us-prd-launcher-cdn-shadow-garden-mog.akamaized.net/launcher/mogInstaller.msi",
+			"architecture": "x86"
+		}
+	],
+	"state": {
+		"source": "response-header",
+		"url": "https://us-prd-launcher-cdn-shadow-garden-mog.akamaized.net/launcher/mogInstaller.msi",
+		"header": "etag"
+	},
+	"replace": true
+}

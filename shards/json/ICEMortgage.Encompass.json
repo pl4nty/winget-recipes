@@ -1,0 +1,19 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "product"
+	},
+	"urls": [
+		{
+			"url": "https://download.elliemae.com/encompass/install/smartclient/enc360/EncompassDesktop.exe",
+			"architecture": "x86"
+		}
+	],
+	"state": {
+		"source": "response-header",
+		"url": "https://download.elliemae.com/encompass/install/smartclient/enc360/EncompassDesktop.exe",
+		"header": "etag"
+	},
+	"replace": true
+}
