@@ -630,6 +630,7 @@ function githubApi(url: string) {
 const URL_FIELD = /Url$/;
 const metadataUrls: Rule = async (shards, report) => {
 	for (const { shard, yamls } of await dryRuns(shards)) {
+		if (dryRunOnly(shard)) continue;
 		const urls = new Map<string, string>();
 		for (const [name, yaml] of yamls) {
 			if (!yaml || name.endsWith('.installer.yaml')) continue;
