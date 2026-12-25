@@ -2,21 +2,14 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "page-match",
 	"pageMatch": {
-		"url": "https://www.coreftp.com/server/",
-		"regex": "Core FTP / SFTP Server v(?<major>\\d+) - Build (?<version>\\d+)"
+		"url": "https://www.coreftp.com/forums/viewtopic.php?f=15&t=4022509",
+		"regex": "<title>Server v(?<version>\\d+) build (?<build>\\d+) "
 	},
-	"version": "{captures.major}.0.{version}",
+	"version": "{version}.0.{captures.build}",
 	"urls": [
-		{
-			"url": "https://www.coreftp.com/server/download/CoreFTPServer.exe",
-			"architecture": "x86"
-		},
-		{
-			"url": "https://www.coreftp.com/server/download/CoreFTPServer64.exe",
-			"architecture": "x64"
-		}
+		"https://www.coreftp.com/server/download/CoreFTPServer.exe",
+		"https://www.coreftp.com/server/download/CoreFTPServer64.exe"
 	],
-	"replace": true,
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.coreftp.com/forums/viewtopic.php?f=15&t=4022509"
 	}

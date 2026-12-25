@@ -11,5 +11,8 @@
 	"urls": [
 		"https://files.dengine.net/archive/doomsday_{version}_x86.msi",
 		"https://files.dengine.net/archive/doomsday_{version}_x64.msi"
-	]
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://manual.dengine.net/version/{version}"
+	}
 }

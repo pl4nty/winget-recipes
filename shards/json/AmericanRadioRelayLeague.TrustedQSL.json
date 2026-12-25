@@ -3,7 +3,7 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://www.arrl.org/tqsl-download",
-		"regex": "/files/file/LoTW%20Instructions/tqsl-(?<version>\\d+(?:\\.\\d+)+)\\.msi"
+		"regex": "/files/file/LoTW%20Instructions/tqsl-(\\d+(?:\\.\\d+)+)\\.msi"
 	},
 	"urls": [
 		"https://www.arrl.org/files/file/LoTW%20Instructions/tqsl-{version}.msi"

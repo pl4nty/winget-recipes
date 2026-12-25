@@ -3,8 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "eudaimov",
-		"repo": "XilefMap",
-		"method": "api-sort",
-		"assetRegex": "^XilefMap\\.Setup\\.[\\d.]+\\.exe$"
-	}
+		"repo": "XilefMap"
+	},
+	"urls": [
+		"https://github.com/eudaimov/XilefMap/releases/download/{github.rawTag}/XilefMap.Setup.{version}.exe"
+	]
 }

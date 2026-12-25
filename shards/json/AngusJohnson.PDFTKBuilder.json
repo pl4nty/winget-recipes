@@ -3,13 +3,11 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://www.angusj.com/pdftkb/",
-		"regex": "Version (?<version>\\d+(?:\\.\\d+)+)"
+		"regex": "Version (\\d+(?:\\.\\d+)+)<br>\\s*Last Updated"
 	},
-	"urls": [
-		"https://www.angusj.com/pdftkb/pdftkb_setup.exe"
-	],
-	"replace": true,
+	"urls": ["https://www.angusj.com/pdftkb/pdftkb_setup.exe"],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.angusj.com/pdftkb/"
-	}
+	},
+	"replace": true
 }

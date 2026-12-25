@@ -1,16 +1,16 @@
 {
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "sort-versions",
-	"sortVersions": {
+	"strategy": "page-match",
+	"pageMatch": {
 		"url": "https://origin.cdn.kde.org/ci-builds/office/alkimia/master/windows/",
-		"regex": "alkimia-master-(\\d+)-windows-cl-msvc2022-x86_64\\.exe"
+		"regex": "href=\"(?<file>alkimia-master-(?<version>\\d+)-windows-cl-msvc\\d+-x86_64\\.exe)\""
 	},
 	"version": {
 		"source": "display"
 	},
 	"urls": [
 		{
-			"url": "https://origin.cdn.kde.org/ci-builds/office/alkimia/master/windows/alkimia-master-{version}-windows-cl-msvc2022-x86_64.exe",
+			"url": "https://origin.cdn.kde.org/ci-builds/office/alkimia/master/windows/{captures.file}",
 			"architecture": "x64"
 		}
 	]

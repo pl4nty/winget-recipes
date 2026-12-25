@@ -2,7 +2,7 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "json",
 	"json": {
-		"url": "https://api.bell-sw.com/v1/liberica/releases?version-feature=25&version-modifier=latest&os=windows&package-type=msi&bundle-type=jre",
+		"url": "https://api.bell-sw.com/v1/liberica/releases?version-feature=25&version-modifier=latest&update-type=cspu&os=windows&package-type=msi&bundle-type=jre",
 		"path": "0.version"
 	},
 	"urls": [
