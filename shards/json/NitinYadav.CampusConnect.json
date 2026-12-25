@@ -7,6 +7,5 @@
 	},
 	"urls": [
 		"https://github.com/nitinya9av/campus-connect/releases/download/{github.rawTag}/campus-connect.exe"
-	],
-	"version": "{version}.0"
+	]
 }

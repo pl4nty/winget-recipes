@@ -4,7 +4,7 @@
 	"github": {
 		"owner": "sagive",
 		"repo": "bt-youtube-downloader",
-		"method": "api-list",
+		"method": "api-sort",
 		"assetRegex": "^BT-YouTube-Downloader-.*Windows.*\\.zip$"
 	}
 }

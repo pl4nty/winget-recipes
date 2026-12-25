@@ -3,9 +3,9 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "cassiocassio",
-		"repo": "bristlenose"
-	},
-	"urls": [
-		"https://github.com/cassiocassio/bristlenose/releases/download/{github.rawTag}/bristlenose-{version}-setup-x64.exe"
-	]
+		"repo": "bristlenose",
+		"assetRegex": "^bristlenose-[\\w.+-]+-setup-x64\\.exe$",
+		"method": "api-sort",
+		"perPage": 100
+	}
 }

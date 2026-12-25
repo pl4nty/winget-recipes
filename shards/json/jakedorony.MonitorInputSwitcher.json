@@ -6,6 +6,9 @@
 		"repo": "Monitor-Input-Switcher"
 	},
 	"urls": [
-		"https://github.com/jakedorony/Monitor-Input-Switcher/releases/download/{github.rawTag}/MonitorSwitch-Setup-{version}.exe"
+		{
+			"url": "https://github.com/jakedorony/Monitor-Input-Switcher/releases/download/{github.rawTag}/MonitorSwitch-Setup-{version}.exe",
+			"architecture": "x64"
+		}
 	]
 }

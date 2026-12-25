@@ -8,6 +8,13 @@
 		"tagRegex": "^setup-v"
 	},
 	"urls": [
-		"https://github.com/nefarius/DsHidMini/releases/download/{github.rawTag}/Nefarius_DsHidMini_Drivers_x64_arm64_v{version}.msi"
+		{
+			"url": "https://github.com/nefarius/DsHidMini/releases/download/{github.rawTag}/Nefarius_DsHidMini_Drivers_x64_arm64_v{version}.msi",
+			"architecture": "x64"
+		},
+		{
+			"url": "https://github.com/nefarius/DsHidMini/releases/download/{github.rawTag}/Nefarius_DsHidMini_Drivers_x64_arm64_v{version}.msi",
+			"architecture": "arm64"
+		}
 	]
 }

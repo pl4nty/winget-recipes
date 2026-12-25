@@ -6,6 +6,9 @@
 		"repo": "ScreenShareTool"
 	},
 	"urls": [
-		"https://github.com/Leo-Galli/ScreenShareTool/releases/download/{github.rawTag}/CharlieRPScreenShareTool-v{version}-GUI-x64.zip"
+		{
+			"url": "https://github.com/Leo-Galli/ScreenShareTool/releases/download/{github.rawTag}/ScreenShareTool-v{version}-GUI-x64.zip",
+			"architecture": "x64"
+		}
 	]
 }

@@ -5,9 +5,11 @@
 		"owner": "ggml-org",
 		"repo": "llama.cpp",
 		"method": "api-list",
+		"kind": "all",
 		"tagRegex": "(?=^b\\d+$)"
 	},
 	"urls": [
-		"https://github.com/ggml-org/llama.cpp/releases/download/{github.rawTag}/llama-{version}-bin-win-vulkan-x64.zip"
+		"https://github.com/ggml-org/llama.cpp/releases/download/{github.rawTag}/llama-{version}-bin-win-vulkan-x64.zip",
+		"https://github.com/ggml-org/llama.cpp/releases/download/{github.rawTag}/llama-{version}-bin-win-vulkan-arm64.zip"
 	]
 }
