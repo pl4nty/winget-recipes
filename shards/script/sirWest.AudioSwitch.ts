@@ -6,7 +6,7 @@ export default defineShard(async () => {
 	const release = await getLatestRelease({
 		owner: 'sirWest',
 		repo: 'AudioSwitch',
-		useLatestEndpoint: true,
+		sortByVersion: true,
 		assetRegex: '^AudioSwitchSetup-\\d+\\.\\d+\\.\\d+-win-x64\\.exe$',
 	});
 	const [url] = release.urls();
