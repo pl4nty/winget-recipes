@@ -1,10 +1,8 @@
 import { defineShard } from 'anthelion';
 
-// The product pages link the current setup as e-5wwww-17-swww-<code>.exe, where the code
-// is the version without its dot (493 is 4.93). The German page is updated first, so the
-// highest code across the German and English pages wins. The per-language MSIs that
-// upstream lists use the same code; they are kept first when the vendor has posted them,
-// followed by the worldwide setup exe that bundles both languages.
+// The product pages link the current per-language MSIs as e-5wwww-17-swde-<code>.msi and
+// e-5wwww-17-swus-<code>.msi, where the code is the version without its dot (494 is 4.94).
+// The German page is updated first, so the highest code that has both MSIs wins.
 const site = 'https://www.wut.de';
 
 export default defineShard(async () => {
@@ -13,15 +11,16 @@ export default defineShard(async () => {
 			fetch(`${site}/${page}`).then((response) => response.text()),
 		),
 	);
-	const codes = pages.flatMap((page) => [...page.matchAll(/e-5wwww-17-swww-(\d{3,})\.exe/g)].map(([, code]) => code!));
-	const code = codes.sort((a, b) => Number(b) - Number(a))[0];
-	if (!code) throw new Error('No OPC Server setup found');
-
-	const msis = [`${site}/download/tools/e-5wwww-17-swde-${code}.msi`, `${site}/download/tools/e-5wwww-17-swus-${code}.msi`];
-	const posted = await Promise.all(msis.map((url) => fetch(url, { method: 'HEAD' }).then((response) => response.ok)));
+	const codes = (language: string) =>
+		pages.flatMap((page) => [...page.matchAll(new RegExp(`e-5wwww-17-sw${language}-(\\d{3,})\\.msi`, 'g'))].map(([, code]) => code!));
+	const english = codes('us');
+	const code = codes('de')
+		.filter((code) => english.includes(code))
+		.sort((a, b) => Number(b) - Number(a))[0];
+	if (!code) throw new Error('No OPC Server MSIs found');
 
 	return {
 		version: `${code.slice(0, 1)}.${code.slice(1)}`,
-		urls: () => [...msis.filter((_, index) => posted[index]), `${site}/download/tools/e-5wwww-17-swww-${code}.exe`],
+		urls: () => ['de', 'us'].map((language) => `${site}/download/tools/e-5wwww-17-sw${language}-${code}.msi`),
 	};
 });
