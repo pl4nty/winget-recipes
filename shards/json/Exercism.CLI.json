@@ -3,11 +3,8 @@
 	"strategy": "github-release",
 	"github": {
 		"owner": "exercism",
-		"repo": "cli"
-	},
-	"urls": [
-		"https://github.com/exercism/cli/releases/download/{github.rawTag}/exercism-{version}-windows-arm64.zip",
-		"https://github.com/exercism/cli/releases/download/{github.rawTag}/exercism-{version}-windows-i386.zip",
-		"https://github.com/exercism/cli/releases/download/{github.rawTag}/exercism-{version}-windows-x86_64.zip"
-	]
+		"repo": "cli",
+		"method": "api-latest",
+		"assetRegex": "^exercism-[\\d.]+-windows-(?:arm64|armv6|i386|x86_64)\\.zip$"
+	}
 }
