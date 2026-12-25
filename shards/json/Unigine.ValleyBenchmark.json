@@ -3,7 +3,7 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://benchmark.unigine.com/valley",
-		"regex": "assets\\.unigine\\.com/d/Unigine_Valley-(?<version>\\d+(?:\\.\\d+)+)\\.exe"
+		"regex": "Current version: (?<version>\\d+(?:\\.\\d+)+)"
 	},
 	"urls": [
 		"https://assets.unigine.com/d/Unigine_Valley-{version}.exe"

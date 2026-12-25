@@ -3,7 +3,7 @@
 	"strategy": "page-match",
 	"pageMatch": {
 		"url": "https://benchmark.unigine.com/heaven",
-		"regex": "assets\\.unigine\\.com/d/Unigine_Heaven-(?<version>\\d+(?:\\.\\d+)+)\\.exe"
+		"regex": "Current version: (?<version>\\d+(?:\\.\\d+)+)"
 	},
 	"urls": [
 		"https://assets.unigine.com/d/Unigine_Heaven-{version}.exe"
