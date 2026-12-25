@@ -1,5 +1,5 @@
 import { defineShard } from 'anthelion';
-import { githubClient } from 'anthelion/github';
+import { githubClient } from 'anthelion/config';
 
 // Not every release ships a Windows installer, so take the newest stable release that does.
 export default defineShard(async () => {
