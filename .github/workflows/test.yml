@@ -57,10 +57,20 @@ jobs:
 
       - name: Test Packages
         run: |
+          # A bulk edit changes more shards than one run can test, so test an evenly spaced sample.
+          changed() {
+            git diff --name-only --diff-filter=AMR "$BASE" HEAD -- "$1" | sed 's|.*/||; s|\.ts$||' | awk '
+              { ids[NR] = $0 }
+              END {
+                step = NR > 200 ? NR / 50 : 1
+                for (i = 1; i <= NR; i += step) printf "%s ", ids[int(i)]
+                if (step > 1) print "::warning::testing 50 of " NR " changed shards" > "/dev/stderr"
+              }'
+          }
           DRY_RUN_PACKAGES=''
           if [ -z "$PACKAGES" ]; then
-            PACKAGES="$(git diff --name-only --diff-filter=AMR "$BASE" HEAD -- 'shards/json/*.json' 'shards/script/*.ts' | xargs -r -n1 basename | sed 's/\.[^.]*$//' | xargs)"
-            DRY_RUN_PACKAGES="$(git diff --name-only --diff-filter=AMR "$BASE" HEAD -- 'shards/dry-run/json/*.json' 'shards/dry-run/script/*.ts' | xargs -r -n1 basename | sed 's/\.[^.]*$//' | xargs)"
+            PACKAGES="$(changed ':(glob)shards/*.ts')"
+            DRY_RUN_PACKAGES="$(changed ':(glob)shards/dry-run/*.ts')"
           fi
           if [ -z "$PACKAGES$DRY_RUN_PACKAGES" ]; then
             exit 0

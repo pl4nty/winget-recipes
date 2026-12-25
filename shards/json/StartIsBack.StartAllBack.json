@@ -1,8 +1,0 @@
-{
-	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "redirect-match",
-	"redirectMatch": {
-		"url": ["https://www.startallback.com/download.php"],
-		"regex": "/StartAllBack_(\\d+(?:\\.\\d+)+)_setup\\.exe"
-	}
-}

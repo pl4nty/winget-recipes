@@ -2,6 +2,7 @@ import { glob, mkdtemp, readFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { basename, dirname, join } from 'node:path';
 
+import 'anthelion/globals';
 import { $ } from 'bun';
 
 import { compareVersions } from './versions.ts';
@@ -12,9 +13,28 @@ import { compareVersions } from './versions.ts';
 type Report = (file: string, message: string) => void;
 type Rule = (shards: string[], report: Report) => Promise<void>;
 
-const id = (shard: string) => basename(shard).replace(/\.(json|ts)$/, '');
-// Shards in shards/dry-run only show new versions: Anthelion submits only from shards/json and shards/script.
+const id = (shard: string) => basename(shard).replace(/\.ts$/, '');
+// Shards in shards/dry-run only show new versions: Anthelion submits only from shards.
 const dryRunOnly = (shard: string) => shard.startsWith('shards/dry-run/');
+// The fields the rules read. A custom strategy is a function, and urls and releaseNotes can be callbacks.
+type Url = string | { url: string; overrides?: { Architecture?: string } };
+type Definition = {
+	strategy: unknown;
+	github?: Record<string, unknown>;
+	version?: unknown;
+	state?: unknown;
+	urls?: Url[] | (() => unknown);
+	releaseNotes?: Record<string, unknown> | (() => unknown);
+};
+const load = async (shard: string): Promise<Definition> => (await import(`../${shard}`)).default;
+const literalUrls = ({ urls }: Definition) =>
+	(Array.isArray(urls) ? urls : []).map((entry) => (typeof entry === 'string' ? entry : entry.url));
+
+// Anthelion loads only <PackageIdentifier>.ts files, so a shard in the old JSON format or folders would never run.
+const shardFiles: Rule = async (_, report) => {
+	for (const file of await Array.fromAsync(glob('shards/**/*.*')))
+		if (!/^shards\/(?:dry-run\/)?[^/]+\.ts(?:\.disabled)?$/.test(file)) report(file, 'anthelion only loads shards/<PackageIdentifier>.ts files');
+};
 
 // Another bot already submits these packages, so a shard here would race it.
 const maintained: Rule = async (shards, report) => {
@@ -37,13 +57,12 @@ const maintained: Rule = async (shards, report) => {
 // Shard `urls` replace the URLs these strategies resolve, so a literal URL reuses the old installer.
 const URL_STRATEGIES = new Set(['appinstaller', 'electron-builder', 'ms-download-center', 'redirect-match', 'tauri', 'todesktop']);
 const shardUrls: Rule = async (shards, report) => {
-	for (const shard of shards.filter((shard) => shard.endsWith('.json'))) {
-		const { strategy = '', github, urls = [] } = JSON.parse(await readFile(shard, 'utf8'));
+	for (const shard of shards) {
+		const definition = await load(shard);
+		const { strategy, github } = definition;
 		const resolves =
-			strategy === 'github-release' ? (github?.method ?? 'redirect') !== 'redirect' : URL_STRATEGIES.has(strategy);
-		const literal = urls
-			.map((entry: string | { url: string }) => (typeof entry === 'string' ? entry : entry.url))
-			.some((url: string) => /^https?:\/\//.test(url) && !url.includes('{'));
+			strategy === 'github-release' ? (github?.method ?? 'redirect') !== 'redirect' : URL_STRATEGIES.has(String(strategy));
+		const literal = literalUrls(definition).some((url) => /^https?:\/\//.test(url) && !url.includes('{'));
 		if (resolves && literal) report(shard, `shard replaces the ${strategy} strategy URLs with literal URLs`);
 	}
 };
@@ -51,12 +70,12 @@ const shardUrls: Rule = async (shards, report) => {
 // Shards must resolve the latest version, so a version or a static URL must not be fixed.
 const hardcodedVersion: Rule = async (shards, report) => {
 	for (const shard of shards) {
-		const contents = await readFile(shard, 'utf8');
-		if (!shard.endsWith('.json')) {
+		const { strategy, version, state } = await load(shard);
+		if (typeof strategy === 'function') {
+			const contents = await readFile(shard, 'utf8');
 			if (/\bversion\s*:\s*['"`]\d[^'"`{$]*['"`]/.test(contents)) report(shard, 'shard hardcodes its version');
 			continue;
 		}
-		const { strategy, version, state } = JSON.parse(contents);
 		if (typeof version === 'string' && !version.includes('{')) report(shard, `shard hardcodes version ${version}`);
 		// Dry runs read the version from the file each time, so dry-run shards need no state.
 		if (strategy === 'static' && !state && !dryRunOnly(shard))
@@ -64,12 +83,10 @@ const hardcodedVersion: Rule = async (shards, report) => {
 	}
 };
 
-// Anthelion reads version-state/<PackageIdentifier> before each update and fails when it is missing.
+// Anthelion compares version-state/<PackageIdentifier> before each update, so a missing file resubmits the current version.
 const versionState: Rule = async (shards, report) => {
 	for (const shard of shards) {
-		const contents = await readFile(shard, 'utf8');
-		const state = shard.endsWith('.json') ? 'state' in JSON.parse(contents) : /\bstate\s*(?::|,\s*$|})/m.test(contents);
-		if (state && !(await Bun.file(`version-state/${id(shard)}`).exists()))
+		if ((await load(shard)).state && !(await Bun.file(`version-state/${id(shard)}`).exists()))
 			report(shard, `shard returns state but version-state/${id(shard)} is missing`);
 	}
 };
@@ -77,22 +94,18 @@ const versionState: Rule = async (shards, report) => {
 // Every releaseNotes source sets ReleaseNotesUrl, and komac gets release notes for GitHub release installers by default.
 const releaseNotesUrl: Rule = async (shards, report) => {
 	for (const shard of shards) {
-		const contents = await readFile(shard, 'utf8');
-		const { strategy, releaseNotes, urls = [] } = shard.endsWith('.json') ? JSON.parse(contents) : {};
-		const set = shard.endsWith('.json') ? releaseNotes : /\breleaseNotes\s*:/.test(contents);
-		const github = urls.some((entry: string | { url: string }) =>
-			/^https:\/\/github\.com\/[^/]+\/[^/]+\/releases\/download\//.test(typeof entry === 'string' ? entry : entry.url),
-		);
-		if (strategy !== 'github-release' && !github && !set)
+		const definition = await load(shard);
+		const github = literalUrls(definition).some((url) => /^https:\/\/github\.com\/[^/]+\/[^/]+\/releases\/download\//.test(url));
+		if (definition.strategy !== 'github-release' && !github && !definition.releaseNotes)
 			report(shard, 'shard does not set releaseNotes, so manifests have no ReleaseNotesUrl');
 	}
 };
 
 // A releaseNotesUrl alone gives no ReleaseNotes, and CI has no GROQ_API_KEY, so AI cleanup drops both fields.
 const releaseNotesText: Rule = async (shards, report) => {
-	for (const shard of shards.filter((shard) => shard.endsWith('.json'))) {
-		const { releaseNotes } = JSON.parse(await readFile(shard, 'utf8'));
-		if (!releaseNotes) continue;
+	for (const shard of shards) {
+		const { strategy, releaseNotes } = await load(shard);
+		if (!releaseNotes || typeof strategy === 'function' || typeof releaseNotes === 'function') continue;
 		if (!releaseNotes.source)
 			report(shard, 'releaseNotes sets only releaseNotesUrl, so manifests have no ReleaseNotes');
 		else if (releaseNotes.source !== 'github' && releaseNotes.cleanup !== false)
@@ -101,12 +114,13 @@ const releaseNotesText: Rule = async (shards, report) => {
 };
 
 const githubReleaseNotes: Rule = async (shards, report) => {
-	for (const shard of shards.filter((shard) => shard.endsWith('.json'))) {
-		const { strategy, github, releaseNotes } = JSON.parse(await readFile(shard, 'utf8'));
+	for (const shard of shards) {
+		const { strategy, github, releaseNotes } = await load(shard);
 		if (strategy !== 'github-release' || !releaseNotes) continue;
 		if (
+			typeof releaseNotes === 'function' ||
 			releaseNotes.source !== 'github' ||
-			Object.entries(releaseNotes).every(([key, value]) => key === 'source' || github[key] === value)
+			Object.entries(releaseNotes).every(([key, value]) => key === 'source' || github?.[key] === value)
 		)
 			report(shard, 'github-release shards get GitHub release notes by default, so set releaseNotes only for notes from another repo');
 	}
@@ -355,7 +369,7 @@ const droppedFields: Rule = async (shards, report) => {
 	for (const { shard, latest, raws, yamls } of await dryRuns(shards)) {
 		if (dryRunOnly(shard)) continue;
 		// komac writes ReleaseNotesUrl for a GitHub release only when the release has notes.
-		const { strategy, releaseNotes } = shard.endsWith('.json') ? JSON.parse(await readFile(shard, 'utf8')) : {};
+		const { strategy, releaseNotes } = await load(shard);
 		const githubNotes = strategy === 'github-release' && !releaseNotes;
 		const [beforeArp, afterArp] = [raws, yamls].map((files) => {
 			const yaml = [...files.values()].find((yaml) => yaml && DEFAULT_LOCALE.test(yaml));
@@ -470,11 +484,8 @@ const dryRunValues: Rule = async (shards, report) => {
 		// komac may narrow a neutral installer to the architectures it contains; other changes need human review.
 		const narrowed = missing.length > 0 && missing.every((installer) => installer.Architecture === 'neutral') && after.length > 0;
 		// A url with an explicit architecture overrides komac on purpose, so it may drop an architecture upstream declared wrongly.
-		const pinned =
-			shard.endsWith('.json') &&
-			((JSON.parse(await readFile(shard, 'utf8')).urls ?? []) as unknown[]).some(
-				(url) => typeof url === 'object' && url !== null && 'architecture' in url,
-			);
+		const { urls } = await load(shard);
+		const pinned = Array.isArray(urls) && urls.some((url) => typeof url === 'object' && url.overrides?.Architecture);
 		if (missing.length && !pinned && !narrowed) {
 			const [had, has] = [before, after].map((list) => counts(list.map((installer) => installer.Architecture)));
 			report(shard, `${name}: dry run architectures ${has} do not cover ${had} in ${latest}`);
@@ -666,6 +677,7 @@ const rules: Record<string, Rule> = process.argv.includes('--dry-run')
 			'policy-words': policyWords,
 		}
 	: {
+			'shard-files': shardFiles,
 			maintained,
 			'shard-urls': shardUrls,
 			'hardcoded-version': hardcodedVersion,
@@ -678,7 +690,7 @@ const rules: Record<string, Rule> = process.argv.includes('--dry-run')
 const WARNINGS = new Set(['release-notes-url', 'release-notes-text', 'policy-words']);
 // GitHub shows only 10 warnings per step, so pull requests get warnings for their own shards only.
 const changed = process.env.BASE && (await $`git diff --name-only ${process.env.BASE} HEAD`.text()).split('\n');
-const shards = (await Array.fromAsync(glob('shards/{json,script,dry-run/json,dry-run/script}/*.{json,ts}'))).sort();
+const shards = (await Array.fromAsync(glob('shards/{*,dry-run/*}.ts'))).sort();
 let errors = 0;
 for (const [name, rule] of Object.entries(rules)) {
 	await rule(shards, (file, message) => {

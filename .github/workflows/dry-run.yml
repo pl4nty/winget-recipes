@@ -43,7 +43,7 @@ jobs:
       - name: Install komac
         run: curl -fsSLo "$NAPI_RS_NATIVE_LIBRARY_PATH" https://github.com/devicie/Komac-anthelion/releases/latest/download/anthelion-komac.linux-arm64-gnu.node
 
-      # Shards in shards/dry-run never submit: the scheduled update reads only shards/json and shards/script.
+      # Shards in shards/dry-run never submit: the scheduled update reads only the files directly in shards.
       - name: Find New Versions
         run: |
           [ -d shards/dry-run ] || exit 0

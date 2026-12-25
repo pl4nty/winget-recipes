@@ -1,5 +1,3 @@
-import { defineShard } from 'anthelion';
-
 type Release = { version: string; filename: string; featureVersion: number; interimVersion: number; updateVersion: number; patchVersion: number; extraVersion: number; buildVersion: number };
 
 const architectures = { i586: 'x86', amd64: 'x64', aarch64: 'arm64' } as const;
@@ -12,20 +10,24 @@ const newer = (a: Release, b: Release) => {
 
 // "latest" lists one release per update type (PSU 21.0.13.0.3+5, CSPU 21.0.13.1+5) in no fixed order, so take the highest.
 export const liberica = (feature: number, bundle: string, { display = false, releaseNotes = false } = {}) =>
-	defineShard(async () => {
-		const releases: Release[] = await fetch(
-			`https://api.bell-sw.com/v1/liberica/releases?version-feature=${feature}&version-modifier=latest&os=windows&package-type=msi&bundle-type=${bundle}`,
-		).then((response) => response.json());
-		const latest = releases.reduce((a, b) => (newer(b, a) ? b : a));
-		const installers = Object.entries(architectures).flatMap(([name, architecture]) =>
-			releases
-				.filter((release) => release.version === latest.version && release.filename.includes(`-windows-${name}`))
-				.map((release) => ({ url: `https://download.bell-sw.com/java/${release.version}/${release.filename}`, architecture })),
-		);
+	defineShard({
+		strategy: async () => {
+			const releases: Release[] = await fetch(
+				`https://api.bell-sw.com/v1/liberica/releases?version-feature=${feature}&version-modifier=latest&os=windows&package-type=msi&bundle-type=${bundle}`,
+			).then((response) => response.json());
+			const latest = releases.reduce((a, b) => (newer(b, a) ? b : a));
+			const installers = Object.entries(architectures).flatMap(([name, Architecture]) =>
+				releases
+					.filter((release) => release.version === latest.version && release.filename.includes(`-windows-${name}`))
+					.map((release) => ({ url: `https://download.bell-sw.com/java/${release.version}/${release.filename}`, overrides: { Architecture } })),
+			);
 
-		return {
-			version: display ? { source: 'display' as const } : latest.version,
-			urls: () => installers,
-			...(releaseNotes && { releaseNotes: { releaseNotesUrl: `https://docs.bell-sw.com/liberica-jdk/${latest.version.replace('+', 'b')}/general/release-notes/` } }),
-		};
+			return { version: display ? { source: 'display' as const } : latest.version, data: { installers, latest } };
+		},
+		urls: ({ data }) => data.installers,
+		...(releaseNotes && {
+			releaseNotes: ({ data }) => ({
+				releaseNotesUrl: `https://docs.bell-sw.com/liberica-jdk/${data.latest.version.replace('+', 'b')}/general/release-notes/`,
+			}),
+		}),
 	});

@@ -1,8 +1,0 @@
-{
-	"$schema": "https://anthelion.unownplain.dev/schema.json",
-	"strategy": "static",
-	"version": { "source": "display" },
-	"urls": [
-		{ "url": "https://coenfin.nl/bestanden/software/MT940Creatorsetup64bits.exe", "architecture": "x64" }
-	]
-}

@@ -1,0 +1,10 @@
+export default defineShard({
+	strategy: 'github-release',
+	github: {
+		owner: 'cozy-labs',
+		repo: 'cozy-desktop',
+	},
+	urls: [
+		'https://github.com/cozy-labs/cozy-desktop/releases/download/{github.rawTag}/Twake-Desktop-Setup.exe',
+	],
+});
