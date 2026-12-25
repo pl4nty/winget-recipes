@@ -6,6 +6,8 @@
 		"repo": "releases",
 		"method": "api-sort",
 		"tagRegex": "-win$",
-		"assetRegex": "^Remio-Client-Windows-x64-Setup\\.exe$"
+		"assetRegex": "^Remio-Client-Windows-x64-Setup\\.exe$",
+		"perPage": 100,
+		"kind": "all"
 	}
 }
