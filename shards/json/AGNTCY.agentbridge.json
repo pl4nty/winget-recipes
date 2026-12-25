@@ -2,13 +2,13 @@
 	"$schema": "https://anthelion.unownplain.dev/schema.json",
 	"strategy": "github-release",
 	"github": {
-		"owner": "agntcy",
-		"repo": "shadi",
+		"owner": "a2aproject",
+		"repo": "agentbridge",
 		"method": "api-sort",
 		"tagRegex": "^agntcy-agentbridge-cli-v",
 		"perPage": 100
 	},
 	"urls": [
-		"https://github.com/agntcy/shadi/releases/download/{github.rawTag}/agentbridge-v{version}-x86_64-pc-windows-msvc.zip"
+		"https://github.com/a2aproject/agentbridge/releases/download/{github.rawTag}/agentbridge-v{version}-x86_64-pc-windows-msvc.zip"
 	]
 }
