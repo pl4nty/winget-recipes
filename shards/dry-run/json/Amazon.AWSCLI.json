@@ -6,7 +6,8 @@
 		"regex": "CHANGELOG\\s+=+\\s+(\\d+\\.\\d+\\.\\d+)\\s+=+"
 	},
 	"urls": [
-		"https://awscli.amazonaws.com/AWSCLIV2-{version}.msi"
+		"https://awscli.amazonaws.com/AWSCLIV2-{version}.msi",
+		"https://awscli.amazonaws.com/AWSCLIV2-User-{version}.msi"
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://github.com/aws/aws-cli/blob/v2/CHANGELOG.rst"

@@ -5,7 +5,14 @@
 		"source": "product"
 	},
 	"urls": [
-		"https://allplayer.com/Download/ALLPlayer.exe"
+		{
+			"url": "https://allplayer.com/Download/ALLPlayerX-x64.exe",
+			"architecture": "x64"
+		},
+		{
+			"url": "https://allplayer.com/Download/ALLPlayerX-ARM64.exe",
+			"architecture": "arm64"
+		}
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://www.allplayer.com/changelog"

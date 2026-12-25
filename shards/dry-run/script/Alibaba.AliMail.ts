@@ -15,7 +15,7 @@ export default defineShard(async () => {
 
 	return {
 		version: data.version,
-		urls: () => [`${prefix}/updater/win32/ia32/AliMail-${data.version}-ia32.exe`],
+		urls: () => [`${prefix}/updater/win32/x64/AliMail-${data.version}-x64.exe`],
 		releaseNotes: { releaseNotesUrl: 'https://help.aliyun.com/document_detail/2530746.html' },
 	};
 });
