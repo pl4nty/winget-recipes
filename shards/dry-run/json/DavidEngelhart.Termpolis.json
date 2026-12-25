@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "codedev-david",
+		"repo": "termpolis"
+	},
+	"urls": [
+		"https://github.com/codedev-david/termpolis/releases/download/v{version}/Termpolis.Setup.{version}.exe"
+	]
+}

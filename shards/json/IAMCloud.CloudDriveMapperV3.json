@@ -12,5 +12,8 @@
 		"url": "https://downloads.iamcloud.net/cdm/v3/releases-latest/x64/CloudDriveMapper.msi",
 		"header": "etag"
 	},
-	"replace": true
+	"replace": true,
+	"releaseNotes": {
+		"releaseNotesUrl": "https://cdm.iamcloud.info/docs/Content/Changelog/Changelog_WithTiles.htm"
+	}
 }

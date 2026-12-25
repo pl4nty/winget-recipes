@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "product"
+	},
+	"urls": [
+		"https://jetscreenshot.com/jetScreenshot-setup.exe"
+	],
+	"replace": true
+}
