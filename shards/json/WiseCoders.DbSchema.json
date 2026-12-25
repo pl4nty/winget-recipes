@@ -7,9 +7,7 @@
 	},
 	"version": "{version|_|.}",
 	"urls": [
-		"https://dbschema.com/download/dbschema_windows_{version}.exe",
-		"https://dbschema.com/download/dbschema_windows_arm_{version}.exe",
-		"https://dbschema.com/download/dbschema_windows_{version}.msi"
+		"https://dbschema.com/download/dbschema_windows_{version}.exe"
 	],
 	"releaseNotes": {
 		"releaseNotesUrl": "https://dbschema.com/release-notes/"

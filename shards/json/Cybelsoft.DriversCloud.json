@@ -7,8 +7,6 @@
 	},
 	"urls": [
 		"https://dcdrivers.driverscloud.com/applis/DriversCloud_{version|.|_}.exe",
-		"https://dcdrivers.driverscloud.com/applis/DriversCloudx64_{version|.|_}.exe",
-		"https://dcdrivers.driverscloud.com/applis/DriversCloud_{version|.|_}.msi",
-		"https://dcdrivers.driverscloud.com/applis/DriversCloudx64_{version|.|_}.msi"
+		"https://dcdrivers.driverscloud.com/applis/DriversCloudx64_{version|.|_}.exe"
 	]
 }
