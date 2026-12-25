@@ -26,7 +26,7 @@ export default defineShard(async () => {
 	const dir = `${base}release-${year}.${month}/windows/`;
 	const match = [
 		...(await getText(dir)).matchAll(
-			/href="(filelight-release_\d+\.\d+-(\d+)-windows-cl-msvc2022-x86_64-sideload\.appx)"/gi,
+			/href="(filelight-release_\d+\.\d+-(\d+)-windows-cl-msvc\d+-x86_64-sideload\.appx)"/gi,
 		),
 	].at(-1);
 	if (!match) throw new Error(`no Windows sideload package found in ${dir}`);

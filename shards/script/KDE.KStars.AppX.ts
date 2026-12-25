@@ -22,7 +22,7 @@ export default defineShard(async () => {
 		if (!response.ok) continue;
 		const match = [
 			...(await response.text()).matchAll(
-				/href="(kstars-stable-\d+(?:\.\d+)+-(\d+)-windows-cl-msvc2022-x86_64-sideload\.appx)"/gi,
+				/href="(kstars-stable-\d+(?:\.\d+)+-(\d+)-windows-cl-msvc\d+-x86_64-sideload\.appx)"/gi,
 			),
 		].at(-1);
 		if (!match) continue;
