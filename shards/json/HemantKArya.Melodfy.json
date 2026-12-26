@@ -1,0 +1,10 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "HemantKArya",
+		"repo": "Melodfy",
+		"method": "api-sort",
+		"assetRegex": "^Melodfy(?:-Windows-x64-Setup|_v[\\d.]+(?:\\+\\d+)?_Win)\\.exe$"
+	}
+}
