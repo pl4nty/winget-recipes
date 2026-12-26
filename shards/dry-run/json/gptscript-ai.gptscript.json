@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"version": "vv{version}",
+	"github": {
+		"owner": "gptscript-ai",
+		"repo": "gptscript"
+	},
+	"urls": [
+		"https://github.com/gptscript-ai/gptscript/releases/download/v{version}/gptscript-v{version}-windows-amd64.zip"
+	]
+}

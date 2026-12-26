@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "langflow-ai",
+		"repo": "langflow",
+		"method": "api-sort",
+		"perPage": 100,
+		"assetRegex": "^Langflow_.*_x64_en-US\\.msi$"
+	}
+}

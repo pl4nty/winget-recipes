@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Medo-bit",
+		"repo": "Themorph"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/Medo-bit/Themorph/releases/download/v{version}/Themorph_Setup.exe",
+			"architecture": "x64"
+		}
+	]
+}

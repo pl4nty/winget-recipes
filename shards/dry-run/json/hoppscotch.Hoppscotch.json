@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "hoppscotch",
+		"repo": "releases",
+		"method": "api-latest"
+	},
+	"urls": [
+		"https://github.com/hoppscotch/releases/releases/download/v{version}/Hoppscotch_win_x64.msi"
+	]
+}
