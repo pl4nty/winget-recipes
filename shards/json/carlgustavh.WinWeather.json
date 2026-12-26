@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"version": "{version|.0.0|}",
+	"github": {
+		"owner": "carlgustavh",
+		"repo": "WinWeather",
+		"method": "api-latest",
+		"assetRegex": "^(?:WinWeather\\.\\d+\\.\\d+\\.\\d+\\.zip)$"
+	}
+}
