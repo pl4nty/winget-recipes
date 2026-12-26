@@ -1,0 +1,26 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.mitec.cz/app_hexedit.html",
+		"regex": "\"softwareVersion\":\\s*\"(\\d+(?:\\.\\d+)+)\""
+	},
+	"urls": [
+		{
+			"url": "https://www.mitec.cz/files/HexEdit.zip",
+			"nestedInstallerMatches": [
+				"HexEdit.exe"
+			]
+		},
+		{
+			"url": "https://www.mitec.cz/files/HexEdit.zip",
+			"nestedInstallerMatches": [
+				"HexEdit64.exe"
+			]
+		}
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.mitec.cz/xml/app_hexedit_vh.xml"
+	},
+	"replace": true
+}
