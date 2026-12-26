@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "sort-versions",
+	"sortVersions": {
+		"url": "https://the-sz.com/common/history.php?product=lacey",
+		"regex": "get\\.php\\?product=lacey&version=(\\d+\\.\\d+)\""
+	},
+	"urls": ["https://the-sz.com/common/get.php?product=lacey&version={version}"],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://the-sz.com/common/history.php?product=lacey"
+	}
+}
