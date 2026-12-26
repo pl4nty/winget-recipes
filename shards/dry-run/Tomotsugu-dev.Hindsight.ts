@@ -2,9 +2,9 @@ export default defineShard({
 	strategy: 'github-release',
 	github: {
 		owner: 'Tomotsugu-dev',
-		repo: 'Hindsight',
+		repo: 'Backglance',
 	},
 	urls: [
-		'https://github.com/Tomotsugu-dev/Hindsight/releases/download/v{version}/hindsight_{version}_x64-setup.exe',
+		'https://github.com/Tomotsugu-dev/Backglance/releases/download/v{version}/Backglance_{version}_x64-setup.exe',
 	],
 });
