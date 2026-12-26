@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "wasmerio",
+		"repo": "wasmer"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/wasmerio/wasmer/releases/download/v{version}/wasmer-windows.exe",
+			"architecture": "x64"
+		}
+	]
+}

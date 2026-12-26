@@ -1,0 +1,10 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "zevnda",
+		"repo": "steam-game-idler",
+		"method": "api-sort",
+		"assetRegex": "^Steam\\.Game\\.Idler_[\\d.]+_x64-setup\\.exe$"
+	}
+}

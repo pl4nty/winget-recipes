@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "sparshsam",
+		"repo": "openreader"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/sparshsam/openreader/releases/download/v{version}/OpenReader-Setup.exe",
+			"architecture": "x64"
+		}
+	]
+}

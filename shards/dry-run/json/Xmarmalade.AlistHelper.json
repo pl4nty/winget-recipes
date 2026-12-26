@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Xmarmalade",
+		"repo": "alisthelper"
+	},
+	"version": "v{version}",
+	"urls": [
+		"https://github.com/Xmarmalade/alisthelper/releases/download/{github.rawTag}/AlistHelper_installer_{github.rawTag}_windows-x86_64.exe"
+	]
+}
