@@ -1,0 +1,16 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "display"
+	},
+	"urls": [
+		"https://download.thelightingcontroller.com/software/V9/ShowXpress/ShowXpress_Win%2864bits%29.exe"
+	],
+	"state": {
+		"source": "response-header",
+		"url": "https://download.thelightingcontroller.com/software/V9/ShowXpress/ShowXpress_Win%2864bits%29.exe",
+		"header": "etag"
+	},
+	"replace": true
+}
