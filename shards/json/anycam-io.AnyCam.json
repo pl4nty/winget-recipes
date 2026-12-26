@@ -1,0 +1,8 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "redirect-match",
+	"redirectMatch": {
+		"url": ["https://anycam.io/downloads/anycam/AnyCam_Setup_x64.msi"],
+		"regex": "/v\\.(\\d+(?:\\.\\d+)+)/AnyCam_Setup_x64\\.msi$"
+	}
+}
