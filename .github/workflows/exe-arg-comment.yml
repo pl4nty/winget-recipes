@@ -1,0 +1,50 @@
+name: Exe Arg Comment
+
+on:
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: microsoft/winget-pkgs PR number
+        required: true
+      exe:
+        description: Executable file name, such as nano.exe
+        required: true
+      arg:
+        description: Argument that exits 0 on Windows, such as --version
+        required: true
+
+concurrency:
+  group: ${{ github.workflow }}-${{ inputs.pr }}
+  cancel-in-progress: false
+
+permissions: {}
+
+defaults:
+  run:
+    shell: bash -euo pipefail {0}
+
+jobs:
+  comment:
+    name: Comment
+    runs-on: ubuntu-26.04-arm
+    timeout-minutes: 5
+    steps:
+      # wingetbot refuses this command from our account, so post it as a code block for a moderator to copy.
+      - name: Post Comment
+        run: |
+          [[ $PR =~ ^[0-9]+$ && $EXE =~ ^[A-Za-z0-9._+-]+\.exe$ && $ARG =~ ^[A-Za-z0-9/?._=-]+$ ]] || { echo '::error::Invalid input'; exit 1; }
+          issue=repos/microsoft/winget-pkgs/issues/$PR
+          gh api "$issue" | jq -e --arg owner "$OWNER" '.state == "open" and .user.login == $owner and any(.labels[]; .name == "Validation-Executable-Error")' > /dev/null ||
+            { echo "::error::#$PR is not an open Validation-Executable-Error PR from $OWNER"; exit 1; }
+          comments=$(gh api --paginate "$issue/comments?per_page=100" --jq '.[].body')
+          if grep -qF '@wingetbot installationmetadata exe add' <<<"$comments"; then
+            echo "::notice::#$PR already has the comment"
+            exit 0
+          fi
+          gh api "$issue/comments" -f body=$'```\n'"@wingetbot installationmetadata exe add $EXE $ARG"$'\n```' --jq .html_url | tee -a "$GITHUB_STEP_SUMMARY"
+        env:
+          GH_TOKEN: ${{ secrets.UPDATE_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+          PR: ${{ inputs.pr }}
+          EXE: ${{ inputs.exe }}
+          ARG: ${{ inputs.arg }}
