@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "danielsiegl",
+		"repo": "gitsqlite"
+	},
+	"urls": [
+		"https://github.com/danielsiegl/gitsqlite/releases/download/v{version}/gitsqlite-windows-amd64.exe"
+	]
+}
