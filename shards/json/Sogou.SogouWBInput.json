@@ -1,0 +1,36 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://wubi.sogou.com/",
+		"regex": "https://ime-sec\\.gtimg\\.com/\\d+/[0-9a-f]+/(?<path>pc/dl/gzindex/\\d+/sogou_wubi_(?<name>[\\w.]+)\\.exe)"
+	},
+	"version": {
+		"source": "file"
+	},
+	"urls": [
+		{
+			"url": "https://ime.gtimg.com/{captures.path}",
+			"architecture": "x86"
+		},
+		{
+			"url": "https://ime.gtimg.com/{captures.path}",
+			"architecture": "x64"
+		},
+		{
+			"url": "https://ime.gtimg.com/{captures.path}",
+			"architecture": "arm"
+		},
+		{
+			"url": "https://ime.gtimg.com/{captures.path}",
+			"architecture": "arm64"
+		}
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://wubi.sogou.com/log.php"
+	},
+	"state": {
+		"source": "value",
+		"value": "{captures.name}"
+	}
+}
