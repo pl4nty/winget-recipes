@@ -2257,6 +2257,7 @@ CLechasseur.PathCopyCopy,pl4nty,
 Clement.bottom,ClementTsang,https://github.com/microsoft/winget-pkgs/pull/467385
 ClementSam.Compozify,spectopo,
 Cleobury.AudioWindowTracker,pl4nty,
+CleverCloud.CleverTools,clevercloud-ci,https://github.com/CleverCloud/clever-tools/blob/master/.github/workflows/release.yml
 CleverCloud.mdr,pl4nty,
 CleverData.SiftAgent,pl4nty,
 CleverFiles.DiskDrill,pl4nty,
