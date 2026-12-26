@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "rayenghanmi",
+		"repo": "RyTuneX",
+		"method": "api-sort",
+		"assetRegex": "^RyTuneX.*\\.exe$"
+	},
+	"version": "{version}.0"
+}
