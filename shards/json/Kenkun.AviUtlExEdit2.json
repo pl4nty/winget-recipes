@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://spring-fragrance.mints.ne.jp/aviutl/",
+		"regex": "HREF=\"aviutl2_v(?<version>\\d+(?:\\.\\d+)+[a-z]?)\\.zip\""
+	},
+	"urls": [{ "url": "https://spring-fragrance.mints.ne.jp/aviutl/aviutl2_v{version}.zip", "architecture": "x64" }],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://spring-fragrance.mints.ne.jp/aviutl/"
+	}
+}
