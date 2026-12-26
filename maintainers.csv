@@ -7340,7 +7340,7 @@ Microsoft.Azure.GuestProxyAgent,pl4nty,
 Microsoft.Azure.GuestProxyAgent.AllowListTool,damn-good-b0t,
 Microsoft.Azure.IoTExplorer,pl4nty,
 Microsoft.Azure.Kubelogin,pl4nty,
-Microsoft.Azure.QuickReview,pl4nty,
+Microsoft.Azure.QuickReview,Azure,https://github.com/Azure/azqr/blob/main/.github/workflows/bump-winget.yml
 Microsoft.Azure.StorageEmulator,pl4nty,
 Microsoft.Azure.StorageExplorer,pl4nty,
 Microsoft.Azure.TemplateAnalyzer,damn-good-b0t,
