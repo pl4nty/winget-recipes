@@ -1,0 +1,18 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "sourceforge",
+	"sourceforge": {
+		"project": "omegat",
+		"file": "OmegaT_{version}_Windows_64_signed.exe"
+	},
+	"urls": [
+		{
+			"url": "https://sourceforge.net/projects/omegat/files/OmegaT%20-%20Standard/OmegaT%20{version}/OmegaT_{version}_Windows_64_signed.exe/download",
+			"architecture": "x64"
+		},
+		{
+			"url": "https://sourceforge.net/projects/omegat/files/OmegaT%20-%20Standard/OmegaT%20{version}/OmegaT_{version}_Windows_aarch64_signed.exe/download",
+			"architecture": "arm64"
+		}
+	]
+}
