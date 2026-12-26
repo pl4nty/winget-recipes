@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "ipasimulator",
+		"repo": "ipasim",
+		"method": "api-latest",
+		"assetRegex": "^ipasim-build-v[\\d.]+-\\d{4}-\\d{2}-\\d{2}\\.zip$"
+	},
+	"version": "{version}.0"
+}
