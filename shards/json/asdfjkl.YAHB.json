@@ -1,0 +1,10 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "asdfjkl",
+		"repo": "yahb",
+		"method": "api-latest",
+		"assetRegex": "^yahb_(?:setup\\.exe|\\d+(?:\\.\\d+)+_portable\\.zip)$"
+	}
+}
