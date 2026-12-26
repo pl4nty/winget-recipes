@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "moq-dev",
+		"repo": "moq",
+		"tagRegex": "^moq-relay-v",
+		"method": "api-sort",
+		"perPage": 100
+	},
+	"urls": [
+		"https://github.com/moq-dev/moq/releases/download/{github.rawTag}/moq-relay-v{version}-x86_64-pc-windows-msvc.zip"
+	]
+}

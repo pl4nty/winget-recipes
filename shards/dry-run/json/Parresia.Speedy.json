@@ -1,0 +1,16 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "elguala9",
+		"repo": "Speedy",
+		"method": "api-sort",
+		"kind": "all"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/elguala9/Speedy/releases/download/v{version}/speedy-setup-{version}.exe",
+			"architecture": "x64"
+		}
+	]
+}
