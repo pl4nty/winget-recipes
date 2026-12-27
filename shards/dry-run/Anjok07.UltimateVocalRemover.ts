@@ -4,10 +4,9 @@ export default defineShard({
 		owner: 'Anjok07',
 		repo: 'ultimatevocalremovergui',
 	},
-	version: '{version}.0',
 	urls: [
 		{
-			url: 'https://github.com/Anjok07/ultimatevocalremovergui/releases/download/{github.rawTag}/UVR_v{version}.0_setup.exe',
+			url: 'https://github.com/Anjok07/ultimatevocalremovergui/releases/download/{github.rawTag}/UVR_v{version}_setup.exe',
 			overrides: {
 				Architecture: 'x64',
 			},

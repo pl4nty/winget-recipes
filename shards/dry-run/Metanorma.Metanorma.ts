@@ -3,8 +3,9 @@ export default defineShard({
 	github: {
 		owner: 'metanorma',
 		repo: 'packed-metanorma',
+		tagRegex: /^v|-\d+$/,
 	},
 	urls: [
-		'https://github.com/metanorma/packed-metanorma/releases/download/v{version}/metanorma-setup-{version}-windows-ucrt64.msi',
+		'https://github.com/metanorma/packed-metanorma/releases/download/{github.rawTag}/metanorma-setup-{version}-windows-ucrt64.msi',
 	],
 });
