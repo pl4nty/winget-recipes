@@ -2,9 +2,9 @@ export default defineShard({
 	strategy: 'github-release',
 	github: {
 		owner: 'rgment-dev',
-		repo: 'LinkUnbound',
+		repo: 'Tabear',
 	},
 	urls: [
-		'https://github.com/rgment-dev/LinkUnbound/releases/download/v{version}/tabear-installer-{version}-windows-x86_64.exe',
+		'https://github.com/rgment-dev/Tabear/releases/download/v{version}/tabear-installer-{version}-windows-x86_64.exe',
 	],
 });
