@@ -1,11 +1,17 @@
 export default defineShard({
-	strategy: 'page-match',
-	pageMatch: {
-		url: 'https://www.yuanfudaoschool.com/info/download',
-		regex: /app\/yuanfudao-student-(\d+(?:\.\d+)+)\.764-installer-ia32\.exe/i,
+	strategy: async () => {
+		const page = await Anthelion.ky('https://www.yuanfudaoschool.com/info/download').text();
+		const files = [
+			/yuanfudao-student-(\d+\.\d+\.\d+)\.\d+-installer-ia32\.exe/i,
+			/yuanfudao-student-(\d+\.\d+\.\d+)\.\d+-installer-x64\.exe/i,
+		].map((regex) => {
+			const file = regex.exec(page);
+			if (!file) throw new Error(`No installer for ${regex}`);
+			return file;
+		});
+
+		return { version: files[0]![1]!, data: { files: files.map(([file]) => file) } };
 	},
-	urls: [
-		'https://apphub.fbcontent.cn/ape-gallery/app/yuanfudao-student-{version}.764-installer-ia32.exe',
-		'https://apphub.fbcontent.cn/ape-gallery/app/yuanfudao-student-{version}.763-installer-x64.exe',
-	],
+	urls: ({ data: { files } }) =>
+		files.map((file) => `https://apphub.fbcontent.cn/ape-gallery/app/${file}`),
 });
