@@ -16,4 +16,7 @@ export default defineShard({
 		source: 'value',
 		value: '{version}',
 	},
+	releaseNotes: {
+		releaseNotesUrl: 'https://www.xmlblueprint.com/what-is-new.htm',
+	},
 });

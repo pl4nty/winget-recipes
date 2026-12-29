@@ -7,4 +7,7 @@ export default defineShard({
 	urls: [
 		'https://bitbucket.org/michalhavranek/wphfxwin/downloads/wphfxwin_inst-update_{version}.exe',
 	],
+	releaseNotes: {
+		releaseNotesUrl: 'https://bitbucket.org/michalhavranek/wphfxwin/src/master/readme.md',
+	},
 });

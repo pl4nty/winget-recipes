@@ -8,4 +8,7 @@ export default defineShard({
 		'https://downloads.covdbg.com/covdbg-{version}-x64.msi',
 		'https://downloads.covdbg.com/covdbg-{version}-arm64.msi',
 	],
+	releaseNotes: {
+		releaseNotesUrl: 'https://covdbg.com/news/',
+	},
 });

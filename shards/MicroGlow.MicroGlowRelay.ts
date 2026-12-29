@@ -7,4 +7,7 @@ export default defineShard({
 	urls: [
 		'https://www.microglow.com.cn/updates/relay/{version}/MicroGlow-Relay-{version}-Setup.exe',
 	],
+	releaseNotes: {
+		releaseNotesUrl: 'https://github.com/mazda6hk-coder/MicroGlow-Relay/releases/tag/v{version}',
+	},
 });

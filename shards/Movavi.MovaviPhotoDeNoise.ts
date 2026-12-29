@@ -7,4 +7,7 @@ export default defineShard({
 	},
 	urls: ['https://cs18.movavi.com/dl/MovaviPhotoDenoiseSetup.exe'],
 	replace: true,
+	releaseNotes: {
+		releaseNotesUrl: 'https://img.movavi.com/changelog/photodenoise/en_us/changelog',
+	},
 });

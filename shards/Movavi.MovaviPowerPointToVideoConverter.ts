@@ -9,4 +9,7 @@ export default defineShard({
 		value: '{version}',
 	},
 	replace: true,
+	releaseNotes: {
+		releaseNotesUrl: 'https://img.movavi.com/changelog/powerpoint-to-video-converter/changelog',
+	},
 });

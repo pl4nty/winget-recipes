@@ -8,4 +8,7 @@ export default defineShard({
 	},
 	urls: ['https://cs18.movavi.com/dl/MovaviPhotoFocusSetup.exe'],
 	replace: true,
+	releaseNotes: {
+		releaseNotesUrl: 'https://img.movavi.com/changelog/photofocus/en_us/changelog',
+	},
 });

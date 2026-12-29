@@ -13,4 +13,7 @@ export default defineShard({
 		value: '{version}',
 	},
 	replace: true,
+	releaseNotes: {
+		releaseNotesUrl: 'https://img.movavi.com/changelog/photomanager/en_us/changelog',
+	},
 });
