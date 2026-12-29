@@ -8,4 +8,8 @@ export default defineShard({
 	urls: [
 		'https://swiftpointdrivers.blob.core.windows.net/pro/public/windows/Setup%20Swiftpoint%20X1%20Control%20Panel%20{version}-{captures.build}.exe',
 	],
+	releaseNotes: {
+		releaseNotesUrl:
+			'https://support.swiftpoint.com/portal/en/kb/articles/swiftpoint-x1-control-panel-changelog',
+	},
 });

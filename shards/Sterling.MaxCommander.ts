@@ -5,4 +5,7 @@ export default defineShard({
 		regex: /reVersion":"(\d+(?:\.\d+)+)/i,
 	},
 	urls: ['https://sterling.ltd/download/MaxCommanderSetup-{version}.exe'],
+	releaseNotes: {
+		releaseNotesUrl: 'https://sterling.ltd/products/max-commander',
+	},
 });

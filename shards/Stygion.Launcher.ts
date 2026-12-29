@@ -7,4 +7,7 @@ export default defineShard({
 	urls: [
 		'https://launcher.stygion.eu/api/updates/download?app=launcher&kind=installer&tag=v{version}&target=windows-x86_64',
 	],
+	releaseNotes: {
+		releaseNotesUrl: 'https://stygion.eu/updates',
+	},
 });

@@ -9,4 +9,7 @@ export default defineShard({
 		'https://sweeprcleaner.com/Sweepr_Setup.msi',
 	],
 	replace: true,
+	releaseNotes: {
+		releaseNotesUrl: 'https://sweeprcleaner.com/state-of-windows-storage',
+	},
 });

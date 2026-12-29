@@ -5,4 +5,7 @@ export default defineShard({
 		regex: /downloads\/Callback-Setup-(\d+(?:\.\d+)+)\.exe/i,
 	},
 	urls: ['https://tapatch.com/downloads/Callback-Setup-{version}.exe'],
+	releaseNotes: {
+		releaseNotesUrl: 'https://tapatch.com/tools/callback/',
+	},
 });
