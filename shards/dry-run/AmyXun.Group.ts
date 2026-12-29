@@ -8,7 +8,7 @@ function amyXun(regex: RegExp, name: string) {
 				/class='corpTitle[\s\S]*?<\/h1>/i.exec(page)?.[0].replace(/<[^>]*>|&nbsp;/g, ' ') ?? '';
 			const version = regex.exec(title)?.[1];
 			const href = new RegExp(
-				String.raw`href='(\/\/download\.s21i\.co99\.net\/[^']+_${name}_Setup_Win_\d+\.zip[^']*)'`,
+				String.raw`href='(\/\/download\.s21i\.[^\/']+\/[^']+_${name}_Setup_Win_\d+\.zip[^']*)'`,
 				'i',
 			).exec(page)?.[1];
 			if (!version || !href) throw new Error(`${name} version or download link not found`);
