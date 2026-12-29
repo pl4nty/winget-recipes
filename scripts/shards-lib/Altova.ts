@@ -6,8 +6,8 @@ const languages = [
 	['jp', '_JP'],
 ] as const;
 
-// The download page lists the releases of a year newest first (2025r2sp1, 2025r2). The package version is the
-// MSI version, which the setup's file version shows in another form: 27.2.1.7 is 2025.02.01.07, and 27.2.1.0 is 2025.02.01.
+// The download page has the current release in its form and lists the older ones newest first (2025r2sp1, 2025r2).
+// The package version is the MSI version, which the setup's file version shows in another form: 27.2.1.7 is 2025.02.01.07, and 27.2.1.0 is 2025.02.01.
 export const altova = (
 	page: string,
 	file: string,
@@ -24,7 +24,7 @@ export const altova = (
 				groups: [release],
 			} = Anthelion.match(
 				await Anthelion.ky(`https://www.altova.com/${page}/download`).text(),
-				new RegExp(`<option value="(${year}(?:r\\d+)?(?:sp\\d+)?)">`, 'i'),
+				new RegExp(`(?:<option|name="Release") value="(${year}(?:r\\d+)?(?:sp\\d+)?)">`, 'i'),
 				`No ${year} release on the ${page} download page`,
 			);
 			const name = `${file}${release.replace('r', 'rel')}`;
