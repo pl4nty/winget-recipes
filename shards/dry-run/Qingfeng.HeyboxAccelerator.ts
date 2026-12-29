@@ -1,13 +1,9 @@
 export default defineShard({
-	strategy: 'json',
-	json: {
+	strategy: 'page-match',
+	pageMatch: {
 		url: 'https://accoriapi.xiaoheihe.cn/proxy/pc_has_new_version/?os_type=pc_proxy',
-		path: 'result.new_version',
+		regex:
+			/"url":"(?<link>https:[^"]*?acc_installer_(?<version>\d+\.\d+\.\d+)\.\d+_xiaoheihe\.exe)"/,
 	},
-	urls: [
-		{
-			url: 'https://macc.max-c.com/proxy/acc_installer_{version}.187_xiaoheihe.exe',
-			overrides: { Architecture: 'x64' },
-		},
-	],
+	urls: [{ url: '{captures.link}', overrides: { Architecture: 'x64' } }],
 });
