@@ -1,9 +1,10 @@
 export default defineShard({
-	strategy: 'redirect-match',
-	redirectMatch: {
-		url: [
-			'https://repo.jellyfin.org/files/server/windows/stable/v12.4/amd64/jellyfin_12.4_windows-x64.exe',
-		],
-		regex: /v(\d+(?:\.\d+)+)/i,
+	strategy: 'page-match',
+	pageMatch: {
+		url: 'https://repo.jellyfin.org/files/server/windows/latest-stable/amd64/',
+		regex: /jellyfin_(\d+(?:\.\d+)+)_windows-x64\.exe/i,
 	},
+	urls: [
+		'https://repo.jellyfin.org/files/server/windows/stable/v{version}/amd64/jellyfin_{version}_windows-x64.exe',
+	],
 });
