@@ -1,10 +1,14 @@
 export default defineShard({
-	strategy: 'sort-versions',
-	sortVersions: {
-		url: 'https://www.snowflake.com/content/snowflake-site/global/en/developers/downloads/snowsql.model.json',
-		regex: /snowsql-(\d+\.\d+\.\d+)-windows_x86_64\.msi/i,
+	strategy: async () => {
+		const page = await Anthelion.ky(
+			'https://www.snowflake.com/content/snowflake-site/global/en/developers/downloads/snowsql.model.json',
+		).text();
+		const latest = [...page.matchAll(/https:[^"\s]*?snowsql-(\d+\.\d+\.\d+)-windows_x86_64\.msi/gi)]
+			.sort((a, b) => Anthelion.compareVersions(a[1]!, b[1]!))
+			.at(-1);
+		if (!latest) throw new Error('No SnowSQL installer found');
+
+		return { version: latest[1]!, data: { url: latest[0] } };
 	},
-	urls: [
-		'https://sfc-repo.snowflakecomputing.com/snowsql/bootstrap/1.5/windows_x86_64/snowsql-{version}-windows_x86_64.msi',
-	],
+	urls: ({ data: { url } }) => [url],
 });
