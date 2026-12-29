@@ -5,4 +5,7 @@ export default defineShard({
 		regex: /"softwareVersion":"(\d+(?:\.\d+)+)"/,
 	},
 	urls: ['https://wordstarconverter.com/downloads/WordStarConverter-{version}.msi'],
+	releaseNotes: {
+		releaseNotesUrl: 'https://wordstarconverter.com/release-notes',
+	},
 });
