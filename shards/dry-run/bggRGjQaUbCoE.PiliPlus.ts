@@ -3,8 +3,7 @@ export default defineShard({
 	github: {
 		owner: 'bggRGjQaUbCoE',
 		repo: 'PiliPlus',
+		method: 'api-latest',
+		assetRegex: /^PiliPlus_windows_.+_x64_setup\.exe$/i,
 	},
-	urls: [
-		'https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/{version}/PiliPlus_windows_{version}+5655_x64_setup.exe',
-	],
 });

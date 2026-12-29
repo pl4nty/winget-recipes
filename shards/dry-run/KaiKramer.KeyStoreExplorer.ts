@@ -5,6 +5,6 @@ export default defineShard({
 		repo: 'keystore-explorer',
 	},
 	urls: [
-		'https://github.com/kaikramer/keystore-explorer/releases/download/v{version}/kse-571-setup.exe',
+		'https://github.com/kaikramer/keystore-explorer/releases/download/v{version}/kse-{version|.|}-setup.exe',
 	],
 });
