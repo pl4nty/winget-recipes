@@ -9,4 +9,7 @@ export default defineShard({
 		'https://cdn.azul.com/icedtea-web/azul-icedtea-web-{version}-28.win_i686.msi',
 		'https://cdn.azul.com/icedtea-web/azul-icedtea-web-{version}-28.win_x64.msi',
 	],
+	releaseNotes: {
+		releaseNotesUrl: 'https://docs.azul.com/core/icedteaweb/itw-release-notes',
+	},
 });

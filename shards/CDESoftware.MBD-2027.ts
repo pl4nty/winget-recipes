@@ -12,4 +12,7 @@ export default defineShard({
 		source: 'value',
 		value: '{version}',
 	},
+	releaseNotes: {
+		releaseNotesUrl: 'https://downloads.cdesoftware.com/bls2027/MBD2027VersionHistory.txt',
+	},
 });

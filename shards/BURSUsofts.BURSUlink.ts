@@ -5,4 +5,7 @@ export default defineShard({
 		regex: /BURSUlink-Setup-(\d+(?:\.\d+)+)\.exe/i,
 	},
 	urls: ['https://bursusofts.com/downloads/BURSUlink-Setup-{version}.exe'],
+	releaseNotes: {
+		releaseNotesUrl: 'https://bursucm.com/bursulink',
+	},
 });

@@ -5,4 +5,7 @@ export default defineShard({
 		regex: /BRUTALOptimizer-(\d+(?:\.\d+)+)\.exe/i,
 	},
 	urls: ['https://brutaloptimizer.com/downloads/BRUTALOptimizer-{version}.exe'],
+	releaseNotes: {
+		releaseNotesUrl: 'https://brutaloptimizer.com/changelog',
+	},
 });

@@ -10,4 +10,7 @@ export default defineShard({
 		'https://www.conceptworld.com/Downloads/RecentX/RecentXSetup32.exe',
 	],
 	replace: true,
+	releaseNotes: {
+		releaseNotesUrl: 'https://www.conceptworld.com/RecentX/RevisionHistory',
+	},
 });

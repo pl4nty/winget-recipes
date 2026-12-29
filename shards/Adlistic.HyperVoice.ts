@@ -5,4 +5,7 @@ export default defineShard({
 		regex: /reVersion":"(\d+(?:\.\d+)+)/i,
 	},
 	urls: ['https://hypervoice.app/api/download/latest?version={version}&source=winget'],
+	releaseNotes: {
+		releaseNotesUrl: 'https://hypervoice.app/changelog',
+	},
 });

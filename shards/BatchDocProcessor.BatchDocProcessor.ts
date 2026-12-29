@@ -5,4 +5,7 @@ export default defineShard({
 		regex: /">Version\s*(\d+(?:\.\d+)+)/i,
 	},
 	urls: ['https://batchdocprocessor.com/releases/{version}/BatchDocProcessor-{version}.msi'],
+	releaseNotes: {
+		releaseNotesUrl: 'https://batchdocprocessor.com/release-notes',
+	},
 });

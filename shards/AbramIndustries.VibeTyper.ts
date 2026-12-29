@@ -3,4 +3,7 @@ export default defineShard({
 	electronBuilder: {
 		url: 'https://cdn.vibetyper.com/releases/latest.yml',
 	},
+	releaseNotes: {
+		releaseNotesUrl: 'https://vibetyper.com/changelog',
+	},
 });
