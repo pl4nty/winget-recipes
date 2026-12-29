@@ -4,7 +4,12 @@ export default defineShard({
 		url: 'https://www.permissionsreporter.com/support/releasenotes',
 		regex: />Version\s*(\d+(?:\.\d+)+)/i,
 	},
-	urls: ['https://www.permissionsreporter.com/content/download/{version}/pr-setup.exe'],
+	urls: [
+		{
+			url: 'https://www.permissionsreporter.com/content/download/{version}/pr-setup.exe',
+			overrides: { Architecture: 'x64' },
+		},
+	],
 	releaseNotes: {
 		releaseNotesUrl: 'https://www.permissionsreporter.com/support/releasenotes',
 	},

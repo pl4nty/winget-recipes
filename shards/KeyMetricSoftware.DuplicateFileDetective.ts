@@ -4,5 +4,10 @@ export default defineShard({
 		url: 'https://www.duplicatedetective.com/content/static/releasenotes.htm',
 		regex: /\s*<p>Version\s*(\d+(?:\.\d+)+)/i,
 	},
-	urls: ['https://www.duplicatedetective.com/content/download/v{version}.0/dfd8-setup.exe'],
+	urls: [
+		{
+			url: 'https://www.duplicatedetective.com/content/download/v{version}.0/dfd8-setup.exe',
+			overrides: { Architecture: 'x64' },
+		},
+	],
 });
