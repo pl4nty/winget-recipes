@@ -4,12 +4,8 @@ export default {
 		github: {
 			owner: 'WXRIW',
 			repo: 'Lyricify-App',
+			assetRegex: /^Lyricify\.Setup\.Ver\.[\d.]+-release\.(?:x86|x64|Arm64)\.exe$/i,
 		},
-		urls: [
-			'https://github.com/WXRIW/Lyricify-App/releases/download/v{version}/Lyricify.Setup.Ver.{version}.261020-release.x86.exe',
-			'https://github.com/WXRIW/Lyricify-App/releases/download/v{version}/Lyricify.Setup.Ver.{version}.261020-release.x64.exe',
-			'https://github.com/WXRIW/Lyricify-App/releases/download/v{version}/Lyricify.Setup.Ver.{version}.261020-release.Arm64.exe',
-		],
 	}),
 	'WXRIW.Lyricify.Lite': defineShard({
 		strategy: 'github-release',
