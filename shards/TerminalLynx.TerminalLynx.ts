@@ -8,4 +8,7 @@ export default defineShard({
 		'https://terminallynx.com/download/v/{version}/TerminalLynx_{version}_x64-setup.exe',
 		'https://terminallynx.com/download/v/{version}/TerminalLynx_{version}_x64_en-US.msi',
 	],
+	releaseNotes: {
+		releaseNotesUrl: 'https://terminallynx.com/changelog',
+	},
 });
