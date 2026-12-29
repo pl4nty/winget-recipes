@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "HellyW",
+		"repo": "Electron-iGot"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/HellyW/Electron-iGot/releases/download/{github.rawTag}/iGot.Setup.{version}.exe",
+			"architecture": "x64"
+		}
+	]
+}

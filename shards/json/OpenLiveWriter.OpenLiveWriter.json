@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "sort-versions",
+	"sortVersions": {
+		"url": "https://openlivewriter.azureedge.net/stable/Releases/RELEASES",
+		"regex": "OpenLiveWriter-(\\d+(?:\\.\\d+)+)-full\\.nupkg"
+	},
+	"urls": [
+		{
+			"url": "https://openlivewriter.azureedge.net/stable/Releases/OpenLiveWriterSetup.exe",
+			"architecture": "x86"
+		}
+	]
+}
