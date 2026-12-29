@@ -4,8 +4,7 @@ import { basename, join } from 'node:path';
 
 import { $ } from 'bun';
 import { Database } from 'bun:sqlite';
-
-import { parseRow } from './csv.ts';
+import Papa from 'papaparse';
 
 // `bun scripts/update-requests.ts [YYYY-MM-DD | '*']` lists packages with winget-pkgs Update Requests (created on or after
 // the date, default 30 days ago, `*` for all) that nothing here covers yet: no shard on main, no shard PR or branch,
@@ -63,8 +62,8 @@ for (const issue of issues.values()) {
 const covered = new Set<string>();
 for await (const shard of glob('shards/*.ts'))
 	covered.add(basename(shard).replace(/\.ts$/, '').toLowerCase());
-for (const row of (await readFile('maintainers.csv', 'utf8')).trim().split('\n').slice(1))
-	covered.add(parseRow(row)[0]!.toLowerCase());
+for (const row of Papa.parse<string[]>(await readFile('maintainers.csv', 'utf8'), { skipEmptyLines: true }).data.slice(1))
+	covered.add(row[0]!.toLowerCase());
 // Open, merged and closed shard PRs all count: a closed one is a decision. Ten pages at a time.
 for (let first = 1, last = false; !last; first += 10) {
 	const pages = await Promise.all(

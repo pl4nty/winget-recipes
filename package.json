@@ -6,7 +6,8 @@
 		"test:shard": "anthelion-test"
 	},
 	"dependencies": {
-		"anthelion": "github:UnownPlain/anthelion-external#887bb4855bf193616c8d90e6911ace74ea728f2f"
+		"anthelion": "github:UnownPlain/anthelion-external#887bb4855bf193616c8d90e6911ace74ea728f2f",
+		"papaparse": "^5.7.2"
 	},
 	"patchedDependencies": {
 		"anthelion@github:UnownPlain/anthelion-external#887bb48": "patches/anthelion.patch"

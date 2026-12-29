@@ -3,8 +3,7 @@ import { tmpdir } from 'node:os';
 import { basename, dirname, join } from 'node:path';
 
 import { $ } from 'bun';
-
-import { formatRow, parseRow } from './csv.ts';
+import Papa from 'papaparse';
 
 const CSV = 'maintainers.csv';
 
@@ -143,8 +142,7 @@ await Promise.all(
 );
 
 const previous = await readFile(CSV, 'utf8').catch(() => '');
-for (const line of previous.split('\n').slice(1)) {
-	const [id, maintainers = '', evidence] = parseRow(line.trim());
+for (const [id, maintainers = '', evidence] of Papa.parse<string[]>(previous, { skipEmptyLines: true }).data.slice(1)) {
 	for (const login of maintainers.split(';')) {
 		if (id && login && !(login in bots)) row(id).maintainers.add(login);
 	}
@@ -153,5 +151,5 @@ for (const line of previous.split('\n').slice(1)) {
 
 const lines = [...rows.values()]
 	.sort((a, b) => a.id.toLowerCase().localeCompare(b.id.toLowerCase()))
-	.map((r) => formatRow([r.id, [...r.maintainers].sort().join(';'), r.evidence ?? '']));
-await writeFile(CSV, ['PackageIdentifier,Maintainers,Evidence', ...lines].join('\n') + '\n');
+	.map((r) => [r.id, [...r.maintainers].sort().join(';'), r.evidence ?? '']);
+await writeFile(CSV, Papa.unparse([['PackageIdentifier', 'Maintainers', 'Evidence'], ...lines], { newline: '\n' }) + '\n');

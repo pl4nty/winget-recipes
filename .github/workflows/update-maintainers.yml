@@ -36,6 +36,9 @@ jobs:
           version: 2026.10.22
           install_args: bun
 
+      - name: Install Dependencies
+        run: bun ci --production
+
       - name: Update Maintainers
         run: bun scripts/maintainers.ts
 
