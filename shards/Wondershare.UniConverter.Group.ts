@@ -18,6 +18,7 @@ function uniConverter(file: string) {
 }
 
 export default {
+	'Wondershare.UniConverter.14': uniConverter('uniconverter14'),
 	'Wondershare.UniConverter.15': uniConverter('uniconverter15'),
 	'Wondershare.UniConverter.16': uniConverter('uniconverter16'),
 	'Wondershare.UniConverter.17': defineShard({
