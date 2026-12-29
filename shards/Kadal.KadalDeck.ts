@@ -5,4 +5,7 @@ export default defineShard({
 		regex: /\s*app<\/a>\s*(\d+(?:\.\d+)+)/i,
 	},
 	urls: ['https://deck.kadal.cc/download/{version}/kadal-deck_{version}_windows-x64-setup.exe'],
+	releaseNotes: {
+		releaseNotesUrl: 'https://deck.kadal.cc/changelog/',
+	},
 });

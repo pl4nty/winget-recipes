@@ -5,4 +5,7 @@ export default defineShard({
 		regex: /(\d+(?:\.\d+)+)\/PDFluent_\d+(?:\.\d+)+_x64_en-US\.msi/i,
 	},
 	urls: ['https://pdfluent.com/releases/{version}/PDFluent_{version}_x64_en-US.msi'],
+	releaseNotes: {
+		releaseNotesUrl: 'https://pdfluent.com/changelog/',
+	},
 });

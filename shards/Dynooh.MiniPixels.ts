@@ -5,4 +5,7 @@ export default defineShard({
 		regex: /dynooh-minipixels-(\d+(?:\.\d+)+)-x64\.zip/i,
 	},
 	urls: ['https://apps.dynooh.com/downloads/dynooh-minipixels-{version}-x64.zip'],
+	releaseNotes: {
+		releaseNotesUrl: 'https://github.com/Kwisso911/dynooh-minipixels/releases/tag/v{version}',
+	},
 });

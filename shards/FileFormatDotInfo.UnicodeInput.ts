@@ -9,4 +9,7 @@ export default defineShard({
 		url: 'https://www.fileformat.info/tool/unicodeinput/unicodeinput.zip',
 		header: 'content-length',
 	},
+	releaseNotes: {
+		releaseNotesUrl: 'https://www.fileformat.info/tool/unicodeinput/todo.htm',
+	},
 });

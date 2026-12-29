@@ -5,4 +5,7 @@ export default defineShard({
 		regex: />Version\s*(\d+(?:\.\d+)+)/i,
 	},
 	urls: ['https://www.permissionsreporter.com/content/download/{version}/pr-setup.exe'],
+	releaseNotes: {
+		releaseNotesUrl: 'https://www.permissionsreporter.com/support/releasenotes',
+	},
 });

@@ -5,4 +5,8 @@ export default defineShard({
 		regex: /Version\s*(\d+(?:\.\d+)+)/i,
 	},
 	urls: ['https://download.lenovo.com/pccbbs/thinkvantage_en/system_update_{version}.exe'],
+	releaseNotes: {
+		releaseNotesUrl:
+			'https://download.lenovo.com/pccbbs/thinkvantage_en/system_update_{version}.txt',
+	},
 });

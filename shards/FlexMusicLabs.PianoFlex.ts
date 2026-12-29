@@ -1,7 +1,7 @@
 export default defineShard({
 	strategy: 'static',
 	version: {
-		source: 'product',
+		source: 'display',
 	},
 	urls: ['https://flexmusiclabs.com/download/PianoFlex-Setup.msi'],
 	state: {

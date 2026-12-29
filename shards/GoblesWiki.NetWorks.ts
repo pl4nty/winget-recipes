@@ -6,4 +6,7 @@ export default defineShard({
 		regex: /-height:\s*(\d+(?:\.\d+)+)/i,
 	},
 	urls: ['https://getnetworks.app/downloads/versions/{version}.0/NetWorks-Setup.msi'],
+	releaseNotes: {
+		releaseNotesUrl: 'https://getnetworks.app/changelog/',
+	},
 });

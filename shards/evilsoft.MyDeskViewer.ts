@@ -12,4 +12,7 @@ export default defineShard({
 		return { version: latest[1]!, data: { links: [`https://mydeskviewer.com${latest[0]}`] } };
 	},
 	urls: ({ data: { links } }) => links,
+	releaseNotes: {
+		releaseNotesUrl: 'https://mydeskviewer.com/changes/',
+	},
 });

@@ -9,4 +9,7 @@ export default defineShard({
 		'https://download.kde.org/Attic/falkon/{version}/Falkon.Installer.{version}.0.exe',
 		'https://download.kde.org/stable/falkon/{version}/Falkon.Installer.{version}.0.x64.exe',
 	],
+	releaseNotes: {
+		releaseNotesUrl: 'https://www.falkon.org/posts/',
+	},
 });

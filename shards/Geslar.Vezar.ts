@@ -1,7 +1,7 @@
 export default defineShard({
 	strategy: 'static',
 	version: {
-		source: 'product',
+		source: 'display',
 	},
 	urls: ['https://dl.geslar.app/vezar/latest/geslar-vezar-x64.msi'],
 	state: {

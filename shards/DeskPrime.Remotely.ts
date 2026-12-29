@@ -9,4 +9,7 @@ export default defineShard({
 		value: '{version}',
 	},
 	replace: true,
+	releaseNotes: {
+		releaseNotesUrl: 'https://deskprime.app',
+	},
 });
