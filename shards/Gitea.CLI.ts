@@ -1,8 +1,8 @@
 export default defineShard({
-	strategy: 'page-match',
-	pageMatch: {
-		url: 'https://gitea.com/gitea/cli/releases/tag/v2.3.0',
-		regex: /(\d+(?:\.\d+)+)\/gitea-cli-\d+(?:\.\d+)+-windows-amd64\.exe/i,
+	strategy: 'json',
+	json: {
+		url: 'https://gitea.com/api/v1/repos/gitea/cli/releases/latest',
+		path: 'tag_name',
 	},
 	urls: [
 		'https://dl.gitea.com/gitea-cli/{version}/gitea-cli-{version}-windows-amd64.exe',
