@@ -1,11 +1,11 @@
-export default {
-	// Firebird 4 package versions carry the build number from the asset name (e.g. 4.0.x.NNNN); keep upstream order x64, Win32.
-	'FirebirdProject.Firebird.4': defineShard({
+// Package versions carry the build number from the asset name (e.g. 4.0.x.NNNN); keep upstream order x64, Win32.
+const firebird = (major: 3 | 4) =>
+	defineShard({
 		strategy: async () => {
 			const release = await Anthelion.getLatestRelease({
 				owner: 'FirebirdSQL',
 				repo: 'firebird',
-				tagRegex: /^v(?=4\.\d+\.\d+$)/,
+				tagRegex: new RegExp(`^v(?=${major}\\.\\d+\\.\\d+$)`),
 				sortByVersion: true,
 				perPage: 100,
 			});
@@ -29,7 +29,11 @@ export default {
 			repo: 'firebird',
 			tag: release.rawTag,
 		}),
-	}),
+	});
+
+export default {
+	'FirebirdProject.Firebird.3': firebird(3),
+	'FirebirdProject.Firebird.4': firebird(4),
 	'FirebirdProject.Firebird.5': defineShard({
 		strategy: 'github-release',
 		github: {

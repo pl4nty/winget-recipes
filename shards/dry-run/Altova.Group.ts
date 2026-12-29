@@ -1,0 +1,37 @@
+import { altova, altovaServer } from '../../scripts/shards-lib/Altova';
+
+export default {
+	'Altova.Authentic.2025.Enterprise': altova('authentic', 'AuthenticEnt', 2025),
+	'Altova.Authentic.Integration.2025': altova('authentic', 'AuthenticIntegrationPackage', 2025),
+	'Altova.DatabaseSpy.2025.Enterprise': altova('databasespy', 'DatabaseSpyEnt', 2025),
+	'Altova.DatabaseSpy.2025.Professional': altova('databasespy', 'DatabaseSpyProf', 2025),
+	'Altova.DiffDog.2025.Enterprise': altova('diffdog', 'DiffDogEnt', 2025),
+	'Altova.DiffDog.2025.Professional': altova('diffdog', 'DiffDogProf', 2025),
+	'Altova.DiffDogServer.2025': altovaServer('diffdog-server', 'DiffDogServer', 2025),
+	'Altova.FlowForceServer.2025': altovaServer('flowforce', 'FlowForceServer', 2025),
+	'Altova.FlowForceServer.2025.Advanced': altovaServer('flowforce', 'FlowForceServerAdv', 2025),
+	'Altova.MapForce.2025.Basic': altova('mapforce', 'MapForceBasic', 2025, { architectures: [''] }),
+	'Altova.MapForce.2025.Enterprise': altova('mapforce', 'MapForceEnt', 2025),
+	'Altova.MapForce.2025.Professional': altova('mapforce', 'MapForceProf', 2025),
+	'Altova.MapForceServer.2025': altovaServer('mapforce-server', 'MapForceServer', 2025),
+	'Altova.MapForceServer.2025.Advanced': altovaServer('mapforce-server', 'MapForceServerAdv', 2025),
+	'Altova.MissionKit.2025.Enterprise': altova('missionkit', 'MissionKitEnt', 2025),
+	'Altova.MissionKit.2025.Professional': altova('missionkit', 'MissionKitProf', 2025),
+	'Altova.RaptorXMLServer.2025': altovaServer('raptorxml', 'RaptorXMLServer', 2025),
+	'Altova.RaptorXMLServer.2025.XBRL': altovaServer('raptorxml', 'RaptorXMLXBRLServer', 2025),
+	'Altova.SchemaAgent.2025': altova('schemaagent', 'SchemaAgent', 2025),
+	'Altova.SchemaAgentServer.2025': altova('schemaagent', 'SchemaAgentServer', 2025, {
+		build: false,
+	}),
+	'Altova.StyleVision.2025.Basic': altova('stylevision', 'StyleVisionBasic', 2025, {
+		architectures: [''],
+	}),
+	'Altova.StyleVision.2025.Enterprise': altova('stylevision', 'StyleVisionEnt', 2025),
+	'Altova.StyleVision.2025.Professional': altova('stylevision', 'StyleVisionProf', 2025),
+	'Altova.StyleVisionServer.2025': altovaServer('stylevision-server', 'StyleVisionServer', 2025),
+	'Altova.UModel.2025.Basic': altova('umodel', 'UModelBasic', 2025, { architectures: [''] }),
+	'Altova.UModel.2025.Enterprise': altova('umodel', 'UModelEnt', 2025),
+	'Altova.UModel.2025.Professional': altova('umodel', 'UModelProf', 2025),
+	'Altova.XMLSpy.2025.Enterprise': altova('xmlspy-xml-editor', 'XMLSpyEnt', 2025),
+	'Altova.XMLSpy.2025.Professional': altova('xmlspy-xml-editor', 'XMLSpyProf', 2025),
+};
