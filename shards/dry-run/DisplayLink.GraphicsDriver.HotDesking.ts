@@ -19,6 +19,6 @@ export default defineShard({
 			data: { links: [new URL(file.replace(/exe/g, 'msi').replace(/EXE/g, 'MSI'), site).href] },
 		};
 	},
-	version: { source: 'product' },
+	version: { source: 'display' },
 	urls: ({ data: { links } }) => links,
 });
