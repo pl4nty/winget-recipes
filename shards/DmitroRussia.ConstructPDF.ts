@@ -5,4 +5,7 @@ export default defineShard({
 		regex: /ConstructPDF-(\d+(?:\.\d+)+)-Setup\.exe/i,
 	},
 	urls: ['https://constructpdf.ru/files/ConstructPDF-{version}-Setup.exe'],
+	releaseNotes: {
+		releaseNotesUrl: 'https://constructpdf.ru/en/download.html#novoe',
+	},
 });

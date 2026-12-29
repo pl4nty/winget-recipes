@@ -8,4 +8,7 @@ export default defineShard({
 		'https://conchshell.app/updates/{version}/Conchshell_{version}_x64-setup.exe',
 		'https://conchshell.app/updates/{version}/Conchshell_{version}_x64_en-US.msi',
 	],
+	releaseNotes: {
+		releaseNotesUrl: 'https://conchshell.app/changelog/#v{version}',
+	},
 });

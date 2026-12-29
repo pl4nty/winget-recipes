@@ -5,7 +5,7 @@ export default defineShard({
 		regex: /^\s*(\d+(?:\.[0-9a-z]+)+)\s*$/i,
 	},
 	version: {
-		source: 'product',
+		source: 'display',
 	},
 	urls: [
 		'https://amazoncloudwatch-agent.s3.amazonaws.com/windows/amd64/{version}/amazon-cloudwatch-agent.msi',
