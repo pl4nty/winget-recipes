@@ -19,10 +19,6 @@ export default {
 		'BurnDataCD-Setup',
 		'https://www.ntfs.com/DVD_data_burner.htm',
 	),
-	'LSoftTechnologies.ActiveDiskImage': activeFileVersion(
-		'DiskImageTrialSetup',
-		'https://www.disk-image.com/history.htm',
-	),
 	'LSoftTechnologies.ActiveFileRecovery': activeFileVersion(
 		'filerecovery-demo',
 		'https://www.file-recovery.com/versions.htm',
