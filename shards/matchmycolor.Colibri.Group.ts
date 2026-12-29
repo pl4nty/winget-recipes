@@ -1,24 +1,20 @@
+import { latestStable, page, stableUrl } from '../scripts/shards-lib/matchmycolor';
+
 export default {
 	'matchmycolor.Colibri': defineShard({
-		strategy: 'sort-versions',
-		sortVersions: {
-			url: 'https://www.datacolor.com/business-solutions/customer-support/colibri-software-downloads/',
-			regex: /cdn\.matchmycolor\.com\/colibri\/(\d+\.\d+\.\d+)\/Colibri_DotNet_\1\.exe/i,
+		strategy: async () => {
+			const stable = await latestStable('Colibri_DotNet');
+
+			return { version: `${stable}.0`, data: { stable } };
 		},
-		version: '{version}.0',
-		urls: [
-			{
-				url: 'https://cdn.matchmycolor.com/colibri/{version}/Colibri_DotNet_{version}.exe',
-				overrides: {
-					Architecture: 'x86',
-				},
-			},
+		urls: ({ data: { stable } }) => [
+			{ url: stableUrl('Colibri_DotNet', stable), overrides: { Architecture: 'x86' } },
 		],
 	}),
 	'matchmycolor.Colibri.3': defineShard({
 		strategy: 'sort-versions',
 		sortVersions: {
-			url: 'https://www.datacolor.com/business-solutions/customer-support/colibri-software-downloads/',
+			url: page,
 			regex: /cdn\.matchmycolor\.com\/downloads\/ColibriInstaller_(3\.\d+\.\d+\.\d+)\.exe/i,
 		},
 		urls: [
