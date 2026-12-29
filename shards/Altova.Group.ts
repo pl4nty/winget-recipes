@@ -24,8 +24,6 @@ export default {
 	'Altova.DiffDogServer.2026': altovaServer('diffdog-server', 'DiffDogServer', 2026),
 	'Altova.FlowForceServer.2026': altovaServer('flowforce', 'FlowForceServer', 2026),
 	'Altova.FlowForceServer.2026.Advanced': altovaServer('flowforce', 'FlowForceServerAdv', 2026),
-	'Altova.FlowForceServer.2027': altovaServer('flowforce', 'FlowForceServer', 2027),
-	'Altova.FlowForceServer.2027.Advanced': altovaServer('flowforce', 'FlowForceServerAdv', 2027),
 	'Altova.MapForce.2023.Basic': altova('mapforce', 'MapForceBasic', 2023, { architectures: [''] }),
 	'Altova.MapForce.2023.Enterprise': altova('mapforce', 'MapForceEnt', 2023),
 	'Altova.MapForce.2023.Professional': altova('mapforce', 'MapForceProf', 2023),
