@@ -1,8 +1,8 @@
 export default defineShard({
-	strategy: 'xml',
-	xml: {
+	strategy: 'page-match',
+	pageMatch: {
 		url: 'https://www.helpandmanual.com/download/hmsetup.xml',
-		path: 'XML_DIZ_INFO.0.Program_Info.0.Program_Version.0',
+		regex: /<Program_Version>(10(?:\.\d+)+)</,
 	},
 	urls: [
 		'https://www.helpandmanual.com/download/help-and-manual-setup-v{version|.|}.exe',
