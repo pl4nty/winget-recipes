@@ -1,7 +1,8 @@
-import { glob, mkdtemp, readFile } from 'node:fs/promises';
+import { mkdtemp, readFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
-import { basename, join } from 'node:path';
+import { join } from 'node:path';
 
+import { packageJobs } from 'anthelion/packages';
 import { $ } from 'bun';
 import { Database } from 'bun:sqlite';
 import Papa from 'papaparse';
@@ -60,8 +61,7 @@ for (const issue of issues.values()) {
 }
 
 const covered = new Set<string>();
-for await (const shard of glob('shards/*.ts'))
-	covered.add(basename(shard).replace(/\.ts$/, '').toLowerCase());
+for (const { name } of await packageJobs('shards')) covered.add(name.toLowerCase());
 for (const row of Papa.parse<string[]>(await readFile('maintainers.csv', 'utf8'), { skipEmptyLines: true }).data.slice(1))
 	covered.add(row[0]!.toLowerCase());
 // Open, merged and closed shard PRs all count: a closed one is a decision. Ten pages at a time.

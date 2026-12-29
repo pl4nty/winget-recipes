@@ -60,7 +60,7 @@ async function shards(dir: string) {
 		}
 		// A group file exports one shard for each Id.
 		const group = (await readFile(join(dir, path), 'utf8')).split(/^export default \{$/m)[1] ?? '';
-		const members = [...group.matchAll(/^\t'([^']+)': /gm)].map(([, id]) => id!);
+		const members = [...group.matchAll(/^\t'([^']+)':/gm)].map(([, id]) => id!);
 		if (!members.length) throw new Error(`Found no package Ids in ${path}`);
 		ids.push(...members);
 	}

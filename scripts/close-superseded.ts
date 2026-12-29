@@ -1,3 +1,5 @@
+import 'anthelion/globals';
+import { packageJobs } from 'anthelion/packages';
 import { $ } from 'bun';
 
 import { compareVersions } from './versions.ts';
@@ -11,7 +13,8 @@ const search = async (q: string): Promise<PR[]> =>
 	(await $`gh api -X GET search/issues -f q=${`repo:${repo} is:pr ${q}`} -f per_page=100`.json()).items;
 const parse = (title: string) => /^(?:New|Update) version: (\S+) version (\S+)/.exec(title)?.slice(1) ?? [];
 
-const replaceShards = await $`grep -rlE 'replace"?: ?true' shards`.text();
+const replaceShards = new Set<string>();
+for (const { name, load } of await packageJobs('shards')) if ((await load()).replace) replaceShards.add(name.toLowerCase());
 const oldest = new Map<string, PR>();
 
 const open = await search('is:open author:@me');
@@ -26,7 +29,7 @@ for (const pr of open.sort((a, b) => a.number - b.number)) {
 			compareVersions(otherVersion!, version) >= 0
 		);
 	});
-	const duplicateOf = replaceShards.includes(`/${id}.`) ? undefined : oldest.get(id.toLowerCase());
+	const duplicateOf = replaceShards.has(id.toLowerCase()) ? undefined : oldest.get(id.toLowerCase());
 	const supersededBy = merged ?? duplicateOf;
 	if (!supersededBy) oldest.set(id.toLowerCase(), pr);
 	if (supersededBy && process.argv.includes('--close')) await $`gh pr close ${pr.number} -R ${repo}`.quiet();

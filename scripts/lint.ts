@@ -3,6 +3,7 @@ import { tmpdir } from 'node:os';
 import { basename, dirname, join } from 'node:path';
 
 import 'anthelion/globals';
+import { loadGroup } from 'anthelion/packages';
 import { $ } from 'bun';
 import Papa from 'papaparse';
 
@@ -14,7 +15,9 @@ import { compareVersions } from './versions.ts';
 type Report = (file: string, message: string) => void;
 type Rule = (shards: string[], report: Report) => Promise<void>;
 
-const id = (shard: string) => basename(shard).replace(/\.ts$/, '');
+// A member of a group is `<file>#<PackageIdentifier>`.
+const fileOf = (shard: string) => shard.split('#')[0]!;
+const id = (shard: string) => shard.split('#')[1] ?? basename(shard).replace(/\.ts$/, '');
 // Shards in shards/dry-run only show new versions: Anthelion submits only from shards.
 const dryRunOnly = (shard: string) => shard.startsWith('shards/dry-run/');
 // The fields the rules read. A custom strategy is a function, and urls and releaseNotes can be callbacks.
@@ -27,14 +30,24 @@ type Definition = {
 	urls?: Url[] | (() => unknown);
 	releaseNotes?: Record<string, unknown> | (() => unknown);
 };
-const load = async (shard: string): Promise<Definition> => (await import(`../${shard}`)).default;
+const load = async (shard: string): Promise<Definition> => {
+	const { default: definition } = await import(`../${fileOf(shard)}`);
+	return shard.includes('#') ? definition[id(shard)] : definition;
+};
 const literalUrls = ({ urls }: Definition) =>
 	(Array.isArray(urls) ? urls : []).map((entry) => (typeof entry === 'string' ? entry : entry.url));
 
 // Anthelion loads only <PackageIdentifier>.ts files, so a shard in the old JSON format or folders would never run.
-const shardFiles: Rule = async (_, report) => {
+const shardFiles: Rule = async (shards, report) => {
 	for (const file of await Array.fromAsync(glob('shards/**/*.*')))
 		if (!/^shards\/(?:dry-run\/)?[^/]+\.ts(?:\.disabled)?$/.test(file)) report(file, 'anthelion only loads shards/<PackageIdentifier>.ts files');
+	// Anthelion stops the whole run when two shards in a folder have the same Id.
+	const seen = new Map<string, string>();
+	for (const shard of shards) {
+		const key = `${dirname(shard)}/${id(shard).toLowerCase()}`;
+		if (seen.has(key)) report(shard, `${id(shard)} is already in ${fileOf(seen.get(key)!)}`);
+		seen.set(key, shard);
+	}
 };
 
 // Another bot already submits these packages, so a shard here would race it.
@@ -73,7 +86,7 @@ const hardcodedVersion: Rule = async (shards, report) => {
 	for (const shard of shards) {
 		const { strategy, version, state } = await load(shard);
 		if (typeof strategy === 'function') {
-			const contents = await readFile(shard, 'utf8');
+			const contents = await readFile(fileOf(shard), 'utf8');
 			if (/\bversion\s*:\s*['"`]\d[^'"`{$]*['"`]/.test(contents)) report(shard, 'shard hardcodes its version');
 			continue;
 		}
@@ -692,15 +705,20 @@ const rules: Record<string, Rule> = process.argv.includes('--dry-run')
 const WARNINGS = new Set(['release-notes-url', 'release-notes-text', 'policy-words']);
 // GitHub shows only 10 warnings per step, so pull requests get warnings for their own shards only.
 const changed = process.env.BASE && (await $`git diff --name-only ${process.env.BASE} HEAD`.text()).split('\n');
-const shards = (await Array.fromAsync(glob('shards/{*,dry-run/*}.ts'))).sort();
+const shards: string[] = [];
+for (const file of (await Array.fromAsync(glob('shards/{*,dry-run/*}.ts'))).sort()) {
+	if (file.endsWith('.Group.ts')) shards.push(...Object.keys(await loadGroup(file)).map((member) => `${file}#${member}`));
+	else shards.push(file);
+}
 let errors = 0;
 for (const [name, rule] of Object.entries(rules)) {
-	await rule(shards, (file, message) => {
+	await rule(shards, (shard, message) => {
+		const file = fileOf(shard);
 		const level = WARNINGS.has(name) ? 'warning' : 'error';
 		if (level === 'warning' && changed && !changed.includes(file)) return;
 		if (level === 'error') errors++;
 		// Annotations without a line show only in the check run, not on the pull request's changed files.
-		console.log(`::${level} file=${file},line=1,title=${name}::${message}`);
+		console.log(`::${level} file=${file},line=1,title=${name}::${shard === file ? '' : `${id(shard)}: `}${message}`);
 	});
 }
 if (errors > 0) process.exit(1);
