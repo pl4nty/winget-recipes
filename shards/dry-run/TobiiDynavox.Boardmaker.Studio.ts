@@ -1,0 +1,15 @@
+export default defineShard({
+	strategy: async () => {
+		const { extendedDownloadLinks } = await Anthelion.ky(
+			'https://api.boardmakerservices.com/api/products/studio/current?locale=en',
+			{ headers: { 'X-API-Version': '3.0' } },
+		).json<{
+			extendedDownloadLinks: Array<{ operatingSystem: number; version: string; url: string }>;
+		}>();
+		const release = extendedDownloadLinks.find(({ operatingSystem }) => operatingSystem === 5)!;
+
+		return { version: release.version, data: { links: [release.url] } };
+	},
+	version: { source: 'product' },
+	urls: ({ data: { links } }) => links,
+});
