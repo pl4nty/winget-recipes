@@ -2,7 +2,7 @@ export default defineShard({
 	strategy: 'page-match',
 	pageMatch: {
 		url: 'https://megasoftware.net/history',
-		regex: /\s*\d+\s*version\s*(\d+(?:\.\d+)+)/i,
+		regex: /\s*\d+\s*version\s*(12(?:\.\d+)+)/i,
 	},
 	urls: [
 		'https://www.megasoftware.net/releases/MEGA_CC_{version}_win32_setup.exe',
