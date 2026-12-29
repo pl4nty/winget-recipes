@@ -8,7 +8,10 @@ export default defineShard({
 		}>();
 		const release = extendedDownloadLinks.find(({ operatingSystem }) => operatingSystem === 5)!;
 
-		return { version: release.version, data: { links: [release.url] } };
+		return {
+			version: Anthelion.match(release.version, /^(7(?:\.\d+)+)/).groups[0],
+			data: { links: [release.url] },
+		};
 	},
 	version: { source: 'display' },
 	urls: ({ data: { links } }) => links,

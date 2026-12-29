@@ -1,8 +1,8 @@
 export default defineShard({
-	strategy: 'json',
-	json: {
+	strategy: 'page-match',
+	pageMatch: {
 		url: 'https://releases.testfully.io/desktop/updater-prod.json',
-		path: 'version',
+		regex: /(?<link>https:[^"]*?Testfully_(?<version>\d+(?:\.\d+)+)_x64_en-US\.msi)/,
 	},
-	urls: ['https://releases.testfully.io/desktop/build-562/Testfully_{version}_x64_en-US.msi'],
+	urls: ['{captures.link}'],
 });

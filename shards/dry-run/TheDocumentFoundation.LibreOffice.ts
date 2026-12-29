@@ -6,8 +6,8 @@ export default defineShard({
 	},
 	version: { source: 'display' },
 	urls: [
-		'https://download.documentfoundation.org/libreoffice/stable/26.8.4/win/x86/LibreOffice_26.8.4_Win_x86.msi',
-		'https://download.documentfoundation.org/libreoffice/stable/26.8.4/win/x86_64/LibreOffice_26.8.4_Win_x86-64.msi',
-		'https://download.documentfoundation.org/libreoffice/stable/26.8.4/win/aarch64/LibreOffice_26.8.4_Win_aarch64.msi',
+		'https://download.documentfoundation.org/libreoffice/stable/{version}/win/x86/LibreOffice_{version}_Win_x86.msi',
+		'https://download.documentfoundation.org/libreoffice/stable/{version}/win/x86_64/LibreOffice_{version}_Win_x86-64.msi',
+		'https://download.documentfoundation.org/libreoffice/stable/{version}/win/aarch64/LibreOffice_{version}_Win_aarch64.msi',
 	],
 });
