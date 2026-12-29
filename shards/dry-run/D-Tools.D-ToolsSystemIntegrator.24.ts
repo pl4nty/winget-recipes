@@ -5,7 +5,7 @@ export default defineShard({
 	},
 	pageMatch: {
 		url: 'https://docs.d-tools.com/articles/9229566-si-download-links',
-		regex: /(?<link>https?:[^"'\s<>]*?SIClient\.exe)/i,
+		regex: /(?<link>https?:[^"'\s<>]*?\/v24\/SIClient\.exe)/i,
 	},
 	urls: ['{captures.link}'],
 });
