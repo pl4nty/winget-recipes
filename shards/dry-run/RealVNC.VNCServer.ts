@@ -1,7 +1,7 @@
 import { sortVersions } from 'anthelion/strategies';
 
 // realvnc.com blocks the bot, so read the newest release from the help center's release notes. The manifests use
-// 7.20.0.14 for the installer's ProductVersion "7.20.0 (r14)", which is in the version resource at the end of the file.
+// 7.20.0.14 for the installer's product version "7.20.0 (r14)".
 export default defineShard({
 	strategy: async () => {
 		const { version: release } = await sortVersions({
@@ -9,14 +9,11 @@ export default defineShard({
 			regex: /"title":"RealVNC Server (?:[\d.]+ ?\/ ?)?(\d+(?:\.\d+)+)"/,
 		});
 		const url = `https://downloads.realvnc.com/download/file/vnc.files/VNC-Server-${release}-Windows.exe`;
-		const response = await fetch(url, { headers: { range: 'bytes=-1048576' } });
-		if (response.status !== 206) throw new Error(`${url} returned ${response.status}`);
+		const { versions } = await Anthelion.komac.analyzeInstaller(url);
 		const {
 			groups: [version, build],
-		} = Anthelion.match(
-			Buffer.from(await response.arrayBuffer()).toString('utf16le'),
-			/ProductVersion\0+(\d+(?:\.\d+)+) \(r(\d+)\)/,
-		);
+		} = Anthelion.match(versions.product, /^(\d+(?:\.\d+)+) \(r(\d+)\)$/);
+
 		return { version: `${version}.${build}`, data: { url } };
 	},
 	urls: ({ data: { url } }) => [url],
