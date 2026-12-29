@@ -198,6 +198,8 @@ export default {
 	'BellSoft.LibericaJDK.26': liberica(26, 'jdk', { fourPart: true, releaseNotes: true }),
 	// Upstream versions are not the MSI ProductVersion (26.0.2.10001) but 26.0.2.101.
 	'BellSoft.LibericaJDK.26.Full': liberica(26, 'jdk-full', { fourPart: true, releaseNotes: true }),
+	// Upstream versions are not the MSI ProductVersion (26.0.2.10001) but 26.0.2.101.
+	'BellSoft.LibericaJDK.26.Lite': liberica(26, 'jdk-lite', { fourPart: true }),
 	'BellSoft.LibericaJRE.11': liberica(11, 'jre'),
 	'BellSoft.LibericaJRE.11.Full': liberica(11, 'jre-full'),
 	'BellSoft.LibericaJRE.13': latest(13, 'jre', ['i586', 'amd64']),

@@ -34,6 +34,8 @@ function v26J(file: string) {
 }
 
 export default {
+	'SAP.SapMachine.11.JDK': sapMachine(/sapmachine-jdk-(11(?:\.\d+)+)_windows-x64_bin\.msi/i, 'jdk'),
+	'SAP.SapMachine.11.JRE': sapMachine(/sapmachine-jre-(11(?:\.\d+)+)_windows-x64_bin\.msi/i, 'jre'),
 	'SAP.SapMachine.22.JDK': sapMachine(/sapmachine-jdk-(22(?:\.\d+)+)_windows-x64_bin\.msi/i, 'jdk'),
 	'SAP.SapMachine.22.JRE': sapMachine(/sapmachine-jre-(22(?:\.\d+)+)_windows-x64_bin\.msi/i, 'jre'),
 	'SAP.SapMachine.23.JDK': sapMachine(/sapmachine-jdk-(23(?:\.\d+)+)_windows-x64_bin\.msi/i, 'jdk'),
