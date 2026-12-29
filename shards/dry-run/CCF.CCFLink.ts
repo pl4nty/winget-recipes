@@ -6,8 +6,11 @@ export default defineShard({
 			(regex) => new URL(Anthelion.match(page, regex).groups[0].replaceAll('&amp;', '&'), url).href,
 		);
 
-		return { version: links[0]!, data: { links } };
+		const {
+			groups: [version, build],
+		} = Anthelion.match(links[0]!, /_v(\d+\.\d+\.\d+)\.(\d+)\.exe/i);
+
+		return { version: `${version}-Release.${build}`, data: { links } };
 	},
-	version: { source: 'product' },
 	urls: ({ data: { links } }) => links,
 });

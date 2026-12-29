@@ -1,8 +1,6 @@
 export default defineShard({
 	strategy: 'page-match',
-	version: {
-		source: 'product',
-	},
+	version: ({ version }) => `${version}+${version.replaceAll('.', '')}`,
 	pageMatch: {
 		url: 'https://sdt.zishu.life/appcast.xml',
 		regex: /sdt-(\d+(?:[._]\d+)+)-windows-installer\.exe/i,
