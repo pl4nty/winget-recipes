@@ -1,11 +1,9 @@
 export default defineShard({
-	strategy: 'xml',
+	strategy: 'page-match',
 	version: '{version}.0',
-	xml: {
+	pageMatch: {
 		url: 'https://apps.mypurecloud.com/background-assistant-windows/appcast.xml',
-		path: 'rss.0.channel.0.item.0.enclosure.0._attributes.sparkle:version',
+		regex: /url="(?<link>https:[^"]*?-windows-(?<version>\d+(?:\.\d+)+)-x86\.exe)"/i,
 	},
-	urls: [
-		'https://app.mypurecloud.com/background-assistant-windows/build-assets/{version}-18/genesys-cloud-background-assistant-windows-{version}-x86.exe',
-	],
+	urls: ['{captures.link}'],
 });

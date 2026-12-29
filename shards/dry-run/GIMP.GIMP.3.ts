@@ -3,7 +3,7 @@ export default defineShard({
 	version: '{version}.0',
 	pageMatch: {
 		url: 'https://www.gimp.org/downloads/',
-		regex: /(?<link>[^"'\s<>]*?gimp-(?<version>\d+(?:\.\d+)+)-setup\.exe)/i,
+		regex: /(?<link>[^"'\s<>]*?gimp-(?<version>3(?:\.\d+)+)-setup\.exe)/i,
 	},
 	urls: ['https:{captures.link}'],
 });

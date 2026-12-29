@@ -3,10 +3,11 @@ export default defineShard({
 	version: '{version|-|.}',
 	redirectMatch: {
 		url: ['https://download.geogebra.org/package/win-autoupdate'],
-		regex: /-(\d+-\d+-\d+)-\d/i,
+		regex:
+			/\/installers\/(?<path>[\d.]+\/GeoGebra-Windows-Installer-(?<version>\d+-\d+-\d+)-\d+)\.exe/i,
 	},
 	urls: [
-		'https://download.geogebra.org/installers/6.0/GeoGebra-Windows-Installer-{version|.|-}-0.exe',
-		'https://download.geogebra.org/installers/6.0/GeoGebra-Windows-Installer-{version|.|-}-0.msi',
+		'https://download.geogebra.org/installers/{captures.path}.exe',
+		'https://download.geogebra.org/installers/{captures.path}.msi',
 	],
 });
