@@ -7,4 +7,7 @@ export default defineShard({
 	urls: [
 		'https://namedaemon.com/wp-content/uploads/nd-downloads/NameDaemon_{version}_x64-setup.exe',
 	],
+	releaseNotes: {
+		releaseNotesUrl: 'https://github.com/namedaemon/namedaemon-desktop/blob/main/CHANGELOG.md',
+	},
 });

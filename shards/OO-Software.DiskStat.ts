@@ -8,4 +8,7 @@ export default defineShard({
 		'https://package.oo-software.com/winget/diskstat/{version}/oodiskstat_{version}_deu_x64.exe',
 		'https://package.oo-software.com/winget/diskstat/{version}/oodiskstat_{version}_eng_x64.exe',
 	],
+	releaseNotes: {
+		releaseNotesUrl: 'https://www.oo-software.com/en/oodiskstat/changelog',
+	},
 });

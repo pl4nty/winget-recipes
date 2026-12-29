@@ -12,4 +12,7 @@ export default defineShard({
 		source: 'value',
 		value: '{version}',
 	},
+	releaseNotes: {
+		releaseNotesUrl: 'https://snipmarker.com/whats-new',
+	},
 });

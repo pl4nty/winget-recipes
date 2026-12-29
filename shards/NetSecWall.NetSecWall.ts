@@ -5,4 +5,7 @@ export default defineShard({
 		regex: /NetSecWall-(\d+(?:\.\d+)+)-Setup\.exe/i,
 	},
 	urls: ['https://netsecwall.com/api/v1/download/NetSecWall-{version}-Setup.exe'],
+	releaseNotes: {
+		releaseNotesUrl: 'https://netsecwall.com/changelog#v{version}',
+	},
 });

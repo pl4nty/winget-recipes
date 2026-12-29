@@ -7,4 +7,7 @@ export default defineShard({
 	urls: [
 		'https://releases.seqora.dev/releases/{version}/updater/Seqora_{version}_windows-x86_64-setup.exe',
 	],
+	releaseNotes: {
+		releaseNotesUrl: 'https://seqora.dev/releases/',
+	},
 });

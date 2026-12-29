@@ -10,4 +10,7 @@ export default defineShard({
 		'https://downloads.softerra.com/ldapadmin/ldapadmin-{version}-x86-deu.msi',
 		'https://downloads.softerra.com/ldapadmin/ldapadmin-{version}-x64-deu.msi',
 	],
+	releaseNotes: {
+		releaseNotesUrl: 'https://www.ldapadministrator.com/resources/english/2025/releasenotes.html',
+	},
 });

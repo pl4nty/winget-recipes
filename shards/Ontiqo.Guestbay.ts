@@ -6,4 +6,7 @@ export default defineShard({
 		regex: /reVersion":"(\d+(?:\.\d+)+)/i,
 	},
 	urls: ['https://download.guestbay.app/{version}/guestbay-{version}.msixbundle'],
+	releaseNotes: {
+		releaseNotesUrl: 'https://guestbay.app/help',
+	},
 });

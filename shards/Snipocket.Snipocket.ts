@@ -5,4 +5,7 @@ export default defineShard({
 		regex: /eVersion":\s*"(\d+(?:\.\d+)+)/i,
 	},
 	urls: ['https://snipocket.com/download/Snipocket-Setup-{version}.exe'],
+	releaseNotes: {
+		releaseNotesUrl: 'https://snipocket.com/changelog.html',
+	},
 });
