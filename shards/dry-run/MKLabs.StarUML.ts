@@ -1,8 +1,8 @@
 export default defineShard({
 	strategy: 'page-match',
 	pageMatch: {
-		url: 'https://staruml.io/help',
-		regex: /\/api-docs\/(\d+(?:\.\d+)+)/i,
+		url: 'https://staruml.io/download/',
+		regex: /(?<path>releases-v\d+\/StarUML-Setup-(?<version>\d+(?:\.\d+)+)\.exe)/i,
 	},
-	urls: ['https://update.staruml.io/releases-v7/StarUML%20Setup%20{version}.exe'],
+	urls: ['https://files.staruml.io/{captures.path}'],
 });
