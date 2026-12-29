@@ -663,7 +663,7 @@ const metadataUrls: Rule = async (shards, report) => {
 						headers: githubApi(url) && process.env.GITHUB_TOKEN ? { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {},
 						signal: AbortSignal.timeout(30_000),
 					}).catch(() => undefined);
-					await response?.body?.cancel();
+					await response?.body?.cancel().catch(() => undefined);
 					status = response?.status ?? 0;
 				}
 				// The API doesn't know renamed branches or pages such as /sponsors; github.com does.
