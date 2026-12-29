@@ -1,8 +1,8 @@
 export default defineShard({
-	strategy: 'page-match',
-	pageMatch: {
-		url: 'https://gitee.com/devcpp/cterm/releases/tag/v4.1.4',
-		regex: /v(\d+(?:\.\d+)+)\/CTerm-\d+(?:\.\d+)+\.exe/i,
+	strategy: 'json',
+	json: {
+		url: 'https://gitee.com/api/v5/repos/devcpp/cterm/releases/latest',
+		path: 'tag_name',
 	},
 	urls: ['https://gitee.com/devcpp/cterm/releases/download/v{version}/CTerm-{version}.exe'],
 });

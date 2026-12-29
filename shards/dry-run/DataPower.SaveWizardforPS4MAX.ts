@@ -9,7 +9,7 @@ export default defineShard({
 		return { version: links[0]!, data: { links } };
 	},
 	version: {
-		source: 'product',
+		source: 'display',
 	},
 	urls: ({ data: { links } }) => links,
 });
