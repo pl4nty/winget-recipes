@@ -1,0 +1,14 @@
+export default defineShard({
+	strategy: 'github-release',
+	version: ({ version }) =>
+		version
+			.replace(/^jdk-/, '')
+			.replace(/_openj9.*$/, '')
+			.replace('+', '.'),
+	github: {
+		owner: 'ibmruntimes',
+		repo: 'semeru20-binaries',
+		method: 'api-latest',
+		assetRegex: /^ibm-semeru-open-jre_x64_windows_.+\.msi$/i,
+	},
+});
