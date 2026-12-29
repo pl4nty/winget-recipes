@@ -3,6 +3,7 @@ export default defineShard({
 	github: {
 		owner: 'Omni-Technical-Solutions',
 		repo: 'VerbNest-releases',
+		method: 'api-latest',
 		assetRegex: /^VerbNest-.+-windows-x64-setup\.exe$/i,
 	},
 });
