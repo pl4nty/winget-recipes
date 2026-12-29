@@ -1,8 +1,8 @@
 export default defineShard({
-	strategy: 'page-match',
-	pageMatch: {
+	strategy: 'sort-versions',
+	sortVersions: {
 		url: 'https://www.python.org/ftp/python/index-windows.json',
-		regex: /python-(\d+(?:\.\d+)+)-win32\.zip/i,
+		regex: /python-(3\.15\.\d+)-win32\.zip/i,
 	},
 	urls: [
 		'https://www.python.org/ftp/python/{version}/python-{version}.exe',
