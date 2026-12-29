@@ -1,7 +1,7 @@
 export default defineShard({
 	strategy: 'page-match',
 	pageMatch: {
-		url: 'https://nodejs.org/dist/v24.22.3/',
+		url: 'https://nodejs.org/dist/latest-v24.x/',
 		regex: /node-v(\d+(?:\.\d+)+)-x64\.msi/i,
 	},
 	urls: [
