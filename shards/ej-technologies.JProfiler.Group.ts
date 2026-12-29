@@ -1,20 +1,3 @@
-function jProfiler(regex: RegExp) {
-	return defineShard({
-		strategy: 'sort-versions',
-		sortVersions: {
-			url: 'https://www.ej-technologies.com/jprofiler/changelog',
-			regex,
-		},
-		urls: [
-			'https://download.ej-technologies.com/jprofiler/jprofiler_agent_windows-x32_{version|.|_}.zip',
-			'https://download.ej-technologies.com/jprofiler/jprofiler_agent_windows-x64_{version|.|_}.zip',
-		],
-		releaseNotes: {
-			releaseNotesUrl: 'https://www.ej-technologies.com/jprofiler/changelog#{version}',
-		},
-	});
-}
-
 export default {
 	'ej-technologies.JProfiler.13': defineShard({
 		strategy: 'page-match',
@@ -30,7 +13,6 @@ export default {
 			releaseNotesUrl: 'https://www.ej-technologies.com/jprofiler/changelog#{captures.version|_|.}',
 		},
 	}),
-	'ej-technologies.JProfiler.13.Agent': jProfiler(/id="(13\.\d+\.\d+)"/i),
 	'ej-technologies.JProfiler.14': defineShard({
 		strategy: 'sort-versions',
 		sortVersions: {
@@ -44,7 +26,6 @@ export default {
 			releaseNotesUrl: 'https://www.ej-technologies.com/jprofiler/changelog#{version}',
 		},
 	}),
-	'ej-technologies.JProfiler.14.Agent': jProfiler(/id="(14\.\d+\.\d+)"/i),
 	'ej-technologies.JProfiler.15': defineShard({
 		strategy: 'page-match',
 		pageMatch: {
@@ -58,5 +39,4 @@ export default {
 			releaseNotesUrl: 'https://www.ej-technologies.com/jprofiler/changelog#{captures.version}',
 		},
 	}),
-	'ej-technologies.JProfiler.15.Agent': jProfiler(/Release (15\.\d+\.\d+)/i),
 };
