@@ -28,12 +28,11 @@ function gtkRuntime(series: 'gtk2' | 'gtk3') {
 			return { version, data: { asset, release } };
 		},
 		urls: ({ data: { asset } }) => [asset.browser_download_url],
-		releaseNotes: ({ data: { release } }) => ({
-			source: 'github',
-			owner,
-			repo,
-			tag: release.tag_name,
-		}),
+		// Some releases have no text.
+		releaseNotes: ({ data: { release } }) =>
+			release.body
+				? { source: 'github', owner, repo, tag: release.tag_name }
+				: { releaseNotesUrl: release.html_url },
 	});
 }
 
