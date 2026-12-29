@@ -4,6 +4,7 @@ export default {
 		github: {
 			owner: 'WXRIW',
 			repo: 'Lyricify-App',
+			method: 'api-latest',
 			assetRegex: /^Lyricify\.Setup\.Ver\.[\d.]+-release\.(?:x86|x64|Arm64)\.exe$/i,
 		},
 	}),
