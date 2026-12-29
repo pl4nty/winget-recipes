@@ -1,7 +1,11 @@
 export default defineShard({
 	strategy: 'github-release',
-	version: {
-		source: 'display',
+	version: ({ github }) => {
+		const {
+			groups: [version, patch, build],
+		} = Anthelion.match(github.rawTag, /^jdk-(\d+\.\d+\.\d+)(?:\.(\d+))?\+(\d+)/);
+
+		return `${version}.${patch ? patch + build!.padStart(2, '0') : build}`;
 	},
 	github: {
 		owner: 'adoptium',
