@@ -65,9 +65,15 @@ jobs:
           if [ -z "$PACKAGES$DRY_RUN_PACKAGES" ]; then
             exit 0
           fi
-          [ -z "$PACKAGES" ] || bun test:shard "$PACKAGES" --dry-run
-          [ -z "$DRY_RUN_PACKAGES" ] || ANTHELION_SHARDS_DIR=shards/dry-run bun test:shard "$DRY_RUN_PACKAGES" --dry-run
-          bun scripts/lint.ts --dry-run
+          # Each test run replaces the step summary that lint reads.
+          if [ -n "$PACKAGES" ]; then
+            bun test:shard "$PACKAGES" --dry-run
+            bun scripts/lint.ts --dry-run
+          fi
+          if [ -n "$DRY_RUN_PACKAGES" ]; then
+            ANTHELION_SHARDS_DIR=shards/dry-run bun test:shard "$DRY_RUN_PACKAGES" --dry-run
+            bun scripts/lint.ts --dry-run
+          fi
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PACKAGES: ${{ inputs.packages }}
