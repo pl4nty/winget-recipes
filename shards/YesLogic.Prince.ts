@@ -1,8 +1,8 @@
 export default defineShard({
-	strategy: 'page-match',
-	pageMatch: {
-		url: 'https://www.princexml.com/download/17/',
-		regex: /prince-(\d+)-win64\.msi/i,
+	strategy: 'sort-versions',
+	sortVersions: {
+		url: 'https://www.princexml.com/download/',
+		regex: /href="\/download\/(\d+)\/"/i,
 	},
 	urls: [
 		'https://www.princexml.com/download/prince-{version}-win64.msi',
