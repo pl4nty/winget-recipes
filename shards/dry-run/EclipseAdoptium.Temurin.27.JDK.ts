@@ -3,7 +3,7 @@ export default defineShard({
 	version: ({ github }) => {
 		const {
 			groups: [version, patch, build],
-		} = Anthelion.match(github.rawTag, /^jdk-(\d+\.\d+\.\d+)(?:\.(\d+))?\+(\d+)/);
+		} = Anthelion.match(github.rawTag, /^jdk-(\d+\.\d+\.\d+)\.?(\d*)\+(\d+)/);
 
 		return `${version}.${patch ? patch + build!.padStart(2, '0') : build}`;
 	},
