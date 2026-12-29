@@ -1,0 +1,12 @@
+export default defineShard({
+	strategy: 'github-release',
+	github: {
+		owner: '0xJacky',
+		repo: 'nginx-ui',
+	},
+	urls: [
+		'https://github.com/0xJacky/nginx-ui/releases/download/v{version}/nginx-ui-windows-32.zip',
+		'https://github.com/0xJacky/nginx-ui/releases/download/v{version}/nginx-ui-windows-64.zip',
+		'https://github.com/0xJacky/nginx-ui/releases/download/v{version}/nginx-ui-windows-arm64-v8a.zip',
+	],
+});
