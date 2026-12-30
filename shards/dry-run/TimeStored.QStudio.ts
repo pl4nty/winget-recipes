@@ -1,24 +1,18 @@
 export default defineShard({
-	strategy: 'static',
+	strategy: 'github-release',
 	version: {
 		source: 'product',
 	},
+	github: {
+		owner: 'timestored',
+		repo: 'qstudio',
+	},
 	urls: [
 		{
-			url: 'https://www.timestored.com/qstudio/files/qstudio.zip',
+			url: 'https://github.com/timestored/qstudio/releases/download/{github.rawTag}/qstudio-setup.exe',
 			overrides: {
-				Architecture: 'neutral',
-			},
-		},
-		{
-			url: 'https://www.timestored.com/qstudio/files/qstudio-setup.exe',
-			overrides: {
-				Architecture: 'x86',
+				Architecture: 'x64',
 			},
 		},
 	],
-	releaseNotes: {
-		releaseNotesUrl: 'https://www.timestored.com/qstudio/download',
-	},
-	replace: true,
 });

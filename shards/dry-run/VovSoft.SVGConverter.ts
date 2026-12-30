@@ -6,7 +6,12 @@ export default defineShard({
 	},
 	version: '{version}.0.0',
 	urls: [
-		'https://files.vovsoft.com/svg-converter.exe',
+		{
+			url: 'https://files.vovsoft.com/svg-converter.exe',
+			overrides: {
+				Architecture: 'x64',
+			},
+		},
 		'https://files.vovsoft.com/svg-converter-portable.zip',
 	],
 	releaseNotes: {
