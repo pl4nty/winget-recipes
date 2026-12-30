@@ -1,8 +1,0 @@
-export default defineShard({
-	strategy: 'static',
-	version: { source: 'product' },
-	urls: [
-		'https://download.appeon.com/Installer/InfoMaker_JP/PowerBuilderRuntime-3409/PowerBuilderRuntime.exe',
-	],
-	state: { source: 'value', value: '{version}' },
-});

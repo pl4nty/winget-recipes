@@ -1,5 +1,0 @@
-import { nextVersion } from '../../scripts/shards-lib/nextVersion';
-
-export default nextVersion('iA.iAWriter', (version) => [
-	`https://files.ia.net/writer/windows/${version}/iawriter-${version}-build20260528-release.exe`,
-]);

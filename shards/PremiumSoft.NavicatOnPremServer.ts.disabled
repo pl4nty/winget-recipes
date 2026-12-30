@@ -1,5 +1,0 @@
-import { nextVersion } from '../scripts/shards-lib/nextVersion';
-
-export default nextVersion('PremiumSoft.NavicatOnPremServer', (version) => [
-	`https://download3.navicat.com/onpremsvr3-download/windows/navicatonpremserver${version}.exe`,
-]);
