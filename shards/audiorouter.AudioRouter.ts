@@ -5,6 +5,7 @@ export default defineShard({
 		repo: 'audiorouter',
 		method: 'api-list',
 		kind: 'all',
-		assetRegex: /^AudioRouter_[\d.]+_x64-setup\.exe$/i,
+		assetRegex: /^[\w.-]*(?:setup|x64)[\w.-]*\.exe$/i,
+		perPage: 100,
 	},
 });
