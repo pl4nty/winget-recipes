@@ -11,7 +11,10 @@ const exists = async (url: string) => {
 export function nextVersion(
 	id: string,
 	installerUrls: (version: string) => string[],
-	{ fixed = 0 } = {},
+	{
+		fixed = 0,
+		overrides,
+	}: { fixed?: number; overrides?: { Architecture?: string; InstallerType?: string } } = {},
 ) {
 	return defineShard({
 		strategy: async () => {
@@ -43,6 +46,7 @@ export function nextVersion(
 
 			return { version };
 		},
-		urls: ({ version }) => installerUrls(version),
+		urls: ({ version }) =>
+			installerUrls(version).map((url) => (overrides ? { url, overrides } : url)),
 	});
 }
