@@ -3,8 +3,9 @@ export default defineShard({
 	github: {
 		owner: 'PaulStSmith',
 		repo: 'figlet-comment-generator',
-		method: 'api-list',
+		method: 'api-sort',
 		tagRegex: /^figprint-v(?=\d)/,
+		perPage: 100,
 	},
 	urls: [
 		'https://github.com/PaulStSmith/figlet-comment-generator/releases/download/{github.rawTag}/FIGPrint-{version}-win-x64.zip',

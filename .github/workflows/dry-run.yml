@@ -23,7 +23,7 @@ jobs:
   dry-run:
     name: Dry Run
     runs-on: ubuntu-26.04-arm
-    timeout-minutes: 30
+    timeout-minutes: 60
     env:
       NAPI_RS_NATIVE_LIBRARY_PATH: ${{ github.workspace }}/anthelion-komac.node
     steps:

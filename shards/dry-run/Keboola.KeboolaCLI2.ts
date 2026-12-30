@@ -1,11 +1,8 @@
 export default defineShard({
-	strategy: 'page-match',
-	version: '{version}.0',
-	pageMatch: {
-		url: 'https://www.keboola.com',
-		regex: /-hover:gap-(\d+(?:\.\d+)+)/i,
+	strategy: 'github-release',
+	github: {
+		owner: 'keboola',
+		repo: 'cli',
 	},
-	urls: [
-		'https://cli-dist.keboola.com/keboola-cli2/v{version}.0/keboola-cli2_{version}.0_windows_amd64.zip',
-	],
+	urls: ['https://cli-dist.keboola.com/keboola-cli2/v{version}/keboola-cli2_{version}_windows_amd64.zip'],
 });
