@@ -1,7 +1,0 @@
-export default defineShard({
-	strategy: 'static',
-	version: { source: 'product' },
-	urls: [
-		'https://cardexchange.sharepoint.com/:u:/s/team/IQAcxtgV84grTZ5k4Myitd9DAXDkBD2TEMLsX4gGYRspFj8?download=1',
-	],
-});

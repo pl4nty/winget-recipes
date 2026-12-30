@@ -1,5 +1,5 @@
-export default defineShard({
-	strategy: 'static',
-	version: { source: 'product' },
-	urls: ['https://upgrade.varicad.com/files/VariCAD2027-1.04.exe'],
-});
+import { nextVersion } from '../../scripts/shards-lib/nextVersion';
+
+export default nextVersion('VariCAD.VariCAD', (version) => [
+	`https://upgrade.varicad.com/files/VariCAD${version}.exe`,
+]);

@@ -11,22 +11,26 @@ const exists = async (url: string) => {
 export function nextVersion(
 	id: string,
 	installerUrls: (version: string) => string[],
-	{ fixed = 0 } = {},
+	{
+		fixed = 0,
+		overrides,
+	}: { fixed?: number; overrides?: { Architecture?: string; InstallerType?: string } } = {},
 ) {
 	return defineShard({
 		strategy: async () => {
 			let version = await latestUpstreamVersion(id);
 
 			for (;;) {
-				const parts = version.split('.');
-				const bump = (index: number, step: number) =>
-					parts
-						.map((part, i) => {
-							const next = i < index ? part : `${i === index ? Number(part) + step : 0}`;
-							return part.startsWith('0') ? next.padStart(part.length, '0') : next;
-						})
-						.join('.');
-				const last = parts.length - 1;
+				const current = version;
+				const bump = (index: number, step: number) => {
+					let i = 0;
+					return current.replace(/\d+/g, (part) => {
+						const at = i++;
+						const next = at < index ? part : `${at === index ? Number(part) + step : 0}`;
+						return part.startsWith('0') ? next.padStart(part.length, '0') : next;
+					});
+				};
+				const last = current.match(/\d+/g)!.length - 1;
 				const candidates = [bump(last, 1), bump(last, 2)];
 				for (let index = last - 1; index >= fixed; index--) candidates.push(bump(index, 1));
 
@@ -43,6 +47,7 @@ export function nextVersion(
 
 			return { version };
 		},
-		urls: ({ version }) => installerUrls(version),
+		urls: ({ version }) =>
+			installerUrls(version).map((url) => (overrides ? { url, overrides } : url)),
 	});
 }
