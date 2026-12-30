@@ -10,7 +10,10 @@ export async function latestUpstreamVersion(packageIdentifier: string) {
 	const [latest] = data
 		.filter(({ type, name }) => type === 'dir' && /^\d/.test(name))
 		.map(({ name }) => name)
-		.sort((a, b) => Anthelion.compareVersions(b, a));
+		// compareVersions sees no difference between versions like 2026-2.04 and 2027-1.04.
+		.sort(
+			(a, b) => Anthelion.compareVersions(b, a) || b.localeCompare(a, undefined, { numeric: true }),
+		);
 	if (!latest) throw new Error(`No versions in ${path}`);
 	return latest;
 }
