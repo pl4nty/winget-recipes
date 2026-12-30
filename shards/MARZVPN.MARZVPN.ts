@@ -6,6 +6,7 @@ export default defineShard({
 	github: {
 		owner: 'amberfield2931',
 		repo: 'MARZ-VPN-Apps',
+		method: 'api-latest',
 		assetRegex: /^MARZ-VPN-Setup-[\d.]+\.exe$/i,
 	},
 });

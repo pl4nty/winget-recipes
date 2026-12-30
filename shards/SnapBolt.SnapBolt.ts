@@ -3,8 +3,7 @@ export default defineShard({
 	github: {
 		owner: 'poron2356-a11y',
 		repo: 'SnapBolt',
+		method: 'api-latest',
+		assetRegex: /^SnapBolt[\w.-]*Setup[\w.-]*\.exe$/i,
 	},
-	urls: [
-		'https://github.com/poron2356-a11y/SnapBolt/releases/download/v{version}/SnapBolt_Setup.exe',
-	],
 });
