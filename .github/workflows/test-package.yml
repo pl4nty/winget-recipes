@@ -1,0 +1,142 @@
+name: Test Package
+run-name: ${{ github.event_name == 'workflow_dispatch' && format('Test Package {0} {1}', inputs.manifest, inputs.architecture) || '' }}
+
+on:
+  pull_request:
+    paths:
+      - .github/workflows/test-package.yml
+  workflow_dispatch:
+    inputs:
+      manifest:
+        description: microsoft/winget-pkgs PR number, or GitHub URL of a manifest version folder
+        required: true
+      architecture:
+        description: Installer architecture, arm64 uses an ARM runner
+        type: choice
+        options: [x64, x86, arm64, neutral]
+        default: x64
+      commands:
+        description: Commands to run after install, one per line, such as nano.exe --version. Exit codes are reported and don't fail the run
+      timeout:
+        description: Seconds to wait for each command
+        type: number
+        default: 60
+
+permissions: {}
+
+defaults:
+  run:
+    shell: pwsh
+
+jobs:
+  test-package:
+    name: Test Package
+    runs-on: ${{ inputs.architecture == 'arm64' && 'windows-11-arm' || 'windows-latest' }}
+    timeout-minutes: 60
+    env:
+      # Pull requests to this workflow test a small portable package
+      MANIFEST: ${{ inputs.manifest || 'https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/jqlang/jq/1.7.1' }}
+      ARCHITECTURE: ${{ inputs.architecture || 'x64' }}
+      COMMANDS: ${{ github.event_name == 'pull_request' && 'jq.exe --version' || inputs.commands }}
+      TIMEOUT: ${{ inputs.timeout || 60 }}
+    steps:
+      - name: Download Manifest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $files = if ($env:MANIFEST -match '^(?:https://github\.com/microsoft/winget-pkgs/pull/)?(\d+)$') {
+            gh api "repos/microsoft/winget-pkgs/pulls/$($Matches[1])/files?per_page=100" | ConvertFrom-Json |
+              Where-Object { $_.status -ne 'removed' -and $_.filename -like '*.yaml' } |
+              Select-Object @{ Name = 'name'; Expression = { Split-Path $_.filename -Leaf } }, @{ Name = 'url'; Expression = { $_.raw_url } }
+          } elseif ($env:MANIFEST -match '^https://github\.com/([^/]+/[^/]+)/tree/(.+?)/((?:manifests|fonts)/.+?)/?$') {
+            gh api "repos/$($Matches[1])/contents/$($Matches[3])?ref=$($Matches[2])" | ConvertFrom-Json |
+              Where-Object name -like '*.yaml' | Select-Object name, @{ Name = 'url'; Expression = { $_.download_url } }
+          }
+          if (-not $files) { throw "No manifests found for $env:MANIFEST" }
+          $directory = New-Item "$env:RUNNER_TEMP\manifest" -ItemType Directory
+          New-Item "$env:RUNNER_TEMP\artifacts" -ItemType Directory | Out-Null
+          foreach ($file in $files) {
+            Invoke-WebRequest $file.url -OutFile "$directory\$($file.name)"
+            "::group::$($file.name)"
+            Get-Content "$directory\$($file.name)"
+            '::endgroup::'
+          }
+
+      - name: Install WinGet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $directory = "$env:RUNNER_TEMP\winget"
+          gh release download --repo microsoft/winget-cli --pattern '*.msixbundle' --pattern DesktopAppInstaller_Dependencies.zip --dir $directory
+          Expand-Archive "$directory\DesktopAppInstaller_Dependencies.zip" "$directory\dependencies"
+          $dependencies = (Get-ChildItem "$directory\dependencies\$env:RUNNER_ARCH" -File).FullName
+          Add-AppxPackage (Get-Item "$directory\*.msixbundle") -DependencyPath $dependencies -ForceApplicationShutdown -ForceUpdateFromAnyVersion -ErrorAction Stop
+          winget --version
+          winget settings --enable LocalManifestFiles
+          winget settings --enable LocalArchiveMalwareScanOverride
+          # winget can fail to remove MOTW on arm64 runners, so don't prompt before launching Internet zone files
+          $zone = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3'
+          New-Item $zone -Force | Out-Null
+          Set-ItemProperty $zone -Name 1806 -Type DWord -Value 0
+
+      - name: Install Package
+        timeout-minutes: 30
+        run: |
+          winget install --manifest "$env:RUNNER_TEMP\manifest" --architecture $env:ARCHITECTURE --silent --disable-interactivity --ignore-local-archive-malware-scan --accept-package-agreements --accept-source-agreements --verbose --log "$env:RUNNER_TEMP\artifacts\installer.log"
+          if ($LASTEXITCODE) { throw 'winget install exited {0} (0x{0:X8})' -f $LASTEXITCODE }
+
+      - name: Run Commands
+        if: env.COMMANDS
+        run: |
+          $artifacts = "$env:RUNNER_TEMP\artifacts"
+          $env:PATH = [Environment]::GetEnvironmentVariable('PATH', 'Machine') + ';' + [Environment]::GetEnvironmentVariable('PATH', 'User')
+          $start = Get-Date
+          $stdin = New-Item "$env:RUNNER_TEMP\stdin" -ItemType File
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+
+          $index = 0
+          $results = foreach ($line in $env:COMMANDS -split '\r?\n' | Where-Object { $_.Trim() }) {
+            $null = $line.Trim() -match '^(?:"([^"]+)"|(\S+))\s*(.*)$'
+            $name = $Matches[1] ?? $Matches[2]
+            $arguments = $Matches[3]
+            $path = (Get-Command $name -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1).Source
+            $path ??= Get-ChildItem $env:ProgramFiles, ${env:ProgramFiles(x86)}, $env:LOCALAPPDATA -Recurse -File -Filter (Split-Path $name -Leaf) -ErrorAction SilentlyContinue |
+              Select-Object -First 1 -ExpandProperty FullName
+            if (-not $path) { throw "$name not found" }
+
+            # A portable can fail through its WinGet link but work directly, as DLLs load from the link's folder
+            foreach ($exe in @($path; (Get-Item $path).ResolveLinkTarget($true).FullName) | Where-Object { $_ }) {
+              $index++
+              $output = "$artifacts\$index-stdout.txt", "$artifacts\$index-stderr.txt"
+              $parameters = @{ FilePath = $exe; PassThru = $true; RedirectStandardInput = $stdin; RedirectStandardOutput = $output[0]; RedirectStandardError = $output[1] }
+              if ($arguments) { $parameters.ArgumentList = $arguments }
+              $process = Start-Process @parameters
+              $null = $process.Handle
+              $result = if ($process.WaitForExit([int]$env:TIMEOUT * 1000)) {
+                'exit {0} (0x{0:X8})' -f $process.ExitCode
+              } else {
+                $process.Refresh()
+                $screen = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+                $bitmap = [System.Drawing.Bitmap]::new($screen.Width, $screen.Height)
+                [System.Drawing.Graphics]::FromImage($bitmap).CopyFromScreen($screen.Location, [System.Drawing.Point]::Empty, $screen.Size)
+                $bitmap.Save("$artifacts\$index.png")
+                "still running after $env:TIMEOUT s, window title '$($process.MainWindowTitle)'"
+                $process.Kill($true)
+              }
+              "### ``$exe $arguments``", "**$result**", '```', (Get-Content $output -TotalCount 50), '```', ''
+            }
+          }
+          $results | Tee-Object -Append $env:GITHUB_STEP_SUMMARY
+
+          Get-WinEvent -FilterHashtable @{ LogName = 'Application'; ProviderName = 'Application Error', 'SideBySide', '.NET Runtime'; StartTime = $start } -ErrorAction SilentlyContinue |
+            Format-List TimeCreated, ProviderName, Message
+          exit 0
+
+      - name: Upload Logs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: test-package
+          path: |
+            ${{ runner.temp }}\artifacts
+            ~\AppData\Local\Packages\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\LocalState\DiagOutputDir
