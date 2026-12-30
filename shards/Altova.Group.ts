@@ -4,6 +4,7 @@ export default {
 	'Altova.Authentic.2023.Enterprise': altova('authentic', 'AuthenticEnt', 2023),
 	'Altova.Authentic.2024.Enterprise': altova('authentic', 'AuthenticEnt', 2024),
 	'Altova.Authentic.2026.Enterprise': altova('authentic', 'AuthenticEnt', 2026),
+	'Altova.Authentic.2027.Enterprise': altova('authentic', 'AuthenticEnt', 2027),
 	'Altova.Authentic.Integration.2023': altova('authentic', 'AuthenticIntegrationPackage', 2023),
 	'Altova.Authentic.Integration.2024': altova('authentic', 'AuthenticIntegrationPackage', 2024),
 	'Altova.Authentic.Integration.2026': altova('authentic', 'AuthenticIntegrationPackage', 2026),
@@ -13,6 +14,8 @@ export default {
 	'Altova.DatabaseSpy.2024.Professional': altova('databasespy', 'DatabaseSpyProf', 2024),
 	'Altova.DatabaseSpy.2026.Enterprise': altova('databasespy', 'DatabaseSpyEnt', 2026),
 	'Altova.DatabaseSpy.2026.Professional': altova('databasespy', 'DatabaseSpyProf', 2026),
+	'Altova.DatabaseSpy.2027.Enterprise': altova('databasespy', 'DatabaseSpyEnt', 2027),
+	'Altova.DatabaseSpy.2027.Professional': altova('databasespy', 'DatabaseSpyProf', 2027),
 	'Altova.DiffDog.2023.Enterprise': altova('diffdog', 'DiffDogEnt', 2023),
 	'Altova.DiffDog.2023.Professional': altova('diffdog', 'DiffDogProf', 2023),
 	'Altova.DiffDog.2024.Enterprise': altova('diffdog', 'DiffDogEnt', 2024),
@@ -49,6 +52,7 @@ export default {
 	'Altova.MissionKit.2027.Professional': altova('missionkit', 'MissionKitProf', 2027),
 	'Altova.RaptorXMLServer.2026': altovaServer('raptorxml', 'RaptorXMLServer', 2026),
 	'Altova.RaptorXMLServer.2026.XBRL': altovaServer('raptorxml', 'RaptorXMLXBRLServer', 2026),
+	'Altova.RaptorXMLServer.2027': altovaServer('raptorxml', 'RaptorXMLServer', 2027),
 	'Altova.SchemaAgent.2023': altova('schemaagent', 'SchemaAgent', 2023),
 	'Altova.SchemaAgent.2024': altova('schemaagent', 'SchemaAgent', 2024),
 	'Altova.SchemaAgent.2026': altova('schemaagent', 'SchemaAgent', 2026),
@@ -60,6 +64,9 @@ export default {
 		build: false,
 	}),
 	'Altova.SchemaAgentServer.2026': altova('schemaagent', 'SchemaAgentServer', 2026, {
+		build: false,
+	}),
+	'Altova.SchemaAgentServer.2027': altova('schemaagent', 'SchemaAgentServer', 2027, {
 		build: false,
 	}),
 	'Altova.StyleVision.2023.Basic': altova('stylevision', 'StyleVisionBasic', 2023, {
@@ -77,6 +84,9 @@ export default {
 	}),
 	'Altova.StyleVision.2026.Enterprise': altova('stylevision', 'StyleVisionEnt', 2026),
 	'Altova.StyleVision.2026.Professional': altova('stylevision', 'StyleVisionProf', 2026),
+	'Altova.StyleVision.2027.Basic': altova('stylevision', 'StyleVisionBasic', 2027, {
+		architectures: [''],
+	}),
 	'Altova.StyleVision.2027.Enterprise': altova('stylevision', 'StyleVisionEnt', 2027),
 	'Altova.StyleVision.2027.Professional': altova('stylevision', 'StyleVisionProf', 2027),
 	'Altova.StyleVisionServer.2026': altovaServer('stylevision-server', 'StyleVisionServer', 2026),
