@@ -78,6 +78,9 @@ jobs:
           $zone = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3'
           New-Item $zone -Force | Out-Null
           Set-ItemProperty $zone -Name 1806 -Type DWord -Value 0
+          # arm64 runners can sit on the Windows setup screen, which covers the desktop in screenshots
+          Set-ItemProperty HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\OOBE -Name PrivacyConsentStatus -Type DWord -Value 1
+          Stop-Process -Name WWAHost, FirstLogonAnim -Force -ErrorAction SilentlyContinue
 
       - name: Install Package
         timeout-minutes: 30
@@ -120,6 +123,9 @@ jobs:
                 'exit {0} (0x{0:X8})' -f $process.ExitCode
               } else {
                 $process.Refresh()
+                # Windows setup leaves the Start menu open over the desktop
+                Stop-Process -Name StartMenuExperienceHost -Force -ErrorAction SilentlyContinue
+                Start-Sleep 1
                 $screen = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
                 $bitmap = [System.Drawing.Bitmap]::new($screen.Width, $screen.Height)
                 [System.Drawing.Graphics]::FromImage($bitmap).CopyFromScreen($screen.Location, [System.Drawing.Point]::Empty, $screen.Size)
