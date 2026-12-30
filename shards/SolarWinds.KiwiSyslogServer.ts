@@ -4,7 +4,7 @@ export default defineShard({
 	urls: [
 		{
 			url: 'https://www.solarwinds.com/downloads/SyslogServerFree.zip',
-			nestedInstallerMatches: [/KiwiSyslogServer.*\.exe$/],
+			nestedInstallerMatches: ['KiwiSyslogServer'],
 		},
 	],
 	state: { source: 'value', value: '{version}' },
