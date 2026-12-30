@@ -1,7 +1,0 @@
-export default defineShard({
-	strategy: 'static',
-	version: { source: 'product' },
-	urls: [
-		'https://online.mangoanimate.com/software/Mango%20Animate%20Animation%20Maker%203.0.803%20windows%20x64.exe',
-	],
-});
