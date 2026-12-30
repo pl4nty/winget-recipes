@@ -1,7 +1,7 @@
 export default defineShard({
 	strategy: 'page-match',
 	version: {
-		source: 'product',
+		source: 'display',
 	},
 	pageMatch: {
 		url: 'https://www.thorlabs.com/api/software_pages/check_updates?ItemID=upSERIES',

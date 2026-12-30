@@ -1,20 +1,27 @@
 export default defineShard({
 	strategy: async () => {
+		const response = await fetch('https://edgeupdates.microsoft.com/api/products');
+		const products = (await response.json()) as {
+			Product: string;
+			Releases: { Platform: string; Architecture: string; ProductVersion: string }[];
+		}[];
+		const release = products
+			.find((product) => product.Product === 'Stable')
+			?.Releases.find((item) => item.Platform === 'Windows' && item.Architecture === 'x64');
+		if (!release) throw new Error('No stable release for Windows x64');
+
 		const links = await Promise.all(
-			[
-				'https://go.microsoft.com/fwlink/?linkid=2099617',
-				'https://go.microsoft.com/fwlink/?linkid=2124701',
-				'https://go.microsoft.com/fwlink/?linkid=2099616',
-			].map(async (url) => {
-				const response = await fetch(url, { redirect: 'manual' });
-				const location = response.headers.get('location');
-				if (!location) throw new Error(`No redirect from ${url}`);
-				return new URL(location, url).href;
+			['2099617', '2124701', '2099616'].map(async (id) => {
+				const redirect = await fetch(`https://go.microsoft.com/fwlink/?linkid=${id}`, {
+					redirect: 'manual',
+				});
+				const location = redirect.headers.get('location');
+				if (!location) throw new Error(`No redirect for link ${id}`);
+				return location;
 			}),
 		);
 
-		return { version: links[0]!, data: { links } };
+		return { version: release.ProductVersion, data: { links } };
 	},
-	version: { source: 'product' },
 	urls: ({ data: { links } }) => links,
 });

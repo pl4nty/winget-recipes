@@ -1,7 +1,8 @@
 export default defineShard({
-	strategy: 'static',
-	version: {
-		source: 'display',
+	strategy: 'page-match',
+	pageMatch: {
+		url: 'https://dotnet.microsoft.com/en-us/download/dotnet-framework',
+		regex: /\.NET Framework (4\.6\.\d)/,
 	},
 	urls: [
 		{

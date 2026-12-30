@@ -1,11 +1,6 @@
+import { latestVCRedist } from '../../scripts/shards-lib/VCRedist';
+
 export default defineShard({
-	strategy: 'redirect-match',
-	version: {
-		source: 'product',
-	},
-	redirectMatch: {
-		url: ['https://aka.ms/vc14/vc_redist.x86.exe'],
-		regex: /VC_redist\.x(\d+(?:[._-]\d+)*)/i,
-		maxRedirects: 2,
-	},
+	strategy: () => latestVCRedist('x86'),
+	urls: ['{data.url}'],
 });
