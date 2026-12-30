@@ -5,6 +5,7 @@ export default defineShard({
 		repo: 'unsloth',
 		method: 'api-list',
 		kind: 'all',
+		tagRegex: /^v(?=\d)/,
 	},
 	urls: [
 		'https://github.com/unslothai/unsloth/releases/download/v{version}/Unsloth-Desktop-Windows-x64.exe',
