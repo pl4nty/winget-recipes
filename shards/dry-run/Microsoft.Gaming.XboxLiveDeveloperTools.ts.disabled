@@ -1,7 +1,0 @@
-export default defineShard({
-	strategy: 'static',
-	version: { source: 'product' },
-	urls: [
-		'https://download.microsoft.com/download/29cd95cd-65a5-47c4-871a-7ab1887fa578/XboxLiveTools-2610-20261208.zip',
-	],
-});

@@ -1,5 +1,0 @@
-import { nextVersion } from '../../scripts/shards-lib/nextVersion';
-
-export default nextVersion('Meituan.CatPaw', (version) => [
-	`https://s3plus.meituan.net/catpaw-external-resources/ide/win32-x64/stable/${version}/catpaw-193dd236.exe`,
-]);

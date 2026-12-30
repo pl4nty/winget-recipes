@@ -1,5 +1,0 @@
-export default defineShard({
-	strategy: 'static',
-	version: { source: 'product' },
-	urls: ['https://app-dl.ima.qq.com/win_channel/ima.copilot_win_x64_1018_2.7.1_5550.exe'],
-});

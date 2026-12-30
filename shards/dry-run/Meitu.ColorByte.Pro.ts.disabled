@@ -1,5 +1,0 @@
-import { nextVersion } from '../../scripts/shards-lib/nextVersion';
-
-export default nextVersion('Meitu.ColorByte.Pro', (version) => [
-	`https://yunxiu-dl.meitudata.com/electron/colorbyte/${version}/8341/MeituYunxiu${version}.exe`,
-]);
