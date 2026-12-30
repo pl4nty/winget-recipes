@@ -3,7 +3,7 @@ export default defineShard({
 	github: {
 		owner: 'enbraining',
 		repo: 'ncp-nuke',
-		method: 'api-latest',
+		method: 'api-sort',
 		assetRegex: /^(?!.*(?:darwin|mac|linux|android)).*\.msi$/i,
 	},
 });
