@@ -48,3 +48,32 @@ export const gearAppx = (project: string) =>
 		},
 		urls: ({ data: { url } }) => [url],
 	});
+
+const gearVersion = /VERSION_MAJOR "(\d+)"[^]*?VERSION_MINOR "(\d+)"[^]*?VERSION_MICRO "(\d+)"/;
+
+// CI installers have no version in them, so it comes from the CMakeLists.txt of the branch.
+// `branch` is a branch name, or a regex for the newest folder of that form.
+export const ciInstaller = (
+	project: string,
+	branch: string | RegExp = 'master',
+	versionRegex = gearVersion,
+) =>
+	defineShard({
+		strategy: async () => {
+			const root = `https://cdn.kde.org/ci-builds/${project}/`;
+			const name = typeof branch === 'string' ? branch : await newestFolder(root, branch);
+			const folder = `${root}${name}/windows/`;
+			const {
+				groups: [file],
+			} = Anthelion.match(
+				await read(folder),
+				/href="([^"]+-windows-cl-msvc\d+-x86_64\.exe)"/,
+				`No installer in ${folder}`,
+			);
+			const cmake = `https://invent.kde.org/${project}/-/raw/${name.replace('release-', 'release/')}/CMakeLists.txt`;
+			const { groups } = Anthelion.match(await read(cmake), versionRegex, `No version in ${cmake}`);
+
+			return { version: groups.join('.'), data: { url: `${folder}${file}` } };
+		},
+		urls: ({ data: { url } }) => [url],
+	});
