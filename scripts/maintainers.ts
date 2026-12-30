@@ -6,8 +6,6 @@ import { $ } from 'bun';
 import Papa from 'papaparse';
 
 const CSV = 'maintainers.csv';
-// The last version of the list in which winget-pkgs moderators recorded who submits a package. winget-pkgs no longer has the file.
-const VALIDATION = 'microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv';
 
 async function checkout(repo: string, paths: string[]) {
 	const dir = await mkdtemp(join(tmpdir(), 'maintainers-'));
@@ -114,21 +112,6 @@ async function owners() {
 	return ids;
 }
 
-// 'must' rows reserve a package for the listed logins, even when they send updates by hand. 'auto' rows are updated automatically.
-async function validation() {
-	const response = await fetch(`https://raw.githubusercontent.com/${VALIDATION.replace('/blob/', '/')}`);
-	if (!response.ok) throw new Error(`${response.url} answered ${response.status}`);
-	return Papa.parse<string[]>(await response.text())
-		.data.map(([id = '', logins = '', strictness, updateType], index) => ({
-			id: id.trim(),
-			// '(Microsoft)' is any Microsoft account.
-			logins: logins.replace(/[()]/g, '').split('/').filter(Boolean),
-			reserved: strictness === 'must' || updateType === 'auto',
-			evidence: `https://github.com/${VALIDATION}#L${index + 1}`,
-		}))
-		.filter(({ logins, reserved }) => logins.length && reserved);
-}
-
 const bots = {
 	...Object.fromEntries(Object.entries(await owners()).map(([login, ids]) => [login, async () => ids])),
 	spectopo: dumplings,
@@ -154,16 +137,12 @@ await Promise.all(
 	}),
 );
 
-// Every other login is added by hand, with evidence.
+// Every other login is added by hand, with evidence. The rows that pl4nty approved as a one-off exception stay as they are.
 const previous = await readFile(CSV, 'utf8').catch(() => '');
 for (const [id, maintainers = '', evidence] of Papa.parse<string[]>(previous, { skipEmptyLines: true }).data.slice(1)) {
-	const logins = maintainers.split(';').filter((login) => login && !(login in bots));
-	if (!id || !evidence || !logins.length || evidence.includes(VALIDATION)) continue;
-	for (const login of logins) row(id).maintainers.add(login);
-	row(id).evidence = evidence;
-}
-for (const { id, logins, evidence } of await validation()) {
-	if (row(id).evidence) continue;
+	const exception = evidence?.startsWith('One-off exception ');
+	const logins = maintainers.split(';').filter((login) => login && (exception || !(login in bots)));
+	if (!id || !evidence || !logins.length) continue;
 	for (const login of logins) row(id).maintainers.add(login);
 	row(id).evidence = evidence;
 }

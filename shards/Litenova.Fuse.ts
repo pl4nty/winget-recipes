@@ -1,4 +1,3 @@
-// Releases after 4.4.0 have no Windows installer.
 export default defineShard({
 	strategy: 'github-release',
 	github: {

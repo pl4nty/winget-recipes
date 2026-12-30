@@ -31,9 +31,9 @@ PackageIdentifier,Maintainers,Evidence
 2218164692.FridaGUIHelper,spectopo,
 2716190547.ZMark,spectopo,
 296711867.Amy-PPT-Agent,spectopo,
-2BrightSparks.SyncBackFree,2BrightSparks,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L2
-2BrightSparks.SyncBackPro,2BrightSparks,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L3
-2BrightSparks.SyncBackSE,2BrightSparks,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L4
+2BrightSparks.SyncBackFree,2BrightSparks,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L2
+2BrightSparks.SyncBackPro,2BrightSparks,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L3
+2BrightSparks.SyncBackSE,2BrightSparks,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L4
 2BrightSparks.UndeleteOnClick,pl4nty,
 2dust.v2rayN,pl4nty,
 2fa0.Xylring,spectopo,
@@ -888,7 +888,7 @@ Aptivi.Nitrocid.0.2.1.x,pl4nty,
 AptosCore.aptos,UnownBot,
 AQBot.AQBot,spectopo,
 aqtq314.Vogen,pl4nty,
-aquaproj.aqua,suzuki-shunsuke,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L12
+aquaproj.aqua,suzuki-shunsuke,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L12
 AquaSecurity.Trivy,damn-good-b0t,
 Aquashot.Aquashot,Aquaspaces,https://github.com/Aquaspaces/aquashot/blob/master/.github/workflows/winget.yml
 ar51an.iPerf3,pl4nty,
@@ -992,7 +992,7 @@ ArtemChepurnyi.Keyguard,spectopo,
 Artempyanykh.Marksman,pl4nty,
 Artha.Artha,pl4nty,
 arthjean.PaneFlow,spectopo,
-Articulate.Articulate360,Articulate;UnownBot,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L14
+Articulate.Articulate360,Articulate;UnownBot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L14
 Artikash.Textractor,pl4nty,
 ArtisteerLimited.Nicepage,pl4nty,
 ArtisticStyle.ArtisticStyle,UnownBot,
@@ -1034,7 +1034,7 @@ Asep1582.GTN-Easymode,pl4nty,
 Aserto.Check2Decision,pl4nty,
 Aserto.CLI,pl4nty,
 Aserto.DSLoad,damn-good-b0t,
-Aserto.Topaz,gertd,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L16
+Aserto.Topaz,gertd,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L16
 ASGARDEXMaintainers.ASGARDEX,damn-good-b0t,
 Ashampoo.AshampooApp,pl4nty,
 asheroto.MessagesforWeb,damn-good-b0t,
@@ -1319,7 +1319,6 @@ Baidu.SwanIDE,spectopo,
 Baidu.TeraBox,spectopo,
 BaileyBrown.cppcryptfs,pl4nty,
 BakkerElkhuizen.WorkAndMove,spectopo,
-BakkesMod.BakkesMod,BakkesMod,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L19
 BalanceBalls.Nekot,spectopo,
 BalazsTihanyi.NClass,pl4nty,
 BaldBeardedBuilder.WeatherforCommandPalette,michaeljolley-ops,https://github.com/baldbeardedbuilder/WeatherExtension/blob/main/.github/workflows/release.yml
@@ -1648,7 +1647,7 @@ BlazAlgoSystems.MarkMyVODLite,pl4nty,
 BlazekWasTaken.timesheet-tray-net,pl4nty,
 BleachBit.BleachBit,spectopo,
 BlenderFoundation.Blender,spectopo,
-BlenderFoundation.Blender.LTS,EGuillemot,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L23
+BlenderFoundation.Blender.LTS,EGuillemot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L23
 BlenderFoundation.Blender.LTS.4.2,pl4nty,
 BlenderFoundation.Blender.LTS.4.5,pl4nty,
 BleuBleu.FamiStudio,pl4nty,
@@ -1671,7 +1670,7 @@ Bloomberg.BloombergOfficeTools,spectopo,
 Bloomberg.BloombergTerminal,spectopo,
 BloopAI.VibeKanban,spectopo,
 Bloret.Launcher,damn-good-b0t,
-bloznelis.typioca,bloznelis,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L24
+bloznelis.typioca,bloznelis,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L24
 Bluebeam.BluebeamOCR.21,spectopo,
 Bluebeam.Revu.20,pl4nty,
 Bluebeam.Revu.21,spectopo,
@@ -2431,7 +2430,7 @@ Codice.PlasticSCM.CloudEdition,pl4nty,
 Codice.PlasticSCM.Enterprise,pl4nty,
 CodingKiwi.graSSHopper,pl4nty,
 CodingWondersSoftware.DISMTools.Preview,pl4nty,
-CodingWondersSoftware.DISMTools.Stable,CodingWonders,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L33
+CodingWondersSoftware.DISMTools.Stable,CodingWonders,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L33
 CoenFin.AuditfileConverterAndAnalyser,spectopo,
 CoenFin.BankStatementAnalyser,spectopo,
 CoenFin.MT940Creator,spectopo,
@@ -3387,14 +3386,14 @@ DucFabulous.UltraViewer,spectopo,
 DuckDB.cli,pl4nty,
 DuckDuckGo.DesktopBrowser,spectopo,
 DuckDuckGo.DesktopBrowser.Preview,spectopo,
-DuckStudio.ChineseGit,DuckDuckStudio;Luna-Grace;fjwxzde,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L46
+DuckStudio.ChineseGit,DuckDuckStudio;Luna-Grace;fjwxzde,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L46
 DuckStudio.FCM,pl4nty,
-DuckStudio.FufuDevTools,DuckDuckStudio;Luna-Grace;fjwxzde,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L47
-DuckStudio.FufuTools,DuckDuckStudio;Luna-Grace;fjwxzde,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L48
-DuckStudio.GitHubLabelsManager,DuckDuckStudio,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L49
-DuckStudio.GitHubView,DuckDuckStudio,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L50
-DuckStudio.GitHubView.Nightly,DuckDuckStudio,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L51
-DuckStudio.Sundry,DuckDuckStudio,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L52
+DuckStudio.FufuDevTools,DuckDuckStudio;Luna-Grace;fjwxzde,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L47
+DuckStudio.FufuTools,DuckDuckStudio;Luna-Grace;fjwxzde,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L48
+DuckStudio.GitHubLabelsManager,DuckDuckStudio,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L49
+DuckStudio.GitHubView,DuckDuckStudio,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L50
+DuckStudio.GitHubView.Nightly,DuckDuckStudio,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L51
+DuckStudio.Sundry,DuckDuckStudio,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L52
 DuckWeb.md2html,pl4nty,
 Dukotah.hv,spectopo,
 dumbasPL.CSGOAccountChecker,pl4nty,
@@ -3684,7 +3683,7 @@ EligianLabs.PIICrawler,spectopo,
 EligianLabs.PIICrawlerCLI,spectopo,
 Elinesoft.XTester,pl4nty,
 Elitech.ElitechLogWin,spectopo,
-EliWeitzman.ETT,eliweitzman,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L57
+EliWeitzman.ETT,eliweitzman,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L57
 EliWeitzman.ETT-Admin,pl4nty,
 Elixir.Elixir,pl4nty,
 ElJoshua08.KeyForge,pl4nty,
@@ -3733,7 +3732,7 @@ emuell.restic-browser,emuell,https://github.com/emuell/restic-browser/blob/maste
 eMule.eMule,pl4nty,
 eMule.eMule.community,spectopo,
 emullernl.Abundio,spectopo,
-Emurasoft.EmEditor,spectopo;yutakaemura,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L58
+Emurasoft.EmEditor,spectopo;yutakaemura,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L58
 EnarxProject.enarx,pl4nty,
 EnCroissant.EnCroissant,pl4nty,
 endcloud.OnetabRe,spectopo,
@@ -4047,8 +4046,8 @@ Fenrirthviti.obs-virtual-cam,pl4nty,
 Fenzhi.tagLyst,spectopo,
 Feodor2.Mypal,damn-good-b0t,
 feraxhp.grp,pl4nty,
-Ferdium.Ferdium,Alphrag,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L61
-Ferdium.Ferdium.Nightly,Alphrag,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L62
+Ferdium.Ferdium,Alphrag,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L61
+Ferdium.Ferdium.Nightly,Alphrag,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L62
 Feridoun.MeetingRecorder,pl4nty,
 Feritzcan2.TermLoop,spectopo,
 FernandoDePaulaZamboni.DiarioAcessivel,pl4nty,
@@ -4069,7 +4068,7 @@ Figma.Figma,spectopo,
 Figma.FigmaAgent,spectopo,
 Fiji.ImageJ,pl4nty,
 Filamental.Filamental,UnownBot;damn-good-b0t,
-File-New-Project.EarTrumpet,riverar,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L63
+File-New-Project.EarTrumpet,riverar,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L63
 FileBrowser.FileBrowser,spectopo,
 FileCloud.FileCloudDrive,pl4nty,
 Filedini.Filedini,pl4nty,
@@ -4080,7 +4079,7 @@ FilenCloud.Filen-cli,damn-good-b0t,
 FilenCloud.FilenSync,pl4nty,
 FileOpen.Client,pl4nty,
 FileOpenSystems.FileOpenClient,pl4nty,
-FilesCommunity.Files,Josh65-2201;yair100,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L64
+FilesCommunity.Files,Josh65-2201;yair100,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L64
 FileVoyager.FileVoyager,pl4nty,
 filips.FirefoxPWA,filips123,https://github.com/filips123/PWAsForFirefox/blob/main/.github/workflows/native.yaml
 FiloSottile.age,pl4nty,
@@ -4371,7 +4370,7 @@ Gainward.EXPERTool,pl4nty,
 gajju44.ZNinja,pl4nty,
 galacius.Galacius,pl4nty,
 GALOP.WinMenu2Beletrik,pl4nty,
-GalvanizeInc.GalvanizeCirrus,andrewsingley-glv,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L69
+GalvanizeInc.GalvanizeCirrus,andrewsingley-glv,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L69
 GAM-Team.gam.Portable,damn-good-b0t,
 GAM-Team.GotYourBack,damn-good-b0t,
 Gamani.GIFMovieGear,pl4nty,
@@ -4570,16 +4569,13 @@ GitTools.GitVersion,pl4nty,
 GitTower.GitFlowNext,alexrinass,https://github.com/gittower/git-flow-next/blob/main/.github/workflows/release.yml
 gittuf.git-remote-gittuf,pl4nty,
 gittuf.gittuf,pl4nty,
-GiulioSorrentino.astroni,numerunix,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L72
-GiulioSorrentino.Backgrounds,numerunix,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L73
-GiulioSorrentino.BackgroundsOtto,numerunix,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L74
-GiulioSorrentino.CBriscola.WPF,numerunix,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L75
+GiulioSorrentino.CBriscola.WPF,numerunix,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L75
 GiulioSorrentino.Diario.Avalonia,pl4nty,
 GiulioSorrentino.IlFortunedinumerone,pl4nty,
-GiulioSorrentino.numeronesfortuneinavalonia,numerunix,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L76
+GiulioSorrentino.numeronesfortuneinavalonia,numerunix,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L76
 GiulioSorrentino.numeronesoeminformations,pl4nty,
 GiulioSorrentino.wheelofnumfortune.avalonia,damn-good-b0t,
-GiulioSorrentino.WinDateFrom,numerunix,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L77
+GiulioSorrentino.WinDateFrom,numerunix,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L77
 GiulioSorrentino.wxBriscola,pl4nty,
 Giuspen.Cherrytree,pl4nty,
 Gjlumsden.Copilocal,gjlumsden,https://github.com/garylumsden/copilocal/blob/main/.github/workflows/release.yml
@@ -4736,12 +4732,11 @@ Google.WorkspaceCLI,UnownBot,
 Google.WorkspaceSyncForMicrosoftOutlook,spectopo,
 gopass.gopass,pl4nty,
 gopass.gopass-jsonapi,pl4nty,
-goplus.gop,cpunion,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L80
 goplus.xgo,damn-good-b0t,
 goptics.vizb,pl4nty,
 GoreCode.GoreGraph,gorecodecom,https://github.com/gorecodecom/goregraph/blob/main/.goreleaser.yaml
-goreleaser.goreleaser,caarlos0,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L81
-goreleaser.goreleaser-pro,caarlos0,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L82
+goreleaser.goreleaser,caarlos0,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L81
+goreleaser.goreleaser-pro,caarlos0,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L82
 goreleaser.mcp,goreleaserbot,https://github.com/goreleaser/mcp/blob/main/.goreleaser.yaml
 goreleaser.nfpm,goreleaserbot,https://github.com/goreleaser/nfpm/blob/main/.goreleaser.yml
 GorillaDevs.Ferium,pl4nty,
@@ -4901,7 +4896,7 @@ h2depot.clipls,pl4nty,
 H2IK.JoystickGremlin,pl4nty,
 H3C.H3CShare,spectopo,
 h3poteto.fedistar,damn-good-b0t,
-h3poteto.whalebird-desktop,damn-good-b0t;itsAdee,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L86
+h3poteto.whalebird-desktop,damn-good-b0t;itsAdee,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L86
 HaBaDEDE.Peek,pl4nty,
 haberwooki.LiveCaptions,damn-good-b0t,
 habrmnc.bilet,pl4nty,
@@ -5366,7 +5361,7 @@ iChemLabs.ChemDoodle,spectopo,
 iChemLabs.ChemDoodle3D,spectopo,
 iChemLabs.ChemScribble,spectopo,
 icloudza.ScreenFerry,spectopo,
-IcoFXSoftware.icofx,Dvd-Znf,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L92
+IcoFXSoftware.icofx,Dvd-Znf,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L92
 Icons8.Lunacy,spectopo,
 IconsetCreative.Iconset,pl4nty,
 icsharpcode.ILSpy,UnownBot;damn-good-b0t,
@@ -5394,7 +5389,6 @@ idleberg.ardent,damn-good-b0t,
 idleberg.hashman,pl4nty,
 idleberg.krampus,pl4nty,
 "IDMComputerSolutions,Inc.UltraEdit",pl4nty,
-IDMComputerSolutionsInc.UltraEdit,jmoerdyk;jpickle-idera,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L93
 IDmelon.IDmelonPairingTool,spectopo,
 idrassi.HashCheckShellExtension,pl4nty,
 IDrive.IDrive,pl4nty,
@@ -5431,7 +5425,7 @@ Igneus.SprinklerFitterCalculator,spectopo,
 IgniteRealtime.Openfire,spectopo,
 IgniteRealtime.Spark,spectopo,
 igoogolx.itun2socks,damn-good-b0t,
-igoogolx.lux,damn-good-b0t;igoogolx,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L95
+igoogolx.lux,damn-good-b0t;igoogolx,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L95
 IgorAlexandrov.Tabletist,spectopo,
 IgorBayerl.nanovision,IgorBayerl,https://github.com/IgorBayerl/nanovision/blob/main/.github/workflows/winget.yml
 igorls.context-builder,pl4nty,
@@ -5603,7 +5597,7 @@ iOfficeAI.OfficeCLI,spectopo,
 iOSGods.Sideloadly,pl4nty,
 iPAGet.iPAGet,spectopo,
 ipatalas.AppSwitcher,ipatalas,https://github.com/ipatalas/app-switcher/blob/main/.github/workflows/publish.yml
-IPEP.Scantailor-Experimental,plzombie,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L99
+IPEP.Scantailor-Experimental,plzombie,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L99
 IPEVO.Annotator,spectopo,
 IPEVO.CamControl,spectopo,
 IPEVO.Visualizer,spectopo,
@@ -5620,7 +5614,7 @@ IPU.SimpleOneStageCO2Cycle,spectopo,
 IPVanish.IPVanish,spectopo,
 IPVanish.SugarSync,spectopo,
 iQIYI.GeePlayer,spectopo,
-iQIYI.iQIYI,kingcean;spectopo,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L100
+iQIYI.iQIYI,kingcean;spectopo,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L100
 IQM2.MinuteTraq,spectopo,
 iqnite.msix-no-cert,pl4nty,
 IRCCloud.IRCCloud,pl4nty,
@@ -5785,12 +5779,11 @@ Jamovi.Desktop.Current,pl4nty,
 Jamovi.Desktop.Solid,pl4nty,
 JAMSoftware.FileList,pl4nty,
 JAMSoftware.HeavyLoad,pl4nty,
-JAMSoftware.JAMSoftware.UltraSearch,JAMSoftwareAutomatedTasks,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L103
-JAMSoftware.TreeSize,JAMSoftwareAutomatedTasks,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L104
+JAMSoftware.TreeSize,JAMSoftwareAutomatedTasks,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L104
 JAMSoftware.TreeSize.Free,pl4nty,
 JAMSoftware.UltraSearch,pl4nty,
 Jan.Jan,spectopo,
-JanDeDobbeleer.OhMyPosh,JanDeDobbeleer,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L105
+JanDeDobbeleer.OhMyPosh,JanDeDobbeleer,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L105
 JanetLang.Janet,pl4nty,
 JanFiala.PSPad.x64,spectopo,
 JanFiala.PSPad.x86,spectopo,
@@ -6101,8 +6094,8 @@ JqyModi.CodexMultiLauncher,spectopo,
 JReleaser.jreleaser,damn-good-b0t,
 JRiver.MediaCenter,pl4nty,
 JRpersonal.STReborn,pl4nty,
-JRSoftware.InnoSetup,jordanrussell;martijnlaan,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L132
-JRSoftware.InnoSetup.7,jordanrussell;martijnlaan,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L133
+JRSoftware.InnoSetup,jordanrussell;martijnlaan,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L132
+JRSoftware.InnoSetup.7,jordanrussell;martijnlaan,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L133
 JS8Call-improved.JS8Call-improved,spectopo,
 jsdelivr.Globalping,jimaek,https://github.com/jsdelivr/globalping-cli/blob/master/.github/workflows/release.yml
 Jsoftware.J.9.03,pl4nty,
@@ -6138,7 +6131,7 @@ JumpCloud.PasswordManager,pl4nty,
 jumppad.jumppad,pl4nty,
 JunctionNetworks.OnSIP,spectopo,
 JuneFabrics.PdaNet,pl4nty,
-junegunn.fzf,junegunn,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L134
+junegunn.fzf,junegunn,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L134
 JuneLeGency.dexfinder,spectopo,
 jungdosa.QuotaDock,jungdosa,https://github.com/microsoft/winget-pkgs/pull/465884
 junjieqin.PicViewer,pl4nty,
@@ -6185,7 +6178,7 @@ Kafan.MiniBrowser,spectopo,
 kagg886.Pixiv-MultiPlatform,damn-good-b0t,
 kaieye.StudiumX,spectopo,
 KaiKramer.KeyStoreExplorer,spectopo,
-kairoaraujo.tufie,kairoaraujo,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L135
+kairoaraujo.tufie,kairoaraujo,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L135
 Kaitai.StructCompiler,pl4nty,
 Kaizen3C.KaizenCLI,pl4nty,
 Kajitsy.Emilia,damn-good-b0t,
@@ -6339,7 +6332,7 @@ keakon.Chord,spectopo,
 keathmilligan.stunt,pl4nty,
 keathmilligan.unfk,pl4nty,
 Kebler.Kebler,pl4nty,
-Keboola.KeboolaCLI,KeboolaAsCodeBot,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L136
+Keboola.KeboolaCLI,KeboolaAsCodeBot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L136
 KeePassRDP.KeePassRDP,pl4nty,
 KeePassXCTeam.KeePassXC,spectopo,
 KeeperSecurity.Commander,damn-good-b0t,
@@ -6522,7 +6515,7 @@ kramo.Cartridges,damn-good-b0t,
 KraXen72.crankshaft,pl4nty,
 KreativAnders.FinanzGecko,pl4nty,
 Krekel81.Netorizer,pl4nty,
-krishisrani.appel,krishisrani61,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L141
+krishisrani.appel,krishisrani61,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L141
 KristenMcWilliam.Nyrna,spectopo,
 KristianKiel.BILLEVO,pl4nty,
 kristofferR.IPTVChecker,damn-good-b0t,
@@ -6718,7 +6711,7 @@ Lenovo.LeCloud,spectopo,
 Lenovo.QuickClean,spectopo,
 Lenovo.ServiceBridge,pl4nty,
 Lenovo.SLBrowser,spectopo,
-Lenovo.SystemUpdate,philjorgensen,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L143
+Lenovo.SystemUpdate,philjorgensen,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L143
 LenovoLegionToolkitTeam.LenovoLegionToolkit,spectopo,
 Leochens.DomainBuddy,spectopo,
 LeoKlaus.HeadsetControl-GUI,pl4nty,
@@ -6767,7 +6760,7 @@ LibreKeys.PicoForge,spectopo,
 LibrePCB.LibrePCB,spectopo,
 LibrePCB.LibrePCB.Preview,pl4nty,
 LibreSpeed.librespeed-cli,UnownBot,
-Libretro.RetroArch,fpscan,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L144
+Libretro.RetroArch,fpscan,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L144
 LibrevaultTeam.Librevault,pl4nty,
 LibreWolf.LibreWolf,spectopo,
 librun.ha-backup-tool,pl4nty,
@@ -6800,7 +6793,7 @@ limboprog.TaseDeck,pl4nty,
 Lime.Lime,spectopo,
 Lin-Feng-Liu.YesterFold,spectopo,
 lin-ycv.EverythingCmdPal,pl4nty,
-lin-ycv.EverythingPowerToys,lin-ycv,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L145
+lin-ycv.EverythingPowerToys,lin-ycv,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L145
 Linakesi.LazyCatCloud,spectopo,
 Line6.Line6Monkey,pl4nty,
 LinearOrbit.Linear,spectopo,
@@ -7043,7 +7036,7 @@ LupoPenSuite.DropIt,pl4nty,
 luqiangbo.DockMapper,pl4nty,
 LuqP2.ImageMetaHub,pl4nty,
 Luttik.FastAction,pl4nty,
-LutzRoeder.Netron,damn-good-b0t;lutzroeder,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L148
+LutzRoeder.Netron,damn-good-b0t;lutzroeder,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L148
 LuxTrust.LuxTrustMiddleware,spectopo,
 Luxview.AgainstMe,pl4nty,
 luynrs.justray,luynrs,https://github.com/luynrs/justray/blob/main/.goreleaser.yaml
@@ -7173,7 +7166,7 @@ Maprika.MaprikaMapDesigner,pl4nty,
 MapTiler.MapTilerEngine,pl4nty,
 maqibin.MDXNotes,spectopo,
 mar10.pyftpsync,pl4nty,
-mar10.stressor,mar10,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L150
+mar10.stressor,mar10,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L150
 mar10.wsgidav,pl4nty,
 mar1mo-41414.MineScale,pl4nty,
 mar1mo-41414.ore2ca,pl4nty,
@@ -7483,8 +7476,6 @@ Microsoft.16BitInstallShieldSupport,pl4nty,
 Microsoft.365CompanionApps,UnownBot,
 Microsoft.AccessDatabaseEngine.2016,spectopo,
 Microsoft.AccessDatabaseEngine2016,pl4nty,
-Microsoft.Accessibility,DaveTryon,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L154
-Microsoft.AccessibilityInsights,DaveTryon,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L155
 Microsoft.AccountLockoutStatus,pl4nty,
 Microsoft.AdvertisingEditor,spectopo,
 Microsoft.AIShell,spectopo,
@@ -7498,7 +7489,7 @@ Microsoft.AppLockerPolicyConverter,pl4nty,
 Microsoft.Aspire,pl4nty,
 Microsoft.ASRTestTool,pl4nty,
 Microsoft.AxeWindows,pl4nty,
-Microsoft.Azd,azure-sdk,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L156
+Microsoft.Azd,azure-sdk,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L156
 Microsoft.Azure.ADConnectSyncDocumenter,pl4nty,
 Microsoft.Azure.aks-engine-azurestack,pl4nty,
 Microsoft.Azure.ArcSetup,UnownBot,
@@ -7521,8 +7512,7 @@ Microsoft.Azure.QuickReview,Azure,https://github.com/Azure/azqr/blob/main/.githu
 Microsoft.Azure.StorageEmulator,pl4nty,
 Microsoft.Azure.StorageExplorer,pl4nty,
 Microsoft.Azure.TemplateAnalyzer,damn-good-b0t,
-Microsoft.AzureCLI,Microsoft;UnownBot,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L158
-Microsoft.AzureDataStudio,Charles-Gagnon;Microsoft;erpett,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L159
+Microsoft.AzureCLI,Microsoft;UnownBot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L158
 Microsoft.AzureDevOpsOfficeIntegration.2019,pl4nty,
 Microsoft.AzureMonitorAgent,spectopo,
 Microsoft.Bicep,spectopo,
@@ -7542,7 +7532,6 @@ Microsoft.DataTools.IntegrationServices,pl4nty,
 Microsoft.DebugDiag,pl4nty,
 Microsoft.DefenderForCloud.CLI,pl4nty,
 Microsoft.DependencyAgent,spectopo,
-Microsoft.DevHome,Microsoft;cinnamon-msft,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L160
 Microsoft.DevSkim.CLI.DotNetTool,pl4nty,
 Microsoft.DevSkim.CLI.LibraryPackage,pl4nty,
 Microsoft.devtunnel,pl4nty,
@@ -7553,7 +7542,7 @@ Microsoft.DirectX.ToolKit.MakeSpriteFont,pl4nty,
 Microsoft.DirectX.ToolKit.XWBTool,pl4nty,
 Microsoft.DirectX.UVAtlas,pl4nty,
 Microsoft.DiskSpd,UnownBot,
-Microsoft.DotNet.*,Microsoft;dotnet-winget-bot;esrp-winget-prod[bot];mthalman,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L162
+Microsoft.DotNet.*,Microsoft;dotnet-winget-bot;esrp-winget-prod[bot];mthalman,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L162
 Microsoft.DotNet.InstallManager,spectopo,
 Microsoft.DotNet.UninstallTool,damn-good-b0t,
 Microsoft.DSC,pl4nty,
@@ -7584,7 +7573,7 @@ Microsoft.Gaming.XBOXDeveloperCLI.*,esrp-winget-prod[bot],
 Microsoft.Gaming.XboxLiveDeveloperTools.*,esrp-winget-prod[bot],
 Microsoft.Garnet.DN8,damn-good-b0t,
 Microsoft.Garnet.DN9,damn-good-b0t,
-Microsoft.Git,Microsoft,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L163
+Microsoft.Git,Microsoft,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L163
 Microsoft.GlobalSecureAccessClient.*,esrp-winget-prod[bot],
 Microsoft.HIDTools.Waratah,pl4nty,
 Microsoft.HwpConverter,pl4nty,
@@ -7648,10 +7637,10 @@ Microsoft.PowerAutomateDesktop,spectopo,
 Microsoft.PowerBI,spectopo,
 Microsoft.PowerBIReportBuilder,pl4nty,
 Microsoft.PowerBIReportServer,spectopo,
-Microsoft.PowerShell,Microsoft;anamnavi,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L167
+Microsoft.PowerShell,Microsoft;anamnavi,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L167
 Microsoft.PowerShell.*,esrp-winget-prod[bot],
-Microsoft.PowerShell.Preview,Microsoft;anamnavi,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L168
-Microsoft.PowerToys,Microsoft;consvc;crutkas;yeelam-gordon,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L169
+Microsoft.PowerShell.Preview,Microsoft;anamnavi,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L168
+Microsoft.PowerToys,Microsoft;consvc;crutkas;yeelam-gordon,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L169
 Microsoft.ProfileExplorer,pl4nty,
 Microsoft.ProjectMyScreen,pl4nty,
 Microsoft.ProjectTelescope,pl4nty,
@@ -7674,7 +7663,7 @@ Microsoft.ServiceFabricSDK,pl4nty,
 Microsoft.SetupDiag,pl4nty,
 Microsoft.ShellUse,pl4nty,
 Microsoft.SmartDump,pl4nty,
-Microsoft.Sqlcmd,Microsoft;damn-good-b0t,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L170
+Microsoft.Sqlcmd,Microsoft;damn-good-b0t,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L170
 Microsoft.SQLServer.2012.NativeClient,pl4nty,
 Microsoft.SQLServer.2019.Developer,pl4nty,
 Microsoft.SQLServer.2025.Developer,pl4nty,
@@ -7682,7 +7671,7 @@ Microsoft.SQLServer.2025.Express,pl4nty,
 Microsoft.SQLServer.OLEDBDriver.18,spectopo,
 Microsoft.SQLServer.OLEDBDriver.19,spectopo,
 Microsoft.SQLServer.RMLUtilities,pl4nty,
-Microsoft.SQLServerManagementStudio,Microsoft,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L174
+Microsoft.SQLServerManagementStudio,Microsoft,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L174
 Microsoft.SurfaceApp,UnownBot,
 Microsoft.SurfaceHubRecoveryTool,pl4nty,
 Microsoft.SymCryptUnitTest,UnownBot,
@@ -7740,7 +7729,7 @@ Microsoft.VCRedist.2015+.x64,spectopo,
 Microsoft.VCRedist.2015+.x86,spectopo,
 Microsoft.VFSforGit,UnownBot,
 Microsoft.VisioViewer,pl4nty,
-Microsoft.VisualStudio,Microsoft;edwardskrod,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L175
+Microsoft.VisualStudio,Microsoft;edwardskrod,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L175
 Microsoft.VisualStudio.2017.BuildTools,pl4nty,
 Microsoft.VisualStudio.2017.Enterprise,pl4nty,
 Microsoft.VisualStudio.2019.BuildTools,pl4nty,
@@ -7756,10 +7745,10 @@ Microsoft.VisualStudio.ConfigFinder,pl4nty,
 Microsoft.VisualStudio.Enterprise.Insiders,pl4nty,
 Microsoft.VisualStudio.Locator,pl4nty,
 Microsoft.VisualStudio.SlnGen,pl4nty,
-Microsoft.VisualStudioCode,Microsoft;lszomoru,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L176
-Microsoft.VisualStudioCode.CLI,Microsoft;lszomoru,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L177
-Microsoft.VisualStudioCode.Insiders,Microsoft;lszomoru,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L178
-Microsoft.VisualStudioCode.Insiders.CLI,Microsoft;lszomoru,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L179
+Microsoft.VisualStudioCode,Microsoft;lszomoru,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L176
+Microsoft.VisualStudioCode.CLI,Microsoft;lszomoru,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L177
+Microsoft.VisualStudioCode.Insiders,Microsoft;lszomoru,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L178
+Microsoft.VisualStudioCode.Insiders.CLI,Microsoft;lszomoru,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L179
 Microsoft.VisualTrueType,pl4nty,
 Microsoft.vott,pl4nty,
 Microsoft.VSDotNetLogCollect,pl4nty,
@@ -7983,7 +7972,7 @@ molr-ai.Molr,spectopo,
 moltenform.sfarkxtc-windows,pl4nty,
 MoltenPixelStudio.LinkDrive,pl4nty,
 Moltis.Moltis,spectopo,
-Momento.cli,momento-github-actions-machine-user,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L181
+Momento.cli,momento-github-actions-machine-user,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L181
 Momocrackcorp.JANUS,pl4nty,
 Mondago.GoIntegratorCara,spectopo,
 monday.monday,spectopo,
@@ -8055,6 +8044,7 @@ Motorola.MobileDrivers,pl4nty,
 Motorola.ReadyForAssistant,pl4nty,
 MOTU.MSeries,pl4nty,
 Mouseww.Bambao,spectopo,
+Mouseww.Prometheus,spectopo,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/pull/502617
 mouzhai163.mz-browser,spectopo,
 Movavi.Movavi360VideoEditor,pl4nty,
 Movavi.MovaviAcademic,spectopo,
@@ -8670,7 +8660,7 @@ nekename.OpenDeck,UnownBot,
 nekohy.MeowCLI,spectopo,
 nekomeowww.OllamaOperator,spectopo,
 nektos.act,cplee,https://github.com/nektos/act/blob/main/.github/workflows/release.yml
-NelsonNumericalSoftware.Nelson,Nelson-numerical-software,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L185
+NelsonNumericalSoftware.Nelson,Nelson-numerical-software,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L185
 NelsonPires.Dimmer,pl4nty,
 NemesisHubris.Owl,spectopo,
 NemoAlex.UnEasyConnect.CLI,spectopo,
@@ -8687,10 +8677,10 @@ NeoSmart.tac,spectopo,
 neosubhamoy.neodlp,neosubhamoy,https://github.com/neosubhamoy/neodlp/blob/main/.github/workflows/publish-to-winget.yml
 Neovide.Neovide,UnownBot,
 Neovim.Neovim,UnownBot;damn-good-b0t,
-Neovim.Neovim.Nightly,nvim-winget,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L186
+Neovim.Neovim.Nightly,nvim-winget,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L186
 nepnep.neofetch-win,pl4nty,
 Neprel.GitA2A,pl4nty,
-Nervatura.Nervatura,nervatura,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L187
+Nervatura.Nervatura,nervatura,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L187
 Nervosys.Nvtop,pl4nty,
 Nesvet.Fln,pl4nty,
 NetaGigSystems.CommandDictateFree,pl4nty,
@@ -8787,7 +8777,6 @@ NFON.Cloudya,spectopo,
 NFON.Cloudya.CRM,spectopo,
 nginx.nginx-prometheus-exporter,damn-good-b0t,
 nginxinc.nginx,UnownBot,
-nginxinc.nginx-prometheus-exporter,nginx-bot,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L189
 NGLSL.Kite,spectopo,
 Ngris.Ngris,pl4nty,
 Ngrok.Ngrok,pl4nty,
@@ -8942,8 +8931,8 @@ NIUBI.PartitionEditor.Professional,pl4nty,
 NIUBI.PartitionEditor.Server,pl4nty,
 NIUBI.PartitionEditor.Technician,pl4nty,
 Nixye.Turnaw,pl4nty,
-nkdAgility.AzureDevOpsMigrationTools,MrHinsh,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L199
-nkdAgility.AzureDevOpsMigrationTools.Preview,MrHinsh,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L200
+nkdAgility.AzureDevOpsMigrationTools,MrHinsh,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L199
+nkdAgility.AzureDevOpsMigrationTools.Preview,MrHinsh,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L200
 nkiyohara.Corresync,pl4nty,
 Nlitesoft.NTLite,pl4nty,
 NLnetLabs.Unbound,pl4nty,
@@ -8978,7 +8967,7 @@ nomacs.nomacs,damn-good-b0t;spectopo,
 nomacs.nomacs.Beta,spectopo,
 NomanDhoni.BlinkEye,spectopo,
 nomic.gpt4all,damn-good-b0t,
-NoMoreFood.PuTTY-CAC,NoMoreFood,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L202
+NoMoreFood.PuTTY-CAC,NoMoreFood,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L202
 NonpolynomialLabs.IntifaceCentral,UnownBot,
 NordSecurity.NordLayer,spectopo,
 NordSecurity.NordLayerBrowser,spectopo,
@@ -9073,7 +9062,7 @@ nukeop.nuclear,nukeop,https://github.com/nukeop/nuclear/blob/master/.github/work
 nulldev.ProfileSwitcherforFirefox,pl4nty,
 Nullpomino.Nullpomino,pl4nty,
 num-scope.pix,spectopo,
-NumeRe.NumeRe,numeredev,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L203
+NumeRe.NumeRe,numeredev,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L203
 NumeRe.NumeRe.Portable,pl4nty,
 NUnit.NUnit,pl4nty,
 nunuvin.SilentBTAwake,pl4nty,
@@ -9136,7 +9125,7 @@ Ocenaudio.Ocenaudio,pl4nty,
 OCLC.CONTENTdmProjectClient,spectopo,
 OCSInventoryNG.WindowsAgent,damn-good-b0t,
 OctasoftLtd.WSLUI,pl4nty,
-octobuild.octobuild,slonopotamus,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L204
+octobuild.octobuild,slonopotamus,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L204
 Octonove.CajaPDF,pl4nty,
 Octonove.CapturaPro,damn-good-b0t,
 Octonove.CapturaStudio,damn-good-b0t,
@@ -9196,7 +9185,7 @@ oleg-shilo.multiclip,pl4nty,
 oleg-shilo.win-sudo,pl4nty,
 OlegShparber.Zeal,spectopo,
 OleguerLlopart.OpenComic,UnownBot;spectopo,
-OleksisFraga.PythonLauncher,oleksis,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L205
+OleksisFraga.PythonLauncher,oleksis,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L205
 OleReinartz.GannetMcp,pl4nty,
 OlexSysLtd.Olex2Installer,pl4nty,
 OlimoffDev.DevProjex,pl4nty,
@@ -9806,7 +9795,7 @@ phodal.Routa,spectopo,
 Phoenix.TheWorld,pl4nty,
 phomv.phomv,pl4nty,
 PhonePresenter.PhonePresenter,pl4nty,
-Phoner.PhonerLite,PhonerLite,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L209
+Phoner.PhonerLite,PhonerLite,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L209
 Photoflare.Photoflare,spectopo,
 PhotonicsTUL.PLaSK,pl4nty,
 PHP.PHP.8.2,pl4nty,
@@ -9846,7 +9835,7 @@ PiftoWorks.CaptureCore,pl4nty,
 PigTech.PigCloudCLI,pigtech-bot,https://github.com/microsoft/winget-pkgs/pull/469744
 PIKCLOUD.PikPak,spectopo,
 Pikcube.5eSpellViewer,pl4nty,
-Pikcube.OrangeJuiceModMaker,Pikcube;damn-good-b0t,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L210
+Pikcube.OrangeJuiceModMaker,Pikcube;damn-good-b0t,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L210
 PINE64.BLISP,pl4nty,
 pingbird.Puro,spectopo,
 PingIdentity.PingID,spectopo,
@@ -9866,7 +9855,7 @@ Piriform.CCleaner.Slim,pl4nty,
 Piriform.Recuva,pl4nty,
 Pirinel.GitBlade,pl4nty,
 PiSaucer.Toolbox,pl4nty,
-pit-ray.win-vind,pit-ray,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L211
+pit-ray.win-vind,pit-ray,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L211
 Pitan76.ModParksCLI,pl4nty,
 Pithflow.Pithflow,pl4nty,
 PiusPP.Celestial,damn-good-b0t,
@@ -9882,7 +9871,6 @@ PixPin.PixPin,spectopo,
 PixPin.PixPin.Beta,spectopo,
 PixtaleLab.PixtaleSync,spectopo,
 pizi.scrcpygui,pl4nty,
-pizzaboxer.Bloxstrap,pizzaboxer,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L212
 pj.tcping,pl4nty,
 pjpv.zcode-switch,spectopo,
 pkc918.Rawer,spectopo,
@@ -10733,7 +10721,7 @@ robinovitch61.goreleaser-testing,pl4nty,
 robinovitch61.jeeves,pl4nty,
 robinovitch61.kl,pl4nty,
 robinovitch61.lore,pl4nty,
-robinovitch61.wander,robinovitch61,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L221
+robinovitch61.wander,robinovitch61,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L221
 robinovitch61.webtoon-dl,pl4nty,
 RobinsonTechnologies.DinkSmallwoodHD,pl4nty,
 roblillack.tdoc,pl4nty,
@@ -10762,7 +10750,7 @@ RodZill4.MaterialMaker,pl4nty,
 Roethlar.Blit,pl4nty,
 Roethlar.Songr,pl4nty,
 RogerZander.RZGet,spectopo,
-Rohde&Schwarz.SDC.IETDViewPublish,RohdeSchwarz-SDC,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L222
+Rohde&Schwarz.SDC.IETDViewPublish,RohdeSchwarz-SDC,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L222
 RohitKumarNaidu.Forgevena,damn-good-b0t,
 Rojetto.ReNeo.3l,pl4nty,
 Rojetto.ReNeo.bone,pl4nty,
@@ -10874,16 +10862,15 @@ rushabhpasad.MDEditor,pl4nty,
 ruslanlap.PowerToysRun-VideoDownloader,pl4nty,
 RussellBanks.HashHash,pl4nty,
 RussellBanks.Komac,russellbanks,https://github.com/russellbanks/Komac/blob/main/.github/workflows/release.yml
-RussellBanks.Komac.Nightly,russellbanks,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L227
 RussMckendrick.Aicommit,russmckendrick,https://github.com/russmckendrick/aicommit/blob/main/.github/workflows/update-winget.yml
 RussMckendrick.TokenUse,russmckendrick,https://github.com/russmckendrick/tokenuse/blob/main/.github/workflows/update-winget.yml
 RustemMussabekov.Raindrop,pl4nty,
 Rustlang.mdBook,UnownBot,
-Rustlang.Rust,Rust-Winget-Bot,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L228
+Rustlang.Rust,Rust-Winget-Bot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L228
 Rustlang.rust-analyzer,UnownBot,
-Rustlang.Rust.GNU,Rust-Winget-Bot;UnownBot,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L229
+Rustlang.Rust.GNU,Rust-Winget-Bot;UnownBot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L229
 Rustlang.Rust.GNU.LLVM,UnownBot,
-Rustlang.Rust.MSVC,Rust-Winget-Bot;UnownBot,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L230
+Rustlang.Rust.MSVC,Rust-Winget-Bot;UnownBot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L230
 Rustlang.Rustup,spectopo,
 rustty.Rustty,Aleixenandros,https://github.com/Aleixenandros/Rustty/blob/main/.github/workflows/build.yml
 rvben.rumdl,rvben,https://github.com/rvben/rumdl/blob/main/.github/workflows/release.yml
@@ -10905,8 +10892,6 @@ rymcu.RYCOM,pl4nty,
 RystadEnergy.CubeBrowser,spectopo,
 RythenGlyth.masterclass-dl,damn-good-b0t,
 Ryuapp.Rb,ryuapp,https://github.com/ryuapp/rb/blob/main/.github/workflows/publish.yaml
-Ryujinx.Ryujinx,Exorcism0666,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L233
-Ryujinx.Ryujinx.Ava,Exorcism0666,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L234
 s-balli.LaTeXEditor,pl4nty,
 s0beran0.ngx,pl4nty,
 s0lda.Hadron,spectopo,
@@ -11074,7 +11059,7 @@ schollz.croc,damn-good-b0t,
 SchoolCraft.WorksheetCrafter,spectopo,
 SchoolCraft.WorksheetCrafter.Trial,spectopo,
 Schrodinger.PyMOL,spectopo,
-Schuischta.SystemLoadTracker,Schuischta,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L237
+Schuischta.SystemLoadTracker,Schuischta,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L237
 SCIA.SCIAEngineer.24,pl4nty,
 SCIA.SCIAEngineer.25,pl4nty,
 SCIA.SCIAEngineer.26,pl4nty,
@@ -11384,7 +11369,7 @@ SimonSchubert.Kai,SimonSchubert,https://github.com/SimonSchubert/Kai/blob/main/.
 SimonSteele.ProgrammersNotepad,spectopo,
 SimonTatham.Puzzles,pl4nty,
 SimonThorpe.Octomon,pl4nty,
-simple-acme.simple-acme,WouterTinus,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L240
+simple-acme.simple-acme,WouterTinus,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L240
 Simple.TextToSpeech,pl4nty,
 SimpleLedger.ElectronCashSLP,pl4nty,
 Simpleprax.SimplepraxDesktop,spectopo,
@@ -11411,7 +11396,7 @@ SirCab.SirCabUI,pl4nty,
 SirDiabo.GithubLauncher,pl4nty,
 sireliah.dragit,damn-good-b0t,
 SiriusMS.SIRIUS,spectopo,
-sirredbeard.wslinternals,sirredbeard,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L241
+sirredbeard.wslinternals,sirredbeard,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L241
 sisong.HDiffPatch,damn-good-b0t,
 SJMC.SJMCL,SJMC-Dev-Bot,https://github.com/UNIkeEN/SJMCL/blob/main/.github/workflows/publish-winget.yml
 SJTU-Geek.jAide,spectopo,
@@ -11421,7 +11406,7 @@ SKAARHOJApS.SKAARHOJUpdater,damn-good-b0t,
 SkaLe3.Blackjack,pl4nty,
 skardyy.Rhiza,pl4nty,
 SKCommunications.NateOn,pl4nty,
-SKDataAS.ORMCore,skdataas,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L242
+SKDataAS.ORMCore,skdataas,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L242
 Sketchpunk.OpenKeyboard,pl4nty,
 skh2945932142.OMPSwitch,pl4nty,
 SKHynix.DriverManager,pl4nty,
@@ -11460,7 +11445,7 @@ Slido.Slido,spectopo,
 sligter.Qunica,spectopo,
 Slite.Slite,spectopo,
 Slohmaier.StarTooth,pl4nty,
-Slonopotamus.Stevedore,slonopotamus,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L243
+Slonopotamus.Stevedore,slonopotamus,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L243
 SlovakGovernment.eIDKlient,spectopo,
 slowscript.Warpinator,damn-good-b0t,
 sluicesync.sluice,pl4nty,
@@ -11849,8 +11834,8 @@ Stack-Cairn.K-brain,spectopo,
 Stack-Cairn.LiveAgent,spectopo,
 StackExchange.DNSControl,spectopo,
 StackForge.Magnetite,spectopo,
-stacklok.frizbee,damn-good-b0t;stacklok;stacklokbot,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L245
-stacklok.minder,stacklok;stacklokbot,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L246
+stacklok.frizbee,damn-good-b0t;stacklok;stacklokbot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L245
+stacklok.minder,stacklok;stacklokbot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L246
 stacklok.thv,stacklokbot,https://github.com/stacklok/toolhive/blob/main/.goreleaser.yaml
 stackrox.kube-linter,damn-good-b0t,
 StackShift.StackShift,pl4nty,
@@ -11861,7 +11846,7 @@ Stageproof.Stageproof,spectopo,
 stakira.OpenUTAU,UnownBot,
 stakpak.agent,damn-good-b0t,
 Stan-Ely.qrdrop-app,pl4nty,
-StandardNotes.StandardNotes,russellbanks,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L247
+StandardNotes.StandardNotes,russellbanks,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L247
 StandBySoft.MOOSProjectViewer,spectopo,
 Stanford.Protege,pl4nty,
 staniel359.muffon,spectopo,
@@ -12118,7 +12103,6 @@ SwingTeam.Pendulums,pl4nty,
 Swissbit.iShieldKeyManager,spectopo,
 SwitTechnologiesInc.Swit,pl4nty,
 swperb.imgcli,damn-good-b0t,
-swri.EverythingToolbar,stnkl,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L249
 Sxuan-Coder.ApexDrama,spectopo,
 sxyazi.yazi,damn-good-b0t,
 syedinsaf.otaripper,syedinsaf,https://github.com/syedinsaf/otaripper/blob/main/.github/workflows/winget.yml
@@ -12539,7 +12523,6 @@ TheAbider.RackStack,pl4nty,
 TheBlind.T-Shell,spectopo,
 TheBlueSky.Pail,pl4nty,
 thebookisclosed.Vive,pl4nty,
-thebookisclosed.ViVeTool,thebookisclosed,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L284
 TheBrain.TheBrain,spectopo,
 TheBrowserCompany.Arc,spectopo,
 TheBrowserCompany.Dia,spectopo,
@@ -13153,7 +13136,6 @@ ve3nea.HamCockpit,pl4nty,
 Vector000.bilive_electron,pl4nty,
 VectorRilke.CmdPal-Capacities,pl4nty,
 VectraCor.CardioView,spectopo,
-vedantmgoyal.sheltasks-cli,vedantmgoyal2009,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L294
 VeeCAD.VeeCAD,pl4nty,
 veeso.termscp,spectopo,
 Vegha.Vegha,vegha-ai,https://github.com/vegha-ai/Vegha/blob/main/.github/workflows/release.yml
@@ -13731,7 +13713,7 @@ WHONET.WHONET,pl4nty,
 Whop42.LinuxConvert,pl4nty,
 WhosOn.WhosOnDesktopClient,pl4nty,
 WHStudio.InspireMusic,spectopo,
-WHTA.Tamara,lars-nvhgroup,https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L304
+WHTA.Tamara,lars-nvhgroup,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L304
 Wibu-Systems.CodeMeterRuntimeKit,spectopo,
 WickedAndWild.EMDB,spectopo,
 WICSupport.wicreset,pl4nty,

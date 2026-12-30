@@ -1,4 +1,3 @@
-// Releases after 0.0.12 have no Windows package.
 export default defineShard({
 	strategy: 'github-release',
 	github: {

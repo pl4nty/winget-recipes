@@ -53,8 +53,10 @@ const shardFiles: Rule = async (shards, report) => {
 // The logins whose packages scripts/maintainers.ts finds. Every other login needs evidence of its automation.
 const TRUSTED = new Set(['spectopo', 'UnownBot', 'damn-good-b0t', 'KarbitsCode']);
 
-// spectopo moves this package to Mouseww.Bambao. The dry run stays until winget-pkgs has no version of it.
-const MOVED = new Set(['Mouseww.Prometheus']);
+// pl4nty approved these exceptions once, on 2026-12-30: rows from the validation list of winget-pkgs, and Mouseww.Prometheus.
+// Only pl4nty can approve another one: an agent must not add or replace a row, or raise this number. Lower it when a row is removed.
+const EXCEPTION = 'One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/';
+const EXCEPTIONS = 88;
 
 // A shard in shards would race another maintainer, and a dry-run shard without one means that nobody updates the package.
 const maintained: Rule = async (shards, report) => {
@@ -72,9 +74,14 @@ const maintained: Rule = async (shards, report) => {
 		const unproven = others.filter((login) => !TRUSTED.has(login));
 		if (unproven.length && !evidence)
 			report('maintainers.csv', `${pattern} has no evidence that ${unproven.join(', ')} updates it`);
-		if (!unproven.length && evidence)
+		if (evidence && !evidence.startsWith('https://') && !evidence.startsWith(EXCEPTION))
+			report('maintainers.csv', `${pattern} has evidence that is not a link`);
+		if (!unproven.length && evidence && !evidence.startsWith(EXCEPTION))
 			report('maintainers.csv', `${pattern} has evidence, but scripts/maintainers.ts adds the rows for ${others.join(', ')}`);
 	}
+	const exceptions = rows.filter(({ evidence }) => evidence.startsWith(EXCEPTION)).length;
+	if (exceptions !== EXCEPTIONS)
+		report('maintainers.csv', `${exceptions} rows are one-off exceptions, but pl4nty approved ${EXCEPTIONS}`);
 	const live = new Set(shards.filter((shard) => !dryRunOnly(shard)).map((shard) => id(shard).toLowerCase()));
 	for (const shard of shards) {
 		const key = id(shard).toLowerCase();
@@ -85,7 +92,7 @@ const maintained: Rule = async (shards, report) => {
 		if (!dryRunOnly(shard)) {
 			if (others.length) report(shard, `package is maintained by ${others.join(', ')}`);
 		} else if (live.has(key)) report(shard, 'package also has a shard in shards');
-		else if (!others.length && !MOVED.has(id(shard))) report(shard, 'dry-run shard has no maintainer in maintainers.csv, so nobody updates the package');
+		else if (!others.length) report(shard, 'dry-run shard has no maintainer in maintainers.csv, so nobody updates the package');
 	}
 };
 
