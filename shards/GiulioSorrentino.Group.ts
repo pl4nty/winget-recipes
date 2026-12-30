@@ -44,11 +44,4 @@ export default {
 		),
 		urls: ({ data: { url } }) => [url],
 	}),
-	'GiulioSorrentino.numeronesfortuneinavalonia': defineShard({
-		strategy: newestMsi(
-			'numfortune.material',
-			/^numfortune\.Avalonia-(\d+(?:\.\d+)+)-material-amd64\.msi$/i,
-		),
-		urls: ({ data: { url } }) => [url],
-	}),
 };

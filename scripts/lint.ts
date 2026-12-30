@@ -50,21 +50,49 @@ const shardFiles: Rule = async (shards, report) => {
 	}
 };
 
-// Another bot already submits these packages, so a shard here would race it.
+// The logins whose packages scripts/maintainers.ts finds. Every other login needs evidence of its automation.
+const TRUSTED = new Set(['spectopo', 'UnownBot', 'damn-good-b0t', 'KarbitsCode']);
+
+// pl4nty approved these exceptions once, on 2026-12-30: rows from the validation list of winget-pkgs, and Mouseww.Prometheus.
+// Only pl4nty can approve another one: an agent must not add or replace a row, or raise this number. Lower it when a row is removed.
+const EXCEPTION = 'One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/';
+const EXCEPTIONS = 88;
+
+// A shard in shards would race another maintainer, and a dry-run shard without one means that nobody updates the package.
 const maintained: Rule = async (shards, report) => {
-	const rows = Papa.parse<string[]>(await readFile('maintainers.csv', 'utf8'), { skipEmptyLines: true }).data.slice(1);
-	const maintainers = new Map(rows.map(([id, logins = '']) => [id!.toLowerCase(), logins]));
+	const rows = Papa.parse<string[]>(await readFile('maintainers.csv', 'utf8'), { skipEmptyLines: true })
+		.data.slice(1)
+		.map(([pattern = '', logins = '', evidence = '']) => ({
+			pattern,
+			evidence,
+			others: logins.split(';').filter((login) => login && login !== (process.env.GITHUB_REPOSITORY_OWNER ?? 'pl4nty')),
+		}));
+	const maintainers = new Map(rows.map(({ pattern, others }) => [pattern.toLowerCase(), others]));
 	const wildcards = [...maintainers].filter(([pattern]) => pattern.endsWith('.*'));
-	for (const shard of shards.filter((shard) => !dryRunOnly(shard))) {
+	// Wildcards come from winget-pkgs .package files.
+	for (const { pattern, others, evidence } of rows.filter(({ pattern }) => !pattern.endsWith('.*'))) {
+		const unproven = others.filter((login) => !TRUSTED.has(login));
+		if (unproven.length && !evidence)
+			report('maintainers.csv', `${pattern} has no evidence that ${unproven.join(', ')} updates it`);
+		if (evidence && !evidence.startsWith('https://') && !evidence.startsWith(EXCEPTION))
+			report('maintainers.csv', `${pattern} has evidence that is not a link`);
+		if (!unproven.length && evidence && !evidence.startsWith(EXCEPTION))
+			report('maintainers.csv', `${pattern} has evidence, but scripts/maintainers.ts adds the rows for ${others.join(', ')}`);
+	}
+	const exceptions = rows.filter(({ evidence }) => evidence.startsWith(EXCEPTION)).length;
+	if (exceptions !== EXCEPTIONS)
+		report('maintainers.csv', `${exceptions} rows are one-off exceptions, but pl4nty approved ${EXCEPTIONS}`);
+	const live = new Set(shards.filter((shard) => !dryRunOnly(shard)).map((shard) => id(shard).toLowerCase()));
+	for (const shard of shards) {
 		const key = id(shard).toLowerCase();
 		const others = [
-			maintainers.get(key) ?? '',
-			...wildcards.filter(([pattern]) => `${key}.`.startsWith(pattern.slice(0, -1))).map(([, logins]) => logins),
-		]
-			.join(';')
-			.split(';')
-			.filter((login) => login && login !== (process.env.GITHUB_REPOSITORY_OWNER ?? 'pl4nty'));
-		if (others.length) report(shard, `package is maintained by ${others.join(', ')}`);
+			...(maintainers.get(key) ?? []),
+			...wildcards.filter(([pattern]) => `${key}.`.startsWith(pattern.slice(0, -1))).flatMap(([, logins]) => logins),
+		];
+		if (!dryRunOnly(shard)) {
+			if (others.length) report(shard, `package is maintained by ${others.join(', ')}`);
+		} else if (live.has(key)) report(shard, 'package also has a shard in shards');
+		else if (!others.length) report(shard, 'dry-run shard has no maintainer in maintainers.csv, so nobody updates the package');
 	}
 };
 
@@ -703,7 +731,8 @@ const rules: Record<string, Rule> = process.argv.includes('--dry-run')
 		};
 
 const WARNINGS = new Set(['release-notes-url', 'release-notes-text', 'policy-words']);
-// GitHub shows only 10 warnings per step, so pull requests get warnings for their own shards only.
+// Pull requests get warnings and maintainer errors for their own files only: GitHub shows only 10 warnings per step,
+// and other maintainers change their package lists at any time. The daily Update Maintainers run checks every shard.
 const changed = process.env.BASE && (await $`git diff --name-only ${process.env.BASE} HEAD`.text()).split('\n');
 const shards: string[] = [];
 for (const file of (await Array.fromAsync(glob('shards/{*,dry-run/*}.ts'))).sort()) {
@@ -715,7 +744,7 @@ for (const [name, rule] of Object.entries(rules)) {
 	await rule(shards, (shard, message) => {
 		const file = fileOf(shard);
 		const level = WARNINGS.has(name) ? 'warning' : 'error';
-		if (level === 'warning' && changed && !changed.includes(file)) return;
+		if ((level === 'warning' || name === 'maintained') && changed && !changed.includes(file)) return;
 		if (level === 'error') errors++;
 		// Annotations without a line show only in the check run, not on the pull request's changed files.
 		console.log(`::${level} file=${file},line=1,title=${name}::${shard === file ? '' : `${id(shard)}: `}${message}`);

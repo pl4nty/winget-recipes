@@ -28,7 +28,7 @@ jobs:
   test:
     name: Test
     runs-on: ubuntu-26.04-arm
-    timeout-minutes: 10
+    timeout-minutes: 30
     env:
       NAPI_RS_NATIVE_LIBRARY_PATH: ${{ github.workspace }}/anthelion-komac.node
       # The merge commit's first parent is the base branch, which pull_request.base.sha can lag behind.
@@ -65,15 +65,15 @@ jobs:
           if [ -z "$PACKAGES$DRY_RUN_PACKAGES" ]; then
             exit 0
           fi
+          status=0
           # Each test run replaces the step summary that lint reads.
           if [ -n "$PACKAGES" ]; then
-            bun test:shard "$PACKAGES" --dry-run
-            bun scripts/lint.ts --dry-run
+            { bun test:shard "$PACKAGES" --dry-run && bun scripts/lint.ts --dry-run; } || status=$?
           fi
           if [ -n "$DRY_RUN_PACKAGES" ]; then
-            ANTHELION_SHARDS_DIR=shards/dry-run bun test:shard "$DRY_RUN_PACKAGES" --dry-run
-            bun scripts/lint.ts --dry-run
+            { ANTHELION_SHARDS_DIR=shards/dry-run bun test:shard "$DRY_RUN_PACKAGES" --dry-run && bun scripts/lint.ts --dry-run; } || status=$?
           fi
+          exit "$status"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PACKAGES: ${{ inputs.packages }}

@@ -46,4 +46,6 @@ export default {
 	'OpenJS.Electron.38': electronPageMatch('38'),
 	'OpenJS.Electron.39': electronPageMatch('39'),
 	'OpenJS.Electron.40': electron('40'),
+	'OpenJS.Electron.41': electron('41'),
+	'OpenJS.Electron.42': electron('42'),
 };

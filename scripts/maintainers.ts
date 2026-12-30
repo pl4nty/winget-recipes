@@ -137,12 +137,14 @@ await Promise.all(
 	}),
 );
 
+// Every other login is added by hand, with evidence. The rows that pl4nty approved as a one-off exception stay as they are.
 const previous = await readFile(CSV, 'utf8').catch(() => '');
 for (const [id, maintainers = '', evidence] of Papa.parse<string[]>(previous, { skipEmptyLines: true }).data.slice(1)) {
-	for (const login of maintainers.split(';')) {
-		if (id && login && !(login in bots)) row(id).maintainers.add(login);
-	}
-	if (id && evidence) row(id).evidence = evidence;
+	const exception = evidence?.startsWith('One-off exception ');
+	const logins = maintainers.split(';').filter((login) => login && (exception || !(login in bots)));
+	if (!id || !evidence || !logins.length) continue;
+	for (const login of logins) row(id).maintainers.add(login);
+	row(id).evidence = evidence;
 }
 
 const lines = [...rows.values()]
