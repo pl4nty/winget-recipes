@@ -33,6 +33,9 @@ PackageIdentifier,Maintainers,Evidence
 2218164692.FridaGUIHelper,spectopo,
 2716190547.ZMark,spectopo,
 296711867.Amy-PPT-Agent,spectopo,
+2BrightSparks.SyncBackFree,2BrightSparks,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L2
+2BrightSparks.SyncBackPro,2BrightSparks,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L3
+2BrightSparks.SyncBackSE,2BrightSparks,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L4
 2BrightSparks.UndeleteOnClick,pl4nty,
 2dust.v2rayN,2dust,https://github.com/2dust/v2rayN/blob/565b03df92254412a9365bee3c4d6cc8fbd334c6/.github/workflows/winget-publish.yml
 2fa0.Xylring,spectopo,
@@ -152,7 +155,6 @@ Ableton.AbletonLive10Suite,pl4nty,
 AbleWord.AbleWord,pl4nty,
 Abnerla.AI_paper,spectopo,
 abooodbah.LeanDoc,pl4nty,
-abooodbah.LeanMark,abooodbah,https://github.com/abooodbah/leanmark/blob/main/.github/workflows/build.yml
 abooodbah.LeanRows,pl4nty,
 ABorakati.Zinc,spectopo,
 ABowlOfEleven.hopscout,damn-good-b0t,
@@ -801,7 +803,7 @@ AntLab.AntConc,spectopo,
 antnsn.lexorium,pl4nty,
 AntoineAflalo.SoundSwitch,Belphemur,https://github.com/Belphemur/SoundSwitch/blob/90e6dcc4d6d138b76df78d39e1187abf6210cab9/.github/workflows/winget.yml
 AntoniKepinski.ParsifyDesktop,pl4nty,
-AntonioOrionus.Arroxy,antonio-orionus,https://github.com/antonio-orionus/Arroxy/blob/main/.github/workflows/release_to_winget.yml
+AntonioOrionus.Arroxy,antonio-orionus,https://github.com/antonio-orionus/Arroxy/blob/main/.github/workflows/publish.yml
 antonmedv.walk,pl4nty,
 antonreshetov.massCode,UnownBot,
 AntonyCourtney.Tad,pl4nty,
@@ -901,7 +903,7 @@ Aptivi.Nitrocid.0.2.1.x,pl4nty,
 AptosCore.aptos,UnownBot,
 AQBot.AQBot,spectopo,
 aqtq314.Vogen,pl4nty,
-aquaproj.aqua,pl4nty,
+aquaproj.aqua,suzuki-shunsuke,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L12
 AquaSecurity.Trivy,damn-good-b0t,
 Aquashot.Aquashot,Aquaspaces,https://github.com/Aquaspaces/aquashot/blob/master/.github/workflows/winget.yml
 ar51an.iPerf3,pl4nty,
@@ -1007,7 +1009,7 @@ ArtemChepurnyi.Keyguard,spectopo,
 Artempyanykh.Marksman,pl4nty,
 Artha.Artha,pl4nty,
 arthjean.PaneFlow,spectopo,
-Articulate.Articulate360,UnownBot,
+Articulate.Articulate360,Articulate;UnownBot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L14
 Artikash.Textractor,pl4nty,
 ArtisteerLimited.Nicepage,pl4nty,
 ArtisticStyle.ArtisticStyle,UnownBot,
@@ -1050,7 +1052,7 @@ Asep1582.GTN-Easymode,pl4nty,
 Aserto.Check2Decision,pl4nty,
 Aserto.CLI,pl4nty,
 Aserto.DSLoad,damn-good-b0t,
-Aserto.Topaz,pl4nty,
+Aserto.Topaz,gertd,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L16
 ASGARDEXMaintainers.ASGARDEX,damn-good-b0t,
 Ashampoo.AshampooApp,pl4nty,
 asheroto.MessagesforWeb,damn-good-b0t,
@@ -1667,6 +1669,7 @@ BlazAlgoSystems.MarkMyVODLite,pl4nty,
 BlazekWasTaken.timesheet-tray-net,pl4nty,
 BleachBit.BleachBit,spectopo,
 BlenderFoundation.Blender,spectopo,
+BlenderFoundation.Blender.LTS,EGuillemot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L23
 BlenderFoundation.Blender.LTS.4.2,pl4nty,
 BlenderFoundation.Blender.LTS.4.5,pl4nty,
 BleuBleu.FamiStudio,pl4nty,
@@ -1689,6 +1692,7 @@ Bloomberg.BloombergOfficeTools,spectopo,
 Bloomberg.BloombergTerminal,spectopo,
 BloopAI.VibeKanban,spectopo,
 Bloret.Launcher,damn-good-b0t,
+bloznelis.typioca,bloznelis,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L24
 Bluebeam.BluebeamOCR.21,spectopo,
 Bluebeam.Revu.20,pl4nty,
 Bluebeam.Revu.21,spectopo,
@@ -2440,7 +2444,7 @@ Codemao.TurtleEditor.2,pl4nty,
 CodeMiracle.MagicBox,pl4nty,
 CodeOrg.MakerApp,pl4nty,
 Coder.Coder,cdrci,https://github.com/coder/coder/blob/main/.github/workflows/release.yaml
-Coder.CoderDesktop,cdrci,https://github.com/coder/coder-desktop-windows/blob/main/.github/workflows/release.yaml
+Coder.CoderDesktop,cdrci,https://github.com/coder/coder-desktop-windows/blob/main/.github/actions/winget/action.yml
 Coder.Xum,spectopo,
 CoderBag.QuickCPUx64,spectopo,
 Coderex.Coderex,pl4nty,
@@ -2460,7 +2464,7 @@ Codice.PlasticSCM.CloudEdition,pl4nty,
 Codice.PlasticSCM.Enterprise,pl4nty,
 CodingKiwi.graSSHopper,pl4nty,
 CodingWondersSoftware.DISMTools.Preview,pl4nty,
-CodingWondersSoftware.DISMTools.Stable,pl4nty,
+CodingWondersSoftware.DISMTools.Stable,CodingWonders,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L33
 CoenFin.AuditfileConverterAndAnalyser,spectopo,
 CoenFin.BankStatementAnalyser,spectopo,
 CoenFin.MT940Creator,spectopo,
@@ -2624,7 +2628,7 @@ Cosebdd.ShareNot,spectopo,
 CosimoMatteini.DRA,spectopo,
 Cosine.CLI,CosineBot,https://github.com/microsoft/winget-pkgs/pull/472492
 CosmicDNA.ScreenLight,pl4nty,
-CosmicPredator.Chibi,CosmicPredator,https://github.com/CosmicPredator/chibi-cli/blob/main/.github/workflows/create_release.yml
+CosmicPredator.Chibi,CosmicPredator,https://github.com/CosmicPredator/chibi-cli/blob/main/.goreleaser.yaml
 Cosmoboyn.AdminPRO,pl4nty,
 CosmoX.Lepton,spectopo,
 cosmtrek.mindwalk,spectopo,
@@ -3191,7 +3195,6 @@ DigiteqAutomotive.DQViewer,pl4nty,
 Diladele.WebProxy,pl4nty,
 Dillonb.nmuidi,pl4nty,
 dillonkearns.mobster,pl4nty,
-Dilluti0n.DPIBreak,dilluti0n,https://github.com/dilluti0n/dpibreak/blob/master/.github/workflows/release.yml
 Dimillian.CodexMonitor,spectopo,
 DimisAIO.DindeGDPS,pl4nty,
 DimitarRadenkov.Pointframe,dimitar-radenkov,https://github.com/dimitar-radenkov/Pointframe/blob/master/.github/workflows/winget-release.yml
@@ -3429,10 +3432,14 @@ DucFabulous.UltraViewer,spectopo,
 DuckDB.cli,pl4nty,
 DuckDuckGo.DesktopBrowser,spectopo,
 DuckDuckGo.DesktopBrowser.Preview,spectopo,
-DuckStudio.ChineseGit,pl4nty,
+DuckStudio.ChineseGit,DuckDuckStudio;Luna-Grace;fjwxzde,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L46
 DuckStudio.FCM,pl4nty,
-DuckStudio.FufuDevTools,pl4nty,
-DuckStudio.GitHubLabelsManager,pl4nty,
+DuckStudio.FufuDevTools,DuckDuckStudio;Luna-Grace;fjwxzde,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L47
+DuckStudio.FufuTools,DuckDuckStudio;Luna-Grace;fjwxzde,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L48
+DuckStudio.GitHubLabelsManager,DuckDuckStudio,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L49
+DuckStudio.GitHubView,DuckDuckStudio,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L50
+DuckStudio.GitHubView.Nightly,DuckDuckStudio,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L51
+DuckStudio.Sundry,DuckDuckStudio,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L52
 DuckWeb.md2html,pl4nty,
 Dukotah.hv,spectopo,
 dumbasPL.CSGOAccountChecker,pl4nty,
@@ -3453,7 +3460,6 @@ Duplicati.Duplicati.Canary,UnownBot,
 dusrdev.Seek,pl4nty,
 Dutchview.Flexwhere,spectopo,
 DuxburySystems.DBT,spectopo,
-duyxyz.GIF-Overlay,duyxyz,https://github.com/duyxyz/GIF-Overlay/blob/main/.github/workflows/pipeline.yml
 dvcrn.markright,pl4nty,
 DVDFlick.DVDFlick,pl4nty,
 DW.Spectrum.Client,spectopo,
@@ -3727,7 +3733,7 @@ EligianLabs.PIICrawler,spectopo,
 EligianLabs.PIICrawlerCLI,spectopo,
 Elinesoft.XTester,pl4nty,
 Elitech.ElitechLogWin,spectopo,
-EliWeitzman.ETT,pl4nty,
+EliWeitzman.ETT,eliweitzman,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L57
 EliWeitzman.ETT-Admin,pl4nty,
 Elixir.Elixir,pl4nty,
 ElJoshua08.KeyForge,pl4nty,
@@ -3777,7 +3783,7 @@ emuell.restic-browser,emuell,https://github.com/emuell/restic-browser/blob/maste
 eMule.eMule,pl4nty,
 eMule.eMule.community,spectopo,
 emullernl.Abundio,spectopo,
-Emurasoft.EmEditor,spectopo,
+Emurasoft.EmEditor,spectopo;yutakaemura,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L58
 EnarxProject.enarx,pl4nty,
 EnCroissant.EnCroissant,pl4nty,
 endcloud.OnetabRe,spectopo,
@@ -4044,7 +4050,6 @@ fanchengliu.codeusagemonit,spectopo,
 fancydirty.MediaryScout,spectopo,
 Fangyuan025.Chaty,damn-good-b0t,
 Fanis.ClaudeCodeSwitcher,fanis,https://github.com/fanis/claude-code-switcher/blob/master/.github/workflows/winget.yml
-faratech.htop-win,faratech,https://github.com/faratech/htop-win/blob/main/.github/workflows/release.yml
 farion1231.CC-Switch,pl4nty,
 FarManager.FarManager,pl4nty,
 FaronStudio.PixPlant,pl4nty,
@@ -4096,8 +4101,8 @@ Fenrirthviti.obs-virtual-cam,pl4nty,
 Fenzhi.tagLyst,spectopo,
 Feodor2.Mypal,damn-good-b0t,
 feraxhp.grp,pl4nty,
-Ferdium.Ferdium,pl4nty,
-Ferdium.Ferdium.Nightly,pl4nty,
+Ferdium.Ferdium,Alphrag,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L61
+Ferdium.Ferdium.Nightly,Alphrag,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L62
 Feridoun.MeetingRecorder,pl4nty,
 Feritzcan2.TermLoop,spectopo,
 FernandoDePaulaZamboni.DiarioAcessivel,pl4nty,
@@ -4119,7 +4124,7 @@ Figma.Figma,spectopo,
 Figma.FigmaAgent,spectopo,
 Fiji.ImageJ,pl4nty,
 Filamental.Filamental,UnownBot;damn-good-b0t,
-File-New-Project.EarTrumpet,pl4nty,
+File-New-Project.EarTrumpet,riverar,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L63
 FileBrowser.FileBrowser,spectopo,
 FileCloud.FileCloudDrive,pl4nty,
 Filedini.Filedini,pl4nty,
@@ -4130,6 +4135,7 @@ FilenCloud.Filen-cli,damn-good-b0t,
 FilenCloud.FilenSync,pl4nty,
 FileOpen.Client,pl4nty,
 FileOpenSystems.FileOpenClient,pl4nty,
+FilesCommunity.Files,Josh65-2201;yair100,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L64
 FileVoyager.FileVoyager,pl4nty,
 filips.FirefoxPWA,filips123,https://github.com/filips123/PWAsForFirefox/blob/main/.github/workflows/native.yaml
 FiloSottile.age,pl4nty,
@@ -4425,6 +4431,7 @@ gajju44.ZNinja,pl4nty,
 galacius.Galacius,galacius,https://github.com/galacius/galacius/blob/157e3cc974b81024203a198492625a0e60162053/.github/workflows/job-publish-winget.yml
 GalenBlakeman.WinMon,galenblakeman,https://github.com/galenblakeman/WinMon/blob/057b4cf8a6872bda5f39d88af23092b8fb539264/.github/scripts/submit-winget.mjs
 GALOP.WinMenu2Beletrik,pl4nty,
+GalvanizeInc.GalvanizeCirrus,andrewsingley-glv,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L69
 GAM-Team.gam.Portable,damn-good-b0t,
 GAM-Team.GotYourBack,damn-good-b0t,
 Gamani.GIFMovieGear,pl4nty,
@@ -4625,12 +4632,13 @@ GitTools.GitVersion,pl4nty,
 GitTower.GitFlowNext,alexrinass,https://github.com/gittower/git-flow-next/blob/main/.github/workflows/release.yml
 gittuf.git-remote-gittuf,pl4nty,
 gittuf.gittuf,pl4nty,
-GiulioSorrentino.CBriscola.WPF,pl4nty,
+GiulioSorrentino.CBriscola.WPF,numerunix,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L75
 GiulioSorrentino.Diario.Avalonia,pl4nty,
 GiulioSorrentino.IlFortunedinumerone,pl4nty,
+GiulioSorrentino.numeronesfortuneinavalonia,numerunix,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L76
 GiulioSorrentino.numeronesoeminformations,pl4nty,
 GiulioSorrentino.wheelofnumfortune.avalonia,damn-good-b0t,
-GiulioSorrentino.WinDateFrom,pl4nty,
+GiulioSorrentino.WinDateFrom,numerunix,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L77
 GiulioSorrentino.wxBriscola,pl4nty,
 Giuspen.Cherrytree,pl4nty,
 Gjlumsden.Copilocal,gjlumsden,https://github.com/garylumsden/copilocal/blob/main/.github/workflows/release.yml
@@ -4791,8 +4799,8 @@ goplus.xgo,damn-good-b0t,
 goptics.vizb,fahimfaisaal,https://github.com/goptics/vizb/blob/ea73eecc4b3396db48fcea092638b5278c7c0534/.github/workflows/release.yml
 GordonBeeming.CopilotHere,GordonBeeming,https://github.com/GordonBeeming/copilot_here/blob/2f494cdb715bbd849822939ea20fd2acf20c5771/.github/workflows/publish.yml
 GoreCode.GoreGraph,gorecodecom,https://github.com/gorecodecom/goregraph/blob/main/.goreleaser.yaml
-goreleaser.goreleaser,goreleaserbot,https://github.com/goreleaser/goreleaser/blob/9f2247ad6c4879e659dbe21501c200998024e55d/.goreleaser.yaml
-goreleaser.goreleaser-pro,pl4nty,
+goreleaser.goreleaser,caarlos0,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L81
+goreleaser.goreleaser-pro,caarlos0,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L82
 goreleaser.mcp,goreleaserbot,https://github.com/goreleaser/mcp/blob/main/.goreleaser.yaml
 goreleaser.nfpm,goreleaserbot,https://github.com/goreleaser/nfpm/blob/main/.goreleaser.yml
 GorillaDevs.Ferium,pl4nty,
@@ -4952,7 +4960,7 @@ h2depot.clipls,pl4nty,
 H2IK.JoystickGremlin,pl4nty,
 H3C.H3CShare,spectopo,
 h3poteto.fedistar,damn-good-b0t,
-h3poteto.whalebird-desktop,damn-good-b0t,
+h3poteto.whalebird-desktop,damn-good-b0t;itsAdee,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L86
 HaBaDEDE.Peek,pl4nty,
 haberwooki.LiveCaptions,damn-good-b0t,
 habrmnc.bilet,pl4nty,
@@ -5413,7 +5421,6 @@ IBM.Semeru.27.JDK,spectopo,
 IBM.Semeru.27.JRE,spectopo,
 IBM.Semeru.8.JDK,spectopo,
 IBM.Semeru.8.JRE,spectopo,
-ibrahemid.Writ,ibrahemid,https://github.com/ibrahemid/writ/blob/main/.github/workflows/packages.yml
 IbrahimDursun.jjui,spectopo,
 ibttf.InterviewCoder,pl4nty,
 ic005k.OCAuxiliaryTools,pl4nty,
@@ -5425,7 +5432,7 @@ iChemLabs.ChemDoodle,spectopo,
 iChemLabs.ChemDoodle3D,spectopo,
 iChemLabs.ChemScribble,spectopo,
 icloudza.ScreenFerry,spectopo,
-IcoFXSoftware.icofx,pl4nty,
+IcoFXSoftware.icofx,Dvd-Znf,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L92
 Icons8.Lunacy,spectopo,
 IconsetCreative.Iconset,pl4nty,
 icsharpcode.ILSpy,UnownBot;damn-good-b0t,
@@ -5452,7 +5459,6 @@ idk-arsh.MultiTerm,pl4nty,
 idleberg.ardent,damn-good-b0t,
 idleberg.hashman,pl4nty,
 idleberg.krampus,pl4nty,
-"IDMComputerSolutions,Inc.UEStudio",pl4nty,
 "IDMComputerSolutions,Inc.UltraEdit",pl4nty,
 IDmelon.IDmelonPairingTool,spectopo,
 idrassi.HashCheckShellExtension,pl4nty,
@@ -5490,7 +5496,7 @@ Igneus.SprinklerFitterCalculator,spectopo,
 IgniteRealtime.Openfire,spectopo,
 IgniteRealtime.Spark,spectopo,
 igoogolx.itun2socks,damn-good-b0t,
-igoogolx.lux,damn-good-b0t,
+igoogolx.lux,damn-good-b0t;igoogolx,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L95
 IgorAlexandrov.Tabletist,spectopo,
 IgorBayerl.nanovision,IgorBayerl,https://github.com/IgorBayerl/nanovision/blob/main/.github/workflows/winget.yml
 igorls.context-builder,pl4nty,
@@ -5651,11 +5657,11 @@ IObit.iFunScreenRecorder,KarbitsCode,
 IObit.iFunScreenshot,KarbitsCode,
 IObit.IObitSoftwareUpdater,KarbitsCode,
 IObit.IObitSysInfo,KarbitsCode,
-IObit.IObitUndelete,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_iobit_update.py
-IObit.IObitUnlocker,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_iobit_update.py
+IObit.IObitUndelete,KarbitsCode,
+IObit.IObitUnlocker,KarbitsCode,
 IObit.MalwareFighter,KarbitsCode,
-IObit.ProtectedFolder,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_iobit_update.py
-IObit.RandomPasswordGenerator,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_iobit_update.py
+IObit.ProtectedFolder,KarbitsCode,
+IObit.RandomPasswordGenerator,KarbitsCode,
 IObit.SmartDefrag,KarbitsCode,
 IObit.Uninstaller,KarbitsCode,
 iOfficeAI.AionUi,spectopo,
@@ -5663,6 +5669,7 @@ iOfficeAI.OfficeCLI,spectopo,
 iOSGods.Sideloadly,pl4nty,
 iPAGet.iPAGet,spectopo,
 ipatalas.AppSwitcher,ipatalas,https://github.com/ipatalas/app-switcher/blob/main/.github/workflows/publish.yml
+IPEP.Scantailor-Experimental,plzombie,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L99
 IPEVO.Annotator,spectopo,
 IPEVO.CamControl,spectopo,
 IPEVO.Visualizer,spectopo,
@@ -5679,7 +5686,7 @@ IPU.SimpleOneStageCO2Cycle,spectopo,
 IPVanish.IPVanish,spectopo,
 IPVanish.SugarSync,spectopo,
 iQIYI.GeePlayer,spectopo,
-iQIYI.iQIYI,spectopo,
+iQIYI.iQIYI,kingcean;spectopo,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L100
 IQM2.MinuteTraq,spectopo,
 iqnite.msix-no-cert,pl4nty,
 IRCCloud.IRCCloud,pl4nty,
@@ -5702,7 +5709,7 @@ Isabel.IsabelOfflineReporting,spectopo,
 Isabel.IsabelSecurityComponents,spectopo,
 IsHexx.ToDoReminder,spectopo,
 ishiimasaki646.gyazo-mcp-server,ishii-masaki-646,https://github.com/ishii-masaki-646/gyazo-mcp-server/blob/master/.github/workflows/release.yml
-ishizakahiroshi.many-ai-cli,ishizakahiroshi,https://github.com/ishizakahiroshi/many-ai-cli/blob/main/.github/workflows/validate.yml
+ishizakahiroshi.many-ai-cli,ishizakahiroshi,https://github.com/ishizakahiroshi/many-ai-cli/blob/main/go/.goreleaser.yaml
 isixe.bg2x,spectopo,
 isKage.DeskLLMPet,spectopo,
 isl-kocher.isl-baustellenmanager,spectopo,
@@ -5730,7 +5737,7 @@ iTop.iTopPrivateBrowser,KarbitsCode,
 iTop.iTopScreenRecorder,KarbitsCode,
 iTop.iTopScreenshot,KarbitsCode,
 iTop.iTopVoicy,KarbitsCode,
-iTop.iTopVPN,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_itop_update.py
+iTop.iTopVPN,KarbitsCode,
 iTop.SmartGameBooster,KarbitsCode,
 iTop.TopDataProtector,KarbitsCode,
 Itrium.Honk,pl4nty,
@@ -5846,12 +5853,12 @@ Jamovi.Desktop.Current,pl4nty,
 Jamovi.Desktop.Solid,pl4nty,
 JAMSoftware.FileList,pl4nty,
 JAMSoftware.HeavyLoad,pl4nty,
-JAMSoftware.TreeSize,pl4nty,
+JAMSoftware.TreeSize,JAMSoftwareAutomatedTasks,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L104
 JAMSoftware.TreeSize.Free,pl4nty,
 JAMSoftware.UltraSearch,pl4nty,
 Jan.Jan,spectopo,
 JanDeDobbeleer.Aliae,JanDeDobbeleer,https://github.com/JanDeDobbeleer/aliae/blob/eb894e26f732d084dcb87a9016b08be579912a47/.github/workflows/release.yml
-JanDeDobbeleer.OhMyPosh,JanDeDobbeleer,https://github.com/JanDeDobbeleer/oh-my-posh/blob/f148a8d44ac0dfe6a3336cec790f3a889f3f4670/.github/workflows/release.yml
+JanDeDobbeleer.OhMyPosh,JanDeDobbeleer,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L105
 JanetLang.Janet,pl4nty,
 JanFiala.PSPad.x64,spectopo,
 JanFiala.PSPad.x86,spectopo,
@@ -6166,8 +6173,8 @@ JqyModi.CodexMultiLauncher,spectopo,
 JReleaser.jreleaser,damn-good-b0t,
 JRiver.MediaCenter,pl4nty,
 JRpersonal.STReborn,pl4nty,
-JRSoftware.InnoSetup,pl4nty,
-JRSoftware.InnoSetup.7,pl4nty,
+JRSoftware.InnoSetup,jordanrussell;martijnlaan,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L132
+JRSoftware.InnoSetup.7,jordanrussell;martijnlaan,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L133
 JS8Call-improved.JS8Call-improved,spectopo,
 jsdelivr.Globalping,jimaek,https://github.com/jsdelivr/globalping-cli/blob/master/.github/workflows/release.yml
 Jsoftware.J.9.03,pl4nty,
@@ -6204,7 +6211,7 @@ JumpCloud.PasswordManager,pl4nty,
 jumppad.jumppad,pl4nty,
 JunctionNetworks.OnSIP,spectopo,
 JuneFabrics.PdaNet,pl4nty,
-junegunn.fzf,junegunn,https://github.com/junegunn/fzf/blob/f344eab223f217f3ab2bad8005c4eedb19a96634/.github/workflows/winget.yml
+junegunn.fzf,junegunn,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L134
 JuneLeGency.dexfinder,spectopo,
 jungdosa.QuotaDock,jungdosa,https://github.com/microsoft/winget-pkgs/pull/465884
 junjieqin.PicViewer,pl4nty,
@@ -6223,12 +6230,11 @@ Justin025.OnTheSpot,pl4nty,
 JustinGrote.PingoMeter,pl4nty,
 JustinKeys.WiinUPro,pl4nty,
 JustinMaximillianKimlim.Xplorer,pl4nty,
-JustinNguyen.YTDown,JustinNguyen9979,https://github.com/JustinNguyen9979/YTDown/blob/main/.github/workflows/build-multiplatform.yml
 justnullname.QuickView,justnullname,https://github.com/justnullname/QuickView/blob/4c9e0f80fb10353334e96f7564b269c0eb56e105/.github/workflows/winget.yml
-Justsenger.ExHyperV,Justsenger,https://github.com/Justsenger/ExHyperV/blob/main/.github/workflows/winget.yml
+Justsenger.ExHyperV,Justsenger,https://github.com/Justsenger/ExHyperV/blob/main/.github/workflows/publish.yml
 JustSong.OneAPI,pl4nty,
 JustVugg.Colibri,spectopo,
-Juwan.Zephyr,Juwan-Hwang,https://github.com/Juwan-Hwang/Zephyr/blob/main/.github/workflows/security.yml
+Juwan.Zephyr,Juwan-Hwang,https://github.com/Juwan-Hwang/Zephyr/blob/main/.github/workflows/update-winget.yml
 JvanKatwijk.Qt-DAB,UnownBot,
 JvanKatwijk.Qt-DAB.Scalar,pl4nty,
 jvondev.apposition,jvondev,https://github.com/jvondev/apposition-releases/blob/main/.github/workflows/winget.yml
@@ -6252,6 +6258,7 @@ Kafan.MiniBrowser,spectopo,
 kagg886.Pixiv-MultiPlatform,damn-good-b0t,
 kaieye.StudiumX,spectopo,
 KaiKramer.KeyStoreExplorer,spectopo,
+kairoaraujo.tufie,kairoaraujo,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L135
 Kaitai.StructCompiler,pl4nty,
 Kaizen3C.KaizenCLI,pl4nty,
 Kajitsy.Emilia,damn-good-b0t,
@@ -6407,7 +6414,7 @@ keakon.Chord,spectopo,
 keathmilligan.stunt,pl4nty,
 keathmilligan.unfk,pl4nty,
 Kebler.Kebler,pl4nty,
-Keboola.KeboolaCLI,KeboolaAsCodeBot,https://github.com/keboola/keboola-as-code/blob/48a180eabcdeef7ec1b5becc2e2ebe6a23a2db8d/.github/workflows/release-cli.yml
+Keboola.KeboolaCLI,KeboolaAsCodeBot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L136
 Keboola.KeboolaCLI2,KeboolaAsCodeBot,https://github.com/keboola/cli/blob/5d555762a964eb1ad23aa3c29ebb43f8b5babc5d/.github/workflows/release-kbagent.yml
 KeePassRDP.KeePassRDP,pl4nty,
 KeePassXCTeam.KeePassXC,spectopo,
@@ -6471,8 +6478,6 @@ KhronosGroup.VulkanSDK,spectopo,
 KHWLGH.aicsiy,spectopo,
 kibalab.VRCLI,pl4nty,
 KiCad.KiCad,spectopo,
-"KIDASASoftware,Inc.MilestonesProfessional2021",pl4nty,
-"KIDASASoftware,Inc.MilestonesProfessional2023",pl4nty,
 "KIDASASoftware,Inc.MilestonesProfessional2025",pl4nty,
 Kieirra.Murmure,Kieirra,https://github.com/Kieirra/murmure/blob/main/.github/workflows/publish-winget.yml
 kil0bit-kb.scrcpy-gui,pl4nty,
@@ -6547,7 +6552,6 @@ kmiya-culti.RLogin,damn-good-b0t,
 KN4CRD.JS8Call,UnownBot,
 Knarrly.ArmadilloTV,pl4nty,
 KnifeLemon.Filee,pl4nty,
-KnifMelti.WAU-Settings-GUI,KnifMelti,https://github.com/KnifMelti/WAU-Settings-GUI/blob/main/.github/workflows/WinGet Releaser.yml
 KnightAIAV.TalkDAT,pl4nty,
 KNIMEAG.KNIMEAnalyticsPlatform,pl4nty,
 knoopx.feeder,pl4nty,
@@ -6597,6 +6601,7 @@ kramo.Cartridges,damn-good-b0t,
 KraXen72.crankshaft,pl4nty,
 KreativAnders.FinanzGecko,pl4nty,
 Krekel81.Netorizer,pl4nty,
+krishisrani.appel,krishisrani61,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L141
 KristenMcWilliam.Nyrna,spectopo,
 KristianKiel.BILLEVO,pl4nty,
 kristofferR.Chatpane,kristofferR,https://github.com/kristofferR/Chatpane/blob/051fce7f2dfc7eed8fcd72fd7c660046b9c42524/.github/workflows/winget.yml
@@ -6795,6 +6800,7 @@ Lenovo.LeCloud,spectopo,
 Lenovo.QuickClean,spectopo,
 Lenovo.ServiceBridge,pl4nty,
 Lenovo.SLBrowser,spectopo,
+Lenovo.SystemUpdate,philjorgensen,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L143
 LenovoLegionToolkitTeam.LenovoLegionToolkit,spectopo,
 Leochens.DomainBuddy,spectopo,
 LeoKlaus.HeadsetControl-GUI,nicola02nb,https://github.com/HeadsetControl-GUI/HeadsetControl-GUI/blob/0aa385873e4d6444ebc4c09d2e8f7aff26db2d84/data/windows/publish-winget.sh
@@ -6843,7 +6849,7 @@ LibreKeys.PicoForge,spectopo,
 LibrePCB.LibrePCB,spectopo,
 LibrePCB.LibrePCB.Preview,pl4nty,
 LibreSpeed.librespeed-cli,UnownBot,
-Libretro.RetroArch,pl4nty,
+Libretro.RetroArch,fpscan,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L144
 LibrevaultTeam.Librevault,pl4nty,
 LibreWolf.LibreWolf,spectopo,
 librun.ha-backup-tool,pl4nty,
@@ -6876,6 +6882,7 @@ limboprog.TaseDeck,pl4nty,
 Lime.Lime,spectopo,
 Lin-Feng-Liu.YesterFold,spectopo,
 lin-ycv.EverythingCmdPal,pl4nty,
+lin-ycv.EverythingPowerToys,lin-ycv,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L145
 Linakesi.LazyCatCloud,spectopo,
 Line6.Line6Monkey,pl4nty,
 LinearOrbit.Linear,spectopo,
@@ -6922,7 +6929,6 @@ liseami.DeepRant,spectopo,
 listen1.listen1,pl4nty,
 LiTang.QianJi,spectopo,
 litedb-org.LiteDBStudio,pl4nty,
-Litenova.Fuse,damn-good-b0t,
 LiteratureAndLatte.Scapple,spectopo,
 LiteratureAndLatte.Scrivener,spectopo,
 LiteXLTeam.LiteXL,lite-xl-maintenance-bot,https://github.com/lite-xl/lite-xl/blob/master/.github/workflows/postrelease.yml
@@ -6947,7 +6953,7 @@ LizardSystems.TerminalServicesManager,pl4nty,
 Lka.Excel2ZUGFeRD,lka,https://github.com/lka/excel2zugferd/blob/f875281c0c7f745cf7b069ba9019925d2c1d3016/.github/workflows/python-app.yml
 lklynet.Aurral,spectopo,
 lkraider.Keywise,pl4nty,
-lkurcak.tend,lkurcak,https://github.com/lkurcak/tend/blob/main/.github/workflows/install.yml
+lkurcak.tend,lkurcak,https://github.com/lkurcak/tend/blob/main/.github/workflows/release.yml
 LlamaFarm.CLI,mhamann,https://github.com/llama-farm/llamafarm/blob/main/.github/workflows/release-cli.yml
 llc370219.FrogBot,spectopo,
 Llesue.Micasa,spectopo,
@@ -7047,7 +7053,7 @@ Lparksi.WinLux,pl4nty,
 lqdev.PodcastTUI,lqdev,https://github.com/lqdev/podcast-tui/blob/230d960137e4d62ec5cbf5db8509e224007af821/.github/workflows/post-release-version-sync.yml
 LRCLIB.LRCGET,pl4nty,
 LRGEX.Compress,pl4nty,
-lsd-rs.lsd,zwpaper,https://github.com/lsd-rs/lsd/blob/main/.github/workflows/CICD.yml
+lsd-rs.lsd,zwpaper,https://github.com/lsd-rs/lsd/blob/main/.github/workflows/release.yml
 LSEG.RefinitivWorkspace,spectopo,
 lshachar.WiiBalanceWalker,pl4nty,
 lsjwzh.MultiCC,spectopo,
@@ -7119,7 +7125,7 @@ LupoPenSuite.DropIt,pl4nty,
 luqiangbo.DockMapper,luqiangbo,https://github.com/luqiangbo/dock-mapper/blob/148fc1ccbd1486e4ee49aa4dc1f16b02d567c774/.github/workflows/release.yml
 LuqP2.ImageMetaHub,pl4nty,
 Luttik.FastAction,pl4nty,
-LutzRoeder.Netron,damn-good-b0t,
+LutzRoeder.Netron,damn-good-b0t;lutzroeder,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L148
 LuxTrust.LuxTrustMiddleware,spectopo,
 Luxview.AgainstMe,pl4nty,
 luynrs.justray,luynrs,https://github.com/luynrs/justray/blob/main/.goreleaser.yaml
@@ -7251,7 +7257,7 @@ Maprika.MaprikaMapDesigner,pl4nty,
 MapTiler.MapTilerEngine,pl4nty,
 maqibin.MDXNotes,spectopo,
 mar10.pyftpsync,pl4nty,
-mar10.stressor,pl4nty,
+mar10.stressor,mar10,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L150
 mar10.wsgidav,pl4nty,
 mar1mo-41414.MineScale,pl4nty,
 mar1mo-41414.ore2ca,pl4nty,
@@ -7583,6 +7589,7 @@ Microsoft.AppLockerPolicyConverter,pl4nty,
 Microsoft.Aspire,pl4nty,
 Microsoft.ASRTestTool,pl4nty,
 Microsoft.AxeWindows,pl4nty,
+Microsoft.Azd,azure-sdk,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L156
 Microsoft.Azure.ADConnectSyncDocumenter,pl4nty,
 Microsoft.Azure.aks-engine-azurestack,pl4nty,
 Microsoft.Azure.ArcSetup,UnownBot,
@@ -7605,7 +7612,7 @@ Microsoft.Azure.QuickReview,Azure,https://github.com/Azure/azqr/blob/main/.githu
 Microsoft.Azure.StorageEmulator,pl4nty,
 Microsoft.Azure.StorageExplorer,pl4nty,
 Microsoft.Azure.TemplateAnalyzer,damn-good-b0t,
-Microsoft.AzureCLI,UnownBot,
+Microsoft.AzureCLI,Microsoft;UnownBot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L158
 Microsoft.AzureDevOpsOfficeIntegration.2019,pl4nty,
 Microsoft.AzureMonitorAgent,spectopo,
 Microsoft.Bicep,spectopo,
@@ -7635,7 +7642,7 @@ Microsoft.DirectX.ToolKit.MakeSpriteFont,pl4nty,
 Microsoft.DirectX.ToolKit.XWBTool,pl4nty,
 Microsoft.DirectX.UVAtlas,pl4nty,
 Microsoft.DiskSpd,UnownBot,
-Microsoft.DotNet.*,esrp-winget-prod[bot],
+Microsoft.DotNet.*,Microsoft;dotnet-winget-bot;esrp-winget-prod[bot];mthalman,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L162
 Microsoft.DotNet.InstallManager,spectopo,
 Microsoft.DotNet.UninstallTool,damn-good-b0t,
 Microsoft.DSC,pl4nty,
@@ -7666,7 +7673,7 @@ Microsoft.Gaming.XBOXDeveloperCLI.*,esrp-winget-prod[bot],
 Microsoft.Gaming.XboxLiveDeveloperTools.*,esrp-winget-prod[bot],
 Microsoft.Garnet.DN8,damn-good-b0t,
 Microsoft.Garnet.DN9,damn-good-b0t,
-Microsoft.Git,pl4nty,
+Microsoft.Git,Microsoft,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L163
 Microsoft.GlobalSecureAccessClient.*,esrp-winget-prod[bot],
 Microsoft.HIDTools.Waratah,pl4nty,
 Microsoft.HwpConverter,pl4nty,
@@ -7720,7 +7727,6 @@ Microsoft.OpenJDK.11,pl4nty,
 Microsoft.OpenJDK.17,pl4nty,
 Microsoft.OpenJDK.21,pl4nty,
 Microsoft.OpenJDK.25,pl4nty,
-Microsoft.OpenSSH.Preview,pwshBot,https://github.com/microsoft/winget-pkgs/pull/307754
 Microsoft.OSCDIMG,pl4nty,
 Microsoft.OSConfig,pl4nty,
 Microsoft.Outlook,UnownBot,
@@ -7731,8 +7737,10 @@ Microsoft.PowerAutomateDesktop,spectopo,
 Microsoft.PowerBI,spectopo,
 Microsoft.PowerBIReportBuilder,pl4nty,
 Microsoft.PowerBIReportServer,spectopo,
+Microsoft.PowerShell,Microsoft;anamnavi,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L167
 Microsoft.PowerShell.*,esrp-winget-prod[bot],
-Microsoft.PowerToys,pl4nty,
+Microsoft.PowerShell.Preview,Microsoft;anamnavi,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L168
+Microsoft.PowerToys,Microsoft;consvc;crutkas;yeelam-gordon,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L169
 Microsoft.ProfileExplorer,pl4nty,
 Microsoft.ProjectMyScreen,pl4nty,
 Microsoft.ProjectTelescope,pl4nty,
@@ -7755,7 +7763,7 @@ Microsoft.ServiceFabricSDK,pl4nty,
 Microsoft.SetupDiag,pl4nty,
 Microsoft.ShellUse,pl4nty,
 Microsoft.SmartDump,pl4nty,
-Microsoft.Sqlcmd,damn-good-b0t,
+Microsoft.Sqlcmd,Microsoft;damn-good-b0t,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L170
 Microsoft.SQLServer.2012.NativeClient,pl4nty,
 Microsoft.SQLServer.2019.Developer,pl4nty,
 Microsoft.SQLServer.2025.Developer,pl4nty,
@@ -7763,7 +7771,7 @@ Microsoft.SQLServer.2025.Express,pl4nty,
 Microsoft.SQLServer.OLEDBDriver.18,spectopo,
 Microsoft.SQLServer.OLEDBDriver.19,spectopo,
 Microsoft.SQLServer.RMLUtilities,pl4nty,
-Microsoft.SQLServerManagementStudio,pl4nty,
+Microsoft.SQLServerManagementStudio,Microsoft,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L174
 Microsoft.SurfaceApp,UnownBot,
 Microsoft.SurfaceHubRecoveryTool,pl4nty,
 Microsoft.SymCryptUnitTest,UnownBot,
@@ -7821,6 +7829,7 @@ Microsoft.VCRedist.2015+.x64,spectopo,
 Microsoft.VCRedist.2015+.x86,spectopo,
 Microsoft.VFSforGit,UnownBot,
 Microsoft.VisioViewer,pl4nty,
+Microsoft.VisualStudio,Microsoft;edwardskrod,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L175
 Microsoft.VisualStudio.2017.BuildTools,pl4nty,
 Microsoft.VisualStudio.2017.Enterprise,pl4nty,
 Microsoft.VisualStudio.2019.BuildTools,pl4nty,
@@ -7836,10 +7845,10 @@ Microsoft.VisualStudio.ConfigFinder,pl4nty,
 Microsoft.VisualStudio.Enterprise.Insiders,pl4nty,
 Microsoft.VisualStudio.Locator,pl4nty,
 Microsoft.VisualStudio.SlnGen,pl4nty,
-Microsoft.VisualStudioCode,pl4nty,
-Microsoft.VisualStudioCode.CLI,pl4nty,
-Microsoft.VisualStudioCode.Insiders,pl4nty,
-Microsoft.VisualStudioCode.Insiders.CLI,pl4nty,
+Microsoft.VisualStudioCode,Microsoft;lszomoru,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L176
+Microsoft.VisualStudioCode.CLI,Microsoft;lszomoru,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L177
+Microsoft.VisualStudioCode.Insiders,Microsoft;lszomoru,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L178
+Microsoft.VisualStudioCode.Insiders.CLI,Microsoft;lszomoru,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L179
 Microsoft.VisualTrueType,pl4nty,
 Microsoft.vott,pl4nty,
 Microsoft.VSDotNetLogCollect,pl4nty,
@@ -8066,6 +8075,7 @@ molr-ai.Molr,spectopo,
 moltenform.sfarkxtc-windows,pl4nty,
 MoltenPixelStudio.LinkDrive,pl4nty,
 Moltis.Moltis,spectopo,
+Momento.cli,momento-github-actions-machine-user,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L181
 Momocrackcorp.JANUS,pl4nty,
 Mondago.GoIntegratorCara,spectopo,
 monday.monday,spectopo,
@@ -8137,6 +8147,7 @@ Motorola.MobileDrivers,pl4nty,
 Motorola.ReadyForAssistant,pl4nty,
 MOTU.MSeries,pl4nty,
 Mouseww.Bambao,spectopo,
+Mouseww.Prometheus,spectopo,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/pull/502617
 mouzhai163.mz-browser,spectopo,
 Movavi.Movavi360VideoEditor,pl4nty,
 Movavi.MovaviAcademic,spectopo,
@@ -8754,6 +8765,7 @@ nekename.OpenDeck,UnownBot,
 nekohy.MeowCLI,spectopo,
 nekomeowww.OllamaOperator,spectopo,
 nektos.act,cplee,https://github.com/nektos/act/blob/main/.github/workflows/release.yml
+NelsonNumericalSoftware.Nelson,Nelson-numerical-software,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L185
 NelsonPires.Dimmer,pl4nty,
 NemesisHubris.Owl,spectopo,
 NemoAlex.UnEasyConnect.CLI,spectopo,
@@ -8770,10 +8782,10 @@ NeoSmart.tac,spectopo,
 neosubhamoy.neodlp,neosubhamoy,https://github.com/neosubhamoy/neodlp/blob/main/.github/workflows/publish-to-winget.yml
 Neovide.Neovide,UnownBot,
 Neovim.Neovim,UnownBot;damn-good-b0t,
-Neovim.Neovim.Nightly,pl4nty,
+Neovim.Neovim.Nightly,nvim-winget,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L186
 nepnep.neofetch-win,pl4nty,
 Neprel.GitA2A,pl4nty,
-Nervatura.Nervatura,pl4nty,
+Nervatura.Nervatura,nervatura,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L187
 Nervosys.Nvtop,pl4nty,
 Nesvet.Fln,pl4nty,
 NetaGigSystems.CommandDictateFree,pl4nty,
@@ -8862,7 +8874,6 @@ Nextmv.CLI,nextmv-io,https://github.com/nextmv-io/nextmv-py/blob/941994cfd7991f7
 NextTrace.NextTrace.Core,UnownBot,
 NextTrace.NextTrace.Tiny,spectopo,
 NextTrace.NTR,spectopo,
-Nexus.OmniGet,Pranav-Nexus,https://github.com/Pranav-Nexus/omniget/blob/main/.github/workflows/ci-cd.yml
 Nexusbird.Motion,spectopo,
 NexusMods.Vortex,pl4nty,
 neyham.AIUsageDashboard,pl4nty,
@@ -9026,7 +9037,8 @@ NIUBI.PartitionEditor.Server,pl4nty,
 NIUBI.PartitionEditor.Technician,pl4nty,
 NixieTechLLC.Lait,damn-good-b0t,
 Nixye.Turnaw,pl4nty,
-nkdAgility.AzureDevOpsMigrationTools.Preview,pl4nty,
+nkdAgility.AzureDevOpsMigrationTools,MrHinsh,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L199
+nkdAgility.AzureDevOpsMigrationTools.Preview,MrHinsh,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L200
 nkiyohara.Corresync,nkiyohara,https://github.com/nkiyohara/corresync/blob/9333d57829672bc87ea3bfc8a501c31db7433131/.github/workflows/release.yml
 Nlitesoft.NTLite,pl4nty,
 NLnetLabs.Unbound,pl4nty,
@@ -9062,7 +9074,7 @@ nomacs.nomacs,damn-good-b0t;spectopo,
 nomacs.nomacs.Beta,spectopo,
 NomanDhoni.BlinkEye,spectopo,
 nomic.gpt4all,damn-good-b0t,
-NoMoreFood.PuTTY-CAC,NoMoreFood,https://github.com/NoMoreFood/putty-cac/blob/16159d9a37603ee60ffb9ee68469f7c3ee918108/.github/workflows/publish-releases-to-winget-pkgs.yml
+NoMoreFood.PuTTY-CAC,NoMoreFood,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L202
 NonpolynomialLabs.IntifaceCentral,UnownBot,
 NordSecurity.NordLayer,spectopo,
 NordSecurity.NordLayerBrowser,spectopo,
@@ -9156,10 +9168,10 @@ NuitsJp.ClaudeToZenn,pl4nty,
 NuitsJp.CommitSpark,pl4nty,
 NuitsJp.GistGet,pl4nty,
 nukeop.nuclear,nukeop,https://github.com/nukeop/nuclear/blob/master/.github/workflows/update-winget.yml
-nullCarbon.RevitExport,bhupas,https://github.com/bhupas/revit/blob/master/.github/workflows/release.yml
 nulldev.ProfileSwitcherforFirefox,pl4nty,
 Nullpomino.Nullpomino,pl4nty,
 num-scope.pix,spectopo,
+NumeRe.NumeRe,numeredev,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L203
 NumeRe.NumeRe.Portable,pl4nty,
 NUnit.NUnit,pl4nty,
 nunuvin.SilentBTAwake,pl4nty,
@@ -9223,7 +9235,7 @@ Ocenaudio.Ocenaudio,pl4nty,
 OCLC.CONTENTdmProjectClient,spectopo,
 OCSInventoryNG.WindowsAgent,damn-good-b0t,
 OctasoftLtd.WSLUI,octasoft-ltd,https://github.com/octasoft-ltd/wsl-ui/blob/b9b45e235829931a0edec50045d47b59c86646d9/.github/workflows/release-please.yml
-octobuild.octobuild,octobuild,https://github.com/octobuild/octobuild/blob/3fea7705e7e5a476158e249908befe439e64bd9f/winget-publish.ps1
+octobuild.octobuild,slonopotamus,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L204
 Octonove.CajaPDF,pl4nty,
 Octonove.CapturaPro,damn-good-b0t,
 Octonove.CapturaStudio,damn-good-b0t,
@@ -9283,7 +9295,7 @@ oleg-shilo.multiclip,pl4nty,
 oleg-shilo.win-sudo,pl4nty,
 OlegShparber.Zeal,spectopo,
 OleguerLlopart.OpenComic,UnownBot;spectopo,
-OleksisFraga.PythonLauncher,pl4nty,
+OleksisFraga.PythonLauncher,oleksis,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L205
 OleReinartz.GannetMcp,pl4nty,
 OlexSysLtd.Olex2Installer,pl4nty,
 OlimoffDev.DevProjex,pl4nty,
@@ -9330,7 +9342,6 @@ OneTagger.OneTagger,pl4nty,
 OneTalker.OneTalker,spectopo,
 OneWare.OneWareStudio,damn-good-b0t,
 OneWorks.OneWorks,pl4nty,
-ONFStudios.OreNoFusen,ore-no-fusen,https://github.com/microsoft/winget-pkgs/pull/406167
 OnionAlien.OnionBoard,Onion-Alien,https://github.com/Onion-Alien/onion-board/blob/main/.github/workflows/packages.yml
 OnionShare.OnionShare,damn-good-b0t,
 Oniverse.Onicord,OniverseDesign,https://github.com/OniverseDesign/onicord/blob/1b140e9366d6c9852fd0d50f7cd304a1995c0afb/.github/workflows/release.yml
@@ -9448,10 +9459,10 @@ OpenJS.Electron.37,pl4nty,
 OpenJS.Electron.38,pl4nty,
 OpenJS.Electron.39,pl4nty,
 OpenJS.Electron.40,pl4nty,
-OpenJS.Electron.41,damn-good-b0t,
-OpenJS.Electron.42,damn-good-b0t,
+OpenJS.Electron.41,pl4nty,
+OpenJS.Electron.42,pl4nty,
 OpenJS.Electron.43,KarbitsCode;damn-good-b0t,
-OpenJS.Electron.44,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_electron_update.py
+OpenJS.Electron.44,KarbitsCode,
 OpenJS.Electron.45,KarbitsCode,
 OpenJS.NodeJS,spectopo,
 OpenJS.NodeJS.10,pl4nty,
@@ -9903,7 +9914,7 @@ phodal.Routa,spectopo,
 Phoenix.TheWorld,pl4nty,
 phomv.phomv,phomv,https://github.com/phomv/phomv/blob/b9bc0d598608421b7226dc0e0330b8848b0ace37/.goreleaser.yml
 PhonePresenter.PhonePresenter,pl4nty,
-Phoner.PhonerLite,pl4nty,
+Phoner.PhonerLite,PhonerLite,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L209
 Photoflare.Photoflare,spectopo,
 PhotonicsTUL.PLaSK,pl4nty,
 PHP.PHP.8.2,pl4nty,
@@ -9944,7 +9955,7 @@ PiftoWorks.CaptureCore,pl4nty,
 PigTech.PigCloudCLI,pigtech-bot,https://github.com/microsoft/winget-pkgs/pull/469744
 PIKCLOUD.PikPak,spectopo,
 Pikcube.5eSpellViewer,pl4nty,
-Pikcube.OrangeJuiceModMaker,damn-good-b0t,
+Pikcube.OrangeJuiceModMaker,Pikcube;damn-good-b0t,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L210
 PINE64.BLISP,pl4nty,
 pingbird.Puro,spectopo,
 PingIdentity.PingID,spectopo,
@@ -9964,7 +9975,7 @@ Piriform.CCleaner.Slim,pl4nty,
 Piriform.Recuva,pl4nty,
 Pirinel.GitBlade,pl4nty,
 PiSaucer.Toolbox,pl4nty,
-pit-ray.win-vind,pl4nty,
+pit-ray.win-vind,pit-ray,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L211
 Pitan76.ModParksCLI,pl4nty,
 Pithflow.Pithflow,pl4nty,
 PiusPP.Celestial,damn-good-b0t,
@@ -9980,7 +9991,6 @@ PixPin.PixPin,spectopo,
 PixPin.PixPin.Beta,spectopo,
 PixtaleLab.PixtaleSync,spectopo,
 pizi.scrcpygui,pl4nty,
-pizzaboxer.Bloxstrap,damn-good-b0t,
 pj.tcping,pl4nty,
 pjpv.zcode-switch,spectopo,
 pkc918.Rawer,spectopo,
@@ -10237,7 +10247,7 @@ PSTWalker.PSTWalker,pl4nty,
 Psyche.Kelivo,spectopo,
 PsyChonek.LogLooker,PsyChonek,https://github.com/PsyChonek/LogLooker/blob/77cbe7cc71fbe5d1da18c0c5167f0f764e440e90/.github/workflows/release.yml
 PsyChonek.SqlPlanForDummies,PsyChonek,https://github.com/PsyChonek/SqlPlanForDummies/blob/main/.github/workflows/release.yml
-Psychotoxical.Psysonic,Psychotoxical,https://github.com/Psysonic/psysonic/blob/main/.github/workflows/winget-token-diagnostics.yml
+Psychotoxical.Psysonic,Psychotoxical,https://github.com/Psysonic/psysonic/blob/main/.github/workflows/winget-publish.yml
 Psynect.OmniMend,pl4nty,
 PTC.CreoView.Express,spectopo,
 ptmrio.phrasevault,pl4nty,
@@ -10539,7 +10549,6 @@ RCharan.wiki,pl4nty,
 rchase999.scratchtext,pl4nty,
 RClone-Manager.rclone-manager,Hakanbaban53,https://github.com/Zarestia-Dev/rclone-manager/blob/master/.github/workflows/publish-winget.yml
 Rclone.Rclone,pl4nty,
-RcloneUI.RcloneUI,FTCHD,https://github.com/rclone-ui/rclone-ui/blob/main/.github/workflows/release-native-winget.yml
 rcmaehl.WhyNotWin11,pl4nty,
 rdimitrov.tuf-client,pl4nty,
 RDPilot.RDPilot,ErnieBernie10,https://github.com/ErnieBernie10/RDPilot/blob/8ae51c828643b7ee84d6308d02a1fcd50d4d9263/.github/workflows/windows-installer.yml
@@ -10652,7 +10661,7 @@ RemoteUtilities.Server,spectopo,
 RemoteUtilities.Viewer,spectopo,
 Remskill.Whisper,spectopo,
 Renamo.Lite,pl4nty,
-Render.CLI,render-winget-bot,https://github.com/render-oss/cli/blob/main/.github/workflows/winget-fork-sync.yaml
+Render.CLI,render-winget-bot,https://github.com/render-oss/cli/blob/main/.github/workflows/winget.yaml
 RenderCoder.PlaneCLI,pl4nty,
 rends-east.Reemoat,spectopo,
 Renoise.Renoise,pl4nty,
@@ -10839,7 +10848,7 @@ robinovitch61.goreleaser-testing,pl4nty,
 robinovitch61.jeeves,robinovitch61,https://github.com/robinovitch61/jeeves/blob/0404863d7b05e80cb84736b6de79a6d568c89ed9/.goreleaser.yaml
 robinovitch61.kl,robinovitch61,https://github.com/robinovitch61/kl/blob/6b0fe84afedeab1d40b5a82402a361eb07ba3152/.goreleaser.yaml
 robinovitch61.lore,robinovitch61,https://github.com/robinovitch61/lore/blob/2924217a73038c0ac0a12513523819c28856cf93/.goreleaser.yaml
-robinovitch61.wander,pl4nty,
+robinovitch61.wander,robinovitch61,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L221
 robinovitch61.webtoon-dl,robinovitch61,https://github.com/robinovitch61/webtoon-dl/blob/3a62fd44b293b1682f0fdf121da608fe8912a2c4/.goreleaser.yaml
 RobinsonTechnologies.DinkSmallwoodHD,pl4nty,
 roblillack.tdoc,pl4nty,
@@ -10853,7 +10862,6 @@ Robware.RVTools,spectopo,
 rockbenben.QuickText,pl4nty,
 Rockbox.RockboxUtility,pl4nty,
 RocketChat.RocketChat,UnownBot,
-RocketResearchInc.Compair,damn-good-b0t,
 RockinChaos.Shiru,pl4nty,
 rocksdanister.LivelyWallpaper,pl4nty,
 RockstarGames.Launcher,pl4nty,
@@ -10869,6 +10877,7 @@ RodZill4.MaterialMaker,pl4nty,
 Roethlar.Blit,pl4nty,
 Roethlar.Songr,pl4nty,
 RogerZander.RZGet,spectopo,
+Rohde&Schwarz.SDC.IETDViewPublish,RohdeSchwarz-SDC,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L222
 RohitKumarNaidu.Forgevena,damn-good-b0t,
 Rojetto.ReNeo.3l,pl4nty,
 Rojetto.ReNeo.bone,pl4nty,
@@ -10900,7 +10909,7 @@ roob-p.SkipUacTaskCreator,pl4nty,
 RoonLabs.RoonBridge,pl4nty,
 RoonLabs.RoonServer,pl4nty,
 rootMonsteR.HoldToSpeak,pl4nty,
-RootsMagic.RootsMagic.10,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_rootsmagic_update.py
+RootsMagic.RootsMagic.10,KarbitsCode,
 RootsMagic.RootsMagic.11,KarbitsCode,
 RootsMagic.RootsMagic.3,KarbitsCode,
 RootsMagic.RootsMagic.4,KarbitsCode,
@@ -10984,10 +10993,11 @@ RussMckendrick.Aicommit,russmckendrick,https://github.com/russmckendrick/aicommi
 RussMckendrick.TokenUse,russmckendrick,https://github.com/russmckendrick/tokenuse/blob/main/.github/workflows/update-winget.yml
 RustemMussabekov.Raindrop,pl4nty,
 Rustlang.mdBook,UnownBot,
+Rustlang.Rust,Rust-Winget-Bot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L228
 Rustlang.rust-analyzer,UnownBot,
-Rustlang.Rust.GNU,UnownBot,
+Rustlang.Rust.GNU,Rust-Winget-Bot;UnownBot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L229
 Rustlang.Rust.GNU.LLVM,UnownBot,
-Rustlang.Rust.MSVC,UnownBot,
+Rustlang.Rust.MSVC,Rust-Winget-Bot;UnownBot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L230
 Rustlang.Rustup,spectopo,
 Rustle3D.Rustle3D,jbm-home,https://github.com/jbm-home/rustle3d/blob/5d0c2bae6cbbf6be0b8d0ab9d26dffc2aa358e80/.github/workflows/release.yml
 rustty.Rustty,Aleixenandros,https://github.com/Aleixenandros/Rustty/blob/main/.github/workflows/build.yml
@@ -11005,7 +11015,7 @@ RyderAsKing.PiChamber,spectopo,
 Ryderwe.Sollin,spectopo,
 Rye.Rye,damn-good-b0t,
 RyensX.OpenCodex,spectopo,
-Ryko.GodotHub,RykoTheDev,https://github.com/RykoTheDev/GodotHub/blob/main/.github/workflows/release.yml
+Ryko.GodotHub,RykoTheDev,https://github.com/RykoTheDev/GodotHub/blob/main/.github/workflows/winget.yml
 rymcu.RYCOM,pl4nty,
 RystadEnergy.CubeBrowser,spectopo,
 RythenGlyth.masterclass-dl,damn-good-b0t,
@@ -11134,7 +11144,6 @@ SAP.SapMachine.27.JRE,spectopo,
 SapphicAngels.Chiri,SapphoSys,https://github.com/chiriapp/chiri/blob/master/.github/workflows/post-release.yml
 sappho192.gn-text,spectopo,
 Sapryx.Nexora,Sapryx,https://github.com/Sapryx/Nexora/blob/master/.github/workflows/release.yaml
-saraansx.Luniq,saraansx,https://github.com/saraansx/Luniq-Music/blob/main/.github/workflows/winget-release.yml
 saransh121.flowChart,pl4nty,
 Sarat.MarkQuill,pl4nty,
 SartoxOnlyGNU.Audacium,pl4nty,
@@ -11183,7 +11192,7 @@ schollz.croc,damn-good-b0t,
 SchoolCraft.WorksheetCrafter,spectopo,
 SchoolCraft.WorksheetCrafter.Trial,spectopo,
 Schrodinger.PyMOL,spectopo,
-Schuischta.SystemLoadTracker,pl4nty,
+Schuischta.SystemLoadTracker,Schuischta,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L237
 SCIA.SCIAEngineer.24,pl4nty,
 SCIA.SCIAEngineer.25,pl4nty,
 SCIA.SCIAEngineer.26,pl4nty,
@@ -11326,7 +11335,7 @@ SerZhyAle.CyrFlip,pl4nty,
 SerZhyAle.DocHtmlTranslate,pl4nty,
 SerZhyAle.FastMediaSorter,pl4nty,
 SerZhyAle.FastMediaSorter.Server,pl4nty,
-SerZhyAle.FileDO,SerZhyAle,https://github.com/SerZhyAle/FileDO/blob/main/.github/workflows/release.yml
+SerZhyAle.FileDO,SerZhyAle,https://github.com/SerZhyAle/FileDO/blob/main/release.ps1
 SerZhyAle.StreamsPlayer,pl4nty,
 Session.Session,spectopo,
 SETCCE.ProXSign,pl4nty,
@@ -11497,6 +11506,7 @@ SimonSchubert.Kai,SimonSchubert,https://github.com/SimonSchubert/Kai/blob/main/.
 SimonSteele.ProgrammersNotepad,spectopo,
 SimonTatham.Puzzles,pl4nty,
 SimonThorpe.Octomon,securitypedant,https://github.com/securitypedant/octomon/blob/39752afd91ef2bbce1eac7876117c404815375e6/.github/workflows/winget.yml
+simple-acme.simple-acme,WouterTinus,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L240
 Simple.TextToSpeech,pl4nty,
 SimpleLedger.ElectronCashSLP,pl4nty,
 Simpleprax.SimplepraxDesktop,spectopo,
@@ -11523,7 +11533,7 @@ SirCab.SirCabUI,pl4nty,
 SirDiabo.GithubLauncher,pl4nty,
 sireliah.dragit,damn-good-b0t,
 SiriusMS.SIRIUS,spectopo,
-sirredbeard.wslinternals,pl4nty,
+sirredbeard.wslinternals,sirredbeard,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L241
 sisong.HDiffPatch,damn-good-b0t,
 SJMC.SJMCL,SJMC-Dev-Bot,https://github.com/UNIkeEN/SJMCL/blob/main/.github/workflows/publish-winget.yml
 SJTU-Geek.jAide,spectopo,
@@ -11533,6 +11543,7 @@ SKAARHOJApS.SKAARHOJUpdater,damn-good-b0t,
 SkaLe3.Blackjack,pl4nty,
 skardyy.Rhiza,pl4nty,
 SKCommunications.NateOn,pl4nty,
+SKDataAS.ORMCore,skdataas,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L242
 Sketchpunk.OpenKeyboard,pl4nty,
 skh2945932142.OMPSwitch,pl4nty,
 SKHynix.DriverManager,pl4nty,
@@ -11571,7 +11582,7 @@ Slido.Slido,spectopo,
 sligter.Qunica,spectopo,
 Slite.Slite,spectopo,
 Slohmaier.StarTooth,pl4nty,
-Slonopotamus.Stevedore,pl4nty,
+Slonopotamus.Stevedore,slonopotamus,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L243
 SlovakGovernment.eIDKlient,spectopo,
 slowscript.Warpinator,damn-good-b0t,
 sluicesync.sluice,pl4nty,
@@ -11968,7 +11979,8 @@ Stack-Cairn.K-brain,spectopo,
 Stack-Cairn.LiveAgent,spectopo,
 StackExchange.DNSControl,spectopo,
 StackForge.Magnetite,spectopo,
-stacklok.frizbee,damn-good-b0t,
+stacklok.frizbee,damn-good-b0t;stacklok;stacklokbot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L245
+stacklok.minder,stacklok;stacklokbot,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L246
 stacklok.thv,stacklokbot,https://github.com/stacklok/toolhive/blob/main/.goreleaser.yaml
 stackrox.kube-linter,damn-good-b0t,
 StackShift.StackShift,pl4nty,
@@ -11979,7 +11991,7 @@ Stageproof.Stageproof,spectopo,
 stakira.OpenUTAU,UnownBot,
 stakpak.agent,damn-good-b0t,
 Stan-Ely.qrdrop-app,stan-ely,https://github.com/stan-ely/qrdrop/blob/d8770544836459efe8f5630ffbcbe43017d79420/.github/workflows/app-release.yml
-StandardNotes.StandardNotes,pl4nty,
+StandardNotes.StandardNotes,russellbanks,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L247
 StandBySoft.MOOSProjectViewer,spectopo,
 Stanford.Protege,pl4nty,
 staniel359.muffon,spectopo,
@@ -12616,7 +12628,6 @@ thatwasyahya.murl,pl4nty,
 thd2020.Phevere,spectopo,
 the-code-fixer-23.go-toolkit,pl4nty,
 the-code-fixer-23.javascript-package-delegator,pl4nty,
-the-code-fixer-23.mace,louiss0,https://github.com/louiss0/mace/blob/main/.goreleaser.yaml
 the-snowpear.OMPStudio,spectopo,
 the-sz.Auburn,pl4nty,
 the-sz.Banks,pl4nty,
@@ -12823,7 +12834,7 @@ Tillitis.TKeySSHAgent,pl4nty,
 Tillitis.TKeyVerification,pl4nty,
 timeBuzzer.timeBuzzer,spectopo,
 Timely.Memory,spectopo,
-TimeStored.QStudio,spectopo,https://github.com/SpecterShell/Dumplings/blob/main/Tasks/TimeStored.QStudio/Script.ps1
+TimeStored.QStudio,spectopo,
 Timeular.EARLY,spectopo,
 TIMi.TIMi,spectopo,
 TimKicker.Podliner,timkicker,https://github.com/timkicker/podliner/blob/main/.github/workflows/release.yml
@@ -13120,7 +13131,6 @@ Ultimaker.Cura,spectopo,
 UltimateGadgetLaboratories.UHKAgent,damn-good-b0t,
 UltraDefrag.UltraDefrag,pl4nty,
 ultrapoci.scp_terminal,pl4nty,
-ulyssa.iamb,damn-good-b0t,
 UmageAI.CodeShellManager,AThraen,https://github.com/umage-ai/CodeShellManager/blob/main/.github/workflows/winget.yml
 UMEZAWATakeshi.UtvideoCodecSuite,pl4nty,
 UnboundAngel.RuForge,UnboundAngel,https://github.com/UnboundAngel/RuForge/blob/433f82479cd3c755c03f43b8315fd1e57d6cbb5c/.github/workflows/winget.yml
@@ -13496,183 +13506,183 @@ VoronSoftware.Rafn,pl4nty,
 Vortenia.Overwatch,damn-good-b0t,
 Vortrix5.Sifty,pl4nty,
 VoSoft.VicDiary,spectopo,
-VovSoft.3DBoxMaker,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.AIAutomator,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.AIRequester,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.AudioToLyricsConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.AutoChangeScreensavers,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.AutoChangeWallpapers,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.AutoMouseClicker,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.BatchAudioConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
+VovSoft.3DBoxMaker,KarbitsCode,
+VovSoft.AIAutomator,KarbitsCode,
+VovSoft.AIRequester,KarbitsCode,
+VovSoft.AudioToLyricsConverter,KarbitsCode,
+VovSoft.AutoChangeScreensavers,KarbitsCode,
+VovSoft.AutoChangeWallpapers,KarbitsCode,
+VovSoft.AutoMouseClicker,KarbitsCode,
+VovSoft.BatchAudioConverter,KarbitsCode,
 VovSoft.BatchImageConverter,KarbitsCode,
-VovSoft.BatchImageResizer,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
+VovSoft.BatchImageResizer,KarbitsCode,
 VovSoft.BatchImageUpscaler,KarbitsCode,
-VovSoft.BatchTranslator,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.BatchURLDownloader,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.BatchVideoUpscaler,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.BatteryAlert,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.BlurMultipleImages,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.BrokenLinkDetector,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.BulkBarcodeGenerator,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
+VovSoft.BatchTranslator,KarbitsCode,
+VovSoft.BatchURLDownloader,KarbitsCode,
+VovSoft.BatchVideoUpscaler,KarbitsCode,
+VovSoft.BatteryAlert,KarbitsCode,
+VovSoft.BlurMultipleImages,KarbitsCode,
+VovSoft.BrokenLinkDetector,KarbitsCode,
+VovSoft.BulkBarcodeGenerator,KarbitsCode,
 VovSoft.BulkDomainAppraisal,KarbitsCode,
-VovSoft.BulkQRCodeGenerator,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.BurnStudio,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.ClipboardReader,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.CollectURL,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.CompareTwoLists,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
+VovSoft.BulkQRCodeGenerator,KarbitsCode,
+VovSoft.BurnStudio,KarbitsCode,
+VovSoft.ClipboardReader,KarbitsCode,
+VovSoft.CollectURL,KarbitsCode,
+VovSoft.CompareTwoLists,KarbitsCode,
 VovSoft.CompareTwoTexts,KarbitsCode,
-VovSoft.ContactManager,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.ContainerLoadingCalculator,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.ConvertVideoToAudio,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.CopyFilesIntoMultipleFolders,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.CPUBenchmark,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.CPUMonitorGadget,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.CreateImageGallery,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.CryptocurrencyTracker,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.CSVSplitter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.CSVtoJSONConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.CSVtoSQLConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.CSVtoVCFConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.CSVtoXLSConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.CustomerTracker,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.DeleteMultipleFiles,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.DesktopDiary,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.DiagramMaker,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.DirectoryMonitor,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
+VovSoft.ContactManager,KarbitsCode,
+VovSoft.ContainerLoadingCalculator,KarbitsCode,
+VovSoft.ConvertVideoToAudio,KarbitsCode,
+VovSoft.CopyFilesIntoMultipleFolders,KarbitsCode,
+VovSoft.CPUBenchmark,KarbitsCode,
+VovSoft.CPUMonitorGadget,KarbitsCode,
+VovSoft.CreateImageGallery,KarbitsCode,
+VovSoft.CryptocurrencyTracker,KarbitsCode,
+VovSoft.CSVSplitter,KarbitsCode,
+VovSoft.CSVtoJSONConverter,KarbitsCode,
+VovSoft.CSVtoSQLConverter,KarbitsCode,
+VovSoft.CSVtoVCFConverter,KarbitsCode,
+VovSoft.CSVtoXLSConverter,KarbitsCode,
+VovSoft.CustomerTracker,KarbitsCode,
+VovSoft.DeleteMultipleFiles,KarbitsCode,
+VovSoft.DesktopDiary,KarbitsCode,
+VovSoft.DiagramMaker,KarbitsCode,
+VovSoft.DirectoryMonitor,KarbitsCode,
 VovSoft.DiskBenchmark,KarbitsCode,
-VovSoft.DiskMonitorGadget,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.DocumentManager,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.DomainChecker,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.DownloadMailboxEmails,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.DummyFileGenerator,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.DuplicateFileFinder,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.EMLConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.ExecutableBitScanner,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.ExternalLinkDetector,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.FaceDetector,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.FileChecksumCalculator,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
+VovSoft.DiskMonitorGadget,KarbitsCode,
+VovSoft.DocumentManager,KarbitsCode,
+VovSoft.DomainChecker,KarbitsCode,
+VovSoft.DownloadMailboxEmails,KarbitsCode,
+VovSoft.DummyFileGenerator,KarbitsCode,
+VovSoft.DuplicateFileFinder,KarbitsCode,
+VovSoft.EMLConverter,KarbitsCode,
+VovSoft.ExecutableBitScanner,KarbitsCode,
+VovSoft.ExternalLinkDetector,KarbitsCode,
+VovSoft.FaceDetector,KarbitsCode,
+VovSoft.FileChecksumCalculator,KarbitsCode,
 VovSoft.FilenameLister,KarbitsCode,
-VovSoft.FileSplitterAndJoiner,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.FindAndReplaceMultipleFiles,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.FolderSplitter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.HealthBreakReminder,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.HexViewer,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.HideFiles,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.HierarchicalFileManager,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.HTMLStripper,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.HTTPRequester,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.ImageCombiner,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.ImagePixelator,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.ImageSplitter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.ImageToCartoonConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.ImageToPDFConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.IPScanner,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.IPtoCountryConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.JSONBeautifier,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.JSONtoCSVConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.KeepSoftwareAlive,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
+VovSoft.FileSplitterAndJoiner,KarbitsCode,
+VovSoft.FindAndReplaceMultipleFiles,KarbitsCode,
+VovSoft.FolderSplitter,KarbitsCode,
+VovSoft.HealthBreakReminder,KarbitsCode,
+VovSoft.HexViewer,KarbitsCode,
+VovSoft.HideFiles,KarbitsCode,
+VovSoft.HierarchicalFileManager,KarbitsCode,
+VovSoft.HTMLStripper,KarbitsCode,
+VovSoft.HTTPRequester,KarbitsCode,
+VovSoft.ImageCombiner,KarbitsCode,
+VovSoft.ImagePixelator,KarbitsCode,
+VovSoft.ImageSplitter,KarbitsCode,
+VovSoft.ImageToCartoonConverter,KarbitsCode,
+VovSoft.ImageToPDFConverter,KarbitsCode,
+VovSoft.IPScanner,KarbitsCode,
+VovSoft.IPtoCountryConverter,KarbitsCode,
+VovSoft.JSONBeautifier,KarbitsCode,
+VovSoft.JSONtoCSVConverter,KarbitsCode,
+VovSoft.KeepSoftwareAlive,KarbitsCode,
 VovSoft.KeyboardLights,KarbitsCode,
-VovSoft.KeyboardSoundboard,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.KeystrokeVisualizer,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.KeywordCombiner,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.LinkAnalyzer,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.LogAnalyzer,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.MachineLearningRequester,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.MapChartCreator,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.MarkdownConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.MatchPairs,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.MathPractice,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.MergeAudioFiles,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.MergeMultipleFolders,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.MergeXMLFiles,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.MetadataViewer,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.NetworkAlarmer,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.NetworkAuthenticator,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.NoiseDetector,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.OCRReader,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.OpenMultipleFiles,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.PasswordGenerator,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.PDFReader,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.PDFtoImageConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.PDFtoTextConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.PhotosToVideo,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.PictureDownloader,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.PicturePuzzle,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.PlaceboCleaner,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.PodcastDownloader,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.PreventComputerSleep,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.PreventDiskSleep,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.PrimeNumberCounter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.PrintMultipleWebPages,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.ProxyChecker,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.ProxyServer,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.ProxySwitcher,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.QRCodeAndBarcodeReader,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.RAMBenchmark,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.RAMMonitorGadget,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.RandomWordlistGenerator,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.ReadMode,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.RegExExtractor,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.RenameMultipleFiles,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.ResourceExtractor,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.RetailBarcode,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.RichTextEditor,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.ScreenReader,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.SearchTextInFiles,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.SEOChecker,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.SerialPortMonitor,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.SilenceRemover,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.SitemapGenerator,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.SoftwareManager,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.SoundRecorder,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.SpeechToSubtitleConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.SpeechToTextConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.SpreadsheetCombiner,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.SubtitleRenamer,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.SubtitleTranslator,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.SVGConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.SyslogServer,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.TextDecoderAndEncoder,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.TextEditPlus,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.TextFilter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.TextStatisticsAnalyzer,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.TextToImageConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.TextToMP3Converter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.TextToPDFConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.TimeSync,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.TreeNotes,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.URLExtractor,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.VCFEditor,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.VCFMerger,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.VCFSplitter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.VCFtoCSVConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.VCFtoTXTConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.VCFtoXLSConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.VideoManager,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.VideoToPhotos,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.VisualNotes,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.VocalAndInstrumentalSplitter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.VoiceChanger,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.VovAlphaBlend,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.VovMusicPlayer,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.VovScreenRecorder,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.VovStickyNotes,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.VovStopStart,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.VovSystemUptime,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.WatermarkImage,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.WatermarkVideo,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.WebcamCapture,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.WebcamMotionDetector,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.WEBPConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.WebPlatformIdentifier,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.WebsiteFileCollector,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
+VovSoft.KeyboardSoundboard,KarbitsCode,
+VovSoft.KeystrokeVisualizer,KarbitsCode,
+VovSoft.KeywordCombiner,KarbitsCode,
+VovSoft.LinkAnalyzer,KarbitsCode,
+VovSoft.LogAnalyzer,KarbitsCode,
+VovSoft.MachineLearningRequester,KarbitsCode,
+VovSoft.MapChartCreator,KarbitsCode,
+VovSoft.MarkdownConverter,KarbitsCode,
+VovSoft.MatchPairs,KarbitsCode,
+VovSoft.MathPractice,KarbitsCode,
+VovSoft.MergeAudioFiles,KarbitsCode,
+VovSoft.MergeMultipleFolders,KarbitsCode,
+VovSoft.MergeXMLFiles,KarbitsCode,
+VovSoft.MetadataViewer,KarbitsCode,
+VovSoft.NetworkAlarmer,KarbitsCode,
+VovSoft.NetworkAuthenticator,KarbitsCode,
+VovSoft.NoiseDetector,KarbitsCode,
+VovSoft.OCRReader,KarbitsCode,
+VovSoft.OpenMultipleFiles,KarbitsCode,
+VovSoft.PasswordGenerator,KarbitsCode,
+VovSoft.PDFReader,KarbitsCode,
+VovSoft.PDFtoImageConverter,KarbitsCode,
+VovSoft.PDFtoTextConverter,KarbitsCode,
+VovSoft.PhotosToVideo,KarbitsCode,
+VovSoft.PictureDownloader,KarbitsCode,
+VovSoft.PicturePuzzle,KarbitsCode,
+VovSoft.PlaceboCleaner,KarbitsCode,
+VovSoft.PodcastDownloader,KarbitsCode,
+VovSoft.PreventComputerSleep,KarbitsCode,
+VovSoft.PreventDiskSleep,KarbitsCode,
+VovSoft.PrimeNumberCounter,KarbitsCode,
+VovSoft.PrintMultipleWebPages,KarbitsCode,
+VovSoft.ProxyChecker,KarbitsCode,
+VovSoft.ProxyServer,KarbitsCode,
+VovSoft.ProxySwitcher,KarbitsCode,
+VovSoft.QRCodeAndBarcodeReader,KarbitsCode,
+VovSoft.RAMBenchmark,KarbitsCode,
+VovSoft.RAMMonitorGadget,KarbitsCode,
+VovSoft.RandomWordlistGenerator,KarbitsCode,
+VovSoft.ReadMode,KarbitsCode,
+VovSoft.RegExExtractor,KarbitsCode,
+VovSoft.RenameMultipleFiles,KarbitsCode,
+VovSoft.ResourceExtractor,KarbitsCode,
+VovSoft.RetailBarcode,KarbitsCode,
+VovSoft.RichTextEditor,KarbitsCode,
+VovSoft.ScreenReader,KarbitsCode,
+VovSoft.SearchTextInFiles,KarbitsCode,
+VovSoft.SEOChecker,KarbitsCode,
+VovSoft.SerialPortMonitor,KarbitsCode,
+VovSoft.SilenceRemover,KarbitsCode,
+VovSoft.SitemapGenerator,KarbitsCode,
+VovSoft.SoftwareManager,KarbitsCode,
+VovSoft.SoundRecorder,KarbitsCode,
+VovSoft.SpeechToSubtitleConverter,KarbitsCode,
+VovSoft.SpeechToTextConverter,KarbitsCode,
+VovSoft.SpreadsheetCombiner,KarbitsCode,
+VovSoft.SubtitleRenamer,KarbitsCode,
+VovSoft.SubtitleTranslator,KarbitsCode,
+VovSoft.SVGConverter,KarbitsCode,
+VovSoft.SyslogServer,KarbitsCode,
+VovSoft.TextDecoderAndEncoder,KarbitsCode,
+VovSoft.TextEditPlus,KarbitsCode,
+VovSoft.TextFilter,KarbitsCode,
+VovSoft.TextStatisticsAnalyzer,KarbitsCode,
+VovSoft.TextToImageConverter,KarbitsCode,
+VovSoft.TextToMP3Converter,KarbitsCode,
+VovSoft.TextToPDFConverter,KarbitsCode,
+VovSoft.TimeSync,KarbitsCode,
+VovSoft.TreeNotes,KarbitsCode,
+VovSoft.URLExtractor,KarbitsCode,
+VovSoft.VCFEditor,KarbitsCode,
+VovSoft.VCFMerger,KarbitsCode,
+VovSoft.VCFSplitter,KarbitsCode,
+VovSoft.VCFtoCSVConverter,KarbitsCode,
+VovSoft.VCFtoTXTConverter,KarbitsCode,
+VovSoft.VCFtoXLSConverter,KarbitsCode,
+VovSoft.VideoManager,KarbitsCode,
+VovSoft.VideoToPhotos,KarbitsCode,
+VovSoft.VisualNotes,KarbitsCode,
+VovSoft.VocalAndInstrumentalSplitter,KarbitsCode,
+VovSoft.VoiceChanger,KarbitsCode,
+VovSoft.VovAlphaBlend,KarbitsCode,
+VovSoft.VovMusicPlayer,KarbitsCode,
+VovSoft.VovScreenRecorder,KarbitsCode,
+VovSoft.VovStickyNotes,KarbitsCode,
+VovSoft.VovStopStart,KarbitsCode,
+VovSoft.VovSystemUptime,KarbitsCode,
+VovSoft.WatermarkImage,KarbitsCode,
+VovSoft.WatermarkVideo,KarbitsCode,
+VovSoft.WebcamCapture,KarbitsCode,
+VovSoft.WebcamMotionDetector,KarbitsCode,
+VovSoft.WEBPConverter,KarbitsCode,
+VovSoft.WebPlatformIdentifier,KarbitsCode,
+VovSoft.WebsiteFileCollector,KarbitsCode,
 VovSoft.WebsiteScreenshotGenerator,KarbitsCode,
-VovSoft.WebsiteSpellChecker,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.WebsiteWatcher,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.WindowResizer,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.WorldHeatmapCreator,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.XLStoCSVConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
-VovSoft.XMLtoCSVConverter,KarbitsCode,https://github.com/KarbitsCode/winget-pkgs2/blob/main/update/auto/auto_vovsoft_update.py
+VovSoft.WebsiteSpellChecker,KarbitsCode,
+VovSoft.WebsiteWatcher,KarbitsCode,
+VovSoft.WindowResizer,KarbitsCode,
+VovSoft.WorldHeatmapCreator,KarbitsCode,
+VovSoft.XLStoCSVConverter,KarbitsCode,
+VovSoft.XMLtoCSVConverter,KarbitsCode,
 VoxPupuli.OpenVoxAgent,spectopo,
 voxvanhieu.code-a-cv,pl4nty,
 VoyagerX.Vrew,pl4nty,
@@ -13864,6 +13874,7 @@ WHONET.WHONET,pl4nty,
 Whop42.LinuxConvert,pl4nty,
 WhosOn.WhosOnDesktopClient,pl4nty,
 WHStudio.InspireMusic,spectopo,
+WHTA.Tamara,lars-nvhgroup,One-off exception approved by pl4nty on 2026-12-30: https://github.com/microsoft/winget-pkgs/blob/9267018a3a16f9bee7c95e0c364d5331cbc473ba/Tools/ManualValidation/ManualValidationPipeline.csv#L304
 Wibu-Systems.CodeMeterRuntimeKit,spectopo,
 WickedAndWild.EMDB,spectopo,
 WICSupport.wicreset,pl4nty,

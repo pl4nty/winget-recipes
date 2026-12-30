@@ -49,3 +49,8 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -am 'Update maintainers' || exit 0
           git push
+
+      # A package can lose its maintainer, or get one.
+      - name: Lint Shards
+        if: github.event_name != 'pull_request'
+        run: bun scripts/lint.ts
