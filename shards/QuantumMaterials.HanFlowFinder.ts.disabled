@@ -1,4 +1,4 @@
-import { filenameVersion } from '../../scripts/shards-lib/filenameVersion';
+import { filenameVersion } from '../scripts/shards-lib/filenameVersion';
 
 export default defineShard({
 	strategy: () => filenameVersion('https://hanflowpc.com/dl/finder/', /Setup (\d+(?:\.\d+)+)\.exe/),
