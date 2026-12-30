@@ -22,8 +22,9 @@ function postgres(major: string, files = ['windows-x64'], fixedVersion?: string)
 			throw new Error(`No PostgreSQL ${major} installer found`);
 		},
 		urls: ({ data: { urls } }) => urls,
-		releaseNotesUrl: ({ data: { release } }) =>
-			`https://www.postgresql.org/docs/release/${release}/`,
+		releaseNotes: {
+			releaseNotesUrl: 'https://www.postgresql.org/docs/release/{data.release}/',
+		},
 	});
 }
 
