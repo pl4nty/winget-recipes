@@ -5,6 +5,11 @@ export default defineShard({
 		repo: 'SimpleMarkdownViewer',
 	},
 	urls: [
-		'https://github.com/KrunchMuffin/SimpleMarkdownViewer/releases/download/v{version}/SimpleMarkdownViewer-Setup-{version}.exe',
+		{
+			url: 'https://github.com/KrunchMuffin/SimpleMarkdownViewer/releases/download/v{version}/SimpleMarkdownViewer-Setup-{version}.exe',
+			overrides: {
+				Architecture: 'x64',
+			},
+		},
 	],
 });
