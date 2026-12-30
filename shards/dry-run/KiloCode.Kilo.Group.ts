@@ -4,6 +4,8 @@ export default {
 		github: {
 			owner: 'Kilo-Org',
 			repo: 'kilocode',
+			method: 'api-list',
+			tagRegex: /^v/,
 		},
 		urls: [
 			'https://github.com/Kilo-Org/kilocode/releases/download/v{version}/kilo-windows-x64.zip',
@@ -15,6 +17,8 @@ export default {
 		github: {
 			owner: 'Kilo-Org',
 			repo: 'kilocode',
+			method: 'api-list',
+			tagRegex: /^v/,
 		},
 		urls: [
 			'https://github.com/Kilo-Org/kilocode/releases/download/v{version}/kilo-windows-x64-baseline.zip',

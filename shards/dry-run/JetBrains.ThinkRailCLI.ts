@@ -1,10 +1,10 @@
 export default defineShard({
 	strategy: 'github-release',
 	github: {
-		owner: 'JetBrains',
+		owner: 'thinkrail',
 		repo: 'thinkrail',
 	},
 	urls: [
-		'https://github.com/JetBrains/thinkrail/releases/download/v{version}/thinkrail-windows-x64.exe',
+		'https://github.com/thinkrail/thinkrail/releases/download/v{version}/thinkrail-windows-x64.exe',
 	],
 });
