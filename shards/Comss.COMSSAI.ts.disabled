@@ -1,0 +1,6 @@
+export default defineShard({
+	strategy: 'static',
+	version: { source: 'product' },
+	urls: ['https://dl.comss.org/download/COMSS%20AI%20Setup%200.8.0.exe'],
+	state: { source: 'value', value: '{version}' },
+});

@@ -1,0 +1,5 @@
+import { nextVersion } from '../../scripts/shards-lib/nextVersion';
+
+export default nextVersion('Microsoft.Gaming.RemoteIterationClient', (version) => [
+	`https://download.microsoft.com/download/34a916c9-d64d-4528-b026-be26fa2b5ca8/Microsoft.Gaming.RemoteIterationClient-${version}.zip`,
+]);

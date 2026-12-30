@@ -1,0 +1,5 @@
+import { nextVersion } from '../scripts/shards-lib/nextVersion';
+
+export default nextVersion('Intel.oneMKL', (version) => [
+	`https://registrationcenter-download.intel.com/akdlm/IRC_NAS/22e1bcc9-3bba-4d66-8b82-96b963fff5a3/intel-onemkl-${version}.9_offline.exe`,
+]);

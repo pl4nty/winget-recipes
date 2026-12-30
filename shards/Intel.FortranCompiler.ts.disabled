@@ -1,0 +1,5 @@
+import { nextVersion } from '../scripts/shards-lib/nextVersion';
+
+export default nextVersion('Intel.FortranCompiler', (version) => [
+	`https://registrationcenter-download.intel.com/akdlm/IRC_NAS/749d20f8-fa1d-4838-a07f-1375db9ee482/intel-fortran-compiler-${version}.9_offline.exe`,
+]);

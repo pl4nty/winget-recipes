@@ -1,0 +1,5 @@
+import { nextVersion } from '../../scripts/shards-lib/nextVersion';
+
+export default nextVersion('Microsoft.Gaming.RemoteIterationEndpoint', (version) => [
+	`https://download.microsoft.com/download/bd8597f0-3c98-417e-a0c4-0da4431756af/Microsoft.Gaming.RemoteIterationEndpoint-${version}.zip`,
+]);
