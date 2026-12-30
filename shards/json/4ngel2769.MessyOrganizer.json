@@ -1,0 +1,10 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "4ngel2769",
+		"repo": "messy-file-organizer",
+		"method": "api-sort",
+		"assetRegex": "^MessyFileOrganizer-setup-x64\\.exe$"
+	}
+}
