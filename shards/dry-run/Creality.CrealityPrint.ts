@@ -3,7 +3,8 @@ export default defineShard({
 	github: {
 		owner: 'CrealityOfficial',
 		repo: 'CrealityPrint',
-		method: 'api-latest',
+		method: 'api-list',
+		kind: 'all',
 		assetRegex: /^CrealityPrint_[\d.]+_Release\.exe$/,
 	},
 });
