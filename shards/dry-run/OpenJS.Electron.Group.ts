@@ -18,4 +18,21 @@ function electron(major: string) {
 
 export default {
 	'OpenJS.Electron.43': electron('43'),
+	'OpenJS.Electron.44': defineShard({
+		strategy: 'sort-versions',
+		sortVersions: {
+			url: 'https://releases.electronjs.org/releases.json',
+			regex: /"version":"(44\.\d+\.\d+)"/i,
+		},
+		urls: [
+			'https://github.com/electron/electron/releases/download/v{version}/electron-v{version}-win32-x64.zip',
+			'https://github.com/electron/electron/releases/download/v{version}/electron-v{version}-win32-arm64.zip',
+		],
+		releaseNotes: {
+			source: 'github',
+			owner: 'electron',
+			repo: 'electron',
+			tag: 'v{version}',
+		},
+	}),
 };
