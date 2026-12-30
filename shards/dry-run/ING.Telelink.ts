@@ -1,14 +1,10 @@
 export default defineShard({
-	strategy: async () => {
-		const url =
-			'https://api.www.ing.be/be/public/pagemodel?pageUrl=/en/business/payments/telelink-isabel';
-		const page = await Anthelion.ky(url).text();
-		const links = [/"(https:[^"]*Telelink[^"]*\.zip)"/i].map(
-			(regex) => new URL(Anthelion.match(page, regex).groups[0].replaceAll('&amp;', '&'), url).href,
-		);
-
-		return { version: links[0]!, data: { links } };
-	},
+	strategy: 'static',
 	version: { source: 'display' },
-	urls: ({ data: { links } }) => links,
+	urls: [
+		{
+			url: 'https://assets.ing.com/asset/c41fbd9b-6ab8-453c-b738-c80f148d9305/Telelink6-Release.zip',
+			nestedInstallerMatches: ['Telelink6.msi'],
+		},
+	],
 });

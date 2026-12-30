@@ -1,12 +1,12 @@
 export default defineShard({
 	strategy: async () => {
-		const page = await Anthelion.ky(
+		const page = await fetch(
 			'https://cdn-ffc.oobesaas.adobe.com/core/v1/applications?name=CreativeCloud&platform=win64',
 			{ headers: { 'x-adobe-app-id': 'accc-hdcore-desktop' } },
-		).text();
+		).then((response) => response.text());
 		const {
 			groups: [version],
-		} = Anthelion.match(page, /name="CreativeCloud"[^>]*version="([\d.]+)"|"version":"([\d.]+)"/);
+		} = Anthelion.match(page, /<name>CreativeCloud<\/name>[\s\S]*?<version>([\d.]+)<\/version>/);
 
 		return { version };
 	},

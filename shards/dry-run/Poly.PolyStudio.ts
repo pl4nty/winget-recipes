@@ -1,26 +1,15 @@
 export default defineShard({
 	strategy: async () => {
-		const builds = await Promise.all(
-			['lens-desktop-windows', 'lens-desktop-windows-arm'].map(async (pid) => {
-				const query = `query { availableProductSoftwareByPid(pid: "${pid}", releaseChannel: "marketing") { version productBuild { archiveUrl } } }`;
-				const { data } = await Anthelion.ky
-					.post('https://api.silica-prod01.io.lens.poly.com/graphql', { json: { query } })
-					.json<{
-						data: {
-							availableProductSoftwareByPid: {
-								version: string;
-								productBuild: { archiveUrl: string };
-							};
-						};
-					}>();
-				return data.availableProductSoftwareByPid;
-			}),
-		);
+		const query =
+			'query { availableProductSoftwareByPid(pid: "lens-desktop-windows", releaseChannel: "marketing") { version } }';
+		const { data } = await Anthelion.ky
+			.post('https://api.silica-prod01.io.lens.poly.com/graphql', { json: { query } })
+			.json<{ data: { availableProductSoftwareByPid: { version: string } } }>();
 
-		return {
-			version: builds[0]!.version,
-			data: { links: builds.map(({ productBuild }) => productBuild.archiveUrl) },
-		};
+		return { version: data.availableProductSoftwareByPid.version };
 	},
-	urls: ({ data: { links } }) => links,
+	urls: [
+		'https://swupdate.lens.poly.com/lens-desktop-windows/{version}/0/PolyStudio-{version}-x64.msi',
+		'https://swupdate.lens.poly.com/lens-desktop-windows-arm/{version}/0/PolyStudio-{version}-ARM64.msi',
+	],
 });
