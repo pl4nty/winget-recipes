@@ -123,6 +123,9 @@ jobs:
                 'exit {0} (0x{0:X8})' -f $process.ExitCode
               } else {
                 $process.Refresh()
+                # Windows setup leaves the Start menu open over the desktop
+                Stop-Process -Name StartMenuExperienceHost -Force -ErrorAction SilentlyContinue
+                Start-Sleep 1
                 $screen = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
                 $bitmap = [System.Drawing.Bitmap]::new($screen.Width, $screen.Height)
                 [System.Drawing.Graphics]::FromImage($bitmap).CopyFromScreen($screen.Location, [System.Drawing.Point]::Empty, $screen.Size)
