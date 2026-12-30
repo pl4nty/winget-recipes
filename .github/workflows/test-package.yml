@@ -83,13 +83,17 @@ jobs:
         timeout-minutes: 30
         run: |
           winget install --manifest "$env:RUNNER_TEMP\manifest" --architecture $env:ARCHITECTURE --silent --disable-interactivity --ignore-local-archive-malware-scan --accept-package-agreements --accept-source-agreements --verbose --log "$env:RUNNER_TEMP\artifacts\installer.log"
+          Copy-Item "$env:LOCALAPPDATA\Packages\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\LocalState\DiagOutputDir\*" "$env:RUNNER_TEMP\artifacts"
           if ($LASTEXITCODE) { throw 'winget install exited {0} (0x{0:X8})' -f $LASTEXITCODE }
 
       - name: Run Commands
         if: env.COMMANDS
         run: |
           $artifacts = "$env:RUNNER_TEMP\artifacts"
-          $env:PATH = [Environment]::GetEnvironmentVariable('PATH', 'Machine') + ';' + [Environment]::GetEnvironmentVariable('PATH', 'User')
+          # Folders that the package added come first, as the runner has its own copy of some tools
+          $before = $env:PATH -split ';'
+          $after = 'Machine', 'User' | ForEach-Object { [Environment]::GetEnvironmentVariable('PATH', $_) -split ';' }
+          $env:PATH = @($after | Where-Object { $_ -notin $before }; "$env:LOCALAPPDATA\Microsoft\WinGet\Links"; "$env:ProgramFiles\WinGet\Links"; $after) -join ';'
           $start = Get-Date
           $stdin = New-Item "$env:RUNNER_TEMP\stdin" -ItemType File
           Add-Type -AssemblyName System.Windows.Forms, System.Drawing
@@ -137,6 +141,4 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: test-package
-          path: |
-            ${{ runner.temp }}\artifacts
-            ~\AppData\Local\Packages\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\LocalState\DiagOutputDir
+          path: ${{ runner.temp }}\artifacts
