@@ -4,5 +4,5 @@ export default defineShard({
 		owner: 'mresanto',
 		repo: 'mid',
 	},
-	urls: ['https://github.com/mresanto/mid/releases/download/{github.rawTag}/mid.exe'],
+	urls: ['https://github.com/mresanto/mid/releases/download/{github.rawTag}/mid_msvc.exe'],
 });

@@ -3,8 +3,7 @@ export default defineShard({
 	github: {
 		owner: 'chrisant996',
 		repo: 'clink',
+		method: 'api-latest',
+		assetRegex: /^clink\.\d+(?:\.\d+)+\.[\da-f]+_setup\.exe$/i,
 	},
-	urls: [
-		'https://github.com/chrisant996/clink/releases/download/{github.rawTag}/clink.{version}.fa48d0_setup.exe',
-	],
 });
