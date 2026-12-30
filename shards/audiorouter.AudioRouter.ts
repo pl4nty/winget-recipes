@@ -3,7 +3,7 @@ export default defineShard({
 	github: {
 		owner: 'MrDesjardins',
 		repo: 'audiorouter',
-		method: 'api-list',
+		method: 'api-sort',
 		kind: 'all',
 		assetRegex: /^[\w.-]*(?:setup|x64)[\w.-]*\.exe$/i,
 		perPage: 100,
