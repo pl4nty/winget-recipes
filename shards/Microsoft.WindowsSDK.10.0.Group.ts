@@ -78,6 +78,7 @@ export default {
 		/servicing updates (?<version>10\.0\.19041\.\d+)[\s\S]*?linkid=(?<link>\d+)/i,
 		'19041',
 	),
+	'Microsoft.WindowsSDK.10.0.20348': currentSdk('20348'),
 	'Microsoft.WindowsSDK.10.0.22000': archivedSdk(
 		/conjunction with Windows 11\. Includes servicing update (?<version>10\.0\.22000\.\d+)[\s\S]*?linkid=(?<link>\d+)/i,
 		'22000',
