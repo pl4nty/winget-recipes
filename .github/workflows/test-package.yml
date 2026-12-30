@@ -78,6 +78,9 @@ jobs:
           $zone = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Zones\3'
           New-Item $zone -Force | Out-Null
           Set-ItemProperty $zone -Name 1806 -Type DWord -Value 0
+          # arm64 runners can sit on the Windows setup screen, which covers the desktop in screenshots
+          Set-ItemProperty HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\OOBE -Name PrivacyConsentStatus -Type DWord -Value 1
+          Stop-Process -Name WWAHost, FirstLogonAnim -Force -ErrorAction SilentlyContinue
 
       - name: Install Package
         timeout-minutes: 30
