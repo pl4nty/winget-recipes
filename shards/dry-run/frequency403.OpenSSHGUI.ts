@@ -5,6 +5,6 @@ export default defineShard({
 		repo: 'OpenSSH-GUI',
 	},
 	urls: [
-		'https://github.com/frequency403/OpenSSH-GUI/releases/download/{github.rawTag}/OpenSSH-GUI-{version}-Setup.exe',
+		'https://github.com/frequency403/OpenSSH-GUI/releases/download/{github.rawTag}/OpenSSH-GUI-Setup.exe',
 	],
 });

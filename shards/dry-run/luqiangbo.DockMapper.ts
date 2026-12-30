@@ -5,6 +5,6 @@ export default defineShard({
 		repo: 'dock-mapper',
 	},
 	urls: [
-		'https://github.com/luqiangbo/dock-mapper/releases/download/{github.rawTag}/DockMapper_{version}_x64-setup.exe',
+		'https://github.com/luqiangbo/dock-mapper/releases/download/{github.rawTag}/dock-mapper_{version}_x64-setup.exe',
 	],
 });

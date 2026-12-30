@@ -5,6 +5,6 @@ export default defineShard({
 		repo: 'accshift',
 	},
 	urls: [
-		'https://github.com/klNuno/accshift/releases/download/{github.rawTag}/Accshift_{version}_x64-setup.exe',
+		'https://github.com/klNuno/accshift/releases/download/{github.rawTag}/accshift-windows-x64-setup.exe',
 	],
 });

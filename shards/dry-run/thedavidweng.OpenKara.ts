@@ -5,6 +5,6 @@ export default defineShard({
 		repo: 'OpenKara',
 	},
 	urls: [
-		'https://github.com/thedavidweng/OpenKara/releases/download/v{version}/OpenKara_{version}_x64-setup.exe',
+		'https://github.com/thedavidweng/OpenKara/releases/download/v{version}/openkara-setup-{version}-amd64.exe',
 	],
 });

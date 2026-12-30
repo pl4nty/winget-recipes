@@ -6,6 +6,6 @@ export default defineShard({
 	},
 	urls: [
 		'https://github.com/vzhd1701/gridplayer/releases/download/v{version}/GridPlayer-{version}-win64-install.exe',
-		'https://github.com/vzhd1701/gridplayer/releases/download/v{version}/GridPlayer-{version}-win32-install.exe',
+		'https://github.com/vzhd1701/gridplayer/releases/download/v{version}/GridPlayer-{version}-winarm64-install.exe',
 	],
 });
