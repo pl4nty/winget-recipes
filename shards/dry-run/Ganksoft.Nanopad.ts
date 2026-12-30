@@ -1,11 +1,11 @@
 export default defineShard({
 	strategy: 'github-release',
 	github: {
-		owner: 'ganksoft',
+		owner: 'BrianPeek',
 		repo: 'nanopad',
 	},
 	urls: [
-		'https://github.com/ganksoft/nanopad/releases/download/v{version}/Nanopad-{version}-x64.zip',
-		'https://github.com/ganksoft/nanopad/releases/download/v{version}/Nanopad-{version}-arm64.zip',
+		'https://github.com/BrianPeek/nanopad/releases/download/v{version}/Nanopad-{version}-x64.zip',
+		'https://github.com/BrianPeek/nanopad/releases/download/v{version}/Nanopad-{version}-arm64.zip',
 	],
 });

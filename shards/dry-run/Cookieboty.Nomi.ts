@@ -1,10 +1,10 @@
 export default defineShard({
 	strategy: 'github-release',
 	github: {
-		owner: 'Cookieboty',
+		owner: 'nomi-agents',
 		repo: 'nomi',
 	},
 	urls: [
-		'https://github.com/Cookieboty/nomi/releases/download/v{version}/Nomi-Setup-{version}.exe',
+		'https://github.com/nomi-agents/nomi/releases/download/v{version}/Nomi-Setup-{version}.exe',
 	],
 });
