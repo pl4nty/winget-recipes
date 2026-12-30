@@ -1,4 +1,4 @@
-import { nextVersion } from '../scripts/shards-lib/nextVersion';
+import { nextVersion } from '../../scripts/shards-lib/nextVersion';
 
 export default nextVersion(
 	'GalvanizeInc.GalvanizeCirrus',
