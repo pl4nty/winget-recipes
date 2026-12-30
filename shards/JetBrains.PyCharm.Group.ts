@@ -3,6 +3,26 @@ type Release = {
 	notesLink?: string;
 	downloads: Record<string, { link: string } | undefined>;
 };
+const eap = (code: string, file: string) =>
+	defineShard({
+		strategy: async () => {
+			const { [code]: releases } = (await fetch(
+				`https://data.services.jetbrains.com/products/releases?code=${code}&type=eap`,
+			).then((response) => response.json())) as Record<string, (Release & { build: string })[]>;
+			// The feeds also list the unified PyCharm since 2025.3.
+			const { build, notesLink, downloads } = releases!.find(({ downloads }) =>
+				downloads.windows?.link.includes(`/${file}-`),
+			)!;
+			return {
+				version: build,
+				data: { links: [downloads.windows!.link, downloads.windowsARM64!.link], notesLink },
+			};
+		},
+		urls: ({ data: { links } }) => links,
+		releaseNotes: {
+			releaseNotesUrl: '{data.notesLink}',
+		},
+	});
 const notes = (releaseNotesUrl: string) => {
 	const article = /\/articles\/([^/]+)/.exec(releaseNotesUrl)?.[1];
 	if (!article) return { releaseNotesUrl };
@@ -56,4 +76,6 @@ export default {
 			cleanup: false,
 		},
 	}),
+	'JetBrains.PyCharm.Community.EAP': eap('PCC', 'pycharm-community'),
+	'JetBrains.PyCharm.Professional.EAP': eap('PCP', 'pycharm-professional'),
 };
