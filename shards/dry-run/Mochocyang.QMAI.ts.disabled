@@ -1,0 +1,9 @@
+export default defineShard({
+	strategy: 'github-release',
+	github: {
+		owner: 'Mochocyang',
+		repo: 'QMAI',
+		method: 'api-latest',
+		assetRegex: /^QMaiWrite_[\d.]+_windows_X64\.exe$/,
+	},
+});
