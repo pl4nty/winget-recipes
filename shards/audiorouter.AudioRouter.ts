@@ -5,8 +5,6 @@ export default defineShard({
 		repo: 'audiorouter',
 		method: 'api-list',
 		kind: 'all',
+		assetRegex: /^AudioRouter_[\d.]+_x64-setup\.exe$/i,
 	},
-	urls: [
-		'https://github.com/MrDesjardins/audiorouter/releases/download/v{version}/AudioRouter_{version}_x64-setup.exe',
-	],
 });
