@@ -1,0 +1,17 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.hageltech.com/dumeter/download",
+		"regex": "\"softwareVersion\":\"(?<version>(?<major>\\d+)(?:\\.\\d+)+)\""
+	},
+	"urls": [
+		{
+			"url": "https://dl.hageltech.com/dumeter/windows/{version}/DUMeter-v{captures.major}-Install.exe",
+			"architecture": "x86"
+		}
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.hageltech.com/dumeter/news"
+	}
+}
