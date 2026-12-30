@@ -8,4 +8,7 @@ export default defineShard({
 	urls: [
 		'https://codeberg.org/maik-steiger/mpm/releases/download/v{version}/mpm-windows-x86_64.exe',
 	],
+	releaseNotes: {
+		releaseNotesUrl: 'https://codeberg.org/maik-steiger/mpm/releases/tag/v{version}',
+	},
 });
