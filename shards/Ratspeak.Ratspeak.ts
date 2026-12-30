@@ -19,7 +19,6 @@ export default defineShard({
 	},
 	version: ({ data: { tag } }) => tag,
 	urls: ({ data: { tag } }) => [
-		`https://github.com/ratspeak/Ratspeak/releases/download/${tag}/Ratspeak-${tag}-windows-x64.msi`,
 		`https://github.com/ratspeak/Ratspeak/releases/download/${tag}/Ratspeak-${tag}-windows-x64-setup.exe`,
 	],
 	releaseNotes: ({ data: { tag } }) => ({

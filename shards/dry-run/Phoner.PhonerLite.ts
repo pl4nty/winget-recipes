@@ -7,5 +7,6 @@ export default defineShard({
 	urls: [
 		'https://www.phoner.de/PhonerLiteSetup_{captures.major}{captures.minor}.exe',
 		'https://www.phoner.de/PhonerLiteSetup64_{captures.major}{captures.minor}.exe',
+		'https://www.phoner.de/PhonerLiteSetupArm64_{captures.major}{captures.minor}.exe',
 	],
 });
