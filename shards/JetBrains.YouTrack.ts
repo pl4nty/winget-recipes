@@ -12,5 +12,8 @@ export default defineShard({
 		const { version, build, downloads } = releases.find(({ downloads }) => downloads.windows)!;
 		return { version: `${version.slice(2)}.${build}`, data: { link: downloads.windows!.link } };
 	},
-	urls: ['{data.link}'],
+	urls: [{ url: '{data.link}', overrides: { Architecture: 'x64' } }],
+	releaseNotes: {
+		releaseNotesUrl: 'https://www.jetbrains.com/youtrack/whatsnew/',
+	},
 });
