@@ -19,6 +19,6 @@ export default defineShard({
 		`https://updates.wavevms.com/hanwha/${build}/windows/wave-server-${version}-windows_x64.exe`,
 	],
 	releaseNotes: ({ version }) => ({
-		releaseNotesUrl: `https://hanwhavisionamerica.com/wisenet-wave-vms-release-notes/#:~:text=${version}`,
+		releaseNotesUrl: `https://www.hanwhavision.com/us/wisenet-wave-vms-release-notes#:~:text=${version}`,
 	}),
 });
