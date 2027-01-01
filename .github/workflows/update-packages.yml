@@ -18,14 +18,9 @@ jobs:
     outputs:
       batches: ${{ steps.batches.outputs.batches }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-
       - name: Split Shards
         id: batches
-        run: echo "batches=[$(seq -s, 0 $((($(find shards -maxdepth 1 -type f | wc -l) - 1) / 512)))]" >> "$GITHUB_OUTPUT"
+        run: echo "batches=[$(seq -s, 0 49)]" >> "$GITHUB_OUTPUT"
 
   ignore-notifications:
     name: Ignore Notifications
@@ -65,8 +60,8 @@ jobs:
 
       - name: Select Batch
         run: |
-          count=$((($(find shards -maxdepth 1 -type f | wc -l) + 511) / 512))
-          find shards -maxdepth 1 -type f | sort | awk -v batch="$(((BATCH + RUN) % count))" 'int((NR - 1) / 512) != batch' | xargs -r rm
+          size=$((($(find shards -maxdepth 1 -type f | wc -l) + 49) / 50))
+          find shards -maxdepth 1 -type f | sort | awk -v size="$size" -v batch="$(((BATCH + RUN) % 50))" 'int((NR - 1) / size) != batch' | xargs -r rm
         env:
           BATCH: ${{ matrix.batch }}
           RUN: ${{ github.run_number }}
