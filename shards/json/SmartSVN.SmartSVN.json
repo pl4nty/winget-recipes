@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.smartsvn.com/download/",
+		"regex": "smartsvn-(?<version>(?<major>\\d+)_(?<minor>\\d+)(?:_\\d+)*)-win-installer\\.zip"
+	},
+	"version": "{version|_|.}",
+	"urls": ["https://download.syntevo.com/smartsvn/smartsvn-{version}-win-installer.zip"],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.smartsvn.com/documents/smartsvn/changelog-{captures.major}.{captures.minor}.txt"
+	}
+}
