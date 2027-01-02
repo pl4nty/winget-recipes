@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "cnr-isti-vclab",
+		"repo": "relight",
+		"tagRegex": "^RelightLab\\-",
+		"method": "api-sort",
+		"assetRegex": "^RelightLab\\d+(?:\\.\\d+)+-windows\\.(?:exe|zip)$"
+	}
+}
