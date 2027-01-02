@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "olive-editor",
+		"repo": "olive",
+		"method": "api-sort",
+		"kind": "all",
+		"tagRegex": "^(?=\\d+\\.\\d+\\.\\d+$)",
+		"assetRegex": "-Windows-x86_64\\.exe$"
+	}
+}

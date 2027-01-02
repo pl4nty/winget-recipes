@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "turtl",
+		"repo": "desktop",
+		"method": "api-sort",
+		"assetRegex": "windows64\\.msi$",
+		"perPage": 100,
+		"tagRegex": "(?<=^v?\\d+(?:\\.\\d+)+)(?:-(?!rc|beta|alpha).*)?$"
+	}
+}
