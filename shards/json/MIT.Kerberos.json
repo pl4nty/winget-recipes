@@ -1,0 +1,15 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://kerberos.org/dist/index.html",
+		"regex": "kfw/(?<dir>[\\d.]+)/kfw-(?<version>\\d+\\.\\d+)\\.msi"
+	},
+	"version": "{version}.0",
+	"urls": [
+		{
+			"url": "https://kerberos.org/dist/kfw/{captures.dir}/kfw-{version}.msi",
+			"architecture": "x64"
+		}
+	]
+}
