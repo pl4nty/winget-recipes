@@ -1,0 +1,21 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.zeusedit.com/download.html",
+		"regex": "id=\"recaptcha-file-x64\" value=\"ze64v(?<version>\\d)(?<minor>\\d\\d[a-z])\\.zip\""
+	},
+	"version": "{version}.{captures.minor}",
+	"urls": [
+		{
+			"url": "https://www.zeusedit.com/z300/ze64v{captures.version}{captures.minor}.zip",
+			"architecture": "x64",
+			"nestedInstallerMatches": [
+				"mysetup.exe"
+			]
+		}
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.zeusedit.com/whatsnew.html"
+	}
+}
