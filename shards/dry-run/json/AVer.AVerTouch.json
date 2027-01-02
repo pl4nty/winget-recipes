@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://download.aver.com/AVerTouchWindows/check4Update/update.cfg",
+		"regex": "\\bVersion=\"(\\d+(?:\\.\\d+)+)\""
+	},
+	"urls": [
+		"https://download.aver.com/AVerTouchWindows/check4Update/AVerTouch.zip"
+	]
+}

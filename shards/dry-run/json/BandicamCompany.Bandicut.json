@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.bandicam.com/bandicut-video-cutter/download/",
+		"regex": "Bandicut\\s+\\d{4}\\s+\\(v(\\d+(?:\\.\\d+)+)\\)"
+	},
+	"urls": [
+		"https://dl.bandicam.com/bandicut/old/bandicut-setup-{version}.exe"
+	]
+}
