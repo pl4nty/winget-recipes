@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "tldraw",
+		"repo": "tldraw-office",
+		"method": "api-sort",
+		"perPage": 100,
+		"assetRegex": "^tldraw-offline-win-(?:x64|arm64)\\.exe$"
+	}
+}

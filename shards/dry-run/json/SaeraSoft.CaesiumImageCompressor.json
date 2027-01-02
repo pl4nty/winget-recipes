@@ -1,0 +1,15 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Lymphatus",
+		"repo": "caesium-image-compressor"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/Lymphatus/caesium-image-compressor/releases/download/v{version}/caesium-image-compressor-{version}-win-setup.exe",
+			"architecture": "x64"
+		},
+		"https://github.com/Lymphatus/caesium-image-compressor/releases/download/v{version}/caesium-image-compressor-{version}-win-portable.zip"
+	]
+}

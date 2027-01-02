@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "yorukot",
+		"repo": "superfile"
+	},
+	"version": "v{version}",
+	"urls": [
+		"https://github.com/yorukot/superfile/releases/download/{github.rawTag}/superfile-windows-{github.rawTag}-amd64.zip",
+		"https://github.com/yorukot/superfile/releases/download/{github.rawTag}/superfile-windows-{github.rawTag}-arm64.zip"
+	]
+}

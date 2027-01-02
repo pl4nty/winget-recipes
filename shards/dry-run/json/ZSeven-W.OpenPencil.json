@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "ZSeven-W",
+		"repo": "op-studio",
+		"method": "api-sort",
+		"kind": "all",
+		"assetRegex": "^OpenPencil-[\\d.]+-(x64|arm64)-win-setup\\.exe$"
+	}
+}

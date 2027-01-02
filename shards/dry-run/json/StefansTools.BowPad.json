@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "stefankueng",
+		"repo": "BowPad"
+	},
+	"urls": [
+		"https://github.com/stefankueng/BowPad/releases/download/{version}/BowPad-{version}.msi",
+		"https://github.com/stefankueng/BowPad/releases/download/{version}/BowPad64-{version}.msi"
+	]
+}

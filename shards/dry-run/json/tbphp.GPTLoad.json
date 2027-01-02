@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "tbphp",
+		"repo": "gpt-load",
+		"method": "api-list",
+		"kind": "all",
+		"tagRegex": "^v(?!1\\.)"
+	},
+	"urls": [
+		"https://github.com/tbphp/gpt-load/releases/download/v{version}/gpt-load-windows-setup.exe"
+	]
+}

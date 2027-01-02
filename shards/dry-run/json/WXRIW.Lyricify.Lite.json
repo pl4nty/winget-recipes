@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "WXRIW",
+		"repo": "Lyricify-App",
+		"method": "api-sort",
+		"kind": "all",
+		"tagRegex": "^lite-v",
+		"perPage": 100,
+		"assetRegex": "^Lyricify\\.Lite\\.Setup\\..*-release\\.(x86|x64|arm64)\\.exe$"
+	}
+}
