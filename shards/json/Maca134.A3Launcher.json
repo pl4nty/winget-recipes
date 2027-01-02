@@ -1,0 +1,19 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "product"
+	},
+	"urls": [
+		{
+			"url": "https://app.a3launcher.com/updates/setup_a3launcher.exe",
+			"architecture": "x86"
+		}
+	],
+	"state": {
+		"source": "response-header",
+		"url": "https://app.a3launcher.com/updates/setup_a3launcher.exe",
+		"header": "etag"
+	},
+	"replace": true
+}
