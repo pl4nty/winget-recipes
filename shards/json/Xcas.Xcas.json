@@ -1,0 +1,15 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www-fourier.univ-grenoble-alpes.fr/~parisse/install_en.html",
+		"regex": "href=\"giac/xcaswininst\\.exe\">64 bits[^<]*</a> \\((\\d+(?:\\.\\d+)+)"
+	},
+	"urls": [
+		{
+			"url": "https://www-fourier.univ-grenoble-alpes.fr/~parisse/giac/xcaswininst.exe",
+			"architecture": "x64"
+		}
+	],
+	"replace": true
+}
