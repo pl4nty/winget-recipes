@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "redirect-match",
+	"redirectMatch": {
+		"url": [
+			"https://www.mediamonkey.com/MediaMonkey-5_Setup.exe"
+		],
+		"regex": "/sw/MediaMonkey_(?<version>5)\\.0(?:\\.\\d+)+\\.exe$"
+	},
+	"replace": true
+}
