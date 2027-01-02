@@ -1,0 +1,15 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://docs.xplicittrust.com/changelogs/",
+		"regex": "<h3 id=\"\\d+-\\d{8}\">(?<version>\\d+\\.\\d+) \\("
+	},
+	"version": "{version}.0",
+	"urls": [
+		"https://dl.xplicittrust.com/winget/{packageVersion}/xtna-agent.msi"
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://docs.xplicittrust.com/changelogs/"
+	}
+}
