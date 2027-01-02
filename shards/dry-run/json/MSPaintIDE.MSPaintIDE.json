@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "MSPaintIDE",
+		"repo": "MSPaintIDE"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/MSPaintIDE/MSPaintIDE/releases/download/v{version}/MSPaintIDE-{version}.exe",
+			"architecture": "x64"
+		}
+	]
+}

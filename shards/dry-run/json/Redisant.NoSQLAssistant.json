@@ -1,0 +1,16 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "chenjing1294",
+		"repo": "nosql-assistant-release",
+		"method": "api-sort",
+		"kind": "all"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/chenjing1294/nosql-assistant-release/releases/download/v{version}/NoSqlAssistant-{version}-windows.zip",
+			"architecture": "x64"
+		}
+	]
+}

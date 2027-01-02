@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "pritunl",
+		"repo": "pritunl-client"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/pritunl/pritunl-client/releases/download/{version}/Pritunl.exe",
+			"architecture": "x64"
+		}
+	]
+}

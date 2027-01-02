@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "mintfog",
+		"repo": "sniffy"
+	},
+	"urls": [
+		"https://github.com/mintfog/sniffy/releases/download/v{version}/sniffy-desktop-windows-amd64-installer.exe"
+	]
+}
