@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "sort-versions",
+	"sortVersions": {
+		"url": "https://sourceforge.net/projects/beebeep/rss?path=/Windows",
+		"regex": "/files/Windows/beebeep-(\\d+(?:\\.\\d+)+)-windows-x64-setup\\.exe"
+	},
+	"urls": [
+		{
+			"url": "https://sourceforge.net/projects/beebeep/files/Windows/beebeep-{version}-windows-x64-setup.exe/download",
+			"architecture": "x64"
+		}
+	]
+}
