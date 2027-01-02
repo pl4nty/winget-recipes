@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Manager-io",
+		"repo": "Manager"
+	},
+	"urls": [
+		"https://github.com/Manager-io/Manager/releases/download/{version}/Manager-x64.appx",
+		"https://github.com/Manager-io/Manager/releases/download/{version}/Manager-x64.appx%3Fp"
+	]
+}

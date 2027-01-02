@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "git-cola",
+		"repo": "git-cola"
+	},
+	"urls": [
+		"https://github.com/git-cola/git-cola/releases/download/v{version}/git-cola-{version}.windows.zip"
+	]
+}

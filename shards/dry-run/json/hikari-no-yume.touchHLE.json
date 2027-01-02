@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "touchHLE",
+		"repo": "touchHLE",
+		"method": "api-sort",
+		"perPage": 100,
+		"assetRegex": "^touchHLE.*Windows.*x86_64.*\\.zip$"
+	}
+}
