@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.airexplorer.net/en/download/",
+		"regex": "\"softwareVersion\":\"(\\d+(?:\\.\\d+)+)\""
+	},
+	"urls": ["https://www.airexplorer.net/downloads/AirExplorer-OnlineInstaller.exe"],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.airexplorer.net/en/download/"
+	},
+	"replace": true
+}
