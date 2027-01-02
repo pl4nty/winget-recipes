@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://onlineservices.epicgames.com/api/cosmos/sdk",
+		"regex": "\"archive_type\":\"c_sharp\",\"archive_id\":(?<id>\\d+),\"version\":\"(?<version>\\d+(?:\\.\\d+)+)-CL\\d+\""
+	},
+	"urls": [
+		"https://onlineservices.epicgames.com/api/cosmos/sdk/download?archive_id={captures.id}&archive_type=c_sharp"
+	]
+}
