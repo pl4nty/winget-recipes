@@ -1,0 +1,17 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.dji.com/downloads/softwares/dji-assistant-2-consumer-drones-series",
+		"regex": "\"windows\":\\{\"links\":\\[[^\\]]*?\"url\":\"(?<url>https://[^\"/]+\\.djicdn\\.com/[^\"]+/DJI(?: |%20)Assistant(?: |%20)2\\(Consumer(?: |%20)Drones(?: |%20)Series\\)(?: |%20)\\d+(?:\\.\\d+)+\\.exe)\"[^\\]]*\\],\"version\":\"(?<version>V\\d+(?:\\.\\d+)+)\"[\\s\\S]*?\"category\":\"Release Notes\"[^}]*?\"url\":\"(?<notes>https://[^\"/]+\\.djicdn\\.com/[^\"]+\\.pdf)\""
+	},
+	"urls": [
+		{
+			"url": "{captures.url| |%20}",
+			"architecture": "x86"
+		}
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "{captures.notes| |%20}"
+	}
+}
