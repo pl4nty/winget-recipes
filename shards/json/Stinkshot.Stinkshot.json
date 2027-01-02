@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "json",
+	"json": {
+		"url": "https://code.mccullough.dev/api/v1/repos/christian/stinkshot/releases/latest",
+		"path": "tag_name"
+	},
+	"urls": [
+		"https://stinkshot.com/download/Stinkshot-{version}-x64-setup.exe"
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://code.mccullough.dev/christian/stinkshot/src/branch/main/CHANGELOG.md"
+	}
+}
