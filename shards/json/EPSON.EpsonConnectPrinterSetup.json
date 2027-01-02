@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.epson.eu/en_EU/support/sc/epson-et-2850/s/s1839?selected-os=Windows%2011",
+		"regex": "Epson Connect Printer Setup \\(v(?<version>\\d+(?:\\.\\d+)+)\\)</span>[\\s\\S]*?href=\"(?<url>https://download\\.epson-europe\\.com/[^\"]+\\.exe)\""
+	},
+	"urls": [
+		"{captures.url}"
+	]
+}

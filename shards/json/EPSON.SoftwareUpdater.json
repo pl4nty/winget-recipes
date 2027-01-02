@@ -1,0 +1,20 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"version": {
+		"source": "display"
+	},
+	"pageMatch": {
+		"url": "https://www.epson.eu/en_EU/support/sc/epson-et-2850/s/s1839?selected-os=Windows%2011",
+		"regex": "Epson Software Updater \\(v(?<version>\\d+(?:\\.\\d+)+)\\)</span>[\\s\\S]*?href=\"(?<url>https://download\\.epson-europe\\.com/[^\"]+\\.exe)\""
+	},
+	"urls": [
+		{
+			"url": "{captures.url}",
+			"architecture": "x64",
+			"nestedInstallerMatches": [
+				"Setup.msi"
+			]
+		}
+	]
+}

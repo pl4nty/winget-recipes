@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "json",
+	"json": {
+		"url": "https://releases.argy.cloud/code/latest.json",
+		"path": "version"
+	},
+	"urls": [
+		"https://releases.argy.cloud/code/v{version}/argy-windows-x64.zip"
+	]
+}
