@@ -1,0 +1,19 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "display"
+	},
+	"urls": [
+		{
+			"url": "https://sourceforge.net/projects/ptkgb/files/OldFiles/ptkgb.msi/download",
+			"architecture": "neutral"
+		}
+	],
+	"state": {
+		"source": "response-header",
+		"url": "https://sourceforge.net/projects/ptkgb/files/OldFiles/ptkgb.msi/download",
+		"header": "last-modified"
+	},
+	"replace": true
+}

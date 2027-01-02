@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "quassel",
+		"repo": "quassel"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/quassel/quassel/releases/download/{github.rawTag}/quassel-windows-setup-{version}.exe",
+			"architecture": "x64"
+		}
+	]
+}
