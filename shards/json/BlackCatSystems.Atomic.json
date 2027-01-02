@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.blackcatsystems.com/software/atomic.html",
+		"regex": "latest version of the Atomic Mac/PC is (\\d+(?:\\.\\d+)+)"
+	},
+	"urls": [
+		"https://www.blackcatsystems.com/download/AtomicPCSetup.exe"
+	],
+	"replace": true
+}
