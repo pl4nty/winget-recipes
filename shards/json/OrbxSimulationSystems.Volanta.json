@@ -1,0 +1,16 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "redirect-match",
+	"redirectMatch": {
+		"url": [
+			"https://api.volanta.app/api/v1/ClientUpdate/Latest"
+		],
+		"regex": "/volanta-app/(?<build>[^/]+)/volanta-(?<version>\\d+(?:\\.\\d+)+)\\.exe"
+	},
+	"urls": [
+		"https://cdn.volanta.app/software/volanta-app/{captures.build}/volanta-{version}.exe"
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://volanta.app/features/"
+	}
+}
