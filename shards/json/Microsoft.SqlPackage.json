@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "redirect-match",
+	"redirectMatch": {
+		"url": [
+			"https://aka.ms/sqlpackage-windows"
+		],
+		"regex": "sqlpackage-win-x64-en-(\\d+\\.\\d+\\.\\d+)(?:\\.\\d+)?\\.zip",
+		"maxRedirects": 2
+	}
+}
