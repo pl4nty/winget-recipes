@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.memurai.com/get-memurai",
+		"regex": "memurai-var=\"MEMURAI_VALKEY_WINDOWS_VERSION_SHORT\">(?<version>\\d+(?:\\.\\d+)+)<"
+	},
+	"urls": [
+		"https://dist.memurai.com/releases/Memurai-Developer/{version}/Memurai-Developer-v{version}.msi"
+	]
+}
