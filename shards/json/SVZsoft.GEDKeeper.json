@@ -1,0 +1,10 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "Serg-Norseman",
+		"repo": "GEDKeeper",
+		"method": "api-sort",
+		"assetRegex": "^gedkeeper_\\d+(?:\\.\\d+)+_win64\\.zip$"
+	}
+}
