@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://installer.bea-brak.de/cs/installation/1/updates.xml",
+		"regex": "fileName=\"beAClientSecurity-Installation\\.exe\" newVersion=\"(\\d+(?:\\.\\d+)+)\""
+	},
+	"urls": [
+		"https://installer.bea-brak.de/cs/installation/1/beAClientSecurity-Installation.exe"
+	]
+}

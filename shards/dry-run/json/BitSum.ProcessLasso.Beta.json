@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "sort-versions",
+	"sortVersions": {
+		"url": "https://dl.bitsum.com/files/processlasso-releases.json",
+		"regex": "\"version\":\\s*\"(\\d+(?:\\.\\d+)+)\",\\s*\"channel\":\\s*\"beta\""
+	},
+	"urls": [
+		"https://dl.bitsum.com/files/beta/processlassosetup64.exe"
+	]
+}

@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.brianapps.net/sizer/",
+		"regex": "href=[\"']/sizer/sizer(\\d+)\\.msi[\"']"
+	},
+	"version": {
+		"source": "display"
+	},
+	"urls": [
+		"https://www.brianapps.net/sizer/sizer{version}.msi"
+	]
+}

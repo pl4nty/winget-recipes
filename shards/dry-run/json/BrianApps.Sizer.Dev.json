@@ -1,0 +1,17 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.brianapps.net/sizer4/",
+		"regex": "an MSI installer <a href=[\"']/sizer4/sizer4_dev(\\d+)\\.msi[\"']"
+	},
+	"version": {
+		"source": "display"
+	},
+	"urls": [
+		"https://www.brianapps.net/sizer4/sizer4_dev{version}.msi"
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.brianapps.net/sizer4/"
+	}
+}

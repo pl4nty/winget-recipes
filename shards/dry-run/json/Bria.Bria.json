@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "redirect-match",
+	"redirectMatch": {
+		"url": [
+			"https://www.counterpath.com/downloads/Bria6ForWindows.php"
+		],
+		"regex": "/downloads/Bria_(?<major>\\d+)\\.(?<minor>\\d+)(?:\\.\\d+)*_(?<build>\\d+)(?<patch>\\d{4})\\.msi"
+	},
+	"version": "{captures.major}{captures.minor}.{captures.build}.{captures.patch}"
+}
