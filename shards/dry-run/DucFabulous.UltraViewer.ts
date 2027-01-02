@@ -1,0 +1,30 @@
+export default defineShard({
+	strategy: 'page-match',
+	version: {
+		source: 'product',
+	},
+	pageMatch: {
+		url: 'https://www.ultraviewer.net/en/download.html',
+		regex: /UltraViewer_setup_(\d+(?:[._]\d+)+)_en\.exe/i,
+	},
+	urls: [
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_en.exe',
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_es.exe',
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_ir.exe',
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_fr.exe',
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_id.exe',
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_it.exe',
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_jp.exe',
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_kr.exe',
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_pl.exe',
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_pt.exe',
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_ro.exe',
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_ru.exe',
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_sr.exe',
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_th.exe',
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_tr.exe',
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_vi.exe',
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_cn.exe',
+		'https://dl2.ultraviewer.net/UltraViewer_setup_{version}_tw.exe',
+	],
+});
