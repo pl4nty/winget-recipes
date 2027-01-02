@@ -1,0 +1,19 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://sourceforge.net/projects/gcbasic/rss?path=/GCStudio%20-%20Complete%20IDE%20and%20Toolchain%20for%20Windows",
+		"regex": "/GCBdemonstrationsPack\\.exe/download\" filesize=\"\\d+\"><media:hash algo=\"md5\">(?<md5>[0-9a-f]{32})<"
+	},
+	"version": {
+		"source": "file"
+	},
+	"urls": [
+		"https://sourceforge.net/projects/gcbasic/files/GCStudio%20-%20Complete%20IDE%20and%20Toolchain%20for%20Windows/GCBdemonstrationsPack.exe/download"
+	],
+	"state": {
+		"source": "value",
+		"value": "{captures.md5}"
+	},
+	"replace": true
+}
