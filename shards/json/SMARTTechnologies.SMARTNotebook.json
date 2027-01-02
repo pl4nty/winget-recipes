@@ -1,0 +1,23 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "json",
+	"json": {
+		"url": "https://www.smarttech.com/_api/SoftwareDownloadTypes?FolderID=%7B68EC019A-56BC-4E16-8464-6463C51D65D0%7D",
+		"path": "0.DownloadVersion"
+	},
+	"version": {
+		"source": "display"
+	},
+	"urls": [
+		{
+			"url": "0.WindowsLink3",
+			"nestedInstallerMatches": [
+				"SMARTEducationSoftware.msi"
+			]
+		}
+	],
+	"state": {
+		"source": "value",
+		"value": "{data.0.WindowsLink3}"
+	}
+}
