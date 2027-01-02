@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "solidping",
+		"repo": "solidping"
+	},
+	"urls": [
+		"https://github.com/solidping/solidping/releases/download/{github.rawTag}/solidping-windows-amd64.zip"
+	]
+}
