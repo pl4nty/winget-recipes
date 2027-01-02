@@ -1,0 +1,15 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "cxasm",
+		"repo": "notepad--",
+		"tagRegex": "^notepad-v"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/cxasm/notepad--/releases/download/{github.rawTag}/Notepad--v{version}-plugin-Installer.exe",
+			"architecture": "x64"
+		}
+	]
+}
