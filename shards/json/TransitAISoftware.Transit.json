@@ -1,0 +1,10 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "transit-community",
+		"repo": "transit",
+		"method": "api-latest",
+		"assetRegex": "_x64(?:-setup\\.exe|_en-US\\.msi)$"
+	}
+}
