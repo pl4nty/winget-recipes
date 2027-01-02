@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "sort-versions",
+	"sortVersions": {
+		"url": "https://clients.chime.aws/win-nme/RELEASES",
+		"regex": "\\bAmazonChime-(\\d+(?:\\.\\d+)+)-full\\.nupkg"
+	},
+	"urls": [
+		"https://clients.chime.aws/win-nme/Chime-{version}.exe"
+	]
+}

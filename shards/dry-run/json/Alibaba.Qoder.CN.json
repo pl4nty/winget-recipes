@@ -1,0 +1,16 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "yaml",
+	"yaml": {
+		"url": "https://static.qoder.com.cn/qoder-app/releases/latest.yml",
+		"path": "version"
+	},
+	"urls": [
+		{
+			"url": "https://static.qoder.com.cn/qoder-app/releases/{version}/Qoder-CN-win-x64-user.exe"
+		},
+		{
+			"url": "https://static.qoder.com.cn/qoder-app/releases/{version}/Qoder-CN-win-x64-system.exe"
+		}
+	]
+}
