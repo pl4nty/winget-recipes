@@ -1,0 +1,18 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "redirect-match",
+	"redirectMatch": {
+		"url": ["https://github.com/Bforartists/Bforartists/releases/latest"],
+		"regex": "/releases/tag/v(?<version>(?<major>\\d+)(?:\\.\\d+)+)$"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/Bforartists/Bforartists/releases/download/v{version}/Install_Bforartists{captures.major}_{version|.|}.exe",
+			"architecture": "x64"
+		},
+		{
+			"url": "https://github.com/Bforartists/Bforartists/releases/download/v{version}/Bforartists-{version}-Windows.zip",
+			"architecture": "x64"
+		}
+	]
+}
