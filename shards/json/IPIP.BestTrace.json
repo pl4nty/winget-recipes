@@ -1,0 +1,16 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "static",
+	"version": {
+		"source": "product"
+	},
+	"urls": [
+		"https://cdn.ipip.net/17mon/besttrace.exe"
+	],
+	"state": {
+		"source": "response-header",
+		"url": "https://cdn.ipip.net/17mon/besttrace.exe",
+		"header": "last-modified"
+	},
+	"replace": true
+}
