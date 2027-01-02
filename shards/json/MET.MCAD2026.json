@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "kittech197718",
+		"repo": "MCAD2026-releases",
+		"method": "api-list",
+		"tagRegex": "^mcad-v(?=\\d)"
+	},
+	"version": "{version}.0.0",
+	"urls": ["https://github.com/kittech197718/MCAD2026-releases/releases/download/{github.rawTag}/MCAD2026-Setup-{version}.exe"]
+}
