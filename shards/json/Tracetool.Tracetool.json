@@ -1,0 +1,21 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"version": {
+		"source": "product"
+	},
+	"github": {
+		"owner": "capslock66",
+		"repo": "Tracetool"
+	},
+	"urls": [
+		{
+			"url": "https://github.com/capslock66/Tracetool/releases/download/{github.rawTag}/Setup32.exe",
+			"architecture": "x86"
+		},
+		{
+			"url": "https://github.com/capslock66/Tracetool/releases/download/{github.rawTag}/Setup64.exe",
+			"architecture": "x64"
+		}
+	]
+}
