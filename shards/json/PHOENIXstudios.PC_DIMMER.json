@@ -1,0 +1,14 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.pcdimmer.de/download/",
+		"regex": "/(?<file>PC_DIMMER_(?:\\d[\\d.]*_)?Setup\\.exe)\"[^>]*>PC_DIMMER v(?<version>\\d+(?:\\.\\d+)+)<"
+	},
+	"urls": [
+		"https://www.pcdimmer.de/downloads/Software/{captures.file}"
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.pcdimmer.de/download/"
+	}
+}
