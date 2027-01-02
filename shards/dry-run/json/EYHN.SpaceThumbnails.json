@@ -1,0 +1,13 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "EYHN",
+		"repo": "space-thumbnails",
+		"method": "api-sort",
+		"kind": "all"
+	},
+	"urls": [
+		"https://github.com/EYHN/space-thumbnails/releases/download/v{version}/space-thumbnails-installer.msi"
+	]
+}

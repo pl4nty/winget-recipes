@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "359956085",
+		"repo": "FsTTY"
+	},
+	"urls": [
+		"https://github.com/359956085/FsTTY/releases/download/v{version}/FsTTY_{version}_x64-setup.exe"
+	]
+}

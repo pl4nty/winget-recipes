@@ -1,0 +1,12 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "colibrisec",
+		"repo": "ojo"
+	},
+	"version": "vv{version}",
+	"urls": [
+		"https://github.com/colibrisec/ojo/releases/download/v{version}/ojo_v{version}_windows_amd64.msi"
+	]
+}

@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "etternagame",
+		"repo": "etterna"
+	},
+	"urls": [
+		{ "url": "https://github.com/etternagame/etterna/releases/download/v{version}/Etterna-{version}-win64.exe", "architecture": "x64" }
+	]
+}
