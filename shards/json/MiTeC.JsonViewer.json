@@ -1,0 +1,29 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "page-match",
+	"pageMatch": {
+		"url": "https://www.mitec.cz/app_jsonview.html",
+		"regex": "\"softwareVersion\":\\s*\"(\\d+(?:\\.\\d+)+)\""
+	},
+	"urls": [
+		{
+			"url": "https://www.mitec.cz/files/JSONView.zip",
+			"architecture": "x86",
+			"nestedInstallerMatches": [
+				"JSONView.exe"
+			]
+		},
+		{
+			"url": "https://www.mitec.cz/files/JSONView.zip",
+			"architecture": "x64",
+			"nestedInstallerMatches": [
+				"JSONView64.exe"
+			]
+		}
+	],
+	"releaseNotes": {
+		"releaseNotesUrl": "https://www.mitec.cz/xml/app_jsonview_vh.xml"
+	},
+	"cleanup": false,
+	"replace": true
+}
