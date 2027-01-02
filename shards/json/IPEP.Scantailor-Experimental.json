@@ -1,0 +1,10 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "ImageProcessing-ElectronicPublications",
+		"repo": "scantailor-experimental",
+		"method": "api-latest",
+		"assetRegex": "^scantailor-experimental-[\\d.]+-(?:X86-32|X86-64|ARM64-Qt6)-install\\.exe$"
+	}
+}
