@@ -1,0 +1,11 @@
+{
+	"$schema": "https://anthelion.unownplain.dev/schema.json",
+	"strategy": "github-release",
+	"github": {
+		"owner": "donid",
+		"repo": "WingetRepoBrowser"
+	},
+	"urls": [
+		"https://github.com/donid/WingetRepoBrowser/releases/download/{github.rawTag}/WingetRepoBrowser_{version|.|_}.zip"
+	]
+}
